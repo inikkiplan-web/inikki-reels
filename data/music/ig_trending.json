@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 16:56 UTC",
+ "updated": "2026-12-05 23:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
@@ -174,83 +174,83 @@
    "page": "https://www.instagram.com/reels/audio/1626735533860545/"
   },
   {
-   "id": "980674321683308",
-   "title": "Silver Owl",
-   "artist": "cloud cover",
-   "ms": 59530,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "1291916748096552",
-   "title": "After You've Gone",
-   "artist": "Sleeping Lion",
-   "ms": 184591,
-   "trending": null,
-   "type": "music",
-   "user": "sleepinglionmusic",
-   "page": null
-  },
-  {
-   "id": "515619194034401",
-   "title": "Live The Dream",
-   "artist": "Lyle Workman",
-   "ms": 222645,
-   "trending": null,
-   "type": "music",
-   "user": "lyle.workman",
-   "page": null
-  },
-  {
-   "id": "632994919496594",
-   "title": "Picante",
+   "id": "909693197690369",
+   "title": "Chinatown",
    "artist": "Symphonic Planet",
-   "ms": 209627,
+   "ms": 199080,
    "trending": null,
    "type": "music",
    "user": "symphonicplanet",
    "page": null
   },
   {
-   "id": "1063338476351968",
-   "title": "Coffee Break",
-   "artist": "Giulio Cercato",
-   "ms": 58870,
+   "id": "1264279294642039",
+   "title": "Where I'm From",
+   "artist": "Shuba",
+   "ms": 172010,
    "trending": null,
    "type": "music",
-   "user": null,
+   "user": "shubamusic",
    "page": null
   },
   {
-   "id": "774064811750469",
-   "title": "Hey Ma",
-   "artist": "Kolektivo",
-   "ms": 187870,
+   "id": "688770443002164",
+   "title": "Welcome 15s",
+   "artist": "Man DeLorean",
+   "ms": 15000,
    "trending": null,
    "type": "music",
-   "user": "kolektivo_music",
+   "user": "man__delorean",
    "page": null
   },
   {
-   "id": "467217678947999",
-   "title": "To The Beat",
-   "artist": "Qdup",
-   "ms": 200417,
+   "id": "1351448289165797",
+   "title": "Miracles",
+   "artist": "Symphonic Planet",
+   "ms": 242190,
    "trending": null,
    "type": "music",
-   "user": null,
+   "user": "symphonicplanet",
    "page": null
   },
   {
-   "id": "1810464493454363",
-   "title": "Air Raid",
-   "artist": "Lightbox Music",
-   "ms": 58756,
+   "id": "1470189830486351",
+   "title": "In The Train (Instrumental)",
+   "artist": "Sugartapes",
+   "ms": 138720,
    "trending": null,
    "type": "music",
-   "user": null,
+   "user": "sugartapes_recipe",
+   "page": null
+  },
+  {
+   "id": "1062023625266183",
+   "title": "Nightsong",
+   "artist": "Symphonic Planet",
+   "ms": 195571,
+   "trending": null,
+   "type": "music",
+   "user": "symphonicplanet",
+   "page": null
+  },
+  {
+   "id": "937123437847825",
+   "title": "Woke Up Like This (Spanish) (Reels Sound - Listicle)",
+   "artist": "Sugartapes",
+   "ms": 20300,
+   "trending": null,
+   "type": "music",
+   "user": "sugartapes_recipe",
+   "page": null
+  },
+  {
+   "id": "3692495794383728",
+   "title": "I Need You",
+   "artist": "GNUFA",
+   "ms": 157646,
+   "trending": null,
+   "type": "music",
+   "user": "gnufamusic",
    "page": null
   }
  ],
@@ -398,7 +398,7 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=6KB9cgfw2lkQ7kNvwH4N7BR&_nc_oc=AdrDeoqVXBiNNTAGhAdKN1wsQtR9SPDxU2EDP799V338yFwoWVf1gEiOjVYQk1jEyjc&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&edm=AOP_XFkEAAAA&_nc_gid=jz4Rz8F_-UhLawdTMJT8yw&oh=00_AQW6k2x9hJLlpJ4AXoSQu5pXynv",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=6KB9cgfw2lkQ7kNvwHN31bM&_nc_oc=AdoCs9AW_V91HloN8AbTgupNUZ4yPowei8_1yj8c8koaEOORWFchDyUAmoPL_a0HDRU&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AOP_XFkEAAAA&_nc_gid=ncp6cuaLArI5ZV8a6UCnHA&oh=00_AQWlGHvE1dAFH8TgnrbqigfEa9f",
    "titles": [
     "Fun Factory",
     "Donde Esteras (feat. Sammy Arriaga)",
