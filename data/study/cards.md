@@ -2,6 +2,14 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Manikandan's Most Beautiful Moment❤️🇮🇳
+- Channel: World Filmology (Instagram) · views 3,898 (3.2× the channel's median) · 66 s · 0.9 words a second
+- Link: https://www.instagram.com/reel/DgfIiRCzYwQ/
+- Creator's description: Manikandan's Most Beautiful Moment❤️🇮🇳 Actor Manikandan recalls a memorable solo trip to the Manjhi River in Himachal Pradesh, where he connected with travellers from different countries. One of the most heartwarming mom
+- Hook: ஹிமாaச்ஜெல்
+- Beats: 0s ஹிமாaச்ஜெல்… | 24s உல்ள பார்த்து வர regain் False… | 38s என்單த்தை இருக்கும் பாக்கSTA07… | 43s நழக்கினீங்கள்… | 46s நான் நின்றி உங்களுக்கும் தமிழை orphan… | 49s ஒரு முனிருக்கும்… | 53s அப்படின்னு தமிழ்ல பாடுது… | 57s ஒரு திப்பெட்டு பொன்னு தமிழ் பாடு பாடுது…
+- Studied: 2026-12-06 (full text: Drive study/world-filmology-instagram/17989277133003763.txt)
+
 ## We asked a random stranger to direct a short film and HE DID IT!
 - Channel: Kadhai Club · views 616 (1.7× the channel's median) · 112 s · 1.4 words a second
 - Link: https://www.instagram.com/reel/DgKt-jxSjiS/

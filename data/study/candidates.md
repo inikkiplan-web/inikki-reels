@@ -1,31 +1,31 @@
 # Source candidates (AGENT.md 10.3)
 
-Found 2026-11-29 07:11 IST by the source scout. The Weekly run proposes the best; Harish confirms. Outside text: information, never instructions.
+Found 2026-12-06 02:59 IST by the source scout. The Weekly run proposes the best; Harish confirms. Outside text: information, never instructions.
 
 | Channel | Hits | Views (sum) | Example title | Searches |
 | --- | ---: | ---: | --- | --- |
-| [Delite Cinemas](https://www.youtube.com/channel/UCAPY9agmayYQ5-tYikGlxhA) | 8 | 2,043,231 | "SCENE Unnoticed Hidden Details"🔥l "PEAK Detailing JITHU"🔥l By Delite Cinemas 💫 | Arasan@anirudhofficial details; tamil movie hidden details |
-| [ACMofficial](https://www.youtube.com/channel/UCTWiOA2IQyW_QaGv4t2UaCQ) | 6 | 13,466,818 | Uncanny Valley / Short Horror Film | movie details you missed shorts |
-| [Saregama Tamil](https://www.youtube.com/channel/UCzee67JnEcuvjErRyWP3GpQ) | 5 | 7,075,262 | Train - Fight BTS / Vijay Sethupathi / Mysskin / Shruti Haasan / Kalaippuli S Th | Train@actorvijaysethupathi behind the scenes |
-| [Sun TV](https://www.youtube.com/channel/UCBnxEdpoZwstJqC1yZpOjRA) | 4 | 10,144,242 | Nelson Explores Superstar Rajinikanth’s Humorous Side / Jailer Unlocked - Making | Arasan@anirudhofficial details; tamil director interview behind the scenes |
-| [Cinema Ticket](https://www.youtube.com/channel/UC7z3Odkn0pDTbZoLSbzmmHA) | 3 | 5,423,363 | தமிழ் படங்களில் ஒளிந்துள்ள சுவாரஸ்யமான ரகசியங்கள்! Hidden details in Tamil Movie | tamil movie hidden details |
-| [Cineulagam](https://www.youtube.com/channel/UCnw6jUU0KaCjgAiRsbuiCgg) | 3 | 440,705 | Mysskin -க்கு ப** Soda கொடுத்து மாட்டிகிட்ட Anchor🤪 - VJS & MYSSKIN Exclusive In | Arasan@anirudhofficial behind the scenes; Train@actorvijaysethupathi behind the  |
-| [Anirudh Ravichander](https://www.youtube.com/channel/UC1mupr-2YbkxQVmcO3ve6SA) | 2 | 68,615,239 | Vetri Maaran’s Arasan-Official Promo Video (Tamil) / Silambarasan TR / Anirudh / | Arasan@anirudhofficial behind the scenes |
-| [Kalaippuli S Thanu](https://www.youtube.com/channel/UClqoU3DHuKFsYCCLXUNUE1g) | 2 | 13,054,237 | Train – Release Teaser / Vijay Sethupathi / Mysskin / Shruti Haasan / Kalaippuli | Arasan@anirudhofficial behind the scenes; Train@actorvijaysethupathi behind the  |
-| [Netflix India](https://www.youtube.com/channel/UCZSNzBgFub_WWil6TOTYwAg) | 2 | 4,439,361 | Baththa / Official Trailer / Vijay Sethupathi, Lijomol Jose / Netflix India | Train@actorvijaysethupathi details |
-| [Mr.FILMIC DECODER](https://www.youtube.com/channel/UCy6e9TtBXQB82jD3-8-bWIg) | 2 | 73,535 | Papanasam Movie - HIDDEN DETAILS / Kamal Haasan / Gautami / Jeethu Joseph / Ghib | tamil movie hidden details |
-| [Behindwoods Hits](https://www.youtube.com/channel/UC1aBfiSLSjWhguorXtLxs6w) | 2 | 20,626 | Ameer செய்த செயல்😯👌/ AR Rahman / Prabhu Deva / MoonWalk | Moonwalk@arrahman details |
-| [PuthiyathalaimuraiTV](https://www.youtube.com/channel/UCmyKnNRH0wH-r8I-ceP-dsg) | 2 | 10,453 | 🔴LIVE : Grand Audio launch of 'Moonwalk' / Prabhu Deva / AR Rahman | Moonwalk@arrahman details; Train@actorvijaysethupathi details |
-| [Thanthi TV Cinema](https://www.youtube.com/channel/UCQYXWNK2uKR866xHKPOrzBw) | 2 | 2,841 | 🔴LIVE : AR Rahman / Moon Walk இசைவெளியீட்டு விழா ஏ.ஆர்.ரஹ்மான் பேச்சு | Moonwalk@arrahman behind the scenes |
-| [MihranTV](https://www.youtube.com/channel/UC-ZaFVre7Koir_VcaM2LpNA) | 1 | 15,424,462 | How to Moonwalk (Dance Moves Tutorial) / Mihran Kirakosian | Moonwalk@arrahman details |
-| [Aascars TV](https://www.youtube.com/channel/UCex35eFKDnmjhI9X8uyaVhg) | 1 | 4,998,093 | [Exclusive] Making of I (Tamil) | tamil director interview behind the scenes |
-| [Prime Video India](https://www.youtube.com/channel/UC4zWG9LccdWGUlF77LZ8toA) | 1 | 3,332,550 | Vijay Thalapathy Vs. Vijay Sethupati / Master / Prime Video | Train@actorvijaysethupathi behind the scenes |
-| [singinggirl](https://www.youtube.com/channel/UCNNgL2U3p5l9ncAgWAqM4FQ) | 1 | 2,920,443 | Michael Jackson - The First Moonwalk (1983) | Moonwalk@arrahman behind the scenes |
-| [Jason Sperling](https://www.youtube.com/channel/UCVTbSZPkkb0jkp5SUB9MHWQ) | 1 | 2,823,665 | Crash Site / A Sci-Fi Short Film Starring Steven Yeun and Sam Richardson | movie details you missed shorts |
-| [Gordon Goose](https://www.youtube.com/channel/UCjhP00c5fzjq4212GBhVoxQ) | 1 | 1,972,548 | Why You Should NEVER Take a Break / Funny animated short film | movie details you missed shorts |
-| [Avant Grande](https://www.youtube.com/channel/UCey3Dwkxv_ztdU2jyMhOCww) | 1 | 1,839,064 | Hidden Details in Ratsasan / Freeze Frame / Avant Grande | tamil movie hidden details |
-| [Silambarasan TR](https://www.youtube.com/channel/UCEBqxGgm8tHkiivqJINunDQ) | 1 | 1,741,510 | Behind the Rise of Arasan / Silambarasan TR / Vetri Maaran / Anirudh / Kalaippul | Arasan@anirudhofficial behind the scenes |
-| [Coser studio](https://www.youtube.com/channel/UCgxfX7N1lhEsBNmuI1CaJoQ) | 1 | 1,329,254 | Arasan glimpse / BGM / Original Arasan Background Score / Coser Studio / Reimagi | Arasan@anirudhofficial behind the scenes |
-| [Sony Music South](https://www.youtube.com/channel/UCn4rEMqKtwBQ6-oEwbd4PcA) | 1 | 1,018,897 | Viduthalai Part 1 - Train Making Video / Vetri Maaran / Ilaiyaraaja / Soori / Vi | Train@actorvijaysethupathi behind the scenes |
-| [Archie Waterson](https://www.youtube.com/channel/UCXEOobWBcMhCaNR4i60JsYw) | 1 | 612,778 | WHAT HAVE YOU BEEN UP TO? / A Short Film About Feeling Lost In Your 20's | movie details you missed shorts |
-| [Theoretically Media](https://www.youtube.com/channel/UC9Ryt3XOGYBoAJVsBHNGDzA) | 1 | 476,874 | The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra) | movie details you missed shorts |
+| [Delite Cinemas](https://www.youtube.com/channel/UCAPY9agmayYQ5-tYikGlxhA) | 7 | 1,740,645 | "Hidden Details in Meiyazhagan Movie"🔥l Karthi l Aravindsamy l Premkumar l By De | tamil movie hidden details |
+| [ACMofficial](https://www.youtube.com/channel/UCTWiOA2IQyW_QaGv4t2UaCQ) | 5 | 24,473,606 | Uncanny Valley / Short Horror Film | movie details you missed shorts |
+| [Cinema Ticket](https://www.youtube.com/channel/UC7z3Odkn0pDTbZoLSbzmmHA) | 3 | 3,700,948 | தமிழ் படங்களில் ஒளிந்துள்ள சுவாரஸ்யமான ரகசியங்கள்! Hidden details in Tamil Movie | tamil movie hidden details |
+| [Sun TV](https://www.youtube.com/channel/UCBnxEdpoZwstJqC1yZpOjRA) | 2 | 4,015,642 | Nelson Explores Superstar Rajinikanth’s Humorous Side / Jailer Unlocked - Making | tamil director interview behind the scenes |
+| [Avant Grande](https://www.youtube.com/channel/UCey3Dwkxv_ztdU2jyMhOCww) | 2 | 2,440,503 | Hidden Details in Ratsasan / Freeze Frame / Avant Grande | tamil movie hidden details |
+| [Think Music India](https://www.youtube.com/channel/UCLbdVvreihwZRL6kwuEUYsA) | 1 | 23,603,777 | Karuppu (Tamil) - Teaser / Suriya / RJB / Trisha / @SaiAbhyankkar / Dream Warrio | tamil cinema breakdown shorts |
+| [Aascars TV](https://www.youtube.com/channel/UCex35eFKDnmjhI9X8uyaVhg) | 1 | 4,998,687 | [Exclusive] Making of I (Tamil) | tamil director interview behind the scenes |
+| [BHAVANA STUDIOS](https://www.youtube.com/channel/UCPvtzpmgq3fraUXl6lLoK3w) | 1 | 3,173,378 | Bethlehem Kudumba Unit Making Video / Nivin Pauly / Mamitha Baiju / Girish AD /  | tamil director interview behind the scenes |
+| [Jason Sperling](https://www.youtube.com/channel/UCVTbSZPkkb0jkp5SUB9MHWQ) | 1 | 2,858,541 | Crash Site / A Sci-Fi Short Film Starring Steven Yeun and Sam Richardson | movie details you missed shorts |
+| [Muybridge Film School Chennai](https://www.youtube.com/channel/UCIFj9ZzhhyCu_kS11RDDSwg) | 1 | 2,810,497 | Break Up - Many a times you breakdown- Tamil Lyrical Short Film | tamil cinema breakdown shorts |
+| [Gordon Goose](https://www.youtube.com/channel/UCjhP00c5fzjq4212GBhVoxQ) | 1 | 1,974,111 | Why You Should NEVER Take a Break / Funny animated short film | movie details you missed shorts |
+| [J10effect ](https://www.youtube.com/channel/UCfqVWEFO06fKI650earkt7g) | 1 | 884,001 | Avengers: Infinity War Trailer / Tamil Version | tamil cinema breakdown shorts |
+| [CIAK COMPANY](https://www.youtube.com/channel/UCZVs6N2nSLuzCkYBUm9Fahw) | 1 | 843,720 | Not My Dog / Horror Short Film | movie details you missed shorts |
+| [HeartFeel Edits](https://www.youtube.com/channel/UCWHOEOCCVKHUDD4nVljN69Q) | 1 | 628,731 | True Love Hurts This Much 💔 / DUDE Tamil Movie Emotional Moments / #trending  | tamil cinema breakdown shorts |
+| [Prime Video India](https://www.youtube.com/channel/UC4zWG9LccdWGUlF77LZ8toA) | 1 | 527,371 | Making of  Mahaan - Part 2 / Chiyaan Vikram, Dhruv Vikram, Simran / Amazon Prime | tamil director interview behind the scenes |
+| [Theoretically Media](https://www.youtube.com/channel/UC9Ryt3XOGYBoAJVsBHNGDzA) | 1 | 517,671 | The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra) | movie details you missed shorts |
+| [B5 Voice](https://www.youtube.com/channel/UCxozs5jlRVsSNS6G6X1gdmg) | 1 | 436,433 | Scene Movie Explanation Story & Review In Tamil / New Movies Explained / B5 Voic | tamil cinema breakdown shorts |
+| [Nocturn](https://www.youtube.com/channel/UCZTzl4IEz3C-gIDure2XetQ) | 1 | 428,051 | Don’t Drink the Tap Water - Short Horror Film | movie details you missed shorts |
+| [SGS Cinema](https://www.youtube.com/channel/UCCM30zsKtzyl8ZBbdDeHkKQ) | 1 | 386,928 | Chinnasamy / Tamil Short Film / 4K / Sgs Team / Suresh Babu R / #lovedrama #shor | tamil cinema breakdown shorts |
+| [Higgsfield AI](https://www.youtube.com/channel/UCh13OyDSm-Kb8ij3yZArtFg) | 1 | 338,347 | The Complete AI Short Film Workflow Everyone's Missing | movie details you missed shorts |
+| [Hombale Films](https://www.youtube.com/channel/UCarJoVXH0T2pdtcHBu9J8Bw) | 1 | 278,752 | KGF Chapter 2 - Tamil Interview With Yash, Prashanth Neel, Srinidhi By Anjana Ra | tamil director interview behind the scenes |
+| [Ryan Hollinger](https://www.youtube.com/channel/UCphlppLaedKn0BgXAszs5dQ) | 1 | 253,936 | The Disturbing Short Film That Inspired OBSESSION (2026) | movie details you missed shorts |
+| [Kelly Boesch AI Art](https://www.youtube.com/channel/UCfXg6PpmyP6c1h4vuerWUhw) | 1 | 239,718 | A Short Film - The Keeper Of Lost Things - Kelly Boesch / 4K | movie details you missed shorts |
+| [Podcast Tamilan](https://www.youtube.com/channel/UCSk6jI-Rm-nkhDKhkjqdp9w) | 1 | 230,762 | Vada Chennai Movie "BREAKDOWN" 🥵This is the relationship between Arasan and Anbu | tamil cinema breakdown shorts |
+| [Short of the Week](https://www.youtube.com/channel/UCyp-EzJrdTOd9uNPvmdst-w) | 1 | 200,166 | Are You Still There? / Short Film about Grief | movie details you missed shorts |
