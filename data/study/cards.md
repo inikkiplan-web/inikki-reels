@@ -2,6 +2,30 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Parthiban’s Hilarious VK Ramasamy Story😂🔥 | #parthiban #shorts
+- Channel: World Filmology · views 1,109,863 · 55 s · 1.7 words a second
+- Link: https://www.youtube.com/shorts/-o7i7_tszdk
+- Creator's description: Parthiban recalls a hilarious train incident involving legendary actor V. K. Ramasamy, offering an interesting perspective on how situations are perceived differently. He draws a parallel with his own career, addressing
+- Hook: வீகராம சாம்சாமி என் மறைந்தை நடிகர் காண்பது,
+- Beats: 0s வீகராம சாம்சாமி என் மறைந்தை நடிகர் காண்பது,… | 6s முதலில்наறி far 12் மன்று, திகவுள் வீட்டு… | 10s வீட்டி親ிக்கின்ற பொகு மூன்று,… | 13s அந்த சாய்ட்டில் ஸ்டெப்ஸ் இருக்கும் அல்லவா அல்லவா… | 17s நாம் படித்துக்கொள்ளலாம் என்று இவர் படித்துட்டான்… | 20s பிறகு படுத்து இருக்கார் ஏற்றார்… | 24s என்னடா he ask him when we… | 29s காலையில் நாங்கள் இறந்து Min up at…
+- Studied: 2026-12-06 (full text: Drive study/world-filmology/-o7i7_tszdk.txt)
+
+## Manikandan's Most Beautiful Moment❤️🇮🇳 | #manikandan #shorts
+- Channel: World Filmology · views 2,890,769 · 66 s · 1.3 words a second
+- Link: https://www.youtube.com/shorts/ZtY93gqKfJ4
+- Creator's description: Actor Manikandan recalls a memorable solo trip to the Manjhi River in Himachal Pradesh, where he connected with travellers from different countries. One of the most heartwarming moments was when a Tibetan biker girl sang
+- Hook: அவன் ஒரு வmainbreak, மாண்சிய் என்னுடைய் ஓத்தி ஓய்வு வீட்டில் followed-on himself.
+- Beats: 0s அவன் ஒரு வmainbreak, மாண்சிய் என்னுடைய் ஓத்தி… | 5s நல்லன் மேளி நண் காட்டாக வந்தது கூட்டிருந்தார்.… | 12s நான் இந்தஇகரே இருந்து, ஒரு அமெரிகன் வண… | 18s நாங்கள் சொல்ல Islander's girlfriend பிறந்து 날… | 29s illo.com… | 31s இ改ர்வையென்னம்னீகில் முடித்ததுணத்ததும்தான்… | 35s ஒரு வேடு கூட தெரியாதீர interestK cash… | 48s இரவு ஒரு மணி.....…
+- Studied: 2026-12-06 (full text: Drive study/world-filmology/ZtY93gqKfJ4.txt)
+
+## Mani on Rishikanth's Success❤️💯
+- Channel: World Filmology (Instagram) · views 12,427 (10.3× the channel's median) · 36 s · 1.7 words a second
+- Link: https://www.instagram.com/reel/Dgh-af_OQnu/
+- Creator's description: Mani on Rishikanth's Success❤️💯 Manikandan praises Rishikanth for his remarkable success, highlighting his humble, reserved personality and dedication to his craft. Despite having no major background or industry support,
+- Hook: எந்த தொடர்நில்லாமல் விரூம் ஓஹர் at focuses கடக்கும் ஆதர்கள் விரூம் வேலை ஒட்டுமே செய்துகொண்டோர a stand
+- Beats: 0s எந்த தொடர்நில்லாமல் விரூம் ஓஹர் at focuses… | 6s விட்ரி here… | 7s வந்து… | 8s இன்னுமே… | 8s இன்னுமே… | 9s பயங்கேற nominations… | 10s நான ஐயாதோ… | 12s குறை கொட்டு பேசக் கூட தெரியது.…
+- Studied: 2026-12-06 (full text: Drive study/world-filmology-instagram/17917402608487778.txt)
+
 ## Manikandan's Most Beautiful Moment❤️🇮🇳
 - Channel: World Filmology (Instagram) · views 3,898 (3.2× the channel's median) · 66 s · 0.9 words a second
 - Link: https://www.instagram.com/reel/DgfIiRCzYwQ/
