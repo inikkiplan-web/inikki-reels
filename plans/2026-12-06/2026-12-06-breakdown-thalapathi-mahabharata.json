@@ -1,0 +1,325 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  50,
+  90
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-06-breakdown-thalapathi-mahabharata",
+ "design": "royal",
+ "length_reason": "One point (Thalapathi is the Karna story), told as who is who, the abandoned baby, and the one place Mani Ratnam bends the epic: about 50 s.",
+ "lead": {
+  "topic": "Thalapathi: the Mahabharata in disguise",
+  "angle": "screenplay",
+  "point": "Thalapathi retells the Mahabharata's Karna: Rajinikanth's Surya is Karna, Mammootty's Devaraj is Duryodhana, Arvind Swamy's Arjun is Arjuna, Srividya's Kalyani is Kunti.",
+  "insight": "Mani Ratnam's Thalapathi (1991) maps the Karna story onto a gangster film. Kunti set Karna afloat on a river; teenage Kalyani leaves baby Surya in a moving goods train. In the epic Kunti asks Karna for a promise to spare her sons; in the film Kalyani asks for nothing.",
+  "why_now": "Rajinikanth turns 76 on Saturday, 12 Dec; Mammootty is in cinemas now with O.M.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thalapathi (the Karna retelling; the cast; the goods train)",
+   "https://www.thenewsminute.com/article/thalapathi-turns-25-how-mani-ratnam-gave-us-our-favourite-karna-rajinikanth-52555 (Rajinikanth's Karna)",
+   "https://filmcompanion.in/features/thalapathi-movie-tamil-amazon-prime-rajinikanth-maniratnam-films-i-love-anupama-chopra (Kalyani as Kunti)",
+   "https://mythlok.com/movies/thalapathi/ (Kalyani makes no demand, unlike Kunti)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, The News Minute, Film Companion)"
+ },
+ "worth_it": {
+  "learn": "Every main character in Thalapathi is a Mahabharata character, and the film changes one thing.",
+  "stop": "Thalapathi is the Mahabharata.",
+  "why_now": "Rajinikanth's birthday on Saturday.",
+  "send_to": "The Rajini fan who has watched Thalapathi ten times.",
+  "best_angle": "Yes: the mapping is famous among cinephiles, new to most viewers."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_prabanjan_theme_background_score",
+    "from": 64.7,
+    "screen": 0,
+    "mood": "confident (brief: fresh for breakdowns); if it is not free to use, Make swaps it for a free track or drops it"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "t1": {
+   "src": "engine/.cache/stills/thalapathi/sDGIHBnTZnM_maxres2.jpg",
+   "fetch": {
+    "youtube": "sDGIHBnTZnM",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.04,
+    0.1,
+    0.8,
+    0.82
+   ]
+  },
+  "t2": {
+   "src": "engine/.cache/stills/thalapathi/7wD4H3rghYU_maxres2.jpg",
+   "fetch": {
+    "youtube": "7wD4H3rghYU",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.04,
+    0.1,
+    0.8,
+    0.82
+   ]
+  },
+  "t3": {
+   "src": "engine/.cache/stills/thalapathi/7wD4H3rghYU_maxres3.jpg",
+   "fetch": {
+    "youtube": "7wD4H3rghYU",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.04,
+    0.1,
+    0.8,
+    0.82
+   ]
+  }
+ },
+ "assets_note": "Official frames: Ayngaran Music's uploads of the film's songs (no official trailer upload found).",
+ "screens": [
+  {
+   "kind": "title",
+   "image": "t1",
+   "film": "THALAPATHI",
+   "type": "A MAHABHARATA IN DISGUISE",
+   "fy": 0.35,
+   "slam_at": 0.1,
+   "voice": "தளபதி வெறும் கேங்ஸ்டர் படம் இல்ல. அது மகாபாரதம்.",
+   "voice_tg": "Thalapathi verum gangster padam illa. Adhu Mahabharatham.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "zoom",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "WHO IS WHO",
+   "center": {
+    "label": "SURYA = KARNA",
+    "sub": "RAJINIKANTH"
+   },
+   "clues": [
+    {
+     "label": "DEVA = DURYODHANA",
+     "sub": "MAMMOOTTY",
+     "cue": {
+      "word": "தேவா,"
+     }
+    },
+    {
+     "label": "ARJUN = ARJUNA",
+     "sub": "ARVIND SWAMY",
+     "cue": {
+      "word": "அர்ஜுன்,"
+     }
+    },
+    {
+     "label": "KALYANI = KUNTI",
+     "sub": "SRIVIDYA",
+     "cue": {
+      "word": "கல்யாணி,"
+     }
+    }
+   ],
+   "slam_text": "EVERY FACE, AN EPIC ONE",
+   "slam_cue": {
+    "word": "குந்தி."
+   },
+   "voice": "சூர்யா தான் கர்ணன். தேவா, துரியோதனன். அர்ஜுன், அர்ஜுனன். அம்மா கல்யாணி, குந்தி.",
+   "voice_tg": "Surya thaan Karnan. Deva, Duryodhanan. Arjun, Arjunan. Amma Kalyani, Kunthi.",
+   "sfx": [
+    {
+     "at": {
+      "word": "குந்தி."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "versus",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "left": {
+    "image": "t2",
+    "label": "KARNA",
+    "sub": "SET AFLOAT ON A RIVER",
+    "cue": {
+     "word": "கர்ணனை"
+    }
+   },
+   "right": {
+    "image": "t1",
+    "label": "SURYA",
+    "sub": "LEFT ON A GOODS TRAIN",
+    "cue": {
+     "word": "சூர்யாவை"
+    }
+   },
+   "tilt": -1,
+   "tilt_cue": {
+    "word": "ரயில்ல"
+   },
+   "slam_text": "RIVER → RAILWAY",
+   "slam_cue": {
+    "word": "ரயில்ல"
+   },
+   "voice": "கர்ணனை குந்தி ஆத்துல விட்டாங்க. சூர்யாவை கல்யாணி சரக்கு ரயில்ல விட்டாங்க.",
+   "voice_tg": "Karnanai Kunthi aathula vittaanga. Suryavai Kalyani sarakku rayilla vittaanga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ரயில்ல"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "timeline",
+   "in": "zoom",
+   "src": [
+    2,
+    3
+   ],
+   "heading": "THE ONE CHANGE",
+   "events": [
+    {
+     "label": "EPIC: KUNTI",
+     "sub": "ASKS A PROMISE",
+     "cue": {
+      "word": "வரம்"
+     }
+    },
+    {
+     "label": "FILM: KALYANI",
+     "sub": "ASKS NOTHING",
+     "cue": {
+      "word": "எதுவுமே"
+     }
+    }
+   ],
+   "links": [
+    [
+     0,
+     1
+    ]
+   ],
+   "footer": "MANI RATNAM'S MOTHER ASKS NOTHING",
+   "voice": "மகாபாரதத்துல குந்தி கர்ணன் கிட்ட வரம் கேட்பாங்க. தளபதியில கல்யாணி எதுவுமே கேட்கல.",
+   "voice_tg": "Mahabharathathula Kunthi Karnan kitta varam ketpaanga. Thalapathiyila Kalyani edhuvume ketkala.",
+   "sfx": [
+    {
+     "at": {
+      "word": "எதுவுமே"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "t3",
+   "voice": "சனிக்கிழமை தலைவருக்கு 76. அவரோட கர்ணன், இன்னும் தோற்கல.",
+   "voice_tg": "Sanikkizhamai Thalaivarukku 76. Avaroda Karnan, innum thorkala.",
+   "echo": "THALAPATHI · A MAHABHARATA IN DISGUISE",
+   "question": [
+    {
+     "text": "RAJINI",
+     "size": 140
+    },
+    {
+     "text": "AS KARNA",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "note": "RAJINIKANTH TURNS 76 · SAT 12 DEC",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Thalapathi (1991) is the Mahabharata's Karna story: Rajinikanth's Surya is Karna, Mammootty's Deva is Duryodhana, Arvind Swamy's Arjun is Arjuna, Srividya's Kalyani is Kunti.",
+   "Kunti set Karna afloat on a river; Kalyani leaves baby Surya on a goods train. And where Kunti asks Karna for a promise, Kalyani asks for nothing.",
+   "Rajinikanth turns 76 on Saturday.",
+   "An epic in disguise.",
+   "Sources: Wikipedia, The News Minute, Film Companion, Mythlok."
+  ],
+  "hashtags": [
+   "#Thalapathi",
+   "#Rajinikanth",
+   "#Mammootty",
+   "#ManiRatnam"
+  ],
+  "cover": "THALAPATHI · A MAHABHARATA IN DISGUISE",
+  "slot": "21:30",
+  "first_comment": "Thalapathi was Arvind Swamy's first film."
+ },
+ "slot_reason": "Late-night evergreen breakdown at 21:30 (BEFORE YOU SLEEP): Rajinikanth's birthday week. Tamil film, never broken down before.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 72
+ },
+ "ig_audio": {
+  "id": "25438091749199286",
+  "song": "Naa Ready",
+  "mood": "mass"
+ }
+}

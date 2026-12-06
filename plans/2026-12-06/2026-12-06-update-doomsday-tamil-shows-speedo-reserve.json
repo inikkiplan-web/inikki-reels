@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-06-update-doomsday-tamil-shows-speedo-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 6 DEC 2026",
+ "lead": {
+  "film": "avengers-doomsday",
+  "new_event": "Avengers: Doomsday's Tamil version had about ₹3.28 crore in advance sales from 431 shows by 1 Dec; India total about ₹79.05 crore, Marvel's biggest advance here. In cinemas 17 Dec.",
+  "topic": "Doomsday in Tamil: the advance per show",
+  "facts": [
+   "Tamil version: about ₹3.28 Cr from 431 shows, as of 1 Dec (Sacnilk overall report)",
+   "India: ₹79.05 Cr gross advance, Marvel's biggest advance-booking film in India (Business Today; Sacnilk)",
+   "India release 17 Dec (The Week)"
+  ],
+  "sources": [
+   "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Overall_Advance_Booking_Report",
+   "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-becomes-marvels-biggest-advance-booking-film-in-india-with-rs79-crore-570496-2026-12-01",
+   "https://www.theweek.in/news/entertainment/2026/11/16/avengers-doomsday-ticket-booking-india-release-date-screen-formats.html"
+  ],
+  "angle_type": "record",
+  "analysis": "Our own: ₹3.28 Cr ÷ 431 shows ≈ ₹76,000 a show, two weeks before release.",
+  "finding": "In Tamil, Doomsday's advance works out to about ₹76,000 a show (₹3.28 Cr ÷ 431 shows; our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Marvel fans in Tamil Nadu are booking early; the Tamil version's own numbers are rarely shown.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice (Harish, 4 Dec)."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "DOOMSDAY TAMIL STORM ⚡",
+     "size": 96
+    },
+    {
+     "text": "₹3.28 CR BEFORE 17 DEC",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "⚡",
+     "🔥",
+     "🎟️"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "AVENGERS: DOOMSDAY",
+   "number": {
+    "value": 3.28,
+    "unit": " CR",
+    "money": true,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "டூம்ஸ்டே தமிழ் வெர்ஷன், ரிலீஸுக்கு முன்னாடியே கோடிகள்.",
+   "voice_tg": "Doomsday Tamil version, releasekku munnaadiye kodigal.",
+   "image": "face",
+   "still_face": 0.6
+  },
+  {
+   "kind": "speedo",
+   "in": "whip",
+   "dur": 6.0,
+   "kicker": "TAMIL VERSION · ADVANCE",
+   "value": 3.28,
+   "max": 5,
+   "unit": " CR",
+   "money": true,
+   "label": "BY 1 DEC",
+   "note": "431 SHOWS",
+   "redline": 4.5,
+   "bg_word": "SPEED",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 3.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "431 ஷோ. அட்வான்ஸ் புக்கிங்லயே 3.28 கோடி.",
+   "voice_tg": "431 show. Advance bookingleye 3.28 kodi."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.2,
+   "money": true,
+   "land": 1.5,
+   "bg_word": "SHOW",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "kicker": "PER SHOW · OUR SUM",
+   "value": 76000,
+   "unit": " A SHOW",
+   "tag": [
+    "₹3.28 CR ÷ 431 SHOWS"
+   ],
+   "voice": "நாங்க வகுத்து பார்த்தோம்: ஒரு ஷோவுக்கு 76 ஆயிரம்.",
+   "voice_tg": "Naanga vaguthu paarthom: oru showvukku 76 aayiram."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "bg_word": "?",
+   "echo": "DOOMSDAY · TAMIL ₹3.28 CR",
+   "question": [
+    {
+     "text": "DOOM IN",
+     "size": 130
+    },
+    {
+     "text": "TAMIL",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Robert Downey Jr. as Doctor Doom",
+   "note": "IN CINEMAS · 17 DEC",
+   "voice": "டாக்டர் டூம், தமிழ்லயும் பேசுவார்.",
+   "voice_tg": "Doctor Doom, Tamilaiyum pesuvaar."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Avengers: Doomsday in Tamil: about ₹3.28 crore in advance sales from 431 shows by 1 Dec.",
+   "That is about ₹76,000 a show (our sum). Across India the advance was ₹79.05 crore, Marvel's biggest here. In cinemas 17 Dec.",
+   "Doctor Doom speaks Tamil too.",
+   "Figures: Sacnilk, Business Today (1 Dec).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "DOOMSDAY · TAMIL ₹3.28 CR",
+  "slot": "",
+  "first_comment": "Doomsday opens in India on 17 Dec, a day before the US.",
+  "hashtags": [
+   "#AvengersDoomsday",
+   "#Marvel",
+   "#RobertDowneyJr",
+   "#Doomsday"
+  ]
+ },
+ "slot_reason": "Reserve: good until 16 Dec (before release). Figures are from 1 Dec; posts only when a slot has no reel.",
+ "virality": {
+  "value": 6,
+  "hook": 6,
+  "send_trigger": 5,
+  "comment_trigger": 5,
+  "save_value": 3,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 57
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SACNILK · BUSINESS TODAY · 1 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "id": "415355463357631",
+  "song": "Vikram theme",
+  "mood": "action"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/robert-downey-jr.jpg",
+   "fetch": {
+    "commons": "person:Robert Downey Jr."
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "reserve": true
+}

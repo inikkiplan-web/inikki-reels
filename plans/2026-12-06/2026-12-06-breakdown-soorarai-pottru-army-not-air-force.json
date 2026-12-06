@@ -1,0 +1,380 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  50,
+  90
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-06-breakdown-soorarai-pottru-army-not-air-force",
+ "design": "neon",
+ "length_reason": "One point (the film's Air Force officer was really an Army captain), told as who he is, his real route, the real Bommi and the one change: about 50 s.",
+ "lead": {
+  "topic": "Soorarai Pottru: the real Maara was in the Army",
+  "angle": "behind_the_scenes",
+  "point": "In the film Maara is an Air Force officer, but the real man, Captain Gopinath, was an Army officer who started Air Deccan in 2003.",
+  "insight": "Soorarai Pottru (2020) is inspired by Captain G.R. Gopinath's memoir Simply Fly (2010). On screen Maara is an Air Force officer; Gopinath spent eight years in the Indian Army, fought in the 1971 war, farmed, then launched Air Deccan, India's first low-cost airline, in 2003. Bommi is based on his wife Bhargavi, who started the Bun World bakery in Bengaluru.",
+  "why_now": "Evergreen: a rainy Sunday night; the film is on Prime Video.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soorarai_Pottru (inspired by Gopinath; Maara is an Air Force officer)",
+   "https://en.wikipedia.org/wiki/G._R._Gopinath (retired Army captain; Air Deccan 2003; Simply Fly, 2010)",
+   "https://www.thebetterindia.com/241067/amazon-prime-soorarai-pottru-captain-gopinath-air-deccan-inspiring-success-story-ros174/ (eight years in the Army, 1971 war, farming)",
+   "https://www.deccanherald.com/india/karnataka/bengaluru/iyengar-bakery-immortalised-by-film-completes-25-yrs-922290.html (Bhargavi's Bun World bakery, told in Soorarai Pottru)"
+  ],
+  "inspired_by": "own idea (Harish's example, 20 Nov; facts from Gopinath's memoir and reports)"
+ },
+ "worth_it": {
+  "learn": "The film's hero was moved from the Army to the Air Force; the airline dream was real.",
+  "stop": "Maara was never in the Air Force.",
+  "why_now": "Evergreen, a Sunday-night watch.",
+  "send_to": "The friend who cried at the airport scene.",
+  "best_angle": "Yes: everyone saw the film, few know the real route."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_a_passage",
+    "from": 1.6,
+    "screen": 0,
+    "mood": "emotional (brief: fresh for breakdowns); if it is not free to use, Make swaps it for a free track or drops it"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/soorarai-pottru/fa_DIwRsa9o_maxres1.jpg",
+   "fetch": {
+    "youtube": "fa_DIwRsa9o",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/soorarai-pottru/fa_DIwRsa9o_maxres2.jpg",
+   "fetch": {
+    "youtube": "fa_DIwRsa9o",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  "s3": {
+   "src": "engine/.cache/stills/soorarai-pottru/fa_DIwRsa9o_maxres3.jpg",
+   "fetch": {
+    "youtube": "fa_DIwRsa9o",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "SOORARAI POTTRU",
+   "type": "ARMY, NOT AIR FORCE",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "படத்துல மாறன் விமானப்படை அதிகாரி. நிஜத்துல அவர் ராணுவ அதிகாரி.",
+   "voice_tg": "Padathula Maaran vimaanappadai adhigaari. Nijathula avar raanuva adhigaari.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "quote",
+   "in": "whip",
+   "src": [
+    1
+   ],
+   "voice": "நிஜ மாறன், கேப்டன் ஜி.ஆர். கோபிநாத். ஏர் டெக்கான் ஆரம்பிச்சவர். படம் அவரோட புத்தகத்துல இருந்து.",
+   "voice_tg": "Nija Maaran, Captain G.R. Gopinath. Air Deccan aarambichavar. Padam avaroda puthagathula irundhu.",
+   "name": "CAPT. G.R. GOPINATH",
+   "role": "FOUNDER · AIR DECCAN",
+   "phrase": "SIMPLY FLY · HIS MEMOIR",
+   "source": "COLLINS BUSINESS · 2010",
+   "cues": {
+    "name": {
+     "word": "கோபிநாத்."
+    },
+    "phrase": {
+     "word": "புத்தகத்துல"
+    }
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "புத்தகத்துல"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "track",
+   "in": "zoom",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "THE REAL ROUTE",
+   "shape": "route",
+   "lap": 4.0,
+   "start_cue": {
+    "word": "எட்டு"
+   },
+   "voice": "எட்டு வருஷம் ராணுவத்துல. 1971 போர்ல சண்டை போட்டார். அப்புறம் விவசாயம். 2003ல ஏர் டெக்கான்.",
+   "voice_tg": "Ettu varusham raanuvathula. 1971 porla sandai pottaar. Appuram vivasaayam. 2003-la Air Deccan.",
+   "markers": [
+    {
+     "at": 0.05,
+     "label": "ARMY · 8 YEARS",
+     "cue": {
+      "word": "ராணுவத்துல."
+     }
+    },
+    {
+     "at": 0.35,
+     "label": "1971 WAR",
+     "cue": {
+      "word": "1971"
+     }
+    },
+    {
+     "at": 0.65,
+     "label": "FARMER",
+     "cue": {
+      "word": "விவசாயம்."
+     }
+    },
+    {
+     "at": 0.95,
+     "label": "AIR DECCAN · 2003",
+     "cue": {
+      "word": "2003ல"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "2003ல"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    3
+   ],
+   "image": "s2",
+   "spot": {
+    "x": 0.32,
+    "y": 0.55
+   },
+   "zoom": 1.6,
+   "cue": {
+    "word": "பொம்மி,"
+   },
+   "label": "BOMMI = BHARGAVI",
+   "label_cue": {
+    "word": "பார்கவியை"
+   },
+   "heading": "THE BAKERY WAS REAL TOO",
+   "voice": "பொம்மி, கோபிநாத்தோட மனைவி பார்கவியை வெச்சு எழுதின கேரக்டர். அவங்களும் பேக்கரி நடத்தினாங்க.",
+   "voice_tg": "Bommi, Gopinath-oda manaivi Bhargaviyai vechu ezhudhina character. Avangalum bakery nadathinaanga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பேக்கரி"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "source",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "FILM VS REAL",
+   "voice": "படம் விமானப்படையை காட்டுச்சு. ஆனா மலிவு டிக்கெட் கனவு, நிஜம்.",
+   "voice_tg": "Padam vimaanappadaiyai kaattuchu. Aana malivu ticket kanavu, nijam.",
+   "left": {
+    "title": "THE FILM",
+    "beats": [
+     {
+      "label": "MAARA",
+      "cue": {
+       "word": "படம்"
+      }
+     },
+     {
+      "label": "AIR FORCE",
+      "cue": {
+       "word": "விமானப்படையை"
+      }
+     }
+    ]
+   },
+   "right": {
+    "title": "REAL LIFE",
+    "beats": [
+     {
+      "label": "GOPINATH",
+      "cue": {
+       "word": "ஆனா"
+      }
+     },
+     {
+      "label": "CHEAP FLIGHTS",
+      "cue": {
+       "word": "டிக்கெட்"
+      }
+     }
+    ]
+   },
+   "links": [
+    {
+     "from": 0,
+     "to": 0,
+     "cue": {
+      "word": "ஆனா"
+     }
+    },
+    {
+     "from": 1,
+     "to": 1,
+     "cue": {
+      "word": "கனவு,"
+     }
+    }
+   ],
+   "slam_text": "THE DREAM WAS REAL",
+   "slam_cue": {
+    "word": "நிஜம்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "நிஜம்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s3",
+   "voice": "அந்த கனவு நிஜம். ஒரு மாற்றம் மட்டும்.",
+   "voice_tg": "Andha kanavu nijam. Oru maatram mattum.",
+   "echo": "SOORARAI POTTRU · ARMY, NOT AIR FORCE",
+   "question": [
+    {
+     "text": "ARMY",
+     "size": 140
+    },
+    {
+     "text": "NOT AIR FORCE",
+     "size": 120,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "note": "BASED ON 'SIMPLY FLY' BY G.R. GOPINATH",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "In Soorarai Pottru, Maara is an Air Force officer. The real man, Captain G.R. Gopinath, served eight years in the Indian Army and fought in the 1971 war.",
+   "He farmed, then started Air Deccan in 2003, India's first low-cost airline. Bommi is based on his wife Bhargavi, who started the Bun World bakery in Bengaluru.",
+   "The film is inspired by his memoir Simply Fly (2010).",
+   "The dream was real; the uniform changed.",
+   "Sources: Wikipedia, The Better India, Deccan Herald."
+  ],
+  "hashtags": [
+   "#SooraraiPottru",
+   "#Suriya",
+   "#AirDeccan",
+   "#SudhaKongara"
+  ],
+  "cover": "SOORARAI POTTRU · ARMY, NOT AIR FORCE",
+  "slot": "20:00",
+  "first_comment": "Gopinath's memoir is called Simply Fly: A Deccan Odyssey (2010)."
+ },
+ "slot_reason": "Evening evergreen breakdown at 20:00 (TONIGHT): the brief's breakdown slot. Tamil film, never broken down before.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 6,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 7,
+  "total_100": 69
+ },
+ "ig_audio": {
+  "id": "642807903890630",
+  "song": "Megham Karukatha",
+  "mood": "soft"
+ }
+}

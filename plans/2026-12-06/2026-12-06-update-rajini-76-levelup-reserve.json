@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-06-update-rajini-76-levelup-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 6 DEC 2026",
+ "lead": {
+  "film": "rajinikanth-birthday",
+  "new_event": "Rajinikanth turns 76 on Saturday, 12 Dec 2026 (born 12 Dec 1950).",
+  "topic": "Rajinikanth's 76th birthday this Saturday",
+  "facts": [
+   "Born 12 December 1950 (Wikipedia; Britannica)",
+   "First film Apoorva Raagangal, 1975 (Wikipedia; Britannica)",
+   "Jailer 2 released in October 2026 (Business Today)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rajinikanth",
+   "https://www.britannica.com/biography/Rajinikanth",
+   "https://www.businesstoday.in/trending/box-office/story/jailer-2-box-office-collection-day-2-rajinikanths-film-tops-rs200-crore-worldwide-eyes-toxics-lifetime-biz-562211-2026-10-17"
+  ],
+  "angle_type": "milestone_pace",
+  "analysis": "Our own count: 1975 to 2026 is 51 years on screen.",
+  "finding": "Rajinikanth has been on screen for 51 years (1975 to 2026; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Thalaivar's birthday week: fans count down to 12 Dec.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice (Harish, 4 Dec)."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "THALAIVAR LEVEL 76 🔥",
+     "size": 96
+    },
+    {
+     "text": "BIRTHDAY · SATURDAY 12 DEC",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🎂",
+     "🔥",
+     "😎"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "RAJINIKANTH",
+   "number": {
+    "value": 76,
+    "unit": " YEARS",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "சனிக்கிழமை, தலைவருக்கு 76வது பிறந்தநாள்.",
+   "voice_tg": "Sanikkizhamai, Thalaivarukku 76-vadhu piranthanaal.",
+   "image": "face",
+   "still_face": 0.6
+  },
+  {
+   "kind": "levelup",
+   "in": "whip",
+   "dur": 6.2,
+   "kicker": "RAJINIKANTH · AGE",
+   "name": "THALAIVAR",
+   "level": 76,
+   "label": "YEARS",
+   "unlocks": [
+    "BORN 12 DEC 1950",
+    "DEBUT 1975",
+    "JAILER 2 · 2026"
+   ],
+   "shout": "LEVEL 76 🎂",
+   "bg_word": "LEVEL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 2.4,
+     "type": "impact"
+    },
+    {
+     "at": 3.6,
+     "type": "pop"
+    }
+   ],
+   "voice": "1950ல பிறந்தார். 1975ல முதல் படம். இந்த வருஷம் ஜெயிலர் 2.",
+   "voice_tg": "1950-la pirandhaar. 1975-la mudhal padam. Indha varusham Jailer 2."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.2,
+   "money": false,
+   "land": 1.5,
+   "bg_word": "STYLE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "kicker": "YEARS ON SCREEN · OUR COUNT",
+   "value": 51,
+   "unit": " YEARS",
+   "tag": [
+    "1975 → 2026"
+   ],
+   "voice": "நாங்க கணக்கு போட்டோம்: திரையில 51 வருஷம்.",
+   "voice_tg": "Naanga kanakku pottom: thiraiyila 51 varusham."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "bg_word": "?",
+   "echo": "THALAIVAR · 76",
+   "question": [
+    {
+     "text": "SUPERSTAR",
+     "size": 130
+    },
+    {
+     "text": "AT 76",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Rajinikanth",
+   "note": "BIRTHDAY · SAT 12 DEC",
+   "voice": "எழுபத்தாறிலும், அதே ஸ்டைல்.",
+   "voice_tg": "Ezhubatthaarilum, adhe style."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Rajinikanth turns 76 this Saturday, 12 Dec.",
+   "Born in 1950, first film in 1975, Jailer 2 this year: 51 years on screen (our count).",
+   "Same style at 76.",
+   "Figures: Wikipedia, Britannica, Business Today.",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "THALAIVAR · LEVEL 76",
+  "slot": "",
+  "first_comment": "His first film was K. Balachander's Apoorva Raagangal (1975).",
+  "hashtags": [
+   "#Rajinikanth",
+   "#Thalaivar",
+   "#HBDThalaivar",
+   "#Superstar"
+  ]
+ },
+ "slot_reason": "Reserve: good until 12 Dec (birthday week). Posts only when a slot has no reel.",
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 5,
+  "save_value": 3,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 7,
+  "original": 5,
+  "total_100": 59
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: WIKIPEDIA · BRITANNICA",
+ "subtitles": true,
+ "ig_audio": {
+  "id": "657855598598590",
+  "song": "Arabic Kuthu",
+  "mood": "celebration"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/rajinikanth.jpg",
+   "fetch": {
+    "commons": "person:Rajinikanth"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "reserve": true
+}

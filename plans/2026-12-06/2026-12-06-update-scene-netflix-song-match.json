@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-06-update-scene-netflix-song-match",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 6 DEC 2026",
+ "lead": {
+  "film": "scene",
+  "new_event": "Scene, in cinemas since 6 Nov, is streaming on Netflix since 4 Dec in five languages; its songs keep climbing on YouTube (Maayangal Saathiyam 4.77 lakh, Kombendhi 3.30 lakh in the brief's news watch).",
+  "topic": "Scene, 28 days from cinemas to Netflix",
+  "first_source": {
+   "by": "Sony Music South",
+   "link": "https://www.youtube.com/watch?v=lgqlPWcLYCM"
+  },
+  "facts": [
+   "Netflix from 4 Dec in Tamil, Hindi, Telugu, Malayalam and Kannada (Sacnilk; Filmibeat)",
+   "In cinemas since 6 Nov (Khaleej Times, releases.yaml)",
+   "Maayangal Saathiyam video song 476,630 views; Kombendhi 329,967 views (official uploads, Sony Music South, the brief's news watch)"
+  ],
+  "sources": [
+   "https://www.sacnilk.com/news/suriyas-scene-to-stream-on-netflix-from-december-4-in-five-languages",
+   "https://www.filmibeat.com/tamil/news/2026/scene-ott-release-time-when-to-watch-suriya-naslen-nazriya-nazim-film-on-netflix-540119.html",
+   "https://www.khaleejtimes.com/scene-ott-release-date-suriya-nazriya-nazim-naslen-jithu-madhavan",
+   "https://www.youtube.com/watch?v=lgqlPWcLYCM",
+   "https://www.youtube.com/shorts/THOSJuiiMO4"
+  ],
+  "angle_type": "what_next",
+  "analysis": "Our own count: 6 Nov to 4 Dec is 28 days.",
+  "finding": "Scene reached Netflix 28 days after it opened in cinemas (6 Nov to 4 Dec; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "A rainy Sunday at home: Suriya's Scene is now one tap away, four weeks after cinemas.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice (Harish, 4 Dec)."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "SCENE SONG WAR 🔥",
+     "size": 96
+    },
+    {
+     "text": "NOW ON NETFLIX · 5 LANGUAGES",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎶",
+     "🍿"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "SCENE",
+   "number": {
+    "value": 28,
+    "unit": " DAYS TO NETFLIX",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "தியேட்டர்ல இருந்து நெட்ஃபிளிக்ஸ்க்கு, 28 நாள் தான்.",
+   "voice_tg": "Theatre-la irundhu Netflix-kku, 28 naal thaan.",
+   "image": "face",
+   "still_face": 0.6
+  },
+  {
+   "kind": "match",
+   "in": "push",
+   "dur": 6.6,
+   "heading": "SCENE SONGS · YOUTUBE VIEWS",
+   "bg_word": "VS",
+   "left": {
+    "name": "MAAYANGAL",
+    "color": "#F8C028"
+   },
+   "right": {
+    "name": "KOMBENDHI",
+    "color": "#78E0D0"
+   },
+   "rounds": [
+    {
+     "label": "VIEWS",
+     "left": "4.8 L",
+     "right": "3.3 L",
+     "win": "left"
+    }
+   ],
+   "result": "MAAYANGAL WINS 🎶",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    }
+   ],
+   "voice": "பாட்டு சண்டையில, மாயங்கள் சாத்தியம் முன்னாடி.",
+   "voice_tg": "Paattu sandaiyila, Maayangal Saathiyam munnaadi."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.2,
+   "money": false,
+   "land": 1.5,
+   "bg_word": "HOME",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "kicker": "ON NETFLIX SINCE 4 DEC",
+   "value": 5,
+   "unit": " LANGUAGES",
+   "tag": [
+    "TAMIL · TELUGU · HINDI",
+    "MALAYALAM · KANNADA"
+   ],
+   "voice": "இப்போ அஞ்சு மொழியில, வீட்டுலயே பார்க்கலாம்.",
+   "voice_tg": "Ippo anju mozhiyila, veettulaye paarkkalaam."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "bg_word": "?",
+   "echo": "SCENE · ON NETFLIX",
+   "question": [
+    {
+     "text": "RAINY",
+     "size": 130
+    },
+    {
+     "text": "SUNDAY?",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Suriya · Nazriya Nazim · Naslen",
+   "note": "ON NETFLIX SINCE 4 DEC",
+   "voice": "மழை ஞாயிறுக்கு, சூர்யாவோட சீன்.",
+   "voice_tg": "Mazhai nyaayirukku, Suriya-voda Scene."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Suriya's Scene is streaming on Netflix since 4 Dec, in Tamil, Telugu, Hindi, Malayalam and Kannada.",
+   "It opened in cinemas on 6 Nov, so it took 28 days to reach Netflix (our count). On YouTube, Maayangal Saathiyam leads Kombendhi.",
+   "A rainy Sunday pick.",
+   "Figures: Sacnilk, Filmibeat, Khaleej Times; views: the official uploads (Sony Music South).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "SCENE · 28 DAYS TO NETFLIX",
+  "slot": "18:00",
+  "first_comment": "Scene is directed by Jithu Madhavan.",
+  "hashtags": [
+   "#Scene",
+   "#Suriya",
+   "#Netflix",
+   "#Nazriya"
+  ]
+ },
+ "slot_reason": "Evening (TONIGHT): what to watch at home on a rainy Sunday. DRAFT: the Refresh run rewrites it with the day's fresh news; the song views are from the morning news watch.",
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 5,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 7,
+  "original": 6,
+  "total_100": 62
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SACNILK · FILMIBEAT · SONY MUSIC SOUTH",
+ "subtitles": true,
+ "ig_audio": {
+  "id": "24561201036911060",
+  "song": "Pavazha Malli",
+  "mood": "feel_good"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/suriya.jpg",
+   "fetch": {
+    "commons": "person:Suriya"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ }
+}

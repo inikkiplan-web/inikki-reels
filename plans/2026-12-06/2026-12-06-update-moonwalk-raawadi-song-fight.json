@@ -1,0 +1,263 @@
+{
+ "id": "2026-12-06-update-moonwalk-raawadi-song-fight",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 6 DEC 2026",
+ "lead": {
+  "film": "moonwalk",
+  "new_event": "Both 24 Dec releases have a new song out: Moonwalk's Mayile (Lahari Music, 3 days ago) has 24.75 lakh views; Raawadi's Gujili Masthu (Seven Screen Studio, 7 days ago) has 12.44 lakh, our reading at about 05:45 on 6 Dec.",
+  "topic": "Christmas Eve clash: Moonwalk vs Raawadi, song vs song",
+  "facts": [
+   "Mayile video song (Moonwalk): 2,475,008 views, posted 3 days ago (official upload, Lahari Music, read 6 Dec about 05:45 IST)",
+   "Gujili Masthu music video (Raawadi): 1,244,329 views, posted 7 days ago (official upload, Seven Screen Studio, same reading)",
+   "Moonwalk (Prabhu Deva, music A.R. Rahman) opens 24 Dec (releases.yaml: DT Next + Telangana Today, checked 28 Nov)",
+   "Raawadi (Basil Joseph) opens 24 Dec: the makers' own 'Raawadi from 24.12.2026 Worldwide' upload and date announcement"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=6BbMethJZKo",
+   "https://www.youtube.com/watch?v=5Je6-r92hNg",
+   "https://www.youtube.com/watch?v=v4f6ZsSBWhM",
+   "https://www.youtube.com/watch?v=RCHZwF_-43k"
+  ],
+  "angle_type": "versus",
+  "analysis": "Our own: 24.75 L ÷ 3 days ≈ 8.3 L a day; 12.44 L ÷ 7 days ≈ 1.8 L a day; about 4.6 times the daily pace.",
+  "finding": "Per day online, Mayile is gaining views about 4.6 times as fast as Gujili Masthu (8.3 L vs 1.8 L a day; our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Two films share Christmas Eve; their songs show where the buzz is right now.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice (Harish, 4 Dec)."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "CHRISTMAS EVE SONG WAR 🥊",
+     "size": 96
+    },
+    {
+     "text": "MOONWALK VS RAAWADI · 24 DEC",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🥊",
+     "🎶",
+     "🔥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "MOONWALK",
+   "number": {
+    "value": 24.8,
+    "unit": " LAKH",
+    "money": false,
+    "decimals": 1
+   },
+   "land": 1.5,
+   "voice": "டிசம்பர் 24, ரெண்டு படம், ரெண்டு பாட்டு.",
+   "voice_tg": "December 24, rendu padam, rendu paattu.",
+   "image": "face",
+   "still_face": 0.6,
+   "vs": {
+    "left": "MOONWALK",
+    "right": "RAAWADI"
+   }
+  },
+  {
+   "kind": "fight",
+   "in": "whip",
+   "dur": 8.4,
+   "heading": "YOUTUBE VIEWS · 6 DEC",
+   "bg_word": "FIGHT",
+   "left": {
+    "name": "MAYILE",
+    "color": "#F8C028"
+   },
+   "right": {
+    "name": "GUJILI M.",
+    "color": "#40B0F0"
+   },
+   "rounds": [
+    {
+     "label": "VIEWS",
+     "left": 24.8,
+     "right": 12.4,
+     "win": "left",
+     "unit": " L",
+     "money": false
+    },
+    {
+     "label": "DAYS ONLINE",
+     "left": 3,
+     "right": 7,
+     "win": "left",
+     "unit": " DAYS",
+     "money": false
+    }
+   ],
+   "result": "MAYILE WINS 🥊",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "மயிலே, மூணு நாள்ல 24.8 லட்சம். குஜிலி மஸ்து, ஏழு நாள்ல 12.4 லட்சம்.",
+   "voice_tg": "Mayile, moonu naalla 24.8 latcham. Gujili Masthu, ezhu naalla 12.4 latcham."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.2,
+   "money": false,
+   "land": 1.5,
+   "bg_word": "PACE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "kicker": "VIEWS A DAY · OUR SUM",
+   "value": 4.6,
+   "decimals": 1,
+   "unit": "X THE PACE",
+   "tag": [
+    "8.3 L A DAY VS 1.8 L"
+   ],
+   "voice": "ஒரு நாளுக்கு கணக்கு போட்டா, மயிலே 4.6 மடங்கு வேகம்.",
+   "voice_tg": "Oru naalukku kanakku pottaa, Mayile 4.6 madangu vegam."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "bg_word": "?",
+   "echo": "MOONWALK VS RAAWADI",
+   "question": [
+    {
+     "text": "WHO OWNS",
+     "size": 130
+    },
+    {
+     "text": "CHRISTMAS?",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Prabhu Deva · A.R. Rahman | Basil Joseph",
+   "note": "BOTH IN CINEMAS · 24 DEC",
+   "voice": "கிறிஸ்துமஸ் யாருக்கு?",
+   "voice_tg": "Christmas yaarukku?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Christmas Eve has a clash: Moonwalk (Prabhu Deva, A.R. Rahman's music) and Raawadi (Basil Joseph) both open on 24 Dec.",
+   "Song vs song this morning: Mayile 24.75 lakh views in 3 days, Gujili Masthu 12.44 lakh in 7. Per day, Mayile is about 4.6 times as fast (our sum).",
+   "Who owns Christmas?",
+   "Figures: the official YouTube uploads, 6 Dec about 05:45.",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "MOONWALK VS RAAWADI · SONG WAR",
+  "slot": "12:30",
+  "first_comment": "Both films open on Thursday, 24 Dec.",
+  "hashtags": [
+   "#Moonwalk",
+   "#Raawadi",
+   "#ARRahman",
+   "#PrabhuDeva",
+   "#BasilJoseph"
+  ]
+ },
+ "slot_reason": "Afternoon (AFTER WORK): a smaller story from outside the top films, built from the release calendar and the official uploads.",
+ "virality": {
+  "value": 6,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 3,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 7,
+  "original": 8,
+  "total_100": 66
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: OFFICIAL YOUTUBE UPLOADS · 6 DEC, 6 AM",
+ "subtitles": true,
+ "ig_audio": {
+  "id": "637121142256424",
+  "song": "Kanimaa",
+  "mood": "celebration"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/prabhu-deva.jpg",
+   "fetch": {
+    "commons": "person:Prabhu Deva"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "id": "2026-12-06-update-asareeri-first-look-levelup",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 6 DEC 2026",
+ "lead": {
+  "film": "asareeri",
+  "new_event": "First look of Asareeri, C. Prem Kumar's Tamil thriller with Fahadh Faasil, released on 5 Dec; the film opens on 1 Jan 2027.",
+  "topic": "96 director's first thriller: Asareeri's first look",
+  "facts": [
+   "First look released 5 Dec, 6 PM (TV9 Tamil; The Hawk via IANS)",
+   "Release date 1 Jan 2027 (DT Next; The Hollywood Reporter India)",
+   "Director C. Prem Kumar's third film after 96 (2018) and Meiyazhagan (2024); his first thriller; Govind Vasantha's music, third time with him (Onmanorama; DT Next)",
+   "Sshivada is the female lead; Vels Film International produces (IANS; Khaleej Times)"
+  ],
+  "sources": [
+   "https://www.tv9tamilnews.com/entertainment/it-has-been-announced-that-the-first-look-of-actor-fahadh-faasils-film-asareeri-will-be-released-today-at-6-pm-125279.html",
+   "https://www.thehawk.in/news/showbiz/tollywood/fahadh-faasil-starrer-asareeris-first-look-out",
+   "https://www.dtnext.in/entertainment/cinema/fahadh-faasils-film-with-96-fame-director-premkumar-titled-asareeri-film-to-hit-screens-on-january-1-next-year",
+   "https://www.hollywoodreporterindia.com/features/insight/fahadh-faasil-and-prem-kumars-thriller-titled-asareeri-locks-january-1-2027-release",
+   "https://www.onmanorama.com/entertainment/entertainment-news/2026/11/25/fahadh-meiyazhagan-asareeri-title-teaser-release.html"
+  ],
+  "angle_type": "what_next",
+  "analysis": "Our own count: 5 Dec to 1 Jan is 27 days; from today, 26 days to go.",
+  "finding": "Asareeri goes from first look to cinemas in 27 days (5 Dec to 1 Jan; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "The 96 and Meiyazhagan director is making a thriller with Fahadh Faasil, and it is out in 4 weeks.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice (Harish, 4 Dec)."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "96 DIRECTOR'S SHOCK 🔥",
+     "size": 96
+    },
+    {
+     "text": "FAHADH IN A TAMIL THRILLER",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎬",
+     "😱"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "ASAREERI",
+   "number": {
+    "value": 26,
+    "unit": " DAYS TO GO",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "96 இயக்குநர், இப்போ ஒரு த்ரில்லர் பண்றார்.",
+   "voice_tg": "96 iyakkunar, ippo oru thriller panraar.",
+   "image": "face",
+   "still_face": 0.6
+  },
+  {
+   "kind": "levelup",
+   "in": "whip",
+   "dur": 6.2,
+   "kicker": "C. PREM KUMAR · FILMS",
+   "name": "PREM KUMAR",
+   "level": 3,
+   "label": "FILMS",
+   "unlocks": [
+    "96 · 2018",
+    "MEIYAZHAGAN · 2024",
+    "ASAREERI · 1 JAN"
+   ],
+   "shout": "FIRST THRILLER 🔪",
+   "bg_word": "LEVEL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 2.4,
+     "type": "impact"
+    },
+    {
+     "at": 3.6,
+     "type": "pop"
+    }
+   ],
+   "voice": "96, மெய்யழகன், இப்போ அசரீரி. மூணாவது படம், முதல் த்ரில்லர்.",
+   "voice_tg": "96, Meiyazhagan, ippo Asareeri. Moonaavadhu padam, mudhal thriller."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.2,
+   "money": false,
+   "land": 1.5,
+   "bg_word": "FAST",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "kicker": "FIRST LOOK TO RELEASE",
+   "value": 27,
+   "unit": " DAYS",
+   "tag": [
+    "5 DEC → 1 JAN · OUR COUNT"
+   ],
+   "voice": "நேத்து ஃபர்ஸ்ட் லுக். ரிலீஸுக்கு 27 நாள் தான்.",
+   "voice_tg": "Nethu first look. Releasekku 27 naal thaan."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "bg_word": "?",
+   "echo": "ASAREERI · 1 JAN",
+   "question": [
+    {
+     "text": "NEW YEAR",
+     "size": 130
+    },
+    {
+     "text": "THRILLER?",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Fahadh Faasil · Sshivada · Govind Vasantha",
+   "note": "IN CINEMAS · 1 JAN 2027",
+   "voice": "புது வருஷம், ஃபஹத்தோட ஒரு த்ரில்லர்.",
+   "voice_tg": "Pudhu varusham, Fahadh-oda oru thriller."
+  }
+ ],
+ "package": {
+  "caption": [
+   "The first look of Asareeri is out: C. Prem Kumar's Tamil thriller with Fahadh Faasil, in cinemas on 1 Jan 2027.",
+   "After 96 and Meiyazhagan, it is his third film and his first thriller; Govind Vasantha scores it again. First look to release: 27 days (our count).",
+   "A thriller to open the new year.",
+   "Figures: TV9 Tamil, IANS, DT Next, The Hollywood Reporter India.",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "ASAREERI · 96 DIRECTOR'S THRILLER",
+  "slot": "11:00",
+  "first_comment": "Sshivada plays the female lead in Asareeri.",
+  "hashtags": [
+   "#Asareeri",
+   "#FahadhFaasil",
+   "#PremKumar",
+   "#96Movie"
+  ]
+ },
+ "slot_reason": "Morning slot (THIS WEEK): yesterday evening's first look, a film outside today's top stories (a Malayalam star's Tamil film).",
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 66
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: TV9 TAMIL · IANS · 5 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "id": "32619968294317839",
+  "song": "Badass",
+  "mood": "tense"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/fahadh-faasil.jpg",
+   "fetch": {
+    "commons": "person:Fahadh Faasil"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ }
+}
