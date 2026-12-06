@@ -245,6 +245,78 @@
    "date": "2027-01-01",
    "first_seen": "2026-12-06",
    "history": []
+  },
+  "arikomban": {
+   "film": "Arikomban",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "johndoe": {
+   "film": "John Doe",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "nova": {
+   "film": "Nova",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "vadamanjuviratu": {
+   "film": "Vadamanjuviratu",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "lovebite": {
+   "film": "Love Bite",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "navoria": {
+   "film": "Navoria",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "avira": {
+   "film": "Avira",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "reunion": {
+   "film": "Reunion",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "slumdog33templeroad": {
+   "film": "Slumdog: 33 Temple Road",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "mahakali": {
+   "film": "Mahakali",
+   "date": "2027-01-08",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "sygsambaralayetigattu": {
+   "film": "SYG: Sambarala Yeti Gattu",
+   "date": "2027-01-12",
+   "first_seen": "2026-12-07",
+   "history": []
+  },
+  "blacktiger": {
+   "film": "Black Tiger",
+   "date": "2027-01-14",
+   "first_seen": "2026-12-07",
+   "history": []
   }
  },
  "alerted": {
