@@ -35,7 +35,7 @@ rules:
   - "Reading pace (Harish, 1 Dec): slow enough to read every word, one idea at a time, few things moving at once. The plan check gives each screen 1 s plus 4.5 words a second, and a match 2.2 s a round plus 2.5 s; a 4-screen update runs about 21-23 s (27 s was too slow, 18 s too fast). On a VS hook the VS leaves with the two faces."
   - "Legible first (Harish, 1 Dec): the reel goes by fast, so every scoreboard, number and line is big, simple and readable at a glance on a phone. A match scoreboard shows only the running score and the round being played; short names, short labels, rounded numbers."
   - "Crazy hook (Harish, 2 Dec): two short lines in capitals, a crazy framing with a hype word and the number ('TAMIL SONG WAR 🔥' / '16 LAKH VS 14 LAKH'), never a plain 'COOLIE · WEEK 1 BOX OFFICE'; title.burst makes emojis pop all around it (🔥🔥💥). The plan check refuses a title without a hype word or a burst."
-  - "Our own update (Harish, 4 Dec, AGENT.md 5.10 #14): the title is hook: badge with the actor's face from a free photo (see 'Faces, not posters'), the film's name in our type and our own number (title.number) as the hero. Every screen has a voice line (Tamil 'voice' and Tanglish 'voice_tg', about 6-12 words, our take, never reading the screen word for word), spoken by the free Microsoft voice. lead.finding: one sentence with a number we measured or worked out that no source states; the title and the first voice line lead with it. Copy plans/reference/update-own.json."
+  - "Our own update (Harish, 4 Dec, AGENT.md 5.10 #14): the title picture is the film's poster (Harish, 6 Dec: \"fetch\": {\"wiki_poster\": \"<page>\"}, \"fallback\" the actor's free photo asset) or the actor's face from a free photo, the film's name in our type and our own number (title.number) as the hero. Every screen has a voice line (Tamil 'voice' and Tanglish 'voice_tg', about 6-12 words, our take, never reading the screen word for word), spoken by the free Microsoft voice. lead.finding: one sentence with a number we measured or worked out that no source states; the title and the first voice line lead with it. Copy plans/reference/update-poster-clean.json (the clean look; no emoji burst needed)."
   - "No spoilers, ever: no plot, twists, cameos or endings. Report numbers, dates, cast, crew, trailers, songs, OTT dates."
   - "Before writing, answer: why would a fan open this? Report only that."
   - "Variety (Harish, 19 Nov): the same film at most once in 3 days; a second time only for real new news (release-day verdict, a box office milestone), written in lead.new_event. Name the film in lead.film. At least 3 different films a day, and one update a day from outside the week's top films (a smaller film, an OTT drop, another-language or Hollywood film releasing in Tamil Nadu, an industry story)."
@@ -58,7 +58,9 @@ rules:
 worth_it_extra:
   - "Why would a fan open this?"
   - "Does this spoil anything? (If yes, cut it.)"
-reference:   # Harish, 2 Dec: the viral-scene build (crazy hook + burst, one playful scene, approved song); was update-scene-week1 (13 Nov)
-  plan: plans/reference/update-viral-scene.json
+reference:   # Harish, 6 Dec: the clean look with the film's poster (the Avengers test was not flagged), our voice, one scene, a bed
+             # picked for the story. (2 Dec: the viral-scene build stays as the example of a scene.)
+  plan: plans/reference/update-poster-clean.json
+  scene_example: plans/reference/update-viral-scene.json
   reel: "Drive reference-reels/2026-11-13/2026-11-13 · SCENE · WEEK 1 BOX OFFICE.mp4"
 expires_h: 24           # news older than this is not posted (AGENT.md 12.1)

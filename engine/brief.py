@@ -592,6 +592,13 @@ def build(drive, run, date):
             L += ["", "## Trending Tamil songs on Instagram (the series in music.ig_audio.series): attached from Instagram when posted, like \"Use audio\" by hand. "
                   "Name one whose mood fits: \"ig_audio\": {\"song\": \"<song>\", \"film\": \"<film>\"} (or its key in the music, as before). "
                   "Not the same song twice in a day. The file keeps our own music (the fallback)."] + ig_lines
+        try:
+            bed_lines = ig_audio.bed_lines()
+        except Exception as e:
+            bed_lines = []
+            print("Beds left out:", str(e)[:100])
+        if bed_lines:
+            L += ["", "## Instrumental beds under the voice (engine/ig_audio.py; Harish, 6 Dec: contextually relevant, each carefully picked)"] + bed_lines
         if (ENGINE.get("music") or {}).get("licensed_only"):     # Harish, 1 Dec: the old library is film scores
             try:
                 from .own_music import free_keys

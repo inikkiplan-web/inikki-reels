@@ -86,6 +86,11 @@ t = json.loads(Path("plans/2026-12-05/2026-12-05-update-avengers-doomsday-79-cro
 check(not plancheck.check_stay_green(t, "bulletin", t["screens"], t["id"]), "the named poster test reel (5 Dec) passes, voiced on every screen")
 t["screens"][1]["voice"] = ""
 check(any("no voice line" in e for e in plancheck.check_stay_green(t, "bulletin", t["screens"], t["id"])), "the poster test still needs the voice on every screen")
+t = json.loads(Path("plans/2026-12-05/2026-12-05-update-avengers-doomsday-79-crore-speedo.json").read_text(encoding="utf-8"))
+t.pop("experiment"); t["id"] = "2026-12-07-update-x"
+check(not plancheck.check_stay_green(t, "bulletin", t["screens"], t["id"]), "from 6 Dec an update may show the film's poster (Harish: the test worked)")
+t["series"] = "movie-review"
+check(any("poster" in e for e in plancheck.check_stay_green(t, "verdict", t["screens"], t["id"])), "other series still refuse a poster")
 q = copy.deepcopy(own); q["assets"]["face"]["fallback"] = "nothing"
 check(any("falls back" in e for e in plancheck.check_stay_green(q, "bulletin", q["screens"], q["id"])), "a fallback must be another picture of the plan")
 for n in ("review-quick", "review-trusted", "breaking", "watch-loved-vikram-vedha"):

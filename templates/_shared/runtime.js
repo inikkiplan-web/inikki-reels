@@ -438,6 +438,8 @@ function transition(env, type, p, drawA, drawB) {
       ctx.drawImage(src, 0, y, W, h, dx, y, W, h);
       if (r() < .5) { ctx.globalAlpha = .35 * amt; ctx.fillStyle = r() < .5 ? '#E5484D' : '#78E0D0'; ctx.fillRect(0, y, W, h * .3); ctx.globalAlpha = 1; }
     }
+  } else if (type === 'fade') {                    // a soft cross-fade (the clean look, 6 Dec)
+    ctx.drawImage(bufA, 0, 0); ctx.globalAlpha = e; ctx.drawImage(bufB, 0, 0);
   } else if (type === 'wipe') {
     ctx.drawImage(bufA, 0, 0);
     ctx.save(); ctx.beginPath(); const x = lerp(-400, W + 400, e);

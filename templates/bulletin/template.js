@@ -1,8 +1,27 @@
 // BULLETIN — Movie Updates look (AGENT.md 6.6): the film's still edge to edge, big numbers, bold type,
 // no small floating card. Often music-only: numbers and stills tell the story. Teal series colour, yellow numbers.
-import { W, H, clamp, lerp, prog, ep, E, rng, cue, beatPulse, nearestBeat, shake, fill, grad, radial, cover, framed, rrect,
-  txt, setFont, fitSize, slam, wordsIn, pill, dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered, safeRoom, newGroup } from '../_shared/runtime.js';
-import { endCard, chipsRow, subtitles, soundOn } from '../_shared/motion.js';
+import { W, H, clamp, lerp, prog, ep, E, rng, cue, beatPulse, nearestBeat, shake as shake0, fill, grad, radial, cover, framed, rrect,
+  txt as txt0, setFont, fitSize, slam as slam0, wordsIn, pill, dust as dust0, tint, sweep as sweep0, ring as ring0, streak as streak0, flash as flash0,
+  vignette, grain, rgba, filtered, safeRoom, newGroup } from '../_shared/runtime.js';
+import { endCard, chipsRow, subtitles, soundOn, handle } from '../_shared/motion.js';
+
+// THE CLEAN LOOK (plan "style": "clean"; Harish, 6 Dec: "ugly, crowded and visually busy; bring in a little UX"). One calm
+// system: no giant words behind, no emoji confetti, no rings, flashes, shakes, sweeps, dust or glow; words fade up into
+// place instead of slamming; one header row; the film's poster as a clean card on the title; a quiet end card.
+// Every screen keeps its content and timing; only the decoration goes. Any other plan draws exactly as before.
+let CLEAN = false;
+const off = f => (...a) => (CLEAN ? undefined : f(...a));
+const ring = off(ring0), flash = off(flash0), sweep = off(sweep0), streak = off(streak0), dust = off(dust0);
+const shake = (...a) => (CLEAN ? [0, 0] : shake0(...a));
+const txt = (ctx, str, x, y, o = {}) => txt0(ctx, str, x, y, CLEAN ? { ...o, glow: null } : o);
+function slam(ctx, str, x, y, lt, o = {}) {
+  if (!CLEAN) return slam0(ctx, str, x, y, lt, o);
+  if (lt < 0) return;
+  const p = E.outCubic(prog(lt, 0, .45));                       // a calm rise and fade, settled at once
+  ctx.save(); ctx.translate(0, (1 - p) * 26);
+  slam0(ctx, str, x, y, 9, { ...o, glow: null, glowBlur: 0, punch: 0, alpha: (o.alpha ?? 1) * p });
+  ctx.restore();
+}
 
 const TEAL = '#78E0D0', YEL = '#F8C028', NAVY = '#0A0F18';
 const SUB_Y = 1462;                                   // subtitles' own band when the reel has a voice (just above the bottom safe line)
@@ -17,7 +36,7 @@ const ours = env => env.plan.backdrop === 'ours';
 const voicedPlan = env => !!(env.plan.voice && env.plan.voice.on && env.plan.subtitles !== false);
 function ownBg(env, ctx, lt, o = {}) {
   if (!env._lifted) ownBase(env, ctx, lt);   // a lifted scene's base is drawn once, full size, by build()
-  if (o.word) {
+  if (o.word && !CLEAN) {
     const size = fitSize(env, ctx, o.word, 'Anton', 400, W * 1.1, o.wordSize || 560, 200);
     ctx.save(); ctx.translate(W / 2 + Math.sin(lt * .4) * 18, o.wordY ?? 1250); ctx.rotate(-.06);
     txt(ctx, o.word, 0, 0, { size, family: 'Anton', weight: 400, color: rgba(TEAL, .075 * ep(lt, 0, .6)), free: true });
@@ -26,6 +45,12 @@ function ownBg(env, ctx, lt, o = {}) {
   if (!env._lifted) dust(env, ctx, lt + 3, { n: 8, color: TEAL, alpha: .14, min: 2, max: 5, seed: 7 });
 }
 function ownBase(env, ctx, lt) {
+  if (CLEAN) {                                     // one deep colour, one soft light from the top: nothing moves behind the words
+    fill(ctx, '#0B1220');
+    radial(ctx, W * .5, H * .08, 1300, [[0, 'rgba(120,224,208,.10)'], [1, 'rgba(11,18,32,0)']]);
+    grad(ctx, 0, H * .6, 0, H, [[0, 'rgba(6,10,18,0)'], [1, 'rgba(6,10,18,.55)']]);
+    return;
+  }
   fill(ctx, NAVY);
   radial(ctx, W * .18, H * .22, 950, [[0, 'rgba(120,224,208,.20)'], [1, 'rgba(10,15,24,0)']]);
   radial(ctx, W * .9, H * .74, 900, [[0, 'rgba(248,192,40,.11)'], [1, 'rgba(10,15,24,0)']]);
@@ -177,6 +202,7 @@ const strHash = str => { let h = 7; for (const c of String(str)) h = (h * 31 + c
 // the crazy hook (Harish, 2 Dec: "TAMIL SONG WAR" and then many fire signs appear): emojis pop in one after another,
 // a row under the hook and one at each top corner, then float gently. Placed inside the safe zone, never on the words.
 function burst(env, ctx, lt, s, hit) {
+  if (CLEAN) return;                               // the clean look has no emoji confetti
   const b = typeof s.burst === 'string' ? { emoji: s.burst } : (s.burst || {});
   const list = Array.isArray(b.emoji) ? b.emoji : [b.emoji || '🔥'];
   const n = Math.max(3, Math.min(9, b.n || 7)), r = rng(strHash(env.plan.id || env.plan.reel_id || 'x'));
@@ -203,8 +229,68 @@ function burst(env, ctx, lt, s, hit) {
   });
 }
 
+// the clean title: the film's poster (or the actor's photo) as one card, the film's name as a small label, then the
+// headline; with no picture, our number is the hero. Everything enters once and then holds still.
+function cleanTitle(env, s, T) {
+  const img = env.img[s.image], tall = img && img.height > img.width * 1.15, lines = (s.lines || []).slice(0, 2);
+  const ch = tall ? 540 : 440, cw = tall ? Math.round(ch * .68) : 440, cy = 770;
+  return (ctx, lt) => {
+    ownBase(env, ctx, lt);
+    let y = 640;
+    if (img) {
+      const a = E.outCubic(prog(lt, .05, .6));
+      ctx.save(); ctx.globalAlpha = a; ctx.translate(0, (1 - a) * 30);
+      ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 24;
+      rrect(ctx, W / 2 - cw / 2, cy - ch / 2, cw, ch, 26); ctx.fillStyle = '#0B1220'; ctx.fill();
+      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      ctx.save(); rrect(ctx, W / 2 - cw / 2, cy - ch / 2, cw, ch, 26); ctx.clip();
+      cover(ctx, img, W / 2 - cw / 2, cy - ch / 2, cw, ch, { zoom: 1.02 + .03 * prog(lt, 0, T.end - T.start), fx: s.fx ?? .5, fy: s.fy ?? (tall ? .5 : .4) });
+      ctx.restore();
+      ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,.14)'; rrect(ctx, W / 2 - cw / 2, cy - ch / 2, cw, ch, 26); ctx.stroke();
+      ctx.restore();
+      y = cy + ch / 2 + 70;
+    }
+    if (s.film_name) {
+      txt(ctx, String(s.film_name).toUpperCase(), W / 2, y, { size: 32, weight: 800, ls: .22, color: TEAL, alpha: ep(lt, .3, .7) });
+      y += 36;
+    }
+    const hero = s.number || {};
+    if (!img && hero.value != null) {                      // no picture: our number is the hero
+      money(ctx, +hero.value, lt - .3, 1.2, W / 2, y + 230, { size: 230, unit: hero.unit ?? '', money: hero.money, decimals: hero.decimals ?? ((+hero.value) % 1 ? 2 : 0) });
+      y += 290;
+    }
+    lines.forEach((ln, k) => {
+      const size = Math.min(ln.size || 96, k ? 66 : 92);
+      y += k ? size + 22 : size + 34;
+      slam(ctx, ln.text, W / 2, Math.min(y, 1360), lt - .45 - k * .2, { size: fitSize(env, ctx, ln.text, 'Anton', 400, 860, size, 50), family: 'Anton', weight: 400, color: k ? YEL : '#fff' });
+    });
+  };
+}
+function cleanEnd(env, s) {
+  return (ctx, lt) => {
+    ownBase(env, ctx, lt);
+    if (s.echo) {
+      txt(ctx, String(s.echo).toUpperCase(), W / 2, 520, { size: 30, weight: 800, ls: .2, color: rgba('#ffffff', .6), alpha: ep(lt, .05, .5) });
+      ctx.fillStyle = rgba(TEAL, ep(lt, .2, .6)); ctx.fillRect(W / 2 - 40, 548, 80, 3);
+    }
+    (s.question || []).forEach((q, k) => slam(ctx, q.text, W / 2, 760 + k * 140, lt - .25 - k * .2,
+      { size: fitSize(env, ctx, q.text, 'Anton', 400, 860, Math.min(q.size || 120, 130), 60), family: 'Anton', weight: 400, color: k ? YEL : '#fff' }));
+    const nt = .9 + (s.question || []).length * .2;
+    if (s.note && lt > nt) {
+      const a = ep(lt, nt, nt + .4);
+      setFontSafe(ctx, 34); const w = ctx.measureText(s.note).width + 80;
+      ctx.save(); ctx.globalAlpha = a; ctx.lineWidth = 2; ctx.strokeStyle = rgba(TEAL, .8);
+      rrect(ctx, W / 2 - w / 2, 1040, w, 72, 36); ctx.stroke(); ctx.restore();
+      txt(ctx, s.note, W / 2, 1088, { size: 34, weight: 800, ls: .1, color: '#fff', alpha: a });
+    }
+    handle(env, ctx, lt - nt - .3, W / 2, 1230, TEAL, 42);
+  };
+}
+const setFontSafe = (ctx, size) => setFont(ctx, size, 'Inter', 800, .1);
+
 const KINDS = {
   title(env, s, i, T) {
+    if (CLEAN && !s.vs) return cleanTitle(env, s, T);
     const img = env.img[s.image], hit = s.slam_at ?? .1;
     if (ours(env) && s.hook === 'badge' && s.lines) {          // lines under the hero number, one row each (Harish, 3 Dec)
       s = { ...s, lines: s.lines.slice(0, 2).map((l, k) => ({ ...l, size: Math.min(l.size || 90, k ? 74 : 96), y: (voicedPlan(env) ? 1200 : 1230) + k * (voicedPlan(env) ? 100 : 112) })) };   // voiced: clear of the subtitles (4 Dec)
@@ -295,7 +381,7 @@ const KINDS = {
       const [sx, sy] = shake(lt, [land], 14);
       ctx.save(); ctx.translate(sx, sy);
       const own = ours(env), ky = own ? 640 : 1065, ny = own ? 990 : 1400;   // the kicker clears the number's top (3 Dec)
-      if (own) { ownBg(env, ctx, lt, { word: s.bg_word, wordY: 1180 }); evidence(env, ctx, img, lt, { y: 470, fx: s.fx, fy: s.fy, show: s.still_s, label: s.still_label }); }
+      if (own) { ownBg(env, ctx, lt, { word: s.bg_word, wordY: 1180 }); if (!CLEAN) evidence(env, ctx, img, lt, { y: 470, fx: s.fx, fy: s.fy, show: s.still_s, label: s.still_label }); }
       else splitStill(env, ctx, img, lt, { fx: s.fx, fy: s.fy, dur: T.end - T.start, edge: 980 });
       pill(ctx, s.kicker, W / 2, ky, lt - .2, { size: 38, bg: TEAL, color: NAVY, ls: .1 });
       const bp = 1 + beatPulse(env, t, 6) * .03 * (lt > land ? 1 : 0);
@@ -313,7 +399,7 @@ const KINDS = {
     const img = env.img[s.image], max = Math.max(...s.items.map(b => b.value));
     return (ctx, lt, t) => {
       const own = ours(env), y0 = own ? 820 : 1150, gap = own ? 140 : 190;
-      if (own) { ownBg(env, ctx, lt, { word: s.bg_word, wordY: 1500 }); evidence(env, ctx, img, lt, { y: 470, w: 300, h: 190, fx: s.fx, fy: s.fy, show: s.still_s, label: s.still_label }); }
+      if (own) { ownBg(env, ctx, lt, { word: s.bg_word, wordY: 1500 }); if (!CLEAN) evidence(env, ctx, img, lt, { y: 470, w: 300, h: 190, fx: s.fx, fy: s.fy, show: s.still_s, label: s.still_label }); }
       else splitStill(env, ctx, img, lt, { fx: s.fx, fy: s.fy, dur: T.end - T.start, edge: 860 });
       pill(ctx, s.kicker, W / 2, own ? 660 : 1010, lt - .15, { size: 38, bg: TEAL, color: NAVY, ls: .1 });
       s.items.forEach((b, k) => {
@@ -678,6 +764,7 @@ const KINDS = {
     };
   },
   end(env, s, i, T) {
+    if (CLEAN) return cleanEnd(env, s);
     const own = ours(env), bg = own ? null : env.memo('blur:' + s.bg, () => filtered(env.img[s.bg], 'blur(12px) brightness(.5)', .5));
     const voiced = env.plan.voice && env.plan.voice.on && env.plan.subtitles !== false;
     return (ctx, lt, t) => {
@@ -693,6 +780,7 @@ const KINDS = {
 };
 
 export async function build(env, plan, tl) {
+  CLEAN = plan.style === 'clean';
   const screens = plan.screens.map((s, i) => {
     const T = tl.screens[i];
     const inner = KINDS[s.kind](env, s, i, T);
@@ -702,13 +790,30 @@ export async function build(env, plan, tl) {
       ctx.translate(W / 2, LIFT_TOP); ctx.scale(LIFT_K, LIFT_K); ctx.translate(-W / 2, -LIFT_TOP);
       try { inner(ctx, lt, t); } finally { ctx.restore(); env._lifted = false; }
     } : inner;
-    return { start: T.start, end: T.end, tin: s.in ? { type: s.in, d: s.in_d || .34 } : null, draw };
+    const tin = CLEAN ? (i ? { type: 'fade', d: .4 } : null) : (s.in ? { type: s.in, d: s.in_d || .34 } : null);   // clean: soft cross-fades, no whips
+    return { start: T.start, end: T.end, tin, draw };
   });
   const lastStart = tl.screens[tl.screens.length - 1].start;
   return {
     screens,
     overlay: (ctx, t) => {
       const si = tl.screens.findIndex(x => t >= x.start && t < x.end), sc = plan.screens[si] || {};
+      if (CLEAN) {                                   // one quiet header row: what it is on the left, the date on the right
+        const [kind, ...rest] = String(plan.dateline || '').split(' · ');
+        const own = sc.heading && ['match', 'fight', 'tug'].includes(sc.kind);   // a scoreboard there: the header steps aside
+        const a = (own ? 0 : 1) * ep(t, .05, .5) * (t < lastStart ? 1 : 1 - ep(t, lastStart, lastStart + .3));
+        if (a > 0 && plan.dateline) {
+          txt(ctx, kind, 96, 292, { size: 28, weight: 800, ls: .2, color: TEAL, align: 'left', alpha: a });
+          if (rest.length) txt(ctx, rest.join(' · '), W - 96, 292, { size: 28, weight: 700, ls: .14, color: rgba('#ffffff', .6), align: 'right', alpha: a, noBox: true });
+          ctx.fillStyle = rgba('#ffffff', .12 * a); ctx.fillRect(96, 316, W - 192, 2);
+          if (plan.source_line && si > 0) txt(ctx, plan.source_line, 96, 352, { size: 20, weight: 700, ls: .1, color: rgba('#ffffff', .5), align: 'left', alpha: a * ep(t - tl.screens[si].start, .2, .6) });
+        }
+        if (plan.voice && plan.voice.on) {
+          soundOn(ctx, t, W / 2, 420, { until: Math.min(2.4, tl.screens[0].end), accent: TEAL });
+          if (plan.subtitles !== false) subtitles(env, ctx, t, { cx: W / 2, y: SUB_Y, maxW: 840, accent: YEL });
+        }
+        return;
+      }
       const ownTop = sc.heading && ['match', 'fight', 'tug'].includes(sc.kind);   // its heading sits where the dateline would
       if (plan.source_line && si > 0 && t < lastStart && !ownTop)
         txt(ctx, plan.source_line, W / 2, 352, { size: 22, weight: 700, ls: .08, color: 'rgba(255,255,255,.72)', alpha: ep(t - tl.screens[si].start, .2, .6) });
@@ -718,6 +823,6 @@ export async function build(env, plan, tl) {
         if (plan.subtitles !== false) subtitles(env, ctx, t, { cx: W / 2, y: SUB_Y, maxW: 840, accent: YEL });
       }
     },
-    post: (ctx) => { vignette(env, ctx, .6); grain(env, ctx, .07); },
+    post: (ctx) => { if (CLEAN) { vignette(env, ctx, .35); return; } vignette(env, ctx, .6); grain(env, ctx, .07); },
   };
 }

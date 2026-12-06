@@ -282,13 +282,17 @@ def beds(ig):
     B = bed_cfg()
     if not B.get("auto"):
         return []
-    songs = [str(s) for s in B.get("songs") or []]
+    meta = {}
+    for x in song_list():
+        meta.setdefault(x["song"], x)
     try:
-        songs += [str(x.get("song") or "") for x in (load_yaml(niche_dir() / "knowledge" / "trending_songs.yaml") or {}).get("songs") or []]
+        for x in (load_yaml(niche_dir() / "knowledge" / "trending_songs.yaml") or {}).get("songs") or []:
+            if x.get("song"):
+                meta.setdefault(str(x["song"]), {"song": str(x["song"]), "film": str(x.get("film") or ""), "star": "", "moods": []})
     except Exception:
         pass
     out, seen, bad = [], set(), blocked()
-    for song in [s for s in dict.fromkeys(songs) if s]:
+    for song, m in meta.items():
         name = song.split("(")[0].strip()
         for q in (f"{name} instrumental", f"{name} bgm", f"{name} flute", f"{name} piano", f"{name} violin"):
             for kind in ("original_sound", "music"):
@@ -301,7 +305,8 @@ def beds(ig):
                     if t["id"] not in seen and t["id"] not in bad and is_bed(t, song):
                         seen.add(t["id"])
                         out.append({"id": t["id"], "title": t.get("title"), "by": t.get("user") or t.get("artist"), "song": name,
-                                    "kind": "cover", "seconds": (t.get("ms") or 0) // 1000})
+                                    "film": m.get("film") or "", "star": m.get("star") or "", "moods": m.get("moods") or [],
+                                    "kind": "cover", "band": band(t), "seconds": (t.get("ms") or 0) // 1000})
             if sum(1 for b in out if b["song"] == name) >= 3:
                 break
     for q in B.get("beat_queries") or []:
@@ -314,34 +319,115 @@ def beds(ig):
             if t["id"] not in seen and t["id"] not in bad and is_bed(t):
                 seen.add(t["id"])
                 out.append({"id": t["id"], "title": t.get("title"), "by": t.get("user") or t.get("artist"), "song": "",
-                            "kind": "beat", "seconds": (t.get("ms") or 0) // 1000, "trending": bool(t.get("trending"))})
+                            "kind": "beat", "band": "full", "moods": ["hype", "mass", "action"],
+                            "seconds": (t.get("ms") or 0) // 1000, "trending": bool(t.get("trending"))})
     out = out[: int(B.get("max", 40))]
     print(f"Beds under the voice: {sum(1 for b in out if b['kind'] == 'cover')} Tamil covers, {sum(1 for b in out if b['kind'] == 'beat')} beats")
     return out
 
 
-def bed_for(r):
-    """The no-singing bed for a reel that speaks: a cover of its own song first, then any Tamil cover, then (updates) a beat.
-    Chosen by the reel id, so the same reel always gets the same bed (CLAUDE.md rule 2). None: our own free music plays."""
-    import hashlib
+def song_list():
+    """music.ig_audio.beds.songs as dicts {song, film, star, moods} (a plain "Name (Film)" string still works)."""
+    out = []
+    for x in bed_cfg().get("songs") or []:
+        if isinstance(x, dict) and x.get("song"):
+            out.append({"song": str(x["song"]), "film": str(x.get("film") or ""), "star": str(x.get("star") or ""),
+                        "moods": [str(m) for m in x.get("moods") or []]})
+        elif x:
+            name, _, film = str(x).partition("(")
+            out.append({"song": str(x), "film": film.rstrip(")").strip(), "star": "", "moods": []})
+    return out
+
+
+SOLO = ("flute", "piano", "violin", "veena", "guitar", "sax", "nadaswaram", "keyboard", "cello", "sitar")
+
+
+def band(t):
+    """solo: one instrument (a violin, flute or piano cover, a quieter upload); full: a BGM, theme or beat (mastered loud)."""
+    title = " " + str(t.get("title") or "").lower() + " "
+    return "solo" if any(w in title for w in SOLO) and not any(w in title for w in ("bgm", "theme", "beat", "orchestra")) else "full"
+
+
+def found_beds():
+    """The beds found by the last refresh, each with its song's film, star and moods (filled from the settings when the
+    saved list is older than the tags), and its band (solo or full)."""
     try:
-        found = [b for b in json.loads(OUT.read_text(encoding="utf-8")).get("beds") or [] if str(b.get("id")) not in blocked()]
+        rows = [b for b in json.loads(OUT.read_text(encoding="utf-8")).get("beds") or [] if str(b.get("id")) not in blocked()]
     except (OSError, ValueError):
-        return None
+        return []
+    meta = {_key(x["song"].split("(")[0]): x for x in song_list()}
+    for b in rows:
+        m = meta.get(_key(b.get("song") or "")) or {}
+        for k in ("film", "star", "moods"):
+            if m.get(k) and not b.get(k):
+                b[k] = m[k]
+        b.setdefault("band", band(b) if b.get("kind") == "cover" else "full")
+        if b.get("kind") == "beat":
+            b.setdefault("moods", ["hype", "mass", "action"])
+    return rows
+
+
+def bed_lines(limit=40):
+    """For the Plan run: the beds it may put under the voice, one line each, so it picks one that fits the story."""
+    rows = found_beds()[:limit]
+    if not rows:
+        return []
+    L = ["Under the voice (a reel that speaks) only an instrumental bed plays, never singing. Pick the one that fits the story: "
+         "the reel's own film or star first, else its mood; never the same bed twice a day. Write \"ig_audio\": {\"bed\": \"<id>\", "
+         "\"why\": \"<one line: why this fits>\"}."]
+    for b in rows:
+        who = " / ".join(x for x in (b.get("film"), b.get("star")) if x) or "any film"
+        L.append(f"- {b['id']}: {b.get('song') or 'beat'} ({b.get('kind')}, {b.get('band')}), {who}; moods {', '.join(b.get('moods') or []) or '-'}")
+    return L
+
+
+def fit(b, about, moods):
+    """How well a bed fits the reel (Harish, 6 Dec: "a Tamil song contextually relevant, each carefully picked"):
+    the reel's own film 6, its star 4, each shared mood 1, a cover over a beat 1."""
+    about = _key(about)
+    score = 0
+    if b.get("film") and _key(b["film"]) and _key(b["film"]) in about:
+        score += 6
+    if b.get("star") and _key(b["star"]) and _key(b["star"])[:5] in about:     # "Rajini" finds Rajinikanth
+        score += 4
+    score += len(set(b.get("moods") or []) & set(moods))
+    return score + (1 if b.get("kind") == "cover" else 0)
+
+
+def bed_for(r):
+    """The no-singing bed for a reel that speaks. The plan's pick ("ig_audio": {"bed": id, "why"}) when it is a known bed;
+    else the best fit by the reel's film, star and mood (fit()), never a pick by chance; ties broken by the reel id, so the
+    same reel always gets the same bed (CLAUDE.md rule 2). None: our own free music plays."""
+    import hashlib
+    found = found_beds()
     if not found or not bed_cfg().get("auto"):
         return None
     a = r.get("ig_audio") if isinstance(r.get("ig_audio"), dict) else {}
-    want = _key(a.get("song") or "")
     rid = str(r.get("reel_id") or r.get("id") or "")
-    h = lambda b: hashlib.sha1(f"{rid}|{b['id']}".encode()).hexdigest()
     beats_ok = r.get("series") in (bed_cfg().get("beat_series") or [])
-    for pool in ([b for b in found if b.get("kind") == "cover" and want and _key(b.get("song")) == want],
-                 [b for b in found if b.get("kind") == "cover"],
-                 [b for b in found if b.get("kind") == "beat" and beats_ok]):
-        if pool:
-            b = sorted(pool, key=h)[0]
-            return {"id": str(b["id"]), "title": b.get("title"), "bed": b.get("kind"), "mood": a.get("mood")}
-    return None
+    found = [b for b in found if b.get("kind") == "cover" or beats_ok]
+    if not found:
+        return None
+    mine = [b for b in found if str(b.get("id")) == str(a.get("bed") or "")]
+    if not mine:
+        want = _key(a.get("song") or "")
+        about = " ".join(str(x) for x in (r.get("about"), a.get("song"), a.get("film"), a.get("why")) if x)
+        moods = [str(m) for m in ([a.get("mood")] if a.get("mood") else []) + list(a.get("moods") or []) + list(r.get("moods") or [])]
+        h = lambda b: hashlib.sha1(f"{rid}|{b['id']}".encode()).hexdigest()
+        score = lambda b: fit(b, about, moods) + (8 if want and _key(b.get("song")) == want else 0)
+        mine = sorted(found, key=lambda b: (-score(b), h(b)))
+        rare = set(moods) - {"hype", "mass", "action", "celebration"}     # a mood a beat cannot carry (romance, nostalgia, soft...)
+        tied = lambda b: fit(b, about, []) >= 4 or (want and _key(b.get("song")) == want) or bool(rare & set(b.get("moods") or []))
+        if not tied(mine[0]):                     # nothing ties a cover to this story: a catchy beat, not another star's song
+            mine = sorted(mine, key=lambda b: (b.get("kind") != "beat", h(b)))
+        top = mine[0]
+        why = ("the reel's own film" if top.get("film") and _key(top["film"]) in _key(about) else
+               f"{top.get('star')}'s song" if top.get("star") and _key(top["star"])[:5] in _key(about) else
+               "a catchy beat (no song of this film or star)" if top.get("kind") == "beat" else "the reel's mood")
+        mine[0] = dict(top, why=why)
+    b = mine[0]
+    return {"id": str(b["id"]), "title": b.get("title"), "bed": b.get("kind"), "band": b.get("band") or band(b),
+            "mood": a.get("mood"), "why": a.get("why") or b.get("why")}
 
 
 def choice(r):
@@ -463,8 +549,11 @@ def configuration(ig, r):
     c = cfg()
     voiced = bool(r.get("voiced", True))
     vol = c.get("voiced" if voiced else "music_only") or {}
-    return {"audio_id": str(aid), "audio_volume": int(vol.get("audio_volume", 55 if voiced else 100)),
-            "video_volume": int(vol.get("video_volume", 100 if voiced else 40))}
+    level = int(vol.get("audio_volume", 35 if voiced else 100))
+    if voiced:                                    # Harish, 6 Dec: the beat hits, the voice stays on top: the level follows the track
+        kind = a.get("band") or next((b.get("band") or band(b) for b in found_beds() if str(b.get("id")) == str(aid)), None)
+        level = int((c.get("voiced_by_kind") or {}).get(kind, level)) if kind else level
+    return {"audio_id": str(aid), "audio_volume": level, "video_volume": int(vol.get("video_volume", 100 if voiced else 40))}
 
 
 def _song_film(r):
