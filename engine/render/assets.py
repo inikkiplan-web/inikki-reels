@@ -97,7 +97,7 @@ def main(plan_path):
                 if not a.get("fallback"):
                     raise
                 print(f"asset '{key}': no free photo ({str(e)[:160]}); using '{a['fallback']}' instead", flush=True)
-                later.append((dst, a["fallback"]))
+                later.append((dst, a["fallback"], key))
                 if a["fallback"] == "none":
                     dropped.append(key)
                 continue
@@ -111,11 +111,21 @@ def main(plan_path):
                 pages = (json.load(open(tmp, encoding="utf-8")).get("query") or {}).get("pages") or {}
                 os.remove(tmp)
                 return next(iter(pages.values()), {})
-            name = (wiki("prop=pageprops&ppprop=page_image&titles=" + urllib.parse.quote(str(f["wiki_poster"]).strip()))
-                    .get("pageprops") or {}).get("page_image")
-            url = ((wiki("prop=imageinfo&iiprop=url&titles=" + urllib.parse.quote("File:" + name)).get("imageinfo") or [{}])[0]
-                   .get("url")) if name else None
+            try:                                # Wikipedia down or refused: the fallback below, never a held reel (rule 4)
+                name = (wiki("prop=pageprops&ppprop=page_image&titles=" + urllib.parse.quote(str(f["wiki_poster"]).strip()))
+                        .get("pageprops") or {}).get("page_image")
+                url = ((wiki("prop=imageinfo&iiprop=url&titles=" + urllib.parse.quote("File:" + name)).get("imageinfo") or [{}])[0]
+                       .get("url")) if name else None
+            except Exception as e:
+                print(f"asset '{key}': Wikipedia did not answer ({str(e)[:80]})", flush=True)
+                url = None
             if not url or not url.startswith("https://upload.wikimedia.org/"):
+                if a.get("fallback"):              # no poster: the plan's fallback (the actor's photo or "none": the name alone)
+                    print(f"asset '{key}': no poster for {f['wiki_poster']}; using '{a['fallback']}' instead", flush=True)
+                    later.append((dst, a["fallback"], key))
+                    if a["fallback"] == "none":
+                        dropped.append(key)
+                    continue
                 raise SystemExit(f"asset '{key}': {f['wiki_poster']} has no poster on Wikipedia")
             f = {"url": url}
             print(f"poster: {key} from {url}", flush=True)
@@ -140,11 +150,17 @@ def main(plan_path):
             im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=85, threshold=2))
         im.save(dst, quality=93); os.remove(tmp); made.append(key)
     assets = plan.get("assets", {})
-    for dst, other in later:   # no free photo: the planned scene frame takes its place, and no photo credit is printed
+    for dst, other, key in later:   # no free photo: the planned scene frame takes its place, and no photo credit is printed
         if other == "none":        # an update: the badge shows the film's name alone (render.mjs reads dropped.json)
             json.dump({"credit": "", "fallback": "none"}, open(dst + ".credit.json", "w", encoding="utf-8"))
             continue
         src = os.path.realpath(os.path.join(ROOT, str((assets.get(other) or {}).get("src") or "")))
+        if other in assets and (not os.path.isfile(src) or os.path.exists(src + ".credit.json") and
+                                json.load(open(src + ".credit.json", encoding="utf-8")).get("fallback") == "none"):
+            print(f"asset '{key}': the fallback '{other}' was not found either; the name shows alone", flush=True)   # fail soft (rule 4)
+            dropped.append(key)
+            json.dump({"credit": "", "fallback": "none"}, open(dst + ".credit.json", "w", encoding="utf-8"))
+            continue
         if other not in assets or not os.path.exists(src):
             raise SystemExit(f"no free photo and no fallback picture '{other}'")
         shutil.copyfile(src, dst)

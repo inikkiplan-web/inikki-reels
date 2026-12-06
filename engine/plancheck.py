@@ -872,6 +872,14 @@ def song_moods():
     return {str(i): moods.get(str(i), []) for i in c.get("approved") or []}
 
 
+def clean_look(plan, rid):
+    """Harish, 6 Dec: the sleek look for updates (looks.clean in config/engine.yaml; make.py sets plan.style from `since`)."""
+    if plan.get("style") == "clean":
+        return True
+    L = (ENGINE.get("looks") or {}).get("clean") or {}
+    return plan.get("series") in (L.get("series") or []) and str(rid)[:10] >= str(L.get("since", "9999"))
+
+
 def check_song(plan, rid):
     """Instagram's song: never one Harish blocked, and one song on at most one reel a day. From 2 Dec (Harish: a spoof
     again, and songs that do not fit): only a song he approved (music.ig_audio.approved, by its Instagram id), and the
@@ -883,7 +891,7 @@ def check_song(plan, rid):
             and (c.get("series") == "all" or plan.get("series") in (c.get("series") or [])):
         ok = song_moods()
         names = "; ".join(f"{i} ({', '.join(m) or 'no mood set'})" for i, m in ok.items()) or "none yet"
-        if a is None or (isinstance(a, dict) and not (a.get("id") or a.get("none"))) or not isinstance(a, dict):
+        if a is None or (isinstance(a, dict) and not (a.get("id") or a.get("none") or a.get("bed"))) or not isinstance(a, dict):
             E.append("Song: name an approved song by its id with the reel's mood, \"ig_audio\": {\"id\": \"<id>\", \"mood\": \"<mood>\"}, "
                      f"or {{\"none\": \"why\"}} when none fits. Approved: {names} (Harish, 2 Dec: never a spoof, only hits that fit).")
         elif a.get("id"):
@@ -902,6 +910,20 @@ def check_song(plan, rid):
                 if aid in used and other:
                     E.append(f"Song: {a.get('song') or aid} already played today or yesterday; for variety take {other[0]}, which also "
                              f"fits {mood} (Harish, 2 Dec: keep the songs diverse).")
+    if isinstance(a, dict) and a.get("bed"):           # Harish, 6 Dec: the bed under the voice, picked for this story
+        from . import ig_audio
+        beds = {str(b.get("id")): b for b in ig_audio.found_beds()}
+        bid = str(a["bed"])
+        if beds and bid not in beds:
+            E.append(f"Song: bed {bid} is not in today's list of instrumental beds (data/brief.md). Pick one from that list.")
+        if not str(a.get("why") or "").strip():
+            E.append("Song: say in ig_audio.why why this bed fits the reel (its film, star or mood; Harish, 6 Dec: each carefully picked).")
+        me = plan.get("id") or plan.get("reel_id")
+        for p in day_plans(rid, days=0):
+            b = p.get("ig_audio")
+            if (p.get("id") or p.get("reel_id")) != me and isinstance(b, dict) and str(b.get("bed") or "") == bid:
+                E.append(f"Song: bed {bid} is already under {p.get('id') or p.get('reel_id')} today; pick another that fits.")
+                break
     if not isinstance(a, dict) or not (a.get("id") or a.get("song")):
         return E
     # a reel that speaks never carries the sung song itself: the Post run puts its instrumental cover (or another bed) under the
@@ -991,7 +1013,7 @@ def check_hook(plan, screens, rid):
             E.append("Hook: make the title crazy, like TAMIL SONG WAR 🔥 or BOX OFFICE BEAST: use one of " + ", ".join(hype[:14])
                      + "... (Harish, 2 Dec).")
         b = t.get("burst")
-        if H.get("burst") and plan.get("experiment") != "poster-voice" and not (b and (isinstance(b, str) or (isinstance(b, dict) and b.get("emoji")))):
+        if H.get("burst") and plan.get("experiment") != "poster-voice" and not clean_look(plan, rid) and not (b and (isinstance(b, str) or (isinstance(b, dict) and b.get("emoji")))):
             E.append("Hook: emojis pop all around the title (title.burst, e.g. \"🔥🔥💥\" or {\"emoji\": [\"🔥\", \"💥\"], \"n\": 7}) "
                      "(Harish, 2 Dec: multiple fire signs appear).")
     if H.get("versus_needs_vs") and (plan.get("lead") or {}).get("angle_type") == "versus" and not t.get("vs"):
@@ -1076,6 +1098,8 @@ def check_stay_green(plan, tpl, screens, rid):
     test = poster_test(plan, rid, G)          # Harish, 5 Dec (AGENT.md 5.10 #16): one named update tests a poster with our voice
     if isinstance(test, str):
         return [test]
+    PO = G.get("posters") or {}              # Harish, 6 Dec: the test worked; these series may show the film's poster from now on
+    posters_ok = plan.get("series") in (PO.get("series") or []) and rid[:10] >= str(PO.get("since", "9999"))
     bad = {str(f) for f in G.get("thumbnail_frames") or []}
     for k, a in (plan.get("assets") or {}).items():
         fr = str(((a or {}).get("fetch") or {}).get("frame") or "")
@@ -1105,15 +1129,16 @@ def check_stay_green(plan, tpl, screens, rid):
     if plan.get("series") in ((G.get("speaks") or {}).get("series") or []) and rid[:10] >= str((G.get("speaks") or {}).get("since", "9999")):
         E += check_speaks(plan, screens)
     if plan.get("series") in ((G.get("faces") or {}).get("series") or []) and rid[:10] >= str((G.get("faces") or {}).get("since", "9999")):
-        E += [] if test else check_faces(plan, screens)
-    if rid[:10] >= str((G.get("faces") or {}).get("since", "9999")) and not test:
+        E += [] if test else check_faces(plan, screens, posters_ok)
+    if rid[:10] >= str((G.get("faces") or {}).get("since", "9999")) and not test and not posters_ok:
         for k, a in (plan.get("assets") or {}).items():
             if a and not (a.get("fetch") or {}).get("commons") and is_poster(k, a):
                 E.append(f"Pictures: '{k}' is a poster. Posters are what Instagram matches first (Harish, 4 Dec): never on any reel.")
         for n, x in enumerate(screens, 1):
             if isinstance(x, dict) and (x.get("poster") or x.get("posters")) and plan.get("template") != "poster-wall":
                 E.append(f"Screen {n}: no poster (Harish, 4 Dec); lead with a frame from inside the trailer or our own type.")
-    if plan.get("series") in (G.get("badge_series") or []) and screens and not test:
+    poster_title = posters_ok and screens and is_poster(str(screens[0].get("image") or ""), (plan.get("assets") or {}).get(screens[0].get("image")) or {})
+    if plan.get("series") in (G.get("badge_series") or []) and screens and not test and not poster_title:
         t = screens[0]
         if t.get("kind") == "title" and not t.get("vs") and t.get("hook") != "badge":
             E.append("Hook: a movie update opens on the face badge: the title has \"hook\": \"badge\", the film's face from a trailer "
@@ -1181,10 +1206,11 @@ VIDEO_FRAME = re.compile(r"_maxres[123]\.jpg$|\.(mp4|mov|webm)$", re.I)
 
 
 def is_poster(key, a):
-    return bool(POSTER.search(str(key)) or POSTER.search(str((a or {}).get("src") or "")))
+    return bool(POSTER.search(str(key)) or POSTER.search(str((a or {}).get("src") or ""))
+                or ((a or {}).get("fetch") or {}).get("wiki_poster"))
 
 
-def check_faces(plan, screens):
+def check_faces(plan, screens, posters_ok=False):
     """Harish, 4 Dec (AGENT.md 5.10 #15): posters and the lead actors' faces from the trailer are what Instagram flags on
     updates and reviews. Every picture is either the actor's face from a free Wikimedia Commons photo ("fetch":
     {"commons": "File:..."}, the Engine checks the licence and refuses press photos at Make), credited in the caption, or a
@@ -1207,11 +1233,16 @@ def check_faces(plan, screens):
                 E.append(f"Pictures: '{k}' falls back to '{fb}', which is not another picture of this plan.")
             if not str(a.get("credit") or "").strip():
                 E.append(f"Pictures: '{k}' needs its \"credit\" (\"Photo: <author>, <licence>, Wikimedia Commons\").")
-            elif str(a["credit"]).strip() not in cap:
+            elif str(a["credit"]).strip() not in cap and not any(isinstance(b, dict) and b.get("fallback") == k
+                                                                 for b in (plan.get("assets") or {}).values()):
                 E.append(f"Pictures: the caption must carry the photo credit word for word: {a['credit']}")
             continue
         if is_poster(k, a):
-            continue                              # refused for every series by check_stay_green
+            if posters_ok:                        # Harish, 6 Dec: the film's poster is the picture (with our voice on every screen)
+                faces += 1
+                if not (a.get("fetch") or {}).get("wiki_poster") and not str(a.get("src") or "").startswith("engine/.cache/"):
+                    E.append(f"Pictures: '{k}': take the poster from the film's Wikipedia page (\"fetch\": {{\"wiki_poster\": \"<page>\"}}).")
+            continue                              # else refused for every series by check_stay_green
         video = bool(VIDEO_FRAME.search(str(a.get("src") or ""))) or str(f.get("frame") or "") in ("maxres1", "maxres2", "maxres3") \
             or bool(a.get("clip") or f.get("clip"))
         if not video:
@@ -1221,7 +1252,9 @@ def check_faces(plan, screens):
             E.append(f"Pictures: '{k}' is a trailer frame; it may show places, crowds, objects or action, never a lead actor's face "
                      "(Harish, 4 Dec). Check the frame and mark it \"shows\": \"scene\", or use the actor's Commons photo.")
     if not faces and not str((plan.get("lead") or {}).get("no_free_face") or "").strip():
-        E.append("Pictures: show the actor's face from a free Wikimedia Commons photo (title \"image\"), or say in "
+        E.append("Pictures: show the film's poster (\"fetch\": {\"wiki_poster\": \"<Wikipedia page>\"}, Harish 6 Dec) or the actor's "
+                 "face from a free Wikimedia Commons photo (title \"image\"), or say in lead.no_free_face why neither exists."
+                 if posters_ok else "Pictures: show the actor's face from a free Wikimedia Commons photo (title \"image\"), or say in "
                  "lead.no_free_face why none exists (Harish, 4 Dec).")
     return E
 
@@ -1238,6 +1271,8 @@ def check_cover(plan, screens, rid):
     t = screens[0] if screens else {}
     if t.get("kind") != "title" or t.get("vs") or not t.get("image"):
         return [], []
+    if (((plan.get("assets") or {}).get(t.get("image")) or {}).get("fetch") or {}).get("wiki_poster"):
+        return [], []                             # Harish, 6 Dec: the whole poster is the picture (the clean card shows all of it)
     out = []
     a = (plan.get("assets") or {}).get(t.get("image")) or {}
     crop, face = a.get("crop"), t.get("still_face")
@@ -1508,7 +1543,7 @@ def check_look(plan, series):
                                                  "flagged, 1 Dec). Name a free track from the brief, or none and pick an Instagram song "
                                                  "(\"ig_audio\"). At Make it is swapped for a free track or dropped.")
         ia = plan.get("ig_audio")
-        if ia is not None and not (isinstance(ia, str) and ia.strip() or isinstance(ia, dict) and (ia.get("id") or ia.get("search") or ia.get("none"))):
+        if ia is not None and not (isinstance(ia, str) and ia.strip() or isinstance(ia, dict) and (ia.get("id") or ia.get("search") or ia.get("none") or ia.get("bed"))):
             E.append("\"ig_audio\" needs an approved Instagram song id from the brief with the reel's mood, or {\"none\": \"why\"} (engine/ig_audio.py).")
         for sec in secs:
             if sec.get("track") not in keys:

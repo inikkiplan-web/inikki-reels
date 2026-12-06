@@ -15,7 +15,7 @@ import re
 import sys
 import traceback
 
-from .settings import ROOT, niche_dir
+from .settings import ENGINE, ROOT, niche_dir
 from . import dayplan, status
 from .control import Control
 from .day import Bank, Day, slot_time, today
@@ -35,9 +35,22 @@ def caption_of(plan):
         text = "\n\n".join(str(x).strip() for x in text if str(x).strip())
     tags = " ".join(t if t.startswith("#") else "#" + t for t in (c.get("hashtags") or pk.get("hashtags") or []))
     text = str(text).strip()
-    for a in (plan.get("assets") or {}).values():     # a free Commons photo: the real author and licence, read by the Engine at Make
+    assets = plan.get("assets") or {}
+    shown = {str(s.get("image")) for s in plan.get("screens") or [] if isinstance(s, dict) and s.get("image")}
+    for k, a in assets.items():     # a free Commons photo: the real author and licence, read by the Engine at Make
         if not isinstance(a, dict) or not (a.get("fetch") or {}).get("commons") or not a.get("src"):
             continue
+        backs = [b for b in assets.values() if isinstance(b, dict) and b.get("fallback") == k]
+        if backs and k not in shown:                  # only the stand-in for another picture (the poster): credited if it stood in
+            try:
+                used = any(json.load(open(os.path.join(ROOT, str(b.get("src")) + ".credit.json"), encoding="utf-8")).get("fallback") == k
+                           for b in backs if b.get("src") and os.path.exists(os.path.join(ROOT, str(b["src"]) + ".credit.json")))
+            except Exception:
+                used = False
+            if not used:
+                mine = str(a.get("credit") or "").strip()
+                text = re.sub(r"\n{3,}", "\n\n", text.replace(mine, "")).strip() if mine else text
+                continue
         cj = os.path.join(ROOT, str(a["src"]) + ".credit.json")
         try:
             real = str(json.load(open(cj, encoding="utf-8")).get("credit") or "").strip()
@@ -58,6 +71,20 @@ def held_reason(problems):
         why += (". No real pictures were found. Trailers in Drive clip-library, or the free photo keys PEXELS_API_KEY and"
                 " PIXABAY_API_KEY, fix this; the reel is then made again with --retry.")
     return why
+
+
+def about_of(plan):
+    """What the reel is about, in a line: its film, stars and topic. The Engine's song pick matches a cover to it
+    (engine/ig_audio.py fit(); Harish, 6 Dec: "contextually relevant, each carefully picked")."""
+    from . import plancheck
+    lead = plan.get("lead") or {}
+    bits = [str(lead.get(k) or "") for k in ("film", "topic", "point", "new_event", "star")] + clip_films(plan)
+    for s in (plan.get("screens") or [])[:2]:
+        bits += [str(x) for x in plancheck._strings(s)][:6]
+    for im in plan.get("images") or []:
+        f = im.get("fetch") if isinstance(im.get("fetch"), dict) else {}
+        bits += [str(v) for v in f.values() if isinstance(v, str)]
+    return " ".join(b for b in dict.fromkeys(bits) if b)[:400]
 
 
 def clip_films(plan):
@@ -297,6 +324,11 @@ def main():
                 print(f"[{rid}] fixed by itself: " + " ".join(fixed))
         except Exception as e:
             print(f"[{rid}] plan fixes skipped: {str(e)[:120]}", file=sys.stderr)
+        look = (ENGINE.get("looks") or {}).get("clean") or {}   # Harish, 6 Dec: the clean look for these series (settings, not code)
+        if plan.get("series") in (look.get("series") or []) and rid[:10] >= str(look.get("since", "9999")) and not plan.get("style"):
+            plan["style"] = "clean"
+            with open(path, "w", encoding="utf-8") as f:      # this run's copy only
+                json.dump(plan, f, ensure_ascii=False, indent=1)
         plancheck.AT_MAKE = True                            # variety is decided while planning: a planned reel is never held for it
         errors, _ = plancheck.check(plan)
         card = ctl.series(series, niche_dir())
@@ -328,7 +360,7 @@ def main():
                       reason=(DRAFT_NOTE if draft else None) if ok else held_reason(r["qc"].get("problems") or ["not uploaded"]),
                       seconds=round(r["total_s"], 1), cover_t=r["cover_t"], music=r["music"], drive_reel=r["ids"].get("reel"),
                       drive_reel_voice=r["ids"].get("reel_voice"), ig_audio=r.get("ig_audio") or plan.get("ig_audio"),
-                      voiced=bool((plan.get("voice") or {}).get("on")),
+                      voiced=bool((plan.get("voice") or {}).get("on")), about=about_of(plan),
                       drive_cover=r["ids"].get("cover"), link=r["link"], caption=cap, first_comment=comment,
                       images_made=r["images_made"], made_at=status.now().isoformat(timespec="seconds"),
                       fixed=(fixed + list(r.get("fixed") or [])) or None)

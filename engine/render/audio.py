@@ -412,6 +412,13 @@ def main(plan_path, work):
         st = tl[sec["screen"]]["start"] if "screen" in sec else float(sec.get("at", 0))
         starts.append(st)
     target = 10 ** ((m.get("level_db", -18 if voice_on else -15)) / 20)
+    # Harish, 6 Dec: "the sound loud enough to have an impact and act as a hook, but the voice dominant enough to be heard".
+    # With a voice the levels are set by the Engine, not the plan (music.mix): in the pauses the music sits just under
+    # the voice (a hook), under the voice it dips a few dB so every word is clear.
+    MIX = (ENGINE.get("music") or {}).get("mix") or {}
+    auto = bool(voice_on and MIX.get("auto"))
+    if auto:
+        target = 10 ** ((-17 + float(MIX.get("gaps_db", -2))) / 20)
     rid = plan.get("reel_id") or plan.get("id") or ""
     for k, sec in enumerate(secs):                 # a missing or broken track gets a stand-in, never holds the reel
         if sec.get("track") and not licence_ok(sec["track"]):   # Harish, 1 Dec: film music never goes into the file
@@ -480,6 +487,10 @@ def main(plan_path, work):
             sm[i] = acc
         # Harish, 5 Dec: under the voice of an update the beat stays loud enough to feel (music.voiced_duck by series)
         dk = m.get("duck", ((ENGINE.get("music") or {}).get("voiced_duck") or {}).get(plan.get("series"), 0.28))
+        if auto:                                   # under the voice: the music this many dB below the voice (by series)
+            u = MIX.get("under_voice_db") or {}
+            under = float(u.get(plan.get("series"), u.get("default", -9)))
+            dk = min(1.0, 10 ** ((under - float(MIX.get("gaps_db", -2))) / 20))
         g = 1 - (1 - float(dk)) * np.clip(sm * 1.5, 0, 1)
         gain = np.repeat(g, hop)
         gain = np.concatenate([gain, np.full(N - len(gain), gain[-1] if len(gain) else 1.0)])
@@ -530,7 +541,13 @@ def main(plan_path, work):
     write(mix, "audio.wav")
     # the same reel without our music (voice and sound effects at the same level): Instagram's own song goes on top of it
     # when the reel is posted (engine/ig_audio.py, Harish 30 Nov). Music-only reels keep their sound effects.
-    write(limit((fx + np.stack([voice, voice], axis=1)) * gain), "audio_voice.wav")
+    vc = fx + np.stack([voice, voice], axis=1)
+    if auto and MIX.get("voice_copy_lufs") is not None:     # the copy Instagram's song goes over: loud, so the voice leads
+        vm = lufs(vc)
+        vgain = 10 ** ((float(MIX["voice_copy_lufs"]) - vm) / 20) if vm > -70 else gain
+    else:
+        vgain = gain
+    write(limit(vc * vgain), "audio_voice.wav")
 
     timeline = {"id": plan["id"], "duration": total, "fps": plan.get("fps", 30), "screens": tl,
                 "beats": sorted(set(beats)), "music": sec_out, "sfx": fx_events}

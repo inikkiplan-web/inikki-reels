@@ -1,5 +1,18 @@
 # Build log (plain words, newest first)
 
+## 6 Dec — Posters on updates, the Endgame style, music picked for the story, a cleaner update look
+Harish: "the Avengers posters worked, implement that; the Endgame reel worked, follow that style; the music is extremely loud and
+not intelligently picked; the voice slightly louder; a sleeker, less busy update template."
+- Posters: from today an update's title picture may be the film's poster from Wikipedia; no poster: the actor's free photo, else
+  the film's name (a Wikipedia outage no longer holds a reel). Other series still never show a poster. AGENT.md 5.10 #16.
+- Breakdowns follow the Endgame reel: one surprising point tied to today's news, six screens, about 25-45 s (was 50-90). #18.
+- Music: every searched song now carries its film, star and moods. The Plan run picks the bed with a reason; with no pick the
+  Engine takes the reel's own film's song, then its star's, then a mood match, then a catchy beat, never a random star's song.
+- Levels: Instagram's song under the voice 30% (full tracks) or 45% (solo covers), was 65%. Our own music sits 7-10 dB under the
+  voice while it speaks and comes up in the pauses as the hook; the voice copy is louder. 5.4 Fit.
+- Clean look for updates from 7 Dec: a calm page, a small header row, the poster in one rounded card, soft fades; no dot grid,
+  glows, emoji bursts or shakes. #19. Tests: test_bed_pick (new), test_stay_green, test_backup_song.
+
 ## 5 Dec 20:15 — Drive storage is now 30 GB
 - Cap 30 GB (was 15): warning at 22 GB, tighter clean-up at 26 GB, clip library 10 GB, image library 4 GB. Finished reels still kept 30 days. AGENT.md 14.4.
 

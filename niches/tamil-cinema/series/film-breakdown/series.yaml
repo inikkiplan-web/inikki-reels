@@ -15,7 +15,7 @@ voice: true
 voice_cfg: { speed: 1.2 }   # Harish, 19 Nov: quicker (1.2 is ElevenLabs' fastest); screens keep tail 0.12 s
 captions: tamil_tanglish_subtitles   # two lines synced to the voice, spoken word lit (change #7)
 instagram_safe: { right_px: 160, bottom_px: 420, subtitle_band: [1335, 1500] }   # words and key visuals stay clear of Instagram's buttons
-length_s: [50, 90]      # the aim, about 50 s; a guide for the script, never a reason to refuse or hold (below)
+length_s: [25, 45]      # Harish, 6 Dec: the Endgame style, about 30 s (was 50-90); a guide for the script, never a reason to refuse or hold (below)
 length_free: true       # Harish, 29 Nov: no length rejections for breakdowns ("let's just go with what gets made"): the plan
                         # check, the inspection and the back-up filler never refuse or hold a breakdown for its length
 length_estimate: { sec_per_letter: 0.076 }   # seconds per Tamil letter spoken (measured 20-23 Nov, voice speed 1.2): the brief's estimate only
@@ -92,8 +92,11 @@ rules:
   - "Every graphic is drawn for this film's idea (a staircase for a staircase, an evidence board for linked crimes, a race track for a race). The hero visual is a 'scene' (templates/README.md: props, paths, moves on the voice's words) unless board, climb, track, layers or detail shows the thing itself. A kind appears at most twice in a reel. The brief lists the stock graphics that are cooling down."
 worth_it_extra:
   - "Is this the strongest angle on this film?"
-reference:   # Harish, 22 Nov: the F1 reel is the look and the voice to copy (with the scene example for a custom visual)
-  plan: plans/reference/breakdown-f1-real-racing.json
+reference:   # Harish, 6 Dec: the Endgame reel (5 Dec, 28 s, recommended, not flagged) is the style to follow from now on:
+             # one surprising true point tied to today's news, six screens, one idea per screen, about 25-45 s.
+             # (22 Nov: the F1 reel set the look and the voice; it stays as an example of a longer one.)
+  plan: plans/reference/breakdown-endgame-short.json
+  longer_example: plans/reference/breakdown-f1-real-racing.json
   scene_example: plans/reference/breakdown-scene-viduthalai.json
   also_liked: [plans/2026-11-20/2026-11-20-breakdown-joker-stairs.json, plans/2026-11-21/2026-11-21-breakdown-thani-oruvan-villain.json]
 # Harish, 14 Nov 2026: every breakdown gets its own design. A plan names a design kit and builds its middle from the
