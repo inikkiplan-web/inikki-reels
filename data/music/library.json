@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:37 UTC",
+ "updated": "2026-12-06 17:38 UTC",
  "note": "The strongest tracks of each mood in the Drive music folder (AGENT.md 5.4). A plan names a track by its key; 'from' = its hook_at starts on its strongest part. Written by the music job.",
  "tracks": [
   {
@@ -106,8 +106,8 @@
    "title": "Begging for My Love",
    "file": "Begging for My Love.mp3",
    "best": [
-    "emotional_build",
-    "soft_warm"
+    "soft_warm",
+    "emotional_build"
    ],
    "seconds": 103.4,
    "hook_at": 66.7
@@ -168,6 +168,17 @@
    "hook_at": 5.0
   },
   {
+   "key": "lib_doctor_theme",
+   "title": "Doctor Theme",
+   "file": "Doctor-Theme-MassTamilan.fm.mp3",
+   "best": [
+    "confident_mid",
+    "tension_pulse"
+   ],
+   "seconds": 43.1,
+   "hook_at": 24.6
+  },
+  {
    "key": "lib_dominic_soldiers",
    "title": "Dominic & Soldiers",
    "file": "Dominic-&-Soldiers-MassTamilan.dev.mp3",
@@ -210,17 +221,6 @@
    ],
    "seconds": 46.4,
    "hook_at": 21.8
-  },
-  {
-   "key": "lib_holy_sage_theme",
-   "title": "Holy Sage Theme",
-   "file": "Holy Sage Theme.mp3",
-   "best": [
-    "confident_mid",
-    "upbeat_percussive"
-   ],
-   "seconds": 90.3,
-   "hook_at": 26.7
   },
   {
    "key": "lib_hyderabad_v_mumbai_2",
