@@ -22,14 +22,14 @@ releases:
   - { film: "Hello Kadhal", date: "2026-12-04", where: theatres, status: confirmed, note: "Arya, Nikhila Vimal; AP7AM + NewKerala, 2 sources (checked 26 Nov); Telugu as Hello Prema" }
   - { film: "Dhruva Natchathiram: Chapter One - Yuddha Kaandam", date: "2026-12-15", where: theatres, status: tentative, note: "sources disagree: Filmibeat 15 Dec, 91mobiles 1 Dec; search on 29 Nov found no 2026 date from the makers or a news site, so no reel uses it; 5 Dec: IMDb and TMDB list no date, still unconfirmed" }
   - { film: "Dayangaram", date: "2027-01-14", where: theatres, status: tentative, note: "VJ Siddhu; moved from 11 Dec: teaser announced Pongal 2027 (Only Kollywood + NewsBytes, checked 3 Dec); exact day differs (Filmibeat 12 Jan, Letterboxd 15 Jan); a 3 Dec headline says February 2027, not found in a second source, so no reel uses it; 4 Dec: a search still found no second source for February; 4 Dec 16:50 IST: Hollywood Reporter India still says Pongal 2027, no February report found; 5 Dec: a search found no February report, Pongal 2027 kept; 5 Dec 16:45 IST refresh: still no February report; 6 Dec refresh: still no February report, Pongal 2027 kept" }
-  - { film: "Mr. Bhaarath", date: "2026-12-11", where: theatres, status: tentative, note: "Wikipedia list only" }
+  - { film: "Mr. Bhaarath", date: "2026-12-11", where: theatres, status: confirmed, note: "Niranjan, presented by Lokesh Kanagaraj (G Squad); trailer of 6 Nov announced 11 Dec (IANS via NewKerala 7 Nov) + Filmibeat 11 Dec (weekly search 6 Dec); Kolar lyric video out 6 Dec; one District page may show 31 Dec, not in any news source" }
   - { film: "Ini Oru Kadhal Seivom", date: "2024-06-07", where: theatres, status: confirmed, note: "Already released: IMDb Pro and Moviebuff both list 7 Jun 2024 (Hariharan S; Ajay Balakrishna); the 7 Dec 2026 date was Filmibeat only, whose own pages also say 30 Apr 2026 (6 Dec 16:45 IST refresh)" }
-  - { film: "Golmaal", date: "2026-12-07", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec); 6 Dec: Filmibeat pages disagree (7 Dec, 30 Apr, 7 Aug 2026), no news source, so no reel uses it; 6 Dec refresh: still Filmibeat only" }
+  - { film: "Golmaal", date: "2026-12-07", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec); 6 Dec: Filmibeat pages disagree (7 Dec, 30 Apr, 7 Aug 2026), no news source, so no reel uses it; 6 Dec refresh: still Filmibeat only; 6 Dec weekly search: still no news source" }
   - { film: "Arivu", date: "2026-12-11", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
-  - { film: "606", date: "2026-12-11", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
+  - { film: "606", date: "2026-12-11", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec); 6 Dec: District also lists 11 Dec (listings only, no news source)" }
   - { film: "Gurukulam", date: "2026-12-12", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
   - { film: "Vettri Payanam", date: "2026-12-14", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
-  - { film: "Rakkayie", date: "2026-12-14", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
+  - { film: "Rakkayie", date: "2026-12-14", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec); 6 Dec: still Filmibeat and 91mobiles listings only, no makers' date" }
   - { film: "Thamizh Murugan", date: "2026-12-31", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
   - { film: "Achamillai Achamillai", date: "2026-12-31", where: theatres, status: tentative, note: "Filmibeat December calendar only (weekly search 1 Dec)" }
   - { film: "Kannamoochi", date: "2026-12-21", where: theatres, status: tentative, note: "Filmibeat calendar only" }
@@ -38,9 +38,21 @@ releases:
   - { film: "Raawadi", date: "2026-12-24", where: theatres, status: confirmed, note: "Basil Joseph; Daily Thanthi + official date video (checked 23 Nov)" }
   - { film: "Genie", date: "2026-12-25", where: theatres, status: tentative, note: "Ravi Mohan, Krithi Shetty; Filmibeat calendar only" }
   - { film: "Scene", date: "2026-12-04", where: Netflix, status: confirmed, note: "OTT; Netflix 4 Dec in 5 languages reported as confirmed by Times of India (via Kiosk) + NewsBytes (checked 30 Nov); earlier Cinejosh + Jay-Ho (28 Nov); 4 Dec: Sacnilk + Filmibeat say Netflix confirmed 4 Dec; in theatres since 6 Nov (Khaleej Times)" }
-  - { film: "Thagappan", date: "2026-12-24", where: theatres, status: confirmed, note: "Jiiva, dir. Ra. Venkat; makers' announcement via DT Next + NewKerala (checked 29 Nov)" }
-  - { film: "Coimbatore Mappillaii", date: "2026-12-24", where: theatres, status: tentative, note: "Anna Ben; NewKerala only (26 Oct), AGS releasing in Tamil Nadu" }
+  - { film: "Thagappan", date: "2026-12-24", where: theatres, status: confirmed, note: "Jiiva, dir. Ra. Venkat; makers' announcement via DT Next + NewKerala (checked 29 Nov); 6 Dec: District + 91mobiles still list 24 Dec" }
+  - { film: "Coimbatore Mappillaii", date: "2026-12-24", where: theatres, status: confirmed, note: "Anna Ben; NewKerala only (26 Oct), AGS releasing in Tamil Nadu; 6 Dec: District also lists 24 Dec (2 sources), so confirmed" }
   - { film: "Pocket Novel", date: "2027-01-14", where: theatres, status: confirmed, note: "Vijay Sethupathi, dir. Thiagarajan Kumararaja; Pongal; Outlook India + DT Next + The Hollywood Reporter India (checked 29 Nov)" }
   - { film: "Vettuvam", date: "2027-01-14", where: theatres, status: tentative, note: "Pa. Ranjith, Arya; Pongal 2027 window in five languages (DT Next + NewKerala), no exact day yet" }
   - { film: "Demonte Colony 3", date: "2027-01-14", where: theatres, status: tentative, note: "Arulnithi; Pongal poster 9 Nov (NewKerala), no exact day yet" }
   - { film: "Thalaivar 173", date: "2027-01-14", where: theatres, status: tentative, note: "Rajinikanth (working title); Pongal window reported (LatestLY, NewKerala), not confirmed by a date" }
+  - { film: "Love Bite", date: "2026-12-18", where: theatres, status: confirmed, note: "Santhanam, dir. Selvin Raj Xavier, AGS; Santhanam announced 18 Dec on X (IANS via DT Next + The Hans India; weekly search 6 Dec); Filmibeat pages still show an older date" }
+  - { film: "Arikomban", date: "2026-12-11", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Vadamanjuviratu", date: "2026-12-11", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Nova", date: "2026-12-11", where: theatres, status: tentative, note: "91mobiles expected date only (weekly search 6 Dec)" }
+  - { film: "Navoria", date: "2026-12-18", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Avira", date: "2026-12-25", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Reunion", date: "2026-12-31", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Slumdog: 33 Temple Road", date: "2026-12-31", where: theatres, status: tentative, note: "District listing only (weekly search 6 Dec)" }
+  - { film: "Mahakali", date: "2027-01-08", where: theatres, status: tentative, note: "District Tamil listing only (weekly search 6 Dec); a Telugu film, check the Tamil version" }
+  - { film: "SYG: Sambarala Yeti Gattu", date: "2027-01-12", where: theatres, status: tentative, note: "District Tamil listing only (weekly search 6 Dec); a Telugu film, check the Tamil version" }
+  - { film: "Black Tiger", date: "2027-01-14", where: theatres, status: tentative, note: "District listing only, Pongal (weekly search 6 Dec)" }
+  - { film: "John Doe", date: "2026-12-11", where: Netflix, status: tentative, note: "OTT; one Tamil OTT list only (weekly search 6 Dec)" }
