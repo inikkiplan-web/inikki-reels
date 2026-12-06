@@ -1,48 +1,8 @@
 {
- "updated": "2026-12-05 23:42 UTC",
+ "updated": "2026-12-06 10:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
-  {
-   "id": "1148613481219104",
-   "title": "Gawanawa Na Jaib Re",
-   "artist": "Shilpi Raj",
-   "ms": 199947,
-   "trending": null,
-   "type": "music",
-   "user": "shilpi_raj_personal",
-   "page": "https://www.instagram.com/reels/audio/1148613481219104/"
-  },
-  {
-   "id": "1684470823328470",
-   "title": "Happy New Year Babu (feat. Rohit Pichumar, Aarti hardoi, Yogesh Hardoi)",
-   "artist": "Kabir singhora",
-   "ms": 165580,
-   "trending": null,
-   "type": "music",
-   "user": "kabir_singhora_official",
-   "page": "https://www.instagram.com/reels/audio/1684470823328470/"
-  },
-  {
-   "id": "1025160236570836",
-   "title": "Barat Leke",
-   "artist": "Ritesh Pandey, Priyanka Singh",
-   "ms": 216145,
-   "trending": null,
-   "type": "music",
-   "user": "ritesh_pandey_official",
-   "page": "https://www.instagram.com/reels/audio/1025160236570836/"
-  },
-  {
-   "id": "2649880348774262",
-   "title": "Dheere Dheere Naach",
-   "artist": "Aashish Yadav, Khushi Kakkar",
-   "ms": 164897,
-   "trending": null,
-   "type": "music",
-   "user": "singer_aashish_yadav6262",
-   "page": "https://www.instagram.com/reels/audio/2649880348774262/"
-  },
   {
    "id": "1486654266866692",
    "title": "Mhare Kul Ri Kuldevi",
@@ -54,54 +14,14 @@
    "page": "https://www.instagram.com/reels/audio/1486654266866692/"
   },
   {
-   "id": "2370628820359785",
-   "title": "Love is Blind (Feat. Jung Kook of BTS)",
-   "artist": "CODE KUNST, Jung Kook",
-   "ms": 198000,
+   "id": "1148613481219104",
+   "title": "Gawanawa Na Jaib Re",
+   "artist": "Shilpi Raj",
+   "ms": 199947,
    "trending": null,
    "type": "music",
-   "user": "code_kunst",
-   "page": "https://www.instagram.com/reels/audio/2370628820359785/"
-  },
-  {
-   "id": "1484266167012708",
-   "title": "Leeli Feeli",
-   "artist": "Pardeep Sran, Chairmxn",
-   "ms": 164347,
-   "trending": null,
-   "type": "music",
-   "user": "pardeepsran",
-   "page": "https://www.instagram.com/reels/audio/1484266167012708/"
-  },
-  {
-   "id": "1838658410690029",
-   "title": "Manwa Na Maane (From \"Panchayat Season 5\")",
-   "artist": "Anurag Saikia, Omprakash Singh Yadav, Dr. Sagar",
-   "ms": 209642,
-   "trending": null,
-   "type": "music",
-   "user": "anuraag_psychaea",
-   "page": "https://www.instagram.com/reels/audio/1838658410690029/"
-  },
-  {
-   "id": "1682781680024035",
-   "title": "Sasuji Ro Jayo Pyaro Lage",
-   "artist": "Manohar Lohar",
-   "ms": 537600,
-   "trending": null,
-   "type": "music",
-   "user": "manohar_lohar_official",
-   "page": "https://www.instagram.com/reels/audio/1682781680024035/"
-  },
-  {
-   "id": "1091601170565337",
-   "title": "Galku",
-   "artist": "Ladu Gurjar",
-   "ms": 342920,
-   "trending": null,
-   "type": "music",
-   "user": "singer_ladu_gurjar_official",
-   "page": "https://www.instagram.com/reels/audio/1091601170565337/"
+   "user": "shilpi_raj_personal",
+   "page": "https://www.instagram.com/reels/audio/1148613481219104/"
   },
   {
    "id": "1171506905275014",
@@ -114,44 +34,44 @@
    "page": "https://www.instagram.com/reels/audio/1171506905275014/"
   },
   {
-   "id": "3584490835055812",
-   "title": "Kurta Jhar Chalela",
-   "artist": "Sovita Pandey",
-   "ms": 221860,
+   "id": "2649880348774262",
+   "title": "Dheere Dheere Naach",
+   "artist": "Aashish Yadav, Khushi Kakkar",
+   "ms": 164897,
    "trending": null,
    "type": "music",
-   "user": "sovipandey__07",
-   "page": "https://www.instagram.com/reels/audio/3584490835055812/"
+   "user": "singer_aashish_yadav6262",
+   "page": "https://www.instagram.com/reels/audio/2649880348774262/"
   },
   {
-   "id": "2419729408779850",
-   "title": "Mhare Songara Momaji",
-   "artist": "Kp Karlu, Kk Karlu",
-   "ms": 209576,
+   "id": "1857413938606341",
+   "title": "Nayi Gadiya (feat. RaNi)",
+   "artist": "Khesari Lal Yadav, Shilpi Raj",
+   "ms": 177690,
+   "trending": null,
+   "type": "music",
+   "user": "khesari_yadav",
+   "page": "https://www.instagram.com/reels/audio/1857413938606341/"
+  },
+  {
+   "id": "1796800074950696",
+   "title": "Mor Kareja Ho",
+   "artist": "Pawan Singh",
+   "ms": 163043,
+   "trending": null,
+   "type": "music",
+   "user": "singhpawan999",
+   "page": "https://www.instagram.com/reels/audio/1796800074950696/"
+  },
+  {
+   "id": "1179206378027549",
+   "title": "Kante Ho Ya Kaliya Ho Bus Mehboob Ki Galiya Ho",
+   "artist": "Kanuj Kumar",
+   "ms": 224792,
    "trending": null,
    "type": "music",
    "user": null,
-   "page": "https://www.instagram.com/reels/audio/2419729408779850/"
-  },
-  {
-   "id": "1772480730484929",
-   "title": "Mangala Driver 3",
-   "artist": "Arvind Ahari, Nishu Roat",
-   "ms": 511503,
-   "trending": null,
-   "type": "music",
-   "user": "arvind.ahari.7946",
-   "page": "https://www.instagram.com/reels/audio/1772480730484929/"
-  },
-  {
-   "id": "4151393511836808",
-   "title": "Ajas Tahare Lagi",
-   "artist": "Sonu Sargam Yadav",
-   "ms": 320547,
-   "trending": null,
-   "type": "music",
-   "user": "sonu_sargam_yadav9",
-   "page": "https://www.instagram.com/reels/audio/4151393511836808/"
+   "page": "https://www.instagram.com/reels/audio/1179206378027549/"
   },
   {
    "id": "996685773391794",
@@ -164,93 +84,173 @@
    "page": "https://www.instagram.com/reels/audio/996685773391794/"
   },
   {
-   "id": "1626735533860545",
-   "title": "Us Ladki Pe Kya Marna",
-   "artist": "Rakesh Mishra",
-   "ms": 234694,
+   "id": "3317912418408779",
+   "title": "नई साल मालह काई को गिफ्ट लेगी",
+   "artist": "Singer Krishan Patan",
+   "ms": 587124,
    "trending": null,
    "type": "music",
-   "user": "rakeshmishra_official",
-   "page": "https://www.instagram.com/reels/audio/1626735533860545/"
+   "user": "singer_krishan_patan__",
+   "page": "https://www.instagram.com/reels/audio/3317912418408779/"
   },
   {
-   "id": "909693197690369",
-   "title": "Chinatown",
-   "artist": "Symphonic Planet",
-   "ms": 199080,
+   "id": "577554901160020",
+   "title": "Hazari Likhwata Hu Har Gyaras Mein",
+   "artist": "Sanjay Mittal",
+   "ms": 334971,
    "trending": null,
    "type": "music",
-   "user": "symphonicplanet",
+   "user": "sanjaymittal.official",
+   "page": "https://www.instagram.com/reels/audio/577554901160020/"
+  },
+  {
+   "id": "1699722858176863",
+   "title": "Fortuner Walo Choro",
+   "artist": "Raju Rawal",
+   "ms": 265114,
+   "trending": null,
+   "type": "music",
+   "user": "rajurawal_official",
+   "page": "https://www.instagram.com/reels/audio/1699722858176863/"
+  },
+  {
+   "id": "345020201087098",
+   "title": "Paheli",
+   "artist": "Dhruv Goel",
+   "ms": 144500,
+   "trending": null,
+   "type": "music",
+   "user": "dhruvgoel",
    "page": null
   },
   {
-   "id": "1264279294642039",
-   "title": "Where I'm From",
-   "artist": "Shuba",
-   "ms": 172010,
+   "id": "546205077598768",
+   "title": "Good Thing (Instrumental)",
+   "artist": "Faver",
+   "ms": 211652,
    "trending": null,
    "type": "music",
-   "user": "shubamusic",
+   "user": "fa_v_er",
    "page": null
   },
   {
-   "id": "688770443002164",
-   "title": "Welcome 15s",
+   "id": "1328557712432201",
+   "title": "Salsa And Chips",
+   "artist": "Danny Peter Wolf",
+   "ms": 63270,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "974444088215567",
+   "title": "A Day In My Life (Reels Sound - Reaction)",
+   "artist": "POTG",
+   "ms": 16617,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1480079772893511",
+   "title": "Love Sick (Reels Sound - Photo Dump)",
+   "artist": "Global Genius",
+   "ms": 26430,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1899609663715085",
+   "title": "Moyo",
+   "artist": "The.Wav",
+   "ms": 357285,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "905056652228085",
+   "title": "Bubbly",
+   "artist": "cloud cover",
+   "ms": 60343,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1582326450151974",
+   "title": "Move On",
+   "artist": "Summer Islands",
+   "ms": 64310,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1289673436309853",
+   "title": "Daydream (Instrumental)",
+   "artist": "Chela Rivas",
+   "ms": 148050,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1943783645958888",
+   "title": "No Me Lo Creo",
+   "artist": "MrMusik Man",
+   "ms": 213920,
+   "trending": null,
+   "type": "music",
+   "user": "mr.musikman",
+   "page": null
+  },
+  {
+   "id": "624879349413489",
+   "title": "Effortless (feat. Kiki Muñoz)",
+   "artist": "Neko Fuzz",
+   "ms": 189522,
+   "trending": null,
+   "type": "music",
+   "user": "nekofuzz",
+   "page": null
+  },
+  {
+   "id": "701382246335473",
+   "title": "God Rest Ye Merry Gentlemen (Reels Sound - Listicle)",
    "artist": "Man DeLorean",
-   "ms": 15000,
+   "ms": 30320,
    "trending": null,
    "type": "music",
    "user": "man__delorean",
    "page": null
   },
   {
-   "id": "1351448289165797",
-   "title": "Miracles",
-   "artist": "Symphonic Planet",
-   "ms": 242190,
+   "id": "1664555594812351",
+   "title": "A Quiet Undoing",
+   "artist": "Bloom",
+   "ms": 64736,
    "trending": null,
    "type": "music",
-   "user": "symphonicplanet",
+   "user": null,
    "page": null
   },
   {
-   "id": "1470189830486351",
-   "title": "In The Train (Instrumental)",
-   "artist": "Sugartapes",
-   "ms": 138720,
+   "id": "1946667796011225",
+   "title": "Bubble Trouble",
+   "artist": "erloom",
+   "ms": 64860,
    "trending": null,
    "type": "music",
-   "user": "sugartapes_recipe",
-   "page": null
-  },
-  {
-   "id": "1062023625266183",
-   "title": "Nightsong",
-   "artist": "Symphonic Planet",
-   "ms": 195571,
-   "trending": null,
-   "type": "music",
-   "user": "symphonicplanet",
-   "page": null
-  },
-  {
-   "id": "937123437847825",
-   "title": "Woke Up Like This (Spanish) (Reels Sound - Listicle)",
-   "artist": "Sugartapes",
-   "ms": 20300,
-   "trending": null,
-   "type": "music",
-   "user": "sugartapes_recipe",
-   "page": null
-  },
-  {
-   "id": "3692495794383728",
-   "title": "I Need You",
-   "artist": "GNUFA",
-   "ms": 157646,
-   "trending": null,
-   "type": "music",
-   "user": "gnufamusic",
+   "user": null,
    "page": null
   }
  ],
@@ -338,37 +338,36 @@
   "search 'Tamil'": [
    "Maya Maya (Instrumental) · Neha Karode",
    "Nayi Rahein · Dhruv Goel",
+   "Peaceful Piano · Dr. Pheel",
    "Vayam · Satish Raghunathan",
    "Winter In Delhi (feat. Nuno Silva) · Dhruv Goel",
    "Pyar Ka Kalma (Instrumental) · Prateek Gandhi",
    "Knockout · Adam Griffith",
-   "Everything All At Once · Makana",
-   "Memories Are Forever · Brent Bourgeois"
+   "Arabic Guitar · Giulio Cercato"
   ],
   "search 'Anirudh'": [
    "Vayam · Satish Raghunathan",
-   "Perfect World (Instrumental) · The Sheen",
-   "Drift Away (Instrumental) · Giulio Cercato",
+   "All My Life · Global Genius",
    "Velvet · stereogully",
    "Friday The 13th (feat. dark eyes, 31 Ronin) (Reels Sound - L",
    "Dark (Slowed) · Tony Dark Eyes",
-   "You're A Star (Instrumental) · Baegod",
-   "Fun In The Sun · SIMRIT"
+   "Real Life · Giulio Cercato",
+   "Fun In The Sun · SIMRIT",
+   "Aura (feat. dark eyes) · Tony Dark Eyes"
   ],
   "search 'Kuthu'": [
-   "Move · LAVLO",
    "Vaa Nanba (feat. Lokeshwaran) · Jose Franklin",
-   "Unnai Thedi (feat. Asha Latha Kakani) · Jose Franklin"
+   "Move · LAVLO"
   ],
   "search 'Tamil mass BGM'": [
    "Peaceful Piano · Dr. Pheel",
-   "Hold Me Down · Giulio Cercato",
-   "Flip Flip · Tupakeys",
    "Friday The 13th (feat. dark eyes, 31 Ronin) (Reels Sound - L",
+   "New Horizons · Giulio Cercato",
+   "Flip Flip · Tupakeys",
    "Dark (Slowed) · Tony Dark Eyes",
    "Traka (Instrumental) · Tony Dark Eyes",
    "Big Screen Blockbuster · Global Genius",
-   "Strange Things · Company Money"
+   "New Beginnings · Dhruv Goel"
   ],
   "search 'Kollywood'": [
    "Vaanam (feat. Kamalaja Rajagopalan) · Vijay Karthigeyan"
@@ -379,18 +378,18 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"1148613481219104\", \"duration_in_ms\": 199947, \"title\": \"Gawanawa Na Jaib Re\", \"display_artist\": \"Shilpi Raj\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/1148613481219104/\", \"ig_username\": \"shilpi_raj_personal\", \"is_ads_eligible\": false}",
+   "first": "{\"audio_id\": \"1486654266866692\", \"duration_in_ms\": 208126, \"title\": \"Mhare Kul Ri Kuldevi\", \"display_artist\": \"Kp Karlu, Kk Karlu\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/1486654266866692/\", \"is_ads_eligible\": false}",
    "titles": [
-    "Gawanawa Na Jaib Re",
-    "Happy New Year Babu (feat. Rohit Pichuma",
-    "Barat Leke",
-    "Dheere Dheere Naach",
     "Mhare Kul Ri Kuldevi",
-    "Love is Blind (Feat. Jung Kook of BTS)",
-    "Leeli Feeli",
-    "Manwa Na Maane (From \"Panchayat Season 5",
-    "Sasuji Ro Jayo Pyaro Lage",
-    "Galku"
+    "Gawanawa Na Jaib Re",
+    "Naginiya Banke",
+    "Dheere Dheere Naach",
+    "Nayi Gadiya (feat. RaNi)",
+    "Mor Kareja Ho",
+    "Kante Ho Ya Kaliya Ho Bus Mehboob Ki Gal",
+    "Dugo Nav Pa",
+    "नई साल मालह काई को गिफ्ट लेगी",
+    "Hazari Likhwata Hu Har Gyaras Mein"
    ]
   },
   "music 'Monica'": {
@@ -398,18 +397,18 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=6KB9cgfw2lkQ7kNvwHN31bM&_nc_oc=AdoCs9AW_V91HloN8AbTgupNUZ4yPowei8_1yj8c8koaEOORWFchDyUAmoPL_a0HDRU&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AOP_XFkEAAAA&_nc_gid=ncp6cuaLArI5ZV8a6UCnHA&oh=00_AQWlGHvE1dAFH8TgnrbqigfEa9f",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwHd0KHF&_nc_oc=AdrIMJXylClzhJwx0DXuYPR93ouQjC2eevJa3vcDFq0uT98y6rAbk7hCiHFjuP9FevY&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Fzc6sQz_aPunI9oxfeFR-g&oh=00_AQXqH0cl6jFtlq_cHZ5K-NL4JpN",
    "titles": [
     "Fun Factory",
-    "Donde Esteras (feat. Sammy Arriaga)",
     "Mostly Sunny (Instrumental)",
     "Children's Playground (Reels Sound - Pho",
     "Over and Over (Instrumental)",
-    "Na Jaane Kyun (feat. Ishita Sinha)",
-    "Birthday Wish",
     "Being Me",
+    "Birthday Wish",
+    "Na Jaane Kyun (feat. Ishita Sinha)",
     "William Tell Overture",
-    "Don't Tell Me"
+    "We Can Make It (feat. Erika Davies)",
+    "Skylight"
    ]
   },
   "original sound": {
@@ -418,17 +417,17 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"40928897626695348\", \"duration_in_ms\": 14767, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/40928897626695348/\", \"ig_username\": \"mrr.sunil097\"}",
+   "first": "{\"audio_id\": \"28905491045797035\", \"duration_in_ms\": 20000, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/28905491045797035/\", \"ig_username\": \"merajhepy\"}",
    "titles": [
     "Original audio",
     "Original audio",
     "Original audio",
-    "Bhaiyo Ri Amar Jodi (Ranbanka Rathoda ) ",
-    "Original audio",
-    "Gawanba Na Jaib Re",
     "Original audio",
     "Original audio",
-    "Mix",
+    "Original audio",
+    "Original audio",
+    "Original audio",
+    "Original audio",
     "Original audio"
    ]
   },
@@ -620,6 +619,15 @@
    "seconds": 42
   },
   {
+   "id": "523966117385305",
+   "title": "Big Leagues (Instrumental)",
+   "by": "Mike Floss",
+   "song": "",
+   "kind": "beat",
+   "seconds": 127,
+   "trending": false
+  },
+  {
    "id": "4003093963296771",
    "title": "Euphoria Rave (Instrumental)",
    "by": "bbox",
@@ -629,12 +637,12 @@
    "trending": false
   },
   {
-   "id": "523966117385305",
-   "title": "Big Leagues (Instrumental)",
-   "by": "Mike Floss",
+   "id": "1198038750753302",
+   "title": "Run It Up",
+   "by": "SugarBeats",
    "song": "",
    "kind": "beat",
-   "seconds": 127,
+   "seconds": 203,
    "trending": false
   },
   {
@@ -656,30 +664,21 @@
    "trending": false
   },
   {
-   "id": "1440685156697944",
-   "title": "Proud (Instrumental)",
-   "by": "d.higgs",
+   "id": "723032787546972",
+   "title": "Don't Let Me Go (Instrumental)",
+   "by": "half.cool",
    "song": "",
    "kind": "beat",
-   "seconds": 212,
+   "seconds": 169,
    "trending": false
   },
   {
-   "id": "748675236641409",
-   "title": "Crown (Instrumental)",
-   "by": "Mike Floss",
+   "id": "263212660001549",
+   "title": "It's All Good (Instrumental)",
+   "by": "Global Genius",
    "song": "",
    "kind": "beat",
-   "seconds": 115,
-   "trending": false
-  },
-  {
-   "id": "1198038750753302",
-   "title": "Run It Up",
-   "by": "SugarBeats",
-   "song": "",
-   "kind": "beat",
-   "seconds": 203,
+   "seconds": 166,
    "trending": false
   },
   {
@@ -692,12 +691,21 @@
    "trending": false
   },
   {
-   "id": "1410773440090812",
-   "title": "Unleashed (Instrumental)",
-   "by": "Indigoe",
+   "id": "1392368834824673",
+   "title": "Slow It Down (Instrumental)",
+   "by": "Deuxhyun",
    "song": "",
    "kind": "beat",
-   "seconds": 58,
+   "seconds": 137,
+   "trending": false
+  },
+  {
+   "id": "473815599863496",
+   "title": "Glass Piano",
+   "by": "Ella Joy Meir",
+   "song": "",
+   "kind": "beat",
+   "seconds": 164,
    "trending": false
   }
  ]
