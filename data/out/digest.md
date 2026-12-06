@@ -1,6 +1,6 @@
-**Sat 5 Dec** · 3 updates posted, 4 held, 1 breakdown ready tonight
-**Best:** Madras breakdown: 654 views, nearly 4x Thupparivaalan's 177
-**Weak:** Makkal Kaavalan update: 60 views, half the Train reel's 130
-**Tomorrow:** Train's weekend numbers; Trusted Reviews once all 3 critics are in
-**Changed:** 18:00 Rajini birthday reel kept; no fresher story since morning
-**Needs you:** 4 reels held for text on text; a Workshop look
+**Sun 6 Dec** · 3 updates posted, 1 update and 2 breakdowns ready tonight
+**Best:** Asuran breakdown: 616 views, skip and watch both green
+**Weak:** Asareeri update: 78.6% skipped in its first 2 hours
+**Tomorrow:** Train's first-weekend total; Trusted Reviews once all 3 critics are in
+**Changed:** 18:00 Scene reel kept; Aadukalam breakdown added to the bank
+**Needs you:** 2 shorts to study; command in Drive requests/study_to_get.md

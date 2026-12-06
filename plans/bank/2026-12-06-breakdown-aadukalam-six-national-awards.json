@@ -1,0 +1,330 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  50,
+  90
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-06-breakdown-aadukalam-six-national-awards",
+ "design": "forest",
+ "length_reason": "One point (a Madurai rooster-fight film won 6 National Awards, a Tamil record it shares), told as the title, the six awards, Dhanush's first, the tied record and the end: about 50 s.",
+ "lead": {
+  "topic": "Aadukalam: six National Awards for one Tamil film",
+  "angle": "awards_record",
+  "point": "Aadukalam, a Madurai rooster-fight film, won 6 National Awards, Dhanush's first among them, tying Kannathil Muthamittal's Tamil record.",
+  "insight": "At the 58th National Film Awards, Aadukalam (2011) won six: Best Director and Best Original Screenplay (Vetrimaaran), Best Actor (Dhanush, shared with Salim Kumar of Adaminte Makan Abu), Best Editing (Kishore Te), Best Choreography (Dinesh) and a Special Jury Award (V. I. S. Jayapalan). Six ties Mani Ratnam's Kannathil Muthamittal (2002) for the most National Awards won by a Tamil film. It was Dhanush's first National Award.",
+  "why_now": "Evergreen bank reel; a Tamil classic not broken down before (change #31: Tamil first). Dhanush is in the news with O.M.",
+  "technique": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Aadukalam (six awards at the 58th National Film Awards; ties Kannathil Muthamittal for the most by a Tamil film)",
+   "https://dnaindia.com/entertainment/report-kollywoood-director-vetrimaran-bags-6-national-awards-for-aadukalam-1545953 (Vetrimaaran's film bags 6 National Awards)",
+   "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Dhanush (Aadukalam: his first National Award, Best Actor)",
+   "https://www.deccanherald.com/content/162608/adaminte-bags-national-award-feature.html (Salim Kumar shared Best Actor with Dhanush)"
+  ],
+  "inspired_by": "own idea (facts checked 6 Dec by web search)",
+  "spoilers": "None: only the awards and the setting (rooster fights in Madurai); no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "Aadukalam won 6 National Awards, a record for a Tamil film it shares with Kannathil Muthamittal.",
+  "stop": "Six National Awards for one rooster-fight film is a big, plain number.",
+  "why_now": "Dhanush's O.M is in cinemas; his first National Award came from this film.",
+  "send_to": "The Dhanush fan who calls Asuran his best.",
+  "best_angle": "Yes: one record, said in plain words, with the names behind each award."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_10_revenge_of_petta",
+    "from": 36.4,
+    "screen": 0,
+    "mood": "confident (a record night)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Fresh confident track from the brief (the free tracks played in the last 7 days); if only free tracks may play, Make swaps it for a free one (or drops it). Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/aadukalam/O78Y6VnKeL8_maxres1.jpg",
+   "fetch": {
+    "youtube": "O78Y6VnKeL8",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s1": {
+   "src": "engine/.cache/stills/aadukalam/O78Y6VnKeL8_maxres2.jpg",
+   "fetch": {
+    "youtube": "O78Y6VnKeL8",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/aadukalam/O78Y6VnKeL8_maxres1.jpg",
+   "fetch": {
+    "youtube": "O78Y6VnKeL8",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s3": {
+   "src": "engine/.cache/stills/aadukalam/0keMibV7Fg0_maxres1.jpg",
+   "fetch": {
+    "youtube": "0keMibV7Fg0",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "AADUKALAM",
+   "type": "SIX NATIONAL AWARDS",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "சேவல் சண்டை பத்தின ஒரு மதுரை படம். ஒரே படத்துக்கு ஆறு நேஷனல் அவார்ட்.",
+   "voice_tg": "Seval sandai patthina oru Madurai padam. Ore padathukku aaru National award.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "climb",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "THE SIX AWARDS",
+   "rain": false,
+   "steps": 6,
+   "voice": "வெற்றிமாறனுக்கு டைரக்டர், திரைக்கதை ரெண்டும். தனுஷுக்கு பெஸ்ட் ஆக்டர். எடிட்டிங், டான்ஸ், ஜூரி அவார்ட் சேர்த்து ஆறு.",
+   "voice_tg": "Vetrimaaranukku director, thiraikkadhai rendum. Dhanushukku best actor. Editing, dance, jury award serthu aaru.",
+   "phases": [
+    {
+     "dir": "up",
+     "label": "VETRIMAARAN",
+     "sub": "DIRECTOR + SCREENPLAY",
+     "cue": {
+      "word": "வெற்றிமாறனுக்கு"
+     }
+    },
+    {
+     "dir": "up",
+     "label": "DHANUSH",
+     "sub": "BEST ACTOR",
+     "cue": {
+      "word": "தனுஷுக்கு"
+     }
+    },
+    {
+     "dir": "up",
+     "label": "+3 MORE",
+     "sub": "EDITING · DANCE · JURY",
+     "cue": {
+      "word": "எடிட்டிங்,"
+     }
+    }
+   ],
+   "slam_text": "6 AWARDS",
+   "slam_cue": {
+    "word": "ஆறு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஆறு."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    2,
+    3
+   ],
+   "image": "s2",
+   "heading": "HIS FIRST",
+   "spot": {
+    "x": 0.5,
+    "y": 0.32
+   },
+   "zoom": 1.6,
+   "cue": {
+    "word": "முதல்"
+   },
+   "label": "FIRST NATIONAL AWARD",
+   "label_cue": {
+    "word": "அவார்ட்."
+   },
+   "voice": "தனுஷுக்கு இது தான் முதல் நேஷனல் அவார்ட். அதுவும் ஒரு மலையாள நடிகரோட சேர்ந்து வாங்கினது.",
+   "voice_tg": "Dhanushukku idhu thaan mudhal National award. Adhuvum oru Malayala nadigaroda serndhu vaanginadhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "முதல்"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "THE TAMIL RECORD",
+   "voice": "இதுக்கு முன்னாடி மணிரத்னத்தோட கன்னத்தில் முத்தமிட்டால் மட்டும் தான் ஆறு வாங்குச்சு. இப்போ ரெண்டும் சமம்.",
+   "voice_tg": "Idhukku munnaadi Maniratnatthoda Kannathil Muthamittal mattum thaan aaru vaanguchu. Ippo rendum samam.",
+   "steps": [
+    {
+     "label": "KANNATHIL MUTHAMITTAL",
+     "cue": {
+      "word": "கன்னத்தில்"
+     }
+    },
+    {
+     "label": "AADUKALAM",
+     "cue": {
+      "word": "இப்போ"
+     }
+    },
+    {
+     "label": "TIED RECORD",
+     "cue": {
+      "word": "சமம்."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "கன்னத்தில்"
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "சமம்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s3",
+   "voice": "எல்லாம் ஆரம்பிச்சது இங்க தான்.",
+   "voice_tg": "Ellaam aarambichadhu inga thaan.",
+   "echo": "AADUKALAM · 6 NATIONAL AWARDS",
+   "question": [
+    {
+     "text": "ONE ROOSTER",
+     "size": 110
+    },
+    {
+     "text": "SIX AWARDS",
+     "size": 110,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Aadukalam won 6 National Awards.",
+   "Best Director and Best Original Screenplay for Vetrimaaran, Best Actor for Dhanush (his first, shared with Salim Kumar), plus Editing, Choreography and a Special Jury Award. Only Kannathil Muthamittal had won as many for a Tamil film.",
+   "A Madurai rooster-fight story that made a record.",
+   "Sources: Wikipedia, DNA India, Deccan Herald."
+  ],
+  "hashtags": [
+   "#Aadukalam",
+   "#Dhanush",
+   "#Vetrimaaran",
+   "#NationalAwards"
+  ],
+  "cover": "AADUKALAM · SIX NATIONAL AWARDS",
+  "slot": "20:00",
+  "first_comment": "Aadukalam's music is by G. V. Prakash Kumar."
+ },
+ "slot_reason": "Bank breakdown (evergreen): a Tamil classic and its award record (change #31).",
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 5,
+  "original": 6,
+  "total_100": 61
+ },
+ "ig_audio": {
+  "id": "657855598598590",
+  "song": "Arabic Kuthu",
+  "mood": "celebration"
+ }
+}
