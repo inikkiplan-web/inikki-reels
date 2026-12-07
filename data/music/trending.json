@@ -1,78 +1,18 @@
 {
- "updated": "2026-12-06 17:38 UTC",
+ "updated": "2026-12-07 02:33 UTC",
  "note": "Trending songs from the laptop run (AGENT.md 5.4). Music-only reels; organic posts only, never boosted.",
  "tracks": [
   {
-   "key": "song_mayile",
-   "title": "Mayile (Moonwalk)",
-   "film": "Moonwalk",
-   "file": "song - song_mayile - Mayile (Moonwalk) [-UgMLsR6u34].m4a",
-   "seconds": 272.6,
-   "best": [
-    "confident_mid",
-    "upbeat_percussive"
-   ],
-   "hook_at": 159.9,
-   "added": "2026-12-06",
-   "fresh": true,
-   "uses": 0
-  },
-  {
-   "key": "song_kolar",
-   "title": "Kolar (Mr. Bhaarath)",
-   "film": "Mr. Bhaarath",
-   "file": "song - song_kolar - Kolar (Mr. Bhaarath) [GoJs4jFgbCs].m4a",
-   "seconds": 183.2,
-   "best": [
-    "confident_mid",
-    "stinger"
-   ],
-   "hook_at": 40.0,
-   "added": "2026-12-06",
-   "fresh": true,
-   "uses": 0
-  },
-  {
-   "key": "song_kannan_varum_velai",
-   "title": "Kannan Varum Velai (Deepavali (2007))",
-   "film": "",
-   "file": "song - song_kannan_varum_velai - Kannan Varum Velai (Deepavali (2007)) [iovlXWQbrxA].m4a",
-   "seconds": 238.0,
-   "best": [
-    "emotional_build",
-    "tension_pulse"
-   ],
-   "hook_at": 102.7,
-   "added": "2026-12-06",
-   "fresh": true,
-   "uses": 0
-  },
-  {
-   "key": "song_irul_enbathey_nijam",
-   "title": "Irul Enbathey Nijam (Demonte Colony 3)",
-   "film": "Demonte Colony 3",
-   "file": "song - song_irul_enbathey_nijam - Irul Enbathey Nijam (Demonte Colony 3) [d6ud30f0OdE].m4a",
-   "seconds": 240.7,
-   "best": [
-    "stinger",
-    "confident_mid"
-   ],
-   "hook_at": 42.4,
-   "added": "2026-12-06",
-   "fresh": true,
-   "uses": 0
-  },
-  {
-   "key": "song_gujili_masthu",
-   "title": "Gujili Masthu (Raawadi)",
-   "film": "Raawadi",
-   "file": "song - song_gujili_masthu - Gujili Masthu (Raawadi) [5Je6-r92hNg].m4a",
-   "seconds": 170.6,
+   "key": "song_aasa_kooda",
+   "title": "Aasa Kooda (Sai Abhyankkar single)",
+   "film": "Sai Abhyankkar single",
+   "file": "song - song_aasa_kooda - Aasa Kooda (Sai Abhyankkar single) [HVVGQ_Zc7-w].m4a",
+   "seconds": 208.1,
    "best": [
     "upbeat_percussive",
-    "soft_warm"
+    "tension_pulse"
    ],
-   "hook_at": 74.9,
+   "hook_at": 107.1,
    "added": "2026-12-06",
    "fresh": true,
    "uses": 0
@@ -93,16 +33,76 @@
    "uses": 0
   },
   {
-   "key": "song_aasa_kooda",
-   "title": "Aasa Kooda (Sai Abhyankkar single)",
-   "film": "Sai Abhyankkar single",
-   "file": "song - song_aasa_kooda - Aasa Kooda (Sai Abhyankkar single) [HVVGQ_Zc7-w].m4a",
-   "seconds": 208.1,
+   "key": "song_gujili_masthu",
+   "title": "Gujili Masthu (Raawadi)",
+   "film": "Raawadi",
+   "file": "song - song_gujili_masthu - Gujili Masthu (Raawadi) [5Je6-r92hNg].m4a",
+   "seconds": 170.6,
    "best": [
     "upbeat_percussive",
+    "soft_warm"
+   ],
+   "hook_at": 74.9,
+   "added": "2026-12-06",
+   "fresh": true,
+   "uses": 0
+  },
+  {
+   "key": "song_irul_enbathey_nijam",
+   "title": "Irul Enbathey Nijam (Demonte Colony 3)",
+   "film": "Demonte Colony 3",
+   "file": "song - song_irul_enbathey_nijam - Irul Enbathey Nijam (Demonte Colony 3) [d6ud30f0OdE].m4a",
+   "seconds": 240.7,
+   "best": [
+    "stinger",
+    "confident_mid"
+   ],
+   "hook_at": 42.4,
+   "added": "2026-12-06",
+   "fresh": true,
+   "uses": 0
+  },
+  {
+   "key": "song_kannan_varum_velai",
+   "title": "Kannan Varum Velai (Deepavali (2007))",
+   "film": "",
+   "file": "song - song_kannan_varum_velai - Kannan Varum Velai (Deepavali (2007)) [iovlXWQbrxA].m4a",
+   "seconds": 238.0,
+   "best": [
+    "emotional_build",
     "tension_pulse"
    ],
-   "hook_at": 107.1,
+   "hook_at": 102.7,
+   "added": "2026-12-06",
+   "fresh": true,
+   "uses": 0
+  },
+  {
+   "key": "song_kolar",
+   "title": "Kolar (Mr. Bhaarath)",
+   "film": "Mr. Bhaarath",
+   "file": "song - song_kolar - Kolar (Mr. Bhaarath) [GoJs4jFgbCs].m4a",
+   "seconds": 183.2,
+   "best": [
+    "confident_mid",
+    "stinger"
+   ],
+   "hook_at": 40.0,
+   "added": "2026-12-06",
+   "fresh": true,
+   "uses": 0
+  },
+  {
+   "key": "song_mayile",
+   "title": "Mayile (Moonwalk)",
+   "film": "Moonwalk",
+   "file": "song - song_mayile - Mayile (Moonwalk) [-UgMLsR6u34].m4a",
+   "seconds": 272.6,
+   "best": [
+    "confident_mid",
+    "upbeat_percussive"
+   ],
+   "hook_at": 159.9,
    "added": "2026-12-06",
    "fresh": true,
    "uses": 0
