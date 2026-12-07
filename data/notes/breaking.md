@@ -4,3 +4,4 @@
 21:39 Train, Release Promo 2 (Kalaippuli S Thanu, official): not planned, a second promo is not new news; Harish held today's Train reel
 11:38 Scene, Kombendhi video song (Sony Music South, official, real): not planned, a third Scene song is not new news and today's 11:00 Scene song-war reel already covers it (variety rule)
 19:39 Vetrimaaran and Anirudh reconcile (@update.machi, HOT): not planned, no 2 trusted sources; only fan pages and gossip sites (Movie Tamil on X, TeluguOne, Sacnilk) say it, nothing from DT Next or the official accounts
+12:40 Ajith's biscuit-brand poster seen in a supermarket (@update.machi, HOT): not planned, the Reliance Independence Power Up deal is 5 weeks old (2 Nov, DT Next); no trusted source reports anything new today, only a fan page's poster sighting
