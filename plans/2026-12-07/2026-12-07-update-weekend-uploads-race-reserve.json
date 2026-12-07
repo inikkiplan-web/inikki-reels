@@ -1,0 +1,274 @@
+{
+ "id": "2026-12-07-update-weekend-uploads-race-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "demonte-colony-3",
+  "new_event": "The four hottest Tamil official uploads of the weekend by views at 05:18 IST 7 Dec: Irul Enbathey Nijam (Demonte Colony 3) 6,15,152; Train sneak peek 4,05,857; Kombendhi video song (Scene) 3,29,967; Kannan Varum Velai 8K (Deepavali) 2,56,199.",
+  "topic": "The weekend's upload race: four Tamil videos",
+  "facts": [
+   "Irul Enbathey Nijam: 6,15,152 views (T-Series Tamil)",
+   "Train sneak peek: 4,05,857 views (Saregama Tamil)",
+   "Kombendhi video song: 3,29,967 views (Sony Music South)",
+   "Kannan Varum Velai 8K: 2,56,199 views (Ayngaran Music); all at 05:18 IST 7 Dec, official uploads"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=d6ud30f0OdE",
+   "https://www.youtube.com/watch?v=KIP_mdXqpdE",
+   "https://www.youtube.com/shorts/THOSJuiiMO4",
+   "https://www.youtube.com/watch?v=AMeL_fHRKA4"
+  ],
+  "angle_type": "ranking",
+  "analysis": "Our own: together 16,07,173 views; the leader has about 38% of them.",
+  "finding": "The four uploads add up to 16,07,173 views, and the Demonte Colony 3 song alone has about 38% of them (our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "One look at what Tamil fans watched all weekend.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "WEEKEND UPLOAD WAR 🔥",
+     "size": 96
+    },
+    {
+     "text": "16 LAKH VIEWS · 4 VIDEOS",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🏁",
+     "🎶"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "DEMONTE COLONY 3",
+   "number": {
+    "value": 16.07,
+    "unit": " LAKH VIEWS",
+    "money": false,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "இந்த வாரம், நாலு தமிழ் வீடியோக்கள் இடையே பெரிய ரேஸ்.",
+   "voice_tg": "Indha vaaram, naalu Tamil videokkal idaiye periya race.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "THE LEADER'S SHARE · OUR SUM",
+   "value": 38,
+   "unit": "%",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "6.15 L OF 16.07 L"
+   ],
+   "bg_word": "SHARE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க கணக்கு போட்டோம்: மொத்த வியூஸ்ல 38 சதவீதம் ஒரே பாட்டுக்கு.",
+   "voice_tg": "Naanga kanakku pottom: motha viewsla 38 sadhaveedham ore paattukku."
+  },
+  {
+   "kind": "race",
+   "in": "whip",
+   "dur": 7.4,
+   "heading": "YOUTUBE VIEWS · 7 DEC MORNING",
+   "bg_word": "RACE",
+   "lanes": [
+    {
+     "name": "DC 3 SONG",
+     "value": 6.15,
+     "color": "#F8C028",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    },
+    {
+     "name": "TRAIN PEEK",
+     "value": 4.06,
+     "color": "#40B0F0",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    },
+    {
+     "name": "KOMBENDHI",
+     "value": 3.3,
+     "color": "#78E0D0",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    },
+    {
+     "name": "DEEPAVALI",
+     "value": 2.56,
+     "color": "#F07890",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    }
+   ],
+   "result": "DEMONTE COLONY 3 WINS 🏁",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "பேய் பாட்டு முதல்ல, ட்ரெயின் ரெண்டாவது, சீன் மூணாவது.",
+   "voice_tg": "Pei paattu mudhalla, Train rendaavadhu, Scene moonaavadhu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "WEEKEND RACE · 16.07 L",
+   "question": [
+    {
+     "text": "HORROR",
+     "size": 130
+    },
+    {
+     "text": "WINS AGAIN? 👻",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Demonte Colony 3 · Train · Scene · Deepavali",
+   "bg_word": "?",
+   "note": "OFFICIAL UPLOADS · 7 DEC",
+   "voice": "பேய் படம் பாட்டு, எல்லாத்தையும் முந்திடுச்சு இந்த வாரம்.",
+   "voice_tg": "Pei padam paattu, ellaathaiyum mundhiduchu indha vaaram."
+  }
+ ],
+ "package": {
+  "caption": [
+   "The weekend's four hottest Tamil uploads by views: Demonte Colony 3's new song, Train's sneak peek, Scene's Kombendhi and Deepavali's Kannan Varum Velai in 8K.",
+   "Together 16.07 lakh views; the Demonte Colony 3 song alone has about 38% of them (our sum).",
+   "Horror wins the weekend.",
+   "Figures: the official uploads (T-Series Tamil, Saregama Tamil, Sony Music South, Ayngaran Music), 7 Dec 05:18 IST.",
+   "Poster: Demonte Colony 3 makers"
+  ],
+  "cover": "WEEKEND UPLOAD RACE",
+  "first_comment": "Demonte Colony 3's music is by Sam CS.",
+  "hashtags": [
+   "#DemonteColony3",
+   "#Train",
+   "#Scene",
+   "#Deepavali"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 61
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: OFFICIAL YOUTUBE UPLOADS · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "523966117385305",
+  "why": "A race of four films has no single film's song: a catchy hype beat"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/demonte_colony_3_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Demonte Colony 3"
+   },
+   "credit": "Poster: Demonte Colony 3 makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/arulnithi.jpg",
+   "fetch": {
+    "commons": "person:Arulnithi"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "reserve": true
+}

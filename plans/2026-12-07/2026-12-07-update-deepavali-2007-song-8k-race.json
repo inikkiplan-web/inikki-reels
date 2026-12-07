@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-07-update-deepavali-2007-song-8k-race",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "deepavali-2007",
+  "new_event": "Ayngaran Music re-released Kannan Varum Velai from Deepavali (2007; Jayam Ravi, Bhavana; music Yuvan Shankar Raja) as an 8K video; it had 2,56,199 views by 05:18 IST 7 Dec, about 45.05 times the channel's usual pace. The same weekend, Wunderbar Films' 8K Chittamma (Kaala, Telugu) had 3,028 views (2.72x).",
+  "first_source": {
+   "by": "Ayngaran Music",
+   "link": "https://www.youtube.com/watch?v=AMeL_fHRKA4"
+  },
+  "topic": "A 2007 song is back: Kannan Varum Velai in 8K",
+  "facts": [
+   "Kannan Varum Velai 8K video: 2,56,199 views, heat 45.05x at 05:18 IST 7 Dec (official upload, Ayngaran Music)",
+   "Chittamma 8K video (Kaala, Telugu): 3,028 views, heat 2.72x (official upload, Wunderbar Films)",
+   "Deepavali released 9 Feb 2007; Ezhil directed; Jayam Ravi and Bhavana; music Yuvan Shankar Raja (Wikipedia)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=AMeL_fHRKA4",
+   "https://www.youtube.com/watch?v=RVgIh2a7rTo",
+   "https://en.wikipedia.org/wiki/Deepavali_(2007_film)"
+  ],
+  "angle_type": "why_it_happened",
+  "analysis": "Our own: 45.05 ÷ 2.72 ≈ 16.6 times the heat of the other 8K re-release that weekend; the song is 19 years old.",
+  "finding": "Kannan Varum Velai's heat is about 16.6 times that of the weekend's other 8K re-release (our own sum: 45.05 ÷ 2.72)."
+ },
+ "worth_it": {
+  "fan_opens_because": "A Yuvan melody from 2007 is trending again: pure nostalgia on a rainy Monday.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "2007 SONG SMASHES BACK 🔥",
+     "size": 96
+    },
+    {
+     "text": "2.56 LAKH VIEWS IN 8K",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎶",
+     "💛"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "DEEPAVALI",
+   "number": {
+    "value": 2.56,
+    "unit": " LAKH VIEWS",
+    "money": false,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "பத்தொன்பது வருஷம் முன்னாடி பாட்டு, இப்போ 8K ல மறுபடியும் ஹிட்.",
+   "voice_tg": "Pathonbadhu varusham munnaadi paattu, ippo 8K la marupadiyum hit.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "race",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "8K RE-RELEASES · THIS WEEKEND",
+   "bg_word": "RACE",
+   "lanes": [
+    {
+     "name": "DEEPAVALI",
+     "value": 2.56,
+     "color": "#F8C028",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    },
+    {
+     "name": "KAALA",
+     "value": 0.03,
+     "color": "#78E0D0",
+     "unit": " L",
+     "money": false,
+     "decimals": 2
+    }
+   ],
+   "result": "THE 2007 SONG WINS 🏁",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "அதே வாரம் வந்த இன்னொரு 8K பாட்டை, தாண்டி ஓடுது.",
+   "voice_tg": "Adhe vaaram vandha innoru 8K paattai, thaandi odudhu."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "HEAT GAP · OUR SUM",
+   "value": 16.6,
+   "unit": "X",
+   "money": false,
+   "decimals": 1,
+   "land": 1.5,
+   "tag": [
+    "45.05X ÷ 2.72X"
+   ],
+   "bg_word": "8K",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: பழைய பாட்டுக்கு 16.6 மடங்கு அதிக சூடு.",
+   "voice_tg": "Naanga vaguthom: pazhaiya paattukku 16.6 madangu adhiga soodu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "DEEPAVALI · KANNAN VARUM VELAI",
+   "question": [
+    {
+     "text": "OLD SONGS",
+     "size": 130
+    },
+    {
+     "text": "NEVER DIE? 💛",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Jayam Ravi · Bhavana · Yuvan Shankar Raja",
+   "bg_word": "?",
+   "note": "DEEPAVALI · OUT 9 FEB 2007",
+   "voice": "மழை நாளுக்கு, பழைய யுவன் பாட்டு தான் சரியா?",
+   "voice_tg": "Mazhai naalukku, pazhaiya Yuvan paattu thaan sariyaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Kannan Varum Velai from Deepavali (2007) is back as an 8K video and crossed 2.56 lakh views overnight.",
+   "Its heat is about 16.6 times that of the weekend's other 8K re-release (our sum). Jayam Ravi, Bhavana, music by Yuvan Shankar Raja.",
+   "A 19-year-old melody for a rainy Monday.",
+   "Figures: the official uploads (Ayngaran Music, Wunderbar Films), 7 Dec 05:18 IST.",
+   "Poster: Deepavali makers"
+  ],
+  "cover": "DEEPAVALI · 2007 SONG IN 8K",
+  "slot": "12:30",
+  "first_comment": "Deepavali was directed by Ezhil and released on 9 Feb 2007.",
+  "hashtags": [
+   "#Deepavali",
+   "#YuvanShankarRaja",
+   "#JayamRavi",
+   "#Bhavana"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 7,
+  "original": 7,
+  "total_100": 64
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: AYNGARAN MUSIC · WUNDERBAR FILMS (YOUTUBE) · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "3083373145286830",
+  "why": "A soft romantic cover for a 2007 love song, and Megham Karukatha's rain clouds fit the monsoon Monday"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/deepavali_2007_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Deepavali (2007 film)"
+   },
+   "credit": "Poster: Deepavali makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/ravi_mohan.jpg",
+   "fetch": {
+    "commons": "person:Ravi Mohan"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "The day's update from outside the top films (a nostalgia re-release, 45x heat) at lunch: an easy watch for a Monday break."
+}

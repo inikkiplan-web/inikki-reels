@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-07-update-demonte-colony-3-song-rocket",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "demonte-colony-3",
+  "new_event": "Irul Enbathey Nijam, the new lyrical video from Arulnithi's Demonte Colony 3 (music Sam CS), had 6,15,152 views on T-Series Tamil's official upload by 05:18 IST 7 Dec, about 264.83 times the channel's usual pace (our news watch).",
+  "first_source": {
+   "by": "T-Series Tamil",
+   "link": "https://www.youtube.com/watch?v=d6ud30f0OdE"
+  },
+  "topic": "Demonte Colony 3's new song: 264 times the channel's usual",
+  "facts": [
+   "Irul Enbathey Nijam lyrical video: 6,15,152 views at 05:18 IST 7 Dec (official upload, T-Series Tamil, out 6 Dec 17:01)",
+   "Heat 264.83x: how fast it gathers views against the channel's usual (our news watch)",
+   "Demonte Colony 3: R. Ajay Gnanamuthu directs Arulnithi and Priya Bhavani Shankar; music Sam CS; audio T-Series (IMDb, DT Next)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=d6ud30f0OdE",
+   "https://www.dtnext.in/amp/story/entertainment/cinema/first-look-of-arulnithi-priya-bhavani-shankar-starrer-demonte-colony-3-released",
+   "https://www.imdb.com/title/tt36554405"
+  ],
+  "angle_type": "record",
+  "analysis": "Our own: 6,15,152 ÷ 264.83 ≈ 2,323 views, the channel's usual video at this age.",
+  "finding": "A usual T-Series Tamil video at this age has about 2,323 views; this song has 6,15,152 (our own sum: 6,15,152 ÷ 264.83)."
+ },
+ "worth_it": {
+  "fan_opens_because": "The hottest Tamil upload of the weekend: a horror franchise fans love, back with a new song.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "DEMONTE SONG ON FIRE 🔥",
+     "size": 96
+    },
+    {
+     "text": "6.15 LAKH VIEWS OVERNIGHT",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "👻",
+     "🎶"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "DEMONTE COLONY 3",
+   "number": {
+    "value": 6.15,
+    "unit": " LAKH VIEWS",
+    "money": false,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "டிமான்ட்டி காலனி 3 பாட்டு, ஒரே ராத்திரில ஆறு லட்சம் வியூஸ்.",
+   "voice_tg": "Demonte Colony 3 paattu, ore raathirila aaru latcham views.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "rocket",
+   "in": "whip",
+   "dur": 7.0,
+   "kicker": "IRUL ENBATHEY NIJAM · VIEWS",
+   "unit": " L",
+   "money": false,
+   "decimals": 2,
+   "max": 7,
+   "stops": [
+    {
+     "label": "USUAL VIDEO",
+     "value": 0.02
+    },
+    {
+     "label": "THIS SONG",
+     "value": 6.15
+    }
+   ],
+   "result": "264X THE USUAL 🚀",
+   "bg_word": "ROCKET",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "சேனலோட வழக்கமான வீடியோவை விட, 264 மடங்கு வேகம்.",
+   "voice_tg": "Channel-oda vazhakkamaana videovai vida, 264 madangu vegam."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "A USUAL VIDEO · OUR SUM",
+   "value": 2323,
+   "unit": " VIEWS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "6,15,152 ÷ 264.83"
+   ],
+   "bg_word": "USUAL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க கணக்கு போட்டோம்: வழக்கமா ஒரு வீடியோக்கு 2323 வியூஸ் தான்.",
+   "voice_tg": "Naanga kanakku pottom: vazhakkamaa oru videokku 2323 views thaan."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "DEMONTE COLONY 3 · 6.15 L",
+   "question": [
+    {
+     "text": "PART 3",
+     "size": 130
+    },
+    {
+     "text": "SCARIER? 👻",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Arulnithi · Priya Bhavani Shankar · Sam CS",
+   "bg_word": "?",
+   "note": "MUSIC: SAM CS · T-SERIES TAMIL",
+   "voice": "அருள்நிதியோட மூணாவது பாகம், இன்னும் அதிகமா பயமுறுத்துமா?",
+   "voice_tg": "Arulnithiyoda moonaavadhu baagam, innum adhigamaa bayamuruthumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Irul Enbathey Nijam, the new song from Arulnithi's Demonte Colony 3, crossed 6.15 lakh views on YouTube overnight.",
+   "By our sum that is about 264 times the channel's usual video at the same age (about 2,323 views). Music by Sam CS.",
+   "Is part 3 the scariest yet?",
+   "Figures: the official upload (T-Series Tamil), 7 Dec 05:18 IST.",
+   "Poster: Demonte Colony 3 makers"
+  ],
+  "cover": "DEMONTE COLONY 3 · 6.15 L OVERNIGHT",
+  "slot": "08:30",
+  "first_comment": "The first Demonte Colony (2015) took its name from a real street in Alwarpet, Chennai.",
+  "hashtags": [
+   "#DemonteColony3",
+   "#Arulnithi",
+   "#SamCS",
+   "#PriyaBhavaniShankar"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 8,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 64
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: T-SERIES TAMIL (YOUTUBE) · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "27964440136489970",
+  "why": "Raga of Revenge is the Demonte Colony franchise's own theme (DC): the reel's own film first"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/demonte_colony_3_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Demonte Colony 3"
+   },
+   "credit": "Poster: Demonte Colony 3 makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/arulnithi.jpg",
+   "fetch": {
+    "commons": "person:Arulnithi"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "No film opens today with two sources (Golmaal is Filmibeat only), so the first morning slot (TODAY) goes to the hottest new story: the song gathered 6.15 lakh views overnight, 264x the channel's usual. Ties to the 20:00 Demonte Colony breakdown."
+}

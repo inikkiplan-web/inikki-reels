@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-07-update-mr-bhaarath-friday-tug",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "mr-bhaarath",
+  "new_event": "Mr. Bhaarath, the debut of YouTubers Bhaarath and Niranjan (Finally), presented by Lokesh Kanagaraj, opens this Friday, 11 Dec, after moving from 1 Oct. VJ Siddhu's Dayangaram, once listed for 11 Dec, now goes to Pongal 2027.",
+  "topic": "Two YouTuber debuts, one Friday: Mr. Bhaarath stays, Dayangaram moves to Pongal",
+  "facts": [
+   "Mr. Bhaarath: trailer out 6 Nov, release 11 Dec (IANS via NewKerala; Filmibeat)",
+   "Mr. Bhaarath was first set for 1 Oct and postponed (NewKerala, 5 Oct)",
+   "Lokesh Kanagaraj presents and co-produces (G Squad); Niranjan directs, Bhaarath leads (NewKerala, DT Next)",
+   "Dayangaram (VJ Siddhu) will release for Pongal 2027 (Vels Film International via NewKerala 12 Nov; The Hollywood Reporter India)"
+  ],
+  "sources": [
+   "https://www.newkerala.com/news/a/director-niranjans-mr-bhaarath-now-hit-screens-december-894.htm",
+   "https://www.newkerala.com/news/a/director-niranjans-mr-bhaarath-release-postponed-new-date-146.htm",
+   "https://www.newkerala.com/news/a/vj-siddhus-dayanagaram-hit-screens-pongal-next-year-376.htm",
+   "https://www.hollywoodreporterindia.com/features/insight/dayangaram-teaser-vj-siddhu-leads-and-directs-this-college-comedy"
+  ],
+  "angle_type": "same_start_different_road",
+  "analysis": "Our own: 1 Oct to 11 Dec is 71 days; from today, Mr. Bhaarath is 4 days away and Dayangaram (14 Jan in our calendar) 38.",
+  "finding": "Mr. Bhaarath waited 71 days from its first date (1 Oct → 11 Dec; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "YouTube stars fans grew up with become film heroes; Lokesh's name on the poster.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "YOUTUBER DEBUT CLASH 🔥",
+     "size": 96
+    },
+    {
+     "text": "MR. BHAARATH IN 4 DAYS",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎬",
+     "📺"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "MR. BHAARATH",
+   "number": {
+    "value": 4,
+    "unit": " DAYS TO GO",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "யூடியூப்ல இருந்து தியேட்டருக்கு: மிஸ்டர் பாரத், இந்த வெள்ளிக்கிழமை.",
+   "voice_tg": "YouTube-la irundhu theatre-kku: Mister Bhaarath, indha vellikizhamai.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "tug",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "YOUTUBER DEBUTS · DAYS TO CINEMAS",
+   "bg_word": "CLASH",
+   "left": {
+    "name": "BHAARATH",
+    "color": "#F8C028"
+   },
+   "right": {
+    "name": "DAYANGARAM",
+    "color": "#78E0D0"
+   },
+   "rounds": [
+    {
+     "label": "DAYS TO CINEMAS",
+     "left": 4,
+     "right": 38,
+     "win": "left",
+     "unit": " DAYS",
+     "money": false
+    }
+   ],
+   "result": "BHAARATH GETS THERE FIRST 🎬",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "தயங்கறம் பொங்கலுக்கு போச்சு. பாரத் வெள்ளிக்கிழமையே வர்றார்.",
+   "voice_tg": "Dayangaram Pongalukku pochu. Bhaarath vellikizhamaiye varraar."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "MR. BHAARATH · DAYS IT WAITED",
+   "value": 71,
+   "unit": " DAYS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "1 OCT → 11 DEC"
+   ],
+   "bg_word": "WAIT",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க எண்ணினோம்: முதல் தேதியில இருந்து 71 நாள் காத்திருப்பு.",
+   "voice_tg": "Naanga enninom: mudhal thedhiyila irundhu 71 naal kaathiruppu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "MR. BHAARATH · 11 DEC",
+   "question": [
+    {
+     "text": "WORTH",
+     "size": 130
+    },
+    {
+     "text": "THE WAIT? 🎬",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Bhaarath · Niranjan · presented by Lokesh Kanagaraj",
+   "bg_word": "?",
+   "note": "IN CINEMAS FRIDAY · 11 DEC",
+   "voice": "71 நாள் காத்திருப்பு, பெரிய திரையில பலன் தருமா?",
+   "voice_tg": "71 naal kaathiruppu, periya thiraiyila palan tharumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Mr. Bhaarath, the film debut of YouTubers Bhaarath and Niranjan, presented by Lokesh Kanagaraj, opens this Friday, 11 Dec.",
+   "It was first set for 1 Oct: a 71-day wait by our count. VJ Siddhu's Dayangaram, the other YouTuber debut, now goes to Pongal 2027.",
+   "Four days to go.",
+   "Figures: IANS via NewKerala (6 Nov, 5 Oct, 12 Nov), The Hollywood Reporter India.",
+   "Poster: Passion Studios · G Squad"
+  ],
+  "cover": "MR. BHAARATH · THIS FRIDAY",
+  "slot": "18:00",
+  "first_comment": "Mr. Bhaarath is a rom-com; Niranjan makes his debut as director.",
+  "hashtags": [
+   "#MrBhaarath",
+   "#LokeshKanagaraj",
+   "#Dayangaram",
+   "#VJSiddhu"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 63
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: IANS · NEWKERALA · THR INDIA",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "1421438585592891",
+  "why": "Mr. Bhaarath is a rom-com: a feel-good romance cover (Katchi Sera) fits the debut"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/mr_bhaarath_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Mr. Bhaarath"
+   },
+   "credit": "Poster: Passion Studios · G Squad",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "The week's releases from the calendar (rule 2 of Fill the day) for the evening slot (TONIGHT): no hotter story with two sources was left, and Mr. Bhaarath is the one confirmed 11 Dec release."
+}

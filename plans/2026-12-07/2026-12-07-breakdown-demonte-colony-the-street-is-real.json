@@ -1,0 +1,376 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+ "design": "noir",
+ "length_reason": "One point (the colony is a real Alwarpet street; the ghost story is folklore), told as the place, the man, the legend and today's part 3 song: about 32 s.",
+ "lead": {
+  "topic": "Demonte Colony: the street is real",
+  "angle": "real_story",
+  "point": "Demonte Colony is a real Alwarpet street named after merchant John De Monte; its ghost story is only folklore.",
+  "insight": "The 2015 film took its name and fear from a real two-street colony off TTK Road, Alwarpet, named after John De Monte, a wealthy 19th-century Portuguese merchant who built a house and a church at Kovalam hoping to cure his ill wife Mary. Tales of dying dogs and watchmen grew later; the records do not support them (Culture Trip, DT Next, Wikipedia). Director R. Ajay Gnanamuthu said he built the film on the colony's haunted reputation (Wikipedia).",
+  "why_now": "Demonte Colony 3's new song Irul Enbathey Nijam crossed 6.15 lakh views overnight (T-Series Tamil, 7 Dec); today's 08:30 update.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demonte_Colony (the film; director inspired by the colony's haunted reputation)",
+   "https://theculturetrip.com/asia/india/articles/why-de-monte-colony-is-chennais-most-haunted-neighborhood (two streets in Alwarpet, John De Monte, his wife Mary, the church, the legend)",
+   "https://www.dtnext.in/news/chennai/a-ghostbusters-guide-to-chennais-most-haunted (the colony's ghost stories)",
+   "https://www.youtube.com/watch?v=d6ud30f0OdE (Demonte Colony 3 song, official upload, 6.15 lakh views 7 Dec)"
+  ],
+  "inspired_by": "own idea (facts from Culture Trip, DT Next and Wikipedia)"
+ },
+ "worth_it": {
+  "learn": "The haunted colony in the film is a real Chennai street with a real, sad, unhaunted history.",
+  "stop": "Demonte Colony is not made up.",
+  "why_now": "Demonte Colony 3's song is the hottest Tamil upload this weekend.",
+  "send_to": "The friend from Alwarpet who still walks fast past that street.",
+  "best_angle": "Yes: everyone knows the film; few know who De Monte was."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_maya_nadhi_piano",
+    "from": 7.2,
+    "screen": 0,
+    "mood": "suspense (brief: fresh for breakdowns); not in the file list of free tracks, so Make swaps it for a free one or drops it"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/demonte-colony/so6-G5pfmtM_maxres1.jpg",
+   "fetch": {
+    "youtube": "so6-G5pfmtM",
+    "frame": "maxres1"
+   }
+  },
+  "s2": {
+   "src": "engine/.cache/stills/demonte-colony/so6-G5pfmtM_maxres3.jpg",
+   "fetch": {
+    "youtube": "so6-G5pfmtM",
+    "frame": "maxres3"
+   }
+  },
+  "s3": {
+   "src": "engine/.cache/stills/demonte-colony/so6-G5pfmtM_maxres2.jpg",
+   "fetch": {
+    "youtube": "so6-G5pfmtM",
+    "frame": "maxres2"
+   }
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "DEMONTE COLONY",
+   "type": "THE STREET IS REAL",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "டிமான்ட்டி காலனி, கற்பனை இல்ல. சென்னையில நிஜமா இருக்கு.",
+   "voice_tg": "Demonte Colony, karpanai illa. Chennaiyila nijamaa irukku.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "src": [
+    1
+   ],
+   "heading": "ALWARPET, CHENNAI",
+   "ground": "map",
+   "voice": "ஆழ்வார்பேட்டை, டிடிகே ரோடு பக்கத்துல ரெண்டு தெரு. பேரு ஜான் டி மான்ட்டே, ஒரு பணக்கார போர்ச்சுகீசிய வியாபாரி.",
+   "voice_tg": "Aazhvaarpettai, TTK Road pakkathula rendu theru. Peru John De Monte, oru panakkaara Portuguese viyaabaari.",
+   "props": [
+    {
+     "id": "road",
+     "icon": "pin",
+     "x": 0.2,
+     "y": 0.3,
+     "size": 0.7,
+     "color": "red",
+     "cue": {
+      "word": "ஆழ்வார்பேட்டை,"
+     },
+     "enter": "drop",
+     "label": "TTK ROAD",
+     "label_at": "below"
+    },
+    {
+     "id": "houses",
+     "icon": "house",
+     "x": 0.35,
+     "y": 0.6,
+     "size": 0.8,
+     "count": 2,
+     "gap": 0.18,
+     "color": "white",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "rise",
+     "label": "TWO STREETS",
+     "label_at": "below"
+    },
+    {
+     "id": "john",
+     "icon": "person",
+     "x": 0.78,
+     "y": 0.6,
+     "size": 1.1,
+     "color": "accent",
+     "cue": {
+      "word": "ஜான்"
+     },
+     "enter": "slide",
+     "label": "JOHN DE MONTE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "பணக்கார"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ship",
+     "icon": "boat",
+     "x": 0.78,
+     "y": 0.22,
+     "size": 0.6,
+     "color": "second",
+     "cue": {
+      "word": "போர்ச்சுகீசிய"
+     },
+     "enter": "pop",
+     "label": "PORTUGUESE",
+     "label_at": "above"
+    }
+   ],
+   "links": [
+    {
+     "from": "john",
+     "to": "houses",
+     "cue": {
+      "word": "பேரு"
+     },
+     "style": "string"
+    }
+   ],
+   "focus": {
+    "on": "john",
+    "to": 1.3,
+    "cue": {
+     "word": "ஜான்"
+    },
+    "d": 0.8
+   },
+   "slam_text": "A REAL STREET",
+   "slam_cue": {
+    "word": "வியாபாரி."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஜான்"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "whip",
+   "src": [
+    1
+   ],
+   "heading": "WHAT HE BUILT",
+   "voice": "அவர் மனைவி மேரிக்கு உடம்பு சரியில்ல. அவளுக்காக ஒரு வீடும், கோவளத்துல ஒரு சர்ச்சும் கட்டினார்.",
+   "voice_tg": "Avar manaivi Mary-kku udambu sariyilla. Avalukkaaga oru veedum, Kovalathula oru churchum kattinaar.",
+   "steps": [
+    {
+     "label": "MARY FALLS ILL",
+     "cue": {
+      "word": "மேரிக்கு"
+     }
+    },
+    {
+     "label": "HER HOUSE",
+     "cue": {
+      "word": "வீடும்,"
+     }
+    },
+    {
+     "label": "KOVALAM CHURCH",
+     "cue": {
+      "word": "சர்ச்சும்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "சர்ச்சும்"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "layers",
+   "in": "push",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "RECORD VS LEGEND",
+   "voice": "பிறகு கதை வளர்ந்துச்சு: நாய்களும் காவலாளிகளும் இறந்தாங்கன்னு. ஆனா பதிவுகள்ல அது இல்ல.",
+   "voice_tg": "Piragu kadhai valarnduchu: naaygalum kaavalaaligalum irandhaangannu. Aanaa padhivugalla adhu illa.",
+   "layers": [
+    {
+     "label": "THE RECORD",
+     "sub": "A MERCHANT, A HOUSE, A CHURCH",
+     "cue": {
+      "word": "பிறகு"
+     }
+    },
+    {
+     "label": "THE LEGEND",
+     "sub": "DOGS AND WATCHMEN DIED",
+     "cue": {
+      "word": "நாய்களும்"
+     }
+    }
+   ],
+   "split_cue": {
+    "word": "ஆனா"
+   },
+   "slam_text": "ONLY FOLKLORE",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    0,
+    3
+   ],
+   "image": "s2",
+   "spot": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "படம்"
+   },
+   "label": "PART 3 SONG",
+   "label_cue": {
+    "word": "லட்சம்"
+   },
+   "heading": "ONE STREET, THREE FILMS",
+   "voice": "அந்த பேரை வெச்சு, அஜய் ஞானமுத்துவோட மூணாவது படம் வருது. நேத்து வந்த பாட்டுக்கு ஆறு லட்சம் வியூஸ்.",
+   "voice_tg": "Andha perai vechu, Ajay Gnanamuthuvoda moonaavadhu padam varudhu. Nethu vandha paattukku aaru latcham views.",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s3",
+   "voice": "பேய் கதை கற்பனை. ஆனா அந்த தெரு, நிஜம்.",
+   "voice_tg": "Pei kadhai karpanai. Aanaa andha theru, nijam.",
+   "echo": "DEMONTE COLONY · THE STREET IS REAL",
+   "question": [
+    {
+     "text": "THE STREET",
+     "size": 130
+    },
+    {
+     "text": "IS REAL",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "note": "REAL STREET · ALWARPET",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Demonte Colony is not made up: it is a two-street colony off TTK Road in Alwarpet, Chennai.",
+   "It is named after John De Monte, a wealthy 19th-century Portuguese merchant who built a house and a church at Kovalam hoping to cure his ill wife Mary. The ghost stories came later; the records do not support them.",
+   "Demonte Colony 3's new song crossed 6.15 lakh views overnight.",
+   "A real street, an unreal legend.",
+   "Sources: Culture Trip, DT Next, Wikipedia, T-Series Tamil."
+  ],
+  "hashtags": [
+   "#DemonteColony",
+   "#DemonteColony3",
+   "#Arulnithi",
+   "#ChennaiHistory"
+  ],
+  "cover": "DEMONTE COLONY · THE STREET IS REAL",
+  "slot": "20:00",
+  "first_comment": "The first Demonte Colony released in 2015, directed by R. Ajay Gnanamuthu."
+ },
+ "slot_reason": "Evening evergreen breakdown at 20:00 (TONIGHT): ties to the 08:30 Demonte Colony 3 song update.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 8,
+  "timely": 8,
+  "original": 7,
+  "total_100": 74
+ },
+ "ig_audio": {
+  "bed": "27054821447493776",
+  "why": "Raga of Revenge is the Demonte Colony franchise's own theme: the reel's own film"
+ }
+}

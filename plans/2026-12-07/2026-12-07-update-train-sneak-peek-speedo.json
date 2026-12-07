@@ -1,0 +1,250 @@
+{
+ "id": "2026-12-07-update-train-sneak-peek-speedo",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "train",
+  "new_event": "Saregama Tamil released a sneak peek from Mysskin's Train (Vijay Sethupathi, in cinemas since 4 Dec); it had 4,05,857 views by 05:18 IST 7 Dec, about 49.71 times the channel's usual pace (our news watch).",
+  "first_source": {
+   "by": "Saregama Tamil",
+   "link": "https://www.youtube.com/watch?v=KIP_mdXqpdE"
+  },
+  "topic": "Train's sneak peek: 50 times Saregama's usual",
+  "facts": [
+   "Train sneak peek: 4,05,857 views at 05:18 IST 7 Dec (official upload, Saregama Tamil, 18:08 IST)",
+   "Heat 49.71x against the channel's usual (our news watch)",
+   "Train opened in cinemas on 4 Dec (DT Next review, Deccan Herald review)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=KIP_mdXqpdE",
+   "https://www.dtnext.in/entertainment/cinema/train-movie-review-mysskins-film-begins-on-an-intriguing-note-but-loses-steam-midway-2",
+   "https://www.deccanherald.com/entertainment/train-movie-review-poorly-written-yet-nail-biting-thriller-4242424"
+  ],
+  "angle_type": "record",
+  "analysis": "Our own: 4,05,857 ÷ 49.71 ≈ 8,165 views, the channel's usual video at this age.",
+  "finding": "A usual Saregama Tamil video at this age has about 8,165 views; Train's sneak peek has 4,05,857 (our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Vijay Sethupathi and Mysskin's thriller is in its first week; a new scene after release keeps it talked about.",
+  "spoilers": "None: we show only numbers, never the scene.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "TRAIN PEEK SMASHES 🚂",
+     "size": 96
+    },
+    {
+     "text": "4.06 LAKH VIEWS",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🚂",
+     "🔥",
+     "💥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "TRAIN",
+   "number": {
+    "value": 4.06,
+    "unit": " LAKH VIEWS",
+    "money": false,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "ரிலீஸ்க்கு அப்புறம், ட்ரெயின் டீம் புது ஸ்னீக் பீக் விட்டாங்க.",
+   "voice_tg": "Releasekku appuram, Train team pudhu sneak peek vittaanga.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "speedo",
+   "in": "whip",
+   "dur": 6.5,
+   "kicker": "SNEAK PEEK · VS SAREGAMA'S USUAL",
+   "value": 49.71,
+   "max": 60,
+   "unit": "X",
+   "money": false,
+   "decimals": 2,
+   "label": "HEAT",
+   "note": "OFFICIAL UPLOAD · 7 DEC",
+   "redline": "50X ZONE 🔥",
+   "bg_word": "SPEED",
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "whoosh"
+    },
+    {
+     "at": 2.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "சரிகமா சேனலோட வழக்கத்தை விட, கிட்டத்தட்ட ஐம்பது மடங்கு.",
+   "voice_tg": "Saregama channel-oda vazhakkathai vida, kittathatta aimbadhu madangu."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "A USUAL VIDEO · OUR SUM",
+   "value": 8165,
+   "unit": " VIEWS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "4,05,857 ÷ 49.71"
+   ],
+   "bg_word": "TRAIN",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: வழக்கமா ஒரு வீடியோக்கு 8165 வியூஸ் தான்.",
+   "voice_tg": "Naanga vaguthom: vazhakkamaa oru videokku 8165 views thaan."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "TRAIN · 4.06 L SNEAK PEEK",
+   "question": [
+    {
+     "text": "WEEKDAY",
+     "size": 130
+    },
+    {
+     "text": "PUSH? 🚂",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Vijay Sethupathi · Mysskin",
+   "bg_word": "?",
+   "note": "IN CINEMAS SINCE 4 DEC",
+   "voice": "இந்த ஸ்னீக் பீக், வார நாள் கூட்டத்தை இழுக்குமா?",
+   "voice_tg": "Indha sneak peek, vaara naal koottathai izhukkumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Saregama Tamil's sneak peek from Mysskin's Train crossed 4 lakh views overnight.",
+   "By our sum that is about 50 times the channel's usual video at the same age (about 8,165 views). Train is in cinemas since 4 Dec.",
+   "A Monday push for Vijay Sethupathi's thriller.",
+   "Figures: the official upload (Saregama Tamil), 7 Dec 05:18 IST.",
+   "Poster: Train makers"
+  ],
+  "cover": "TRAIN · SNEAK PEEK 4.06 L",
+  "slot": "11:00",
+  "first_comment": "Train opens at a railway station, with passengers boarding the Blue Mountain Express (DT Next).",
+  "hashtags": [
+   "#Train",
+   "#VijaySethupathi",
+   "#Mysskin",
+   "#ShrutiHaasan"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 6,
+  "total_100": 62
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SAREGAMA TAMIL (YOUTUBE) · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "136820456089998",
+  "why": "Vijay Sethupathi was the villain in Vikram: his own film's title track, tense like Train"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/train_2026_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Train (2026 film)"
+   },
+   "credit": "Poster: Train makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/vijay_sethupathi.jpg",
+   "fetch": {
+    "commons": "person:Vijay Sethupathi"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Same-day news (a fresh upload, 49.71x heat) for the second morning slot; Train is in its first week."
+}

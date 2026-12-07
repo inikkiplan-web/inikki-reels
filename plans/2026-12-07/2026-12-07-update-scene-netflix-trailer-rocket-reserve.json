@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-07-update-scene-netflix-trailer-rocket-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 7 DEC 2026",
+ "lead": {
+  "film": "scene",
+  "new_event": "Netflix India's official trailer for Suriya's Scene (streaming since 4 Dec in five languages) had 2,15,920 views by 05:18 IST 7 Dec, about 12.87 times the channel's usual pace.",
+  "first_source": {
+   "by": "Netflix India",
+   "link": "https://www.youtube.com/watch?v=1Zydh3CSMYA"
+  },
+  "topic": "Scene on Netflix: the trailer runs 13 times Netflix India's usual",
+  "facts": [
+   "Scene official trailer (Netflix India): 2,15,920 views, heat 12.87x at 05:18 IST 7 Dec (official upload)",
+   "Scene streams on Netflix from 4 Dec in Tamil, Hindi, Telugu, Malayalam and Kannada (Sacnilk, 1 Dec)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=1Zydh3CSMYA",
+   "https://www.sacnilk.com/news/suriyas-scene-to-stream-on-netflix-from-december-4-in-five-languages"
+  ],
+  "angle_type": "momentum",
+  "analysis": "Our own: 2,15,920 ÷ 12.87 ≈ 16,777 views, Netflix India's usual video at this age.",
+  "finding": "A usual Netflix India video at this age has about 16,777 views; Scene's trailer has 2,15,920 (our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Suriya's Diwali hit is now at home, and the Netflix trailer is running hot.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "ours, free to use"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.6,
+   "lines": [
+    {
+     "text": "SCENE SMASHES NETFLIX 🔥",
+     "size": 96
+    },
+    {
+     "text": "2.16 LAKH TRAILER VIEWS",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🍿",
+     "📺"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "SCENE",
+   "number": {
+    "value": 2.16,
+    "unit": " LAKH VIEWS",
+    "money": false,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "சூர்யாவோட சீன், இப்போ நெட்ஃபிளிக்ஸ்ல அஞ்சு மொழியில.",
+   "voice_tg": "Suriyavoda Scene, ippo Netflix-la anju mozhiyila.",
+   "image": "face",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "rocket",
+   "in": "whip",
+   "dur": 7.0,
+   "kicker": "NETFLIX INDIA · TRAILER VIEWS",
+   "unit": " L",
+   "money": false,
+   "decimals": 2,
+   "max": 2.5,
+   "stops": [
+    {
+     "label": "USUAL VIDEO",
+     "value": 0.17
+    },
+    {
+     "label": "SCENE",
+     "value": 2.16
+    }
+   ],
+   "result": "13X THE USUAL 🚀",
+   "bg_word": "ROCKET",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "நெட்ஃபிளிக்ஸ் சேனலோட வழக்கத்தை விட, கிட்டத்தட்ட 13 மடங்கு.",
+   "voice_tg": "Netflix channel-oda vazhakkathai vida, kittathatta 13 madangu."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "A USUAL VIDEO · OUR SUM",
+   "value": 16777,
+   "unit": " VIEWS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "2,15,920 ÷ 12.87"
+   ],
+   "bg_word": "NETFLIX",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: வழக்கமா ஒரு வீடியோக்கு 16777 வியூஸ் தான்.",
+   "voice_tg": "Naanga vaguthom: vazhakkamaa oru videokku 16777 views thaan."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "SCENE · NOW ON NETFLIX",
+   "question": [
+    {
+     "text": "RAINY NIGHT",
+     "size": 130
+    },
+    {
+     "text": "SORTED? 🍿",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Suriya · Nazriya Nazim · Naslen",
+   "bg_word": "?",
+   "note": "ON NETFLIX SINCE 4 DEC · 5 LANGUAGES",
+   "voice": "மழை ராத்திரிக்கு, சூர்யா படம் வீட்டுக்கே வந்தாச்சு.",
+   "voice_tg": "Mazhai raathirikku, Suriya padam veettukke vandhaachu."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Netflix India's trailer for Suriya's Scene crossed 2.16 lakh views; the film streams since 4 Dec in five languages.",
+   "By our sum that is about 13 times the channel's usual video at the same age (about 16,777 views).",
+   "A rainy-night pick at home.",
+   "Figures: the official upload (Netflix India), 7 Dec 05:18 IST; Sacnilk (1 Dec).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "SCENE · NETFLIX TRAILER 2.16 L",
+  "first_comment": "Scene is directed by Jithu Madhavan.",
+  "hashtags": [
+   "#Scene",
+   "#Suriya",
+   "#NetflixIndia",
+   "#NazriyaNazim"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 6,
+  "total_100": 60
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: NETFLIX INDIA (YOUTUBE) · SACNILK",
+ "subtitles": true,
+ "ig_audio": {
+  "bed": "28787653124259060",
+  "why": "God Mode is Suriya's own song (Karuppu): the star's own track for his film"
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/suriya.jpg",
+   "fetch": {
+    "commons": "person:Suriya"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "reserve": true
+}

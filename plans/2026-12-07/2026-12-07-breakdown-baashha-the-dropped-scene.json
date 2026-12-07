@@ -1,0 +1,363 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-07-breakdown-baashha-the-dropped-scene",
+ "design": "spotlight",
+ "length_reason": "One point (Baashha grew from a scene dropped from Hum), told as the dropped scene, the kept idea, and Rajinikanth's birthday this Saturday: about 30 s.",
+ "lead": {
+  "topic": "Baashha: born from a dropped scene",
+  "angle": "behind_the_scenes",
+  "point": "Baashha grew from a scene director Mukul Anand dropped from Hum (1991); Rajinikanth kept the idea and it became a film.",
+  "insight": "While making Hum (1991) with Amitabh Bachchan and Rajinikanth, director Mukul S. Anand discarded a scene; Rajinikanth saw a whole film in it, and with Suresh Krissna it grew into Baashha (1995), per Suresh Krissna's book My Days with Baasha as cited by Wikipedia, and Varnam. Rajinikanth turns 76 on Saturday 12 Dec.",
+  "why_now": "Rajinikanth's 76th birthday is this Saturday, 12 Dec (brief: coming up).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baashha (development: the discarded Hum scene; Suresh Krissna, My Days with Baasha)",
+   "https://en.wikipedia.org/wiki/Hum_(film) (Hum, 1991, Mukul S. Anand; Amitabh Bachchan, Rajinikanth)",
+   "https://varnam.my/4302/baashha-fun-facts/ (the idea was pitched for Hum and rejected by Mukul S. Anand)",
+   "https://en.wikipedia.org/wiki/Rajinikanth (born 12 December 1950)"
+  ],
+  "inspired_by": "own idea (facts from Suresh Krissna's book via Wikipedia, and Varnam)"
+ },
+ "worth_it": {
+  "learn": "Tamil cinema's biggest mass film began as a scene another director threw away.",
+  "stop": "Baashha was a rejected scene.",
+  "why_now": "Rajinikanth turns 76 this Saturday.",
+  "send_to": "The friend who still says 'naan oru thadava sonna'.",
+  "best_angle": "Yes: everyone knows Baashha; few know it began in Hum."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_thiruchitrambalam_title_theme",
+    "from": 30.8,
+    "screen": 0,
+    "mood": "confident (brief: fresh for breakdowns); not in the file list of free tracks, so Make swaps it for a free one or drops it"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/baashha/1g-yZ3BDDK0_maxres3.jpg",
+   "fetch": {
+    "youtube": "1g-yZ3BDDK0",
+    "frame": "maxres3"
+   }
+  },
+  "s2": {
+   "src": "engine/.cache/stills/baashha/1g-yZ3BDDK0_maxres1.jpg",
+   "fetch": {
+    "youtube": "1g-yZ3BDDK0",
+    "frame": "maxres1"
+   }
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "BAASHHA",
+   "type": "BORN FROM A DROPPED SCENE",
+   "fy": 0.35,
+   "slam_at": 0.1,
+   "voice": "பாட்ஷா, இன்னொரு படத்துல தூக்கி போட்ட ஒரு சீன்ல இருந்து பிறந்தது.",
+   "voice_tg": "Baashha, innoru padathula thookki potta oru scene-la irundhu pirandhadhu.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "HUM · 1991",
+   "ground": "floor",
+   "voice": "1991ல ஹம் படம். அமிதாப், ரஜினி. டைரக்டர் முகுல் ஆனந்த் ஒரு சீனை வேண்டாம்னு தூக்கிட்டார்.",
+   "voice_tg": "1991la Hum padam. Amitabh, Rajini. Director Mukul Anand oru scene-ai vendaamnu thookkittaar.",
+   "props": [
+    {
+     "id": "reel",
+     "icon": "film",
+     "x": 0.15,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "ஹம்"
+     },
+     "enter": "pop",
+     "label": "HUM",
+     "label_at": "below"
+    },
+    {
+     "id": "amitabh",
+     "icon": "person",
+     "x": 0.4,
+     "y": 0.6,
+     "size": 1.0,
+     "color": "second",
+     "cue": {
+      "word": "அமிதாப்,"
+     },
+     "enter": "slide",
+     "label": "AMITABH",
+     "label_at": "below"
+    },
+    {
+     "id": "rajini",
+     "icon": "person",
+     "x": 0.62,
+     "y": 0.6,
+     "size": 1.0,
+     "color": "accent",
+     "cue": {
+      "word": "ரஜினி."
+     },
+     "enter": "slide",
+     "label": "RAJINI",
+     "label_at": "below"
+    },
+    {
+     "id": "director",
+     "icon": "camera",
+     "x": 0.86,
+     "y": 0.55,
+     "size": 0.8,
+     "color": "white",
+     "cue": {
+      "word": "டைரக்டர்"
+     },
+     "enter": "drop",
+     "label": "MUKUL ANAND",
+     "label_at": "below"
+    },
+    {
+     "id": "scene",
+     "icon": "clapper",
+     "x": 0.5,
+     "y": 0.22,
+     "size": 0.7,
+     "color": "red",
+     "cue": {
+      "word": "சீனை"
+     },
+     "enter": "pop",
+     "label": "ONE SCENE",
+     "label_at": "above",
+     "acts": [
+      {
+       "do": "fall",
+       "cue": {
+        "word": "தூக்கிட்டார்."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "director",
+     "to": "scene",
+     "cue": {
+      "word": "வேண்டாம்னு"
+     },
+     "style": "arrow"
+    }
+   ],
+   "focus": {
+    "on": "scene",
+    "to": 1.3,
+    "cue": {
+     "word": "சீனை"
+    },
+    "d": 0.8
+   },
+   "slam_text": "SCENE DROPPED",
+   "slam_cue": {
+    "word": "தூக்கிட்டார்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "தூக்கிட்டார்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "source",
+   "in": "whip",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "THE SCENE THAT STAYED",
+   "voice": "ஆனா ரஜினி அந்த ஐடியாவை விடல. சுரேஷ் கிருஷ்ணாவோட சேர்ந்து, அது முழு படமா ஆச்சு.",
+   "voice_tg": "Aanaa Rajini andha ideavai vidala. Suresh Krissnavoda serndhu, adhu muzhu padamaa aachu.",
+   "left": {
+    "title": "HUM · 1991",
+    "beats": [
+     {
+      "label": "SCENE DROPPED",
+      "cue": {
+       "word": "ஐடியாவை"
+      }
+     },
+     {
+      "label": "IDEA KEPT",
+      "cue": {
+       "word": "விடல."
+      }
+     }
+    ]
+   },
+   "right": {
+    "title": "BAASHHA · 1995",
+    "beats": [
+     {
+      "label": "SURESH KRISSNA",
+      "cue": {
+       "word": "சுரேஷ்"
+      }
+     },
+     {
+      "label": "A WHOLE FILM",
+      "cue": {
+       "word": "படமா"
+      }
+     }
+    ]
+   },
+   "links": [
+    {
+     "from": 1,
+     "to": 1,
+     "cue": {
+      "word": "ஆச்சு."
+     }
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    3
+   ],
+   "image": "s1",
+   "spot": {
+    "x": 0.55,
+    "y": 0.4
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "76"
+   },
+   "label": "MANIK BAASHA",
+   "label_cue": {
+    "word": "மாஸ்,"
+   },
+   "heading": "SATURDAY: RAJINI TURNS 76",
+   "voice": "இந்த சனிக்கிழமை ரஜினிக்கு 76 வயசு. அவரோட பெரிய மாஸ், ஒரு வேண்டாத சீன்.",
+   "voice_tg": "Indha sanikkizhamai Rajinikku 76 vayasu. Avaroda periya mass, oru vendaadha scene.",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "தூக்கி போட்ட ஒரு சீன், தமிழ் சினிமாவோட பெரிய மாஸ் படம் ஆச்சு.",
+   "voice_tg": "Thookki potta oru scene, Tamil cinemavoda periya mass padam aachu.",
+   "echo": "BAASHHA · BORN FROM A DROPPED SCENE",
+   "question": [
+    {
+     "text": "ONE DROPPED",
+     "size": 130
+    },
+    {
+     "text": "SCENE",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "note": "HUM (1991) → BAASHHA (1995)",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Baashha began as a scene that director Mukul S. Anand dropped while making Hum (1991) with Amitabh Bachchan and Rajinikanth.",
+   "Rajinikanth saw a whole film in it; with Suresh Krissna it became Baashha (1995).",
+   "Rajinikanth turns 76 this Saturday, 12 Dec.",
+   "One dropped scene.",
+   "Sources: Wikipedia (Suresh Krissna's My Days with Baasha), Varnam."
+  ],
+  "hashtags": [
+   "#Baashha",
+   "#Rajinikanth",
+   "#SureshKrissna",
+   "#Thalaivar"
+  ],
+  "cover": "BAASHHA · BORN FROM A DROPPED SCENE",
+  "slot": "21:30",
+  "first_comment": "Suresh Krissna wrote about the making in his book My Days with Baasha (2012)."
+ },
+ "slot_reason": "Late-night evergreen breakdown at 21:30 (BEFORE YOU SLEEP): ties to Rajinikanth's 76th birthday on Saturday (brief: coming up).",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 72
+ },
+ "ig_audio": {
+  "bed": "28731443733185113",
+  "why": "Hukum is Rajinikanth's own song (Jailer): the star's own bed for his birthday week"
+ }
+}
