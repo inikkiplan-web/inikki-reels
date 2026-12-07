@@ -86,6 +86,24 @@ check(sync.verdict(P, y([("cover_a", "approved"), ("cover_b", "approved")]), y([
 check(sync.verdict(P, y([("cover_b", "approved")]), y([("cover_b", "to_hear")])) is not None, "the Brain may not approve a cover")
 check(sync.verdict(P, y([]), y([("cover_a", "approved")])) is not None, "the Brain may not remove a cover")
 
+own_music._tracks = lambda name: DRIVE if name == "covers.json" else []
+import engine.drive as D
+keep_mi = D.music_index
+D.music_index = lambda: {"vintage_arjun": {"file": "x.mp3"}, **{t["key"]: {} for t in DRIVE}}
+M["covers"]["series_tune"] = {"movie-updates": "vintage_arjun"}
+upd = {"reel_id": "2026-12-08-update-z", "series": "movie-updates", "lead": {"film": "Jailer 2"}, "music": {"sections": [{"screen": 0, "track": "lib_x"}]}}
+bd = {"reel_id": "2026-12-08-breakdown-y", "series": "breakdowns", "lead": {"film": "Jailer"}}
+own_music.use_cover(upd, [upd, bd])
+check(upd["music"]["sections"][0]["track"] == "vintage_arjun", "updates play their one regular tune (series_tune)")
+check(own_music.allowed("vintage_arjun"), "the tune Harish chose may go in the file")
+own_music.use_cover(bd, [upd, bd])
+check(bd["music"]["sections"][0]["track"] == "cover_hukum", "a breakdown still gets the cover that fits it")
+D.music_index = lambda: {}
+upd2 = {"reel_id": "2026-12-08-update-z2", "series": "movie-updates", "music": {"sections": [{"screen": 0, "track": "lib_x"}]}}
+own_music.use_cover(upd2, [upd2])
+check(upd2["music"]["sections"][0]["track"].startswith("cover_"), "the tune not in Drive: a cover plays instead (never held)")
+D.music_index = keep_mi
+
 own_music.cover_list, own_music._tracks = keep
 M["covers"], M["ig_audio"] = keep_cfg
 print("all passed" if not failed else f"{failed} failed")

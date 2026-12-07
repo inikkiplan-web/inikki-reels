@@ -396,6 +396,9 @@ music:
     folder: covers            # the music job tags it (data/music/covers.json). No approved cover yet: the free tracks play, as before
     one_per_day: true         # a cover plays on one reel a day while another approved cover fits
     max_fetch: 10             # covers fetched a night
+    series_tune: {}           # Harish, 7 Dec: "the regular tune for updates": a series that always plays one track, by its key
+                              # (e.g. { movie-updates: <key> }); Harish chose it, so it may play even when it is not marked free.
+                              # Not in Drive: the series falls back to the covers, then the free tracks
   licensed_only: true         # Harish, 1 Dec: the "own" library was film background scores (MassTamilan files); Instagram matched them and flagged the page as not original. Only tracks marked free to use are mixed in (Drive music/<free_folder>/, or "licence": "free" in engine/music_index.json); the rest never play (engine/own_music.py). false = the old library again
   free_folder: free           # Drive music/free/: drop Pixabay, YouTube Audio Library or self-made tracks here; the music job tags them as free
   own_only: true              # Harish, 30 Nov: film songs got copyright matches and the "unoriginal" label; no song is baked into the video file any more; a reel's own music is our background-music library (the fallback when Instagram's song is not taken). A plan that names a trending song gets a library track of the same mood from its strongest part (engine/own_music.py). false = trending songs allowed again

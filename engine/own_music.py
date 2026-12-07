@@ -99,8 +99,9 @@ def free_keys():
 
 
 def allowed(key):
-    """True when this track may be mixed into a reel: free to use, or an instrumental cover Harish approved (7 Dec)."""
-    return bool(key) and (not licensed_only() or key in free_keys() or key in cover_keys())
+    """True when this track may be mixed into a reel: free to use, an instrumental cover Harish approved, or a series tune
+    he chose (7 Dec)."""
+    return bool(key) and (not licensed_only() or key in free_keys() or key in cover_keys() or key in tune_keys())
 
 
 def free_stand_in(key, rid, avoid=()):
@@ -263,12 +264,37 @@ def cover_pick(plan, day_plans=None):
     return mine["key"], float(mine.get("hook_at") or 0), why
 
 
+def tune_keys():
+    return {str(v) for v in (covers_cfg().get("series_tune") or {}).values() if v}
+
+
+def series_tune(plan):
+    """The one track Harish chose for this reel's series (music.covers.series_tune), when the Engine can fetch it."""
+    key = str((covers_cfg().get("series_tune") or {}).get(plan.get("series") or "") or "")
+    if not key:
+        return None
+    try:
+        from .drive import music_index
+        known = music_index()
+    except Exception:
+        known = {}
+    if key not in known:
+        return None
+    hook = next((float(t.get("hook_at") or 0) for n in ("library.json", "covers.json") for t in _tracks(n) if t.get("key") == key), 0.0)
+    return key, hook
+
+
 def use_cover(plan, day_plans=None):
     """From music.covers.from: the reel's music becomes one approved cover from its strongest part (in place).
     Returns [(old tracks, cover)] or []. No cover in Drive: nothing changes (the free tracks play)."""
     if not covers_on(plan):
         return []
-    key, frm, why = cover_pick(plan, day_plans)
+    tune = series_tune(plan)
+    if tune:                                         # Harish, 7 Dec: updates always play their one regular tune
+        key, frm, why = tune[0], tune[1], "the series' regular tune (Harish, 7 Dec)"
+    else:
+        key, frm, why = cover_pick(plan, [p for p in (day_plans if day_plans is not None else _day_plans(day_of(plan)))
+                                          if not series_tune(p)])
     if not key:
         return []
     m = plan.setdefault("music", {})
@@ -276,7 +302,7 @@ def use_cover(plan, day_plans=None):
     old = ", ".join(str(s.get("track")) for s in secs if s.get("track")) or "none"
     if len(secs) == 1 and secs[0].get("track") == key:
         return []
-    m["sections"] = [{"screen": 0, "track": key, "from": frm, "why": "instrumental cover: " + why}]
+    m["sections"] = [{"screen": 0, "track": key, "from": frm, "why": ("" if tune else "instrumental cover: ") + why}]
     if isinstance(plan.get("ig_audio"), dict) or plan.get("ig_audio"):
         plan["ig_audio"] = {"none": "instrumental cover in the file (Harish, 7 Dec)"}
     return [(old, key)]
