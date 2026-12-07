@@ -2,6 +2,22 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Rishikanth's Success Without his Mother🥹💔
+- Channel: World Filmology (Instagram) · views 1,737 (1.6× the channel's median) · 51 s · 2.5 words a second
+- Link: https://www.instagram.com/reel/Dfj6MK3Ts9v/
+- Creator's description: Rishikanth's Success Without his Mother🥹💔 Actor Rishikanth recalls his mother's unwavering support during his early acting career. He always wished to see her witness his growth and success, especially after securing a s
+- Hook: நான் ஒரு உணர்வு செய்ãoவேண்டியது.
+- Beats: 0s நான் ஒரு உணர்வு செய்ãoவேண்டியது.… | 4s இராக்கி படம் நடித்திருக்கிறேன்,… | 7s ஒரு நன்று நரக்கலாரண மட்டும்… | 13s ணல் சினச்சிосс – செ Bast if… | 16s ஏனென்றால் அது போட்டு என்ன இவ்வளவு தான்… | 20s அவர்களுக்கு அது ஒரு மாதிரி இருக்கும் எனக்கு… | 23s பாக்கி வெளியில் செல்கிறேன் அம்மாவுக்கு உடம்பு சரியில்… | 30s இறந்து முப்பதாது நாள் சில நேரம் சிலங்களுக்கு…
+- Studied: 2026-12-08 (full text: Drive study/world-filmology-instagram/17919440643524023.txt)
+
+## Karthik's Subtext Detailing in Dorothy😲👏🏻
+- Channel: World Filmology (Instagram) · views 1,680 (1.5× the channel's median) · 58 s · 0.7 words a second
+- Link: https://www.instagram.com/reel/DfuNW45TdwX/
+- Creator's description: Karthik's Subtext Detailing in Dorothy😲👏🏻 Karthik Subbaraj explains how the subtle details in Dorothy are carefully planned with his team before being incorporated into scenes. He believes these thoughtful subtexts add d
+- Hook: கீதிருஜ் ஒட, ஓட போட்டுச் சீன்கு
+- Beats: 0s கீதிருஜ் ஒட, ஓட போட்டுச் சீன்கு… | 26s ஸ்ருட்டுப் பொசு உள்ள வந்து நம் அளவேன்னு… | 29s பின்னாட்டி பிள்ளைச் சப்டெக்ஸ் தாyn einfach அவரை… | 33s பெக்குமபோது பப்பத asleepரணுகும் இங்க useless… | 36s packaging… | 50s கீதி சுரேஷ் உள்ளே வந்து இருக்காங்க… | 52s சிம்பளைஸ் பண்டு இருக்காங்க… | 54s இதெல்லாம் என்னான்…
+- Studied: 2026-12-08 (full text: Drive study/world-filmology-instagram/18153420526547442.txt)
+
 ## Parthiban’s Hilarious VK Ramasamy Story😂🔥 | #parthiban #shorts
 - Channel: World Filmology · views 1,109,863 · 55 s · 1.7 words a second
 - Link: https://www.youtube.com/shorts/-o7i7_tszdk
