@@ -235,6 +235,9 @@ pacing:                         # Harish, 1 Dec: readable but not slow (27 s was
   scene_min_s: { race: 6.0, speedo: 5.0, levelup: 5.5 }   # the playful scenes need time to play out and to read (2 Dec)
   rocket_lead_s: 2.6            # a rocket: lift-off, then each stop holds
   rocket_stop_s: 1.4
+inspection:                     # Harish, 7 Dec: a planned pause never holds a reel; a real fault still does
+  hold_max_s: 3.5               # a still inside one screen up to this long is that screen's planned hold (the result being read)
+  end_hold_max_s: 5.0           # the last screen may stand still to the end this long
 angles:                         # Harish, 1 Dec: the same kind of angle not over and over (AGENT.md 5.7, engine/plancheck.py)
   since: "2026-12-01"
   series: [movie-updates]

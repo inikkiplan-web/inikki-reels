@@ -124,7 +124,8 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
         checks = json.load(f)
     plain = {"sound_in_first_half_second": "no sound in the first half-second", "no_silence_over_1s": "a silence longer than 1 s",
              "no_frozen_picture_over_1s": "the picture stands still for over 1 s", "no_black_frames": "black frames",
-             "length": "length outside the series range", "loudness": "too quiet or too loud"}
+             "length": "length outside the series range", "loudness": "too quiet or too loud",
+             "no_text_overlap": "words sit on each other"}
     if series_for(plan).get("length_free") and not (checks["checks"].get("length") or {}).get("ok", True):
         checks["checks"]["length"]["ok"] = True                 # breakdowns: never held for their length (Harish, 29 Nov)
         checks["checks"]["length"]["note"] = "length is free for this series"

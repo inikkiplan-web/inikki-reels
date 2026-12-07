@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 7 Dec — A planned pause no longer holds a reel; Baashha's name tags moved apart
+Harish: "from tomorrow the updates must not be stopped for this; keep the quality. Why was Baashha held?"
+- Six updates were held because the picture stood still for 1-2 s. That was the planned pause: each screen's result holds
+  to be read before the next screen, and the end card stands still to the end. The inspection now lets a still inside one
+  screen pass (up to 3.5 s, the end card up to 5 s). A still across a screen change, or longer, still holds the reel.
+  Black frames, silence, words on words and words out of frame are unchanged. AGENT.md stage 8; test_still_holds (new).
+- Baashha: the AMITABH and RAJINI name tags really touched on screen 2 (9-11 s). The figures are spread apart and the
+  film and director tags sit above their pictures; no words touch now. The 17:22 make run makes it again.
+
 ## 6 Dec — Posters on updates, the Endgame style, music picked for the story, a cleaner update look
 Harish: "the Avengers posters worked, implement that; the Endgame reel worked, follow that style; the music is extremely loud and
 not intelligently picked; the voice slightly louder; a sleeker, less busy update template."
