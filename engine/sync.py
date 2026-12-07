@@ -16,7 +16,7 @@ from . import status
 
 ALLOW = ["plans/20??-??-??/*.json", "plans/20??-??-??/*.md", "plans/bank/*.json", "rules/*.md", "lab/*.md", "lab/*/*.md",
          "lab/*/*.json", "lab/*/*.yaml", "niches/*/series/*/series.yaml", "niches/*/lineups/*.yaml", "niches/*/knowledge/film_bank.json", "niches/*/knowledge/releases.yaml",
-         "niches/*/knowledge/pronunciations.yaml", "niches/*/knowledge/trending_songs.yaml", "niches/*/knowledge/*.md", "niches/*/knowledge/recommended_log.csv", "niches/*/memes/meme_index.csv", "data/out/*.md", "data/notes/*.md"]
+         "niches/*/knowledge/pronunciations.yaml", "niches/*/knowledge/trending_songs.yaml", "niches/*/knowledge/covers.yaml", "niches/*/knowledge/*.md", "niches/*/knowledge/recommended_log.csv", "niches/*/memes/meme_index.csv", "data/out/*.md", "data/notes/*.md"]
 # Settings the Brain may only propose (AGENT.md 9.2): a change to these keys is refused and reported.
 PROTECTED = {"series.yaml": ["per_day", "per_day_max", "template", "paused", "retired", "rules", "voice", "expires_h", "breakdown_variety"],
              "lineups": ["per_day", "max", "bank_target", "trial_reels", "max_per_2_days"]}
@@ -73,6 +73,11 @@ def verdict(path, new_text, old_text):
             keys = PROTECTED["series.yaml"] if path.endswith("series.yaml") else PROTECTED["lineups"] if "/lineups/" in path else []
             if old is not None and keys and pick(new, keys) != pick(old, keys):
                 return "changes a setting only Harish decides (" + ", ".join(keys) + ")"
+            if path.endswith("/covers.yaml"):              # Harish, 7 Dec: only he approves a cover; the Brain may suggest (to_hear)
+                was = {c.get("key"): c.get("status") for c in ((old or {}).get("covers") or []) if isinstance(c, dict)}
+                now = {c.get("key"): c.get("status") for c in ((new or {}).get("covers") or []) if isinstance(c, dict)}
+                if any(k not in now or now[k] != v for k, v in was.items()) or any(v != "to_hear" for k, v in now.items() if k not in was):
+                    return "approves, blocks or removes a cover: only Harish decides (the Brain may add to_hear covers)"
     except ValueError as e:
         return f"not valid ({str(e)[:60]})"
     return None

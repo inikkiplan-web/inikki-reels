@@ -150,12 +150,41 @@ def trending(tracks, keep_days=45):
     return out
 
 
+COVER = re.compile(r"^cover - (cover_[a-z0-9_]+) - (.+?)(?: \[[^\]]+\])?\.\w+$", re.I)
+
+
+def covers(tracks):
+    """data/music/covers.json (Harish, 7 Dec): the instrumental covers the fetch put in Drive music/covers/ ("cover - <key> -
+    <title> [<id>]"), with the second their strongest part starts (hook_at). Which may play is Harish's list (covers.yaml)."""
+    from .settings import ROOT
+    out = []
+    for t in tracks:
+        m = COVER.match(t.get("name", ""))
+        if not m or t.get("retired"):
+            continue
+        out.append({"key": m.group(1).lower(), "title": m.group(2).strip(), "file": t["name"],
+                    "seconds": t.get("seconds"), "best": t.get("best") or [], "hook_at": (t.get("f") or {}).get("hook_s", 0.0)})
+    out.sort(key=lambda x: x["key"])
+    p = ROOT / "data" / "music" / "covers.json"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    body = {"note": "Instrumental covers in Drive music/covers/ (AGENT.md 5.4, Harish 7 Dec). Only the ones Harish approved in "
+                    "covers.yaml play. Written by the music job.", "tracks": out}
+    try:
+        same = {k: v for k, v in json.loads(p.read_text(encoding="utf-8")).items() if k != "updated"} == body
+    except Exception:
+        same = False
+    if not same:
+        p.write_text(json.dumps({"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), **body}, ensure_ascii=False, indent=1) + "\n",
+                     encoding="utf-8")
+    return out
+
+
 def library(tracks, per_mood=12):
     """data/music/library.json (30 Nov audit): the strongest tracks of each mood in the Drive music folder, with the key a plan
     names, so breakdowns are not stuck on the same few tracks (AGENT.md 5.4: a track is not reused in a series within 7 days).
     Songs from the laptop run stay on the trending list; retired tracks and very short or very long files are left out."""
     from .settings import ROOT
-    pool = [t for t in tracks if t.get("moods") and not t.get("retired") and not SONG.match(t.get("name", ""))
+    pool = [t for t in tracks if t.get("moods") and not t.get("retired") and not SONG.match(t.get("name", "")) and not COVER.match(t.get("name", ""))
             and 40 <= float(t.get("seconds") or 0) <= 600]
     keep = {}
     for m in MOODS:
@@ -217,6 +246,10 @@ def main():
         got = [f for f in d.children(free["id"]) if f.get("mimeType", "").startswith("audio/")]
         free_ids = {f["id"] for f in got}
         files += [(f, None) for f in got]
+    cov_name = str(((ENGINE.get("music") or {}).get("covers") or {}).get("folder") or "covers")
+    cov = d.find_child(mid, cov_name, "application/vnd.google-apps.folder")
+    if cov:                                              # Harish's approved instrumental covers (7 Dec): tagged, never moved
+        files += [(f, None) for f in d.children(cov["id"]) if f.get("mimeType", "").startswith("audio/")]
     if inbox:
         files += [(f, inbox["id"]) for f in d.children(inbox["id"]) if f.get("mimeType", "").startswith("audio/")]
     work = OUT / "work" / "music"
@@ -267,6 +300,8 @@ def main():
     try:
         songs = trending(tracks, int(((ENGINE.get("music") or {}).get("trending") or {}).get("days", 45)))
         print(f"Trending songs: {sum(1 for x in songs if x['fresh'])} on the list (data/music/trending.json)")
+        cv = covers(tracks)
+        print(f"Covers: {len(cv)} in Drive (data/music/covers.json)")
         lib = library(tracks, int(((ENGINE.get("music") or {}).get("library") or {}).get("per_mood", 12)))
         print(f"Library list: {len(lib)} tracks (data/music/library.json)")
     except Exception as e:

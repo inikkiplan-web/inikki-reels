@@ -186,7 +186,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     link, ids = None, {}
     voice_copy = None
     if (plan.get("ig_audio") or ((ENGINE.get("music") or {}).get("ig_audio") or {}).get("voice_copy_always")) \
-            and ((ENGINE.get("music") or {}).get("ig_audio") or {}).get("enabled") and os.path.exists(work / "audio_voice.wav"):
+            and _ig_on(plan) and os.path.exists(work / "audio_voice.wav"):
         try:                                                # the reel without our music, for Instagram's own song (engine/ig_audio.py)
             voice_copy = outdir / f"{rid}.voice.mp4"
             subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", str(final), "-i", str(work / "audio_voice.wav"), "-map", "0:v", "-map", "1:a",
@@ -207,6 +207,12 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     return {"ok": report["pass"], "reel": str(final), "qc": report, "total_s": total, "reel_id": rid, "link": link, "ids": ids,
             "cover_t": cover_t, "music": music, "images_made": 0, "notes": notes, "fixed": fixed, "ig_audio": plan.get("ig_audio"),
             "hook": (plan.get("package") or {}).get("cover") or first.get("film")}
+
+
+def _ig_on(plan):
+    """Instagram's song can go on this reel (off for reels from music.ig_audio.off_from, Harish 7 Dec)."""
+    from . import ig_audio
+    return ig_audio.enabled(plan)
 
 
 class Frames:

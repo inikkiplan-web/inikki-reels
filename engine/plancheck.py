@@ -94,6 +94,10 @@ def _music_keys():
         keys |= {t["key"] for t in json.loads((ROOT / "data" / "music" / "library.json").read_text(encoding="utf-8")).get("tracks", [])}
     except (OSError, ValueError, KeyError):
         pass
+    try:                                                     # approved instrumental covers in Drive (Harish, 7 Dec)
+        keys |= {t["key"] for t in json.loads((ROOT / "data" / "music" / "covers.json").read_text(encoding="utf-8")).get("tracks", [])}
+    except (OSError, ValueError, KeyError):
+        pass
     return keys | _trending_keys()
 
 
@@ -1531,7 +1535,8 @@ def check_look(plan, series):
             E.append("Trending songs go on music-only reels (AGENT.md 5.4): if Instagram mutes a matched song, a voiced reel loses its voice "
                      "too. Use the library music for this one.")
         ig_on = ((ENGINE.get("music") or {}).get("ig_audio") or {})
-        ig_here = ig_on.get("enabled") and (ig_on.get("series", ["movie-updates"]) == "all" or plan.get("series") in (ig_on.get("series") or []))
+        from . import ig_audio as _ia
+        ig_here = _ia.enabled(plan) and (ig_on.get("series", ["movie-updates"]) == "all" or plan.get("series") in (ig_on.get("series") or []))
         if (ENGINE.get("music") or {}).get("own_only") and not ig_here and any(sec.get("track") in trend for sec in secs):
             (W if AT_MAKE else E).append("Film songs are off (Harish, 30 Nov: copyright matches and the unoriginal label): use our own "
                                          "library music (brief: Fresh music; data/music/library.json, from = hook_at). At Make it is swapped for one.")
@@ -1542,8 +1547,14 @@ def check_look(plan, series):
                     W.append(f"Music '{sec.get('track')}' is not marked free to use (film music got the page "
                                                  "flagged, 1 Dec). Name a free track from the brief, or none and pick an Instagram song "
                                                  "(\"ig_audio\"). At Make it is swapped for a free track or dropped.")
+        from .own_music import covers_on, cover_keys
+        if covers_on(plan):                                  # Harish, 7 Dec: instrumental covers only, no Instagram song
+            ck = cover_keys()
+            if ck and any(sec.get("track") and sec.get("track") not in ck for sec in secs):
+                W.append("From 8 Dec every reel plays one approved instrumental cover (brief: Covers). At Make this music is "
+                         "replaced by the cover that fits the reel's film, star or mood.")
         ia = plan.get("ig_audio")
-        if ia is not None and not (isinstance(ia, str) and ia.strip() or isinstance(ia, dict) and (ia.get("id") or ia.get("search") or ia.get("none") or ia.get("bed"))):
+        if ia is not None and _ia.enabled(plan) and not (isinstance(ia, str) and ia.strip() or isinstance(ia, dict) and (ia.get("id") or ia.get("search") or ia.get("none") or ia.get("bed"))):
             E.append("\"ig_audio\" needs an approved Instagram song id from the brief with the reel's mood, or {\"none\": \"why\"} (engine/ig_audio.py).")
         for sec in secs:
             if sec.get("track") not in keys:

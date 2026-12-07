@@ -584,7 +584,7 @@ def build(drive, run, date):
         songs = [] if (ENGINE.get("music") or {}).get("own_only") else trending_songs()
         try:
             from . import ig_audio
-            ig_lines = ig_audio.brief_lines()
+            ig_lines = ig_audio.brief_lines() if ig_audio.enabled(str(date)) else []   # off from music.ig_audio.off_from (7 Dec)
         except Exception as e:
             ig_lines = []
             print("Instagram music left out:", str(e)[:100])
@@ -593,7 +593,7 @@ def build(drive, run, date):
                   "Name one whose mood fits: \"ig_audio\": {\"song\": \"<song>\", \"film\": \"<film>\"} (or its key in the music, as before). "
                   "Not the same song twice in a day. The file keeps our own music (the fallback)."] + ig_lines
         try:
-            bed_lines = ig_audio.bed_lines()
+            bed_lines = ig_audio.bed_lines() if ig_audio.enabled(str(date)) else []
         except Exception as e:
             bed_lines = []
             print("Beds left out:", str(e)[:100])
@@ -607,12 +607,32 @@ def build(drive, run, date):
                 free = []
             L += ["", "## Music (1 Dec): film music, songs AND background scores, got the page flagged as not original. Only tracks "
                   "marked free to use go in the file: " + (", ".join(free) if free else "none yet (Harish adds them to Drive music/free)")
-                  + ". Every reel also names an Instagram song (\"ig_audio\") from the list above when one fits (a reel that speaks: name the song "
+                  + (". Every reel also names an Instagram song (\"ig_audio\") from the list above when one fits (a reel that speaks: name the song "
                   "the mood wants; the Post run puts its instrumental cover, never the singing, under the voice; Harish, 5 Dec); with no free track "
-                  "the reel has voice and sound effects only, and a music-only reel needs its Instagram song."]
+                  "the reel has voice and sound effects only, and a music-only reel needs its Instagram song." if ig_lines else
+                  ". No Instagram songs from 8 Dec (Harish, 7 Dec): see Covers below.")]
         elif (ENGINE.get("music") or {}).get("own_only"):
             L += ["", "## Our own music (every plan, the fallback when Instagram's song is not taken): never a film song in the file "
                   "(copyright matches). Pick from Fresh music or engine/music_index.json, from = hook_at (the strongest part)."]
+        try:                                             # Harish, 7 Dec: instrumental covers only, from music.covers.from
+            from .own_music import covers_cfg, covers_here, cover_list
+            cc = covers_cfg()
+            if cc.get("enabled"):
+                here = covers_here()
+                L += ["", f"## Covers (Harish, 7 Dec; reels dated {cc.get('from')} on): every reel plays ONE approved Tamil instrumental cover "
+                      "in its file, never an Instagram song (its singing fights the voice). Name the one that fits the reel's film, star or mood: "
+                      "music.sections = [{\"screen\": 0, \"track\": \"<key>\", \"from\": <hook_at>}], not one another reel has today; "
+                      "\"ig_audio\": {\"none\": \"cover\"}. No pick: the Engine picks by fit at Make."]
+                L += [f"- {c['key']}: {c.get('song')} ({c.get('film') or '-'}; {c.get('star') or '-'}) fits {', '.join(c.get('moods') or []) or '-'}; "
+                      f"hook_at {c.get('hook_at', 0)}, {c.get('seconds') or '?'} s" for c in here[:30]] or \
+                     ["- None in Drive yet: the free tracks play until Harish's approved covers are fetched."]
+                wait = [c for c in cover_list() if c.get("status") == "to_hear"]
+                if run == "refresh":
+                    L += [f"- Cover scout: {len(wait)} wait for Harish. Add up to 3 new to_hear covers to niches/<niche>/knowledge/covers.yaml "
+                          "(a YouTube link of an instrumental cover, no singing, of a hit the approved covers do not cover; moods no cover fits first). "
+                          "Never mark one approved: only Harish does."]
+        except Exception as e:
+            print("covers left out:", str(e)[:100])
         if songs:
             L += ["", "## Trending songs (data/music/trending.json; first choice for music when the mood fits: track = key, from = hook_at; AGENT.md 5.4)"] + songs
     if run in ("weekly", "monthly"):

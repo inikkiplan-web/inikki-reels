@@ -289,7 +289,7 @@ def music_index():
     laptop run (data/music/trending.json) and the Drive library's strongest tracks (data/music/library.json, AGENT.md 5.4)."""
     with open(os.path.join(HERE, "music_index.json"), encoding="utf-8") as f:
         idx = json.load(f)["tracks"]
-    for name in ("trending.json", "library.json"):          # the trending songs, and the Drive library's strongest tracks (30 Nov)
+    for name in ("trending.json", "library.json", "covers.json"):   # covers: Harish's approved instrumental covers (7 Dec)          # the trending songs, and the Drive library's strongest tracks (30 Nov)
         try:
             with open(os.path.join(HERE, "..", "data", "music", name), encoding="utf-8") as f:
                 for t in json.load(f).get("tracks", []):
@@ -334,6 +334,9 @@ def sync_music(drive, keys=None):
                         free = drive.find_child(mid, free_folder(), FOLDER) if mid else None   # free-to-use tracks (1 Dec)
                         if free:
                             by_name.update({f["name"]: f["id"] for f in drive.children(free["id"])})
+                        cov = drive.find_child(mid, str(((ENGINE.get("music") or {}).get("covers") or {}).get("folder") or "covers"), FOLDER) if mid else None
+                        if cov:                     # Harish's approved instrumental covers (7 Dec)
+                            by_name.update({f["name"]: f["id"] for f in drive.children(cov["id"])})
                     fid = by_name.get(idx[key].get("file") or "")
                     if not fid:
                         raise FileNotFoundError(f"no file named '{idx[key].get('file')}' in the music folder")

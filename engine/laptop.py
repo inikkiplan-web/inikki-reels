@@ -75,7 +75,7 @@ def todo(drive):
     except Exception as e:
         print("study list not readable:", str(e)[:120], file=sys.stderr)
         study = []
-    return {"updated": status.stamp(), "drop_folder": DROP, "trailers": films, "topup": topup, "study": study, "songs": songs_wanted(),
+    return {"updated": status.stamp(), "drop_folder": DROP, "trailers": films, "topup": topup, "study": study, "songs": covers_wanted() + songs_wanted(),
             "note": "Read by tools/clip_helper.py on Harish's laptop (AGENT.md 16.6). Film names, public links and song names only."}
 
 
@@ -98,6 +98,32 @@ def publish(drive):
     return t
 
 
+def covers_wanted():
+    """Covers Harish approved (covers.yaml, status approved, a YouTube link) that are not in Drive music/covers/ yet
+    (Harish, 7 Dec: "YouTube links, fetched for me"). Named "cover - <key> - <song>" so the sort puts them in music/covers."""
+    from .own_music import cover_list, covers_cfg, _tracks
+    have = {t.get("key") for t in _tracks("covers.json")}
+    out = []
+    for c in cover_list():
+        link = str(c.get("link") or "")
+        if c.get("status") != "approved" or c["key"] in have or not re.match(r"https://(www\.|m\.)?(youtube\.com|youtu\.be)/", link):
+            continue
+        out.append({"key": c["key"], "kind": "cover", "song": str(c.get("song") or c["key"])[:80] + " instrumental cover",
+                    "film": str(c.get("film") or "")[:60], "link": link})
+    return out[:int(covers_cfg().get("max_fetch", 10))]
+
+
+def _music_sub(drive, kind):
+    from .own_music import covers_cfg
+    name = str(covers_cfg().get("folder") or "covers")
+    mid = drive.music_folder() or drive.folder("music")
+    f = drive.find_child(mid, name, "application/vnd.google-apps.folder")
+    if f:
+        return f["id"]
+    return drive.svc.files().create(body={"name": name, "mimeType": "application/vnd.google-apps.folder", "parents": [mid]},
+                                    fields="id", supportsAllDrives=True).execute(num_retries=3)["id"]
+
+
 def _music_inbox(drive):
     mid = drive.music_folder() or drive.folder("music")
     f = drive.find_child(mid, "inbox", "application/vnd.google-apps.folder")
@@ -112,6 +138,8 @@ def where(name):
     low = name.lower()
     if low.startswith("song - "):
         return "music/inbox"
+    if low.startswith("cover - "):                      # Harish's approved instrumental covers (7 Dec)
+        return "music/covers"
     if " - trailer [" in low or low == "helper_report.txt" or low.endswith(".mp4"):
         return "clip-library"
     if low.endswith(AUDIO):
@@ -141,7 +169,7 @@ def _move(drive, f, parent, left):
     if not dest:
         left.append(f.get("name", "?"))
         return 0
-    to = _music_inbox(drive) if dest == "music/inbox" else drive.folder(dest)
+    to = _music_inbox(drive) if dest == "music/inbox" else _music_sub(drive, "covers") if dest == "music/covers" else drive.folder(dest)
     drive.svc.files().update(fileId=f["id"], addParents=to, removeParents=parent, fields="id", supportsAllDrives=True).execute(num_retries=3)
     return 1
 
