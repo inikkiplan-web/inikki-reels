@@ -5,3 +5,4 @@
 11:38 Scene, Kombendhi video song (Sony Music South, official, real): not planned, a third Scene song is not new news and today's 11:00 Scene song-war reel already covers it (variety rule)
 19:39 Vetrimaaran and Anirudh reconcile (@update.machi, HOT): not planned, no 2 trusted sources; only fan pages and gossip sites (Movie Tamil on X, TeluguOne, Sacnilk) say it, nothing from DT Next or the official accounts
 12:40 Ajith's biscuit-brand poster seen in a supermarket (@update.machi, HOT): not planned, the Reliance Independence Power Up deal is 5 weeks old (2 Nov, DT Next); no trusted source reports anything new today, only a fan page's poster sighting
+14:39 Lokesh confirms Kaithi 2 after Allu Arjun film (@update.machi, HOT): not planned, old news (Lokesh said it in late Jan 2026, DT Next); only 1 trusted source and nothing new today, the rest are fan and gossip sites
