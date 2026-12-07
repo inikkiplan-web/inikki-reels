@@ -1,28 +1,8 @@
 {
- "updated": "2026-12-06 23:42 UTC",
+ "updated": "2026-12-07 10:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
-  {
-   "id": "1486654266866692",
-   "title": "Mhare Kul Ri Kuldevi",
-   "artist": "Kp Karlu, Kk Karlu",
-   "ms": 208126,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/1486654266866692/"
-  },
-  {
-   "id": "1148613481219104",
-   "title": "Gawanawa Na Jaib Re",
-   "artist": "Shilpi Raj",
-   "ms": 199947,
-   "trending": null,
-   "type": "music",
-   "user": "shilpi_raj_personal",
-   "page": "https://www.instagram.com/reels/audio/1148613481219104/"
-  },
   {
    "id": "1171506905275014",
    "title": "Naginiya Banke",
@@ -34,24 +14,14 @@
    "page": "https://www.instagram.com/reels/audio/1171506905275014/"
   },
   {
-   "id": "2649880348774262",
-   "title": "Dheere Dheere Naach",
-   "artist": "Aashish Yadav, Khushi Kakkar",
-   "ms": 164897,
+   "id": "1170173005870060",
+   "title": "Koi Ko Garib Ladko",
+   "artist": "Manraj Gurjar Didwari",
+   "ms": 349627,
    "trending": null,
    "type": "music",
-   "user": "singer_aashish_yadav6262",
-   "page": "https://www.instagram.com/reels/audio/2649880348774262/"
-  },
-  {
-   "id": "1857413938606341",
-   "title": "Nayi Gadiya (feat. RaNi)",
-   "artist": "Khesari Lal Yadav, Shilpi Raj",
-   "ms": 177690,
-   "trending": null,
-   "type": "music",
-   "user": "khesari_yadav",
-   "page": "https://www.instagram.com/reels/audio/1857413938606341/"
+   "user": "aazad.gurjar__",
+   "page": "https://www.instagram.com/reels/audio/1170173005870060/"
   },
   {
    "id": "1796800074950696",
@@ -64,193 +34,223 @@
    "page": "https://www.instagram.com/reels/audio/1796800074950696/"
   },
   {
-   "id": "1179206378027549",
-   "title": "Kante Ho Ya Kaliya Ho Bus Mehboob Ki Galiya Ho",
-   "artist": "Kanuj Kumar",
-   "ms": 224792,
+   "id": "2606816276491766",
+   "title": "Ham Rangdar Hamar Bap Rangdar",
+   "artist": "Amit Aashik, Srishti Bharti",
+   "ms": 215132,
+   "trending": null,
+   "type": "music",
+   "user": "amit_aashik_0052",
+   "page": "https://www.instagram.com/reels/audio/2606816276491766/"
+  },
+  {
+   "id": "2381393532631270",
+   "title": "Sariya Lucknowa",
+   "artist": "Sanjay Yaduvanshi",
+   "ms": 206829,
+   "trending": null,
+   "type": "music",
+   "user": "sanjayaduvanshi2",
+   "page": "https://www.instagram.com/reels/audio/2381393532631270/"
+  },
+  {
+   "id": "2341011176748716",
+   "title": "Sanwariyo Sona Ko Mandpiya Sona Ki",
+   "artist": "Om Vaishnav",
+   "ms": 265714,
+   "trending": null,
+   "type": "music",
+   "user": "singer_om_vaishnav_",
+   "page": "https://www.instagram.com/reels/audio/2341011176748716/"
+  },
+  {
+   "id": "1488116662897021",
+   "title": "Ye Kya Baat Hui (feat. Khushi Verma)",
+   "artist": "Bintu Pabra, Shiva Choudhary, Sihag Muzik, Navdeep Yadav",
+   "ms": 191176,
+   "trending": null,
+   "type": "music",
+   "user": "bintu_pabra",
+   "page": "https://www.instagram.com/reels/audio/1488116662897021/"
+  },
+  {
+   "id": "39420664717578502",
+   "title": "Gajar Ka Halwa",
+   "artist": "Pawan Bhargav",
+   "ms": 95381,
    "trending": null,
    "type": "music",
    "user": null,
-   "page": "https://www.instagram.com/reels/audio/1179206378027549/"
+   "page": "https://www.instagram.com/reels/audio/39420664717578502/"
   },
   {
-   "id": "996685773391794",
-   "title": "Dugo Nav Pa",
-   "artist": "Shravan Pal",
-   "ms": 202263,
+   "id": "1741735660895073",
+   "title": "Badmashi",
+   "artist": "Bintu Pabra, Virat, Pradeep Solanki, Shiva Choudhary",
+   "ms": 177250,
    "trending": null,
    "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/996685773391794/"
+   "user": "bintu_pabra",
+   "page": "https://www.instagram.com/reels/audio/1741735660895073/"
   },
   {
-   "id": "3317912418408779",
-   "title": "नई साल मालह काई को गिफ्ट लेगी",
-   "artist": "Singer Krishan Patan",
-   "ms": 587124,
+   "id": "1503725341612750",
+   "title": "Suta Rajau",
+   "artist": "Samar Singh",
+   "ms": 188000,
    "trending": null,
    "type": "music",
-   "user": "singer_krishan_patan__",
-   "page": "https://www.instagram.com/reels/audio/3317912418408779/"
+   "user": "samarsinghh",
+   "page": "https://www.instagram.com/reels/audio/1503725341612750/"
   },
   {
-   "id": "577554901160020",
-   "title": "Hazari Likhwata Hu Har Gyaras Mein",
-   "artist": "Sanjay Mittal",
-   "ms": 334971,
-   "trending": null,
-   "type": "music",
-   "user": "sanjaymittal.official",
-   "page": "https://www.instagram.com/reels/audio/577554901160020/"
-  },
-  {
-   "id": "1699722858176863",
-   "title": "Fortuner Walo Choro",
-   "artist": "Raju Rawal",
-   "ms": 265114,
-   "trending": null,
-   "type": "music",
-   "user": "rajurawal_official",
-   "page": "https://www.instagram.com/reels/audio/1699722858176863/"
-  },
-  {
-   "id": "274125145390689",
-   "title": "Luna Mia (Instrumental)",
-   "artist": "Ramon Velarde",
-   "ms": 148008,
-   "trending": null,
-   "type": "music",
-   "user": "velarde83",
-   "page": null
-  },
-  {
-   "id": "1398547087551690",
-   "title": "Breathless",
-   "artist": "MoZaic",
-   "ms": 180620,
-   "trending": null,
-   "type": "music",
-   "user": "mozaic_soul",
-   "page": null
-  },
-  {
-   "id": "780685057622055",
-   "title": "Constantly (Instrumental)",
-   "artist": "Kolektivo",
-   "ms": 187273,
-   "trending": null,
-   "type": "music",
-   "user": "kolektivo_music",
-   "page": null
-  },
-  {
-   "id": "1272695997296663",
-   "title": "Sweet Like Sugar",
-   "artist": "half.cool",
-   "ms": 126610,
-   "trending": null,
-   "type": "music",
-   "user": "half.cool",
-   "page": null
-  },
-  {
-   "id": "810571761909854",
-   "title": "Yummylicious",
-   "artist": "PiNKSHGRFNGR",
-   "ms": 158450,
-   "trending": null,
-   "type": "music",
-   "user": "pinkshgrfngr",
-   "page": null
-  },
-  {
-   "id": "1183769149758434",
-   "title": "Be Mindful",
+   "id": "881182536218622",
+   "title": "Reel Sexy",
    "artist": "Global Genius",
-   "ms": 204943,
+   "ms": 203597,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "5723691227717929",
-   "title": "n00b",
-   "artist": "Ella Joy Meir",
-   "ms": 113499,
+   "id": "707271184223194",
+   "title": "All Nighter",
+   "artist": "Mike Floss",
+   "ms": 147740,
    "trending": null,
    "type": "music",
-   "user": "ellajoymeir",
+   "user": "mikeflossmusic",
    "page": null
   },
   {
-   "id": "1035442718834327",
-   "title": "I'll Teach You, It's Easy",
-   "artist": "Afterlight",
-   "ms": 65967,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "1610979597057438",
-   "title": "Pulse Driver",
-   "artist": "Fellow Travelers",
-   "ms": 62968,
+   "id": "1417253966978163",
+   "title": "Quiet Down",
+   "artist": "Jackson Whalan",
+   "ms": 68380,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "2046797828998522",
-   "title": "What I’ve Been Dreaming Of",
-   "artist": "AirLands",
-   "ms": 261278,
-   "trending": null,
-   "type": "music",
-   "user": "airlandsmusic",
-   "page": null
-  },
-  {
-   "id": "233950192789940",
-   "title": "Ibiza",
-   "artist": "Tony Dark Eyes",
-   "ms": 191568,
-   "trending": null,
-   "type": "music",
-   "user": "tonydarkeyes",
-   "page": null
-  },
-  {
-   "id": "897193789954241",
-   "title": "Carnaval (Instrumental)",
-   "artist": "Sara Jaramillo",
-   "ms": 137193,
+   "id": "1768937427859099",
+   "title": "Step By Step",
+   "artist": "LAVLO",
+   "ms": 52620,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "678320028560398",
-   "title": "Blissful Morning Remix (Makana)",
-   "artist": "SjDuB",
-   "ms": 151500,
+   "id": "1070863265654121",
+   "title": "Day In The Life",
+   "artist": "Jordan Olmos",
+   "ms": 62440,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1973706826742510",
-   "title": "That's My Bad Babe (feat. YaSi) (Instrumental)",
+   "id": "1713728593077481",
+   "title": "In My Dream",
+   "artist": "Company Money",
+   "ms": 81650,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "890304085594053",
+   "title": "Ser Yo América Latina (Being Me Latin America) (feat. Ripoll Bro)",
+   "artist": "Last Jerónimo",
+   "ms": 216547,
+   "trending": null,
+   "type": "music",
+   "user": "lastjeronimo",
+   "page": null
+  },
+  {
+   "id": "1109851970838720",
+   "title": "Do Or Don't",
+   "artist": "TrackTribe",
+   "ms": 175620,
+   "trending": null,
+   "type": "music",
+   "user": "tracktribemusic",
+   "page": null
+  },
+  {
+   "id": "292840203670848",
+   "title": "Overtone",
    "artist": "half.cool",
-   "ms": 148520,
+   "ms": 261170,
    "trending": null,
    "type": "music",
    "user": "half.cool",
+   "page": null
+  },
+  {
+   "id": "224070450284542",
+   "title": "Playing Pretend (Instrumental)",
+   "artist": "Adam Griffith",
+   "ms": 185929,
+   "trending": null,
+   "type": "music",
+   "user": "agriffith31",
+   "page": null
+  },
+  {
+   "id": "1255970944945193",
+   "title": "Popozão",
+   "artist": "Quincas Moreira",
+   "ms": 186861,
+   "trending": null,
+   "type": "music",
+   "user": "quincasmoreira",
+   "page": null
+  },
+  {
+   "id": "835962018179957",
+   "title": "Coelhinho (Instrumental)",
+   "artist": "Quincas Moreira",
+   "ms": 171536,
+   "trending": null,
+   "type": "music",
+   "user": "quincasmoreira",
+   "page": null
+  },
+  {
+   "id": "1568602728610637",
+   "title": "Faded Notes",
+   "artist": "Bloom",
+   "ms": 62922,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "677306044490766",
+   "title": "Sultan",
+   "artist": "Dhruv Goel",
+   "ms": 124235,
+   "trending": null,
+   "type": "music",
+   "user": "dhruvgoel",
+   "page": null
+  },
+  {
+   "id": "672790974305597",
+   "title": "What's On The Line Now",
+   "artist": "Trout Recording",
+   "ms": 198073,
+   "trending": null,
+   "type": "music",
+   "user": null,
    "page": null
   }
  ],
@@ -405,18 +405,18 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"1486654266866692\", \"duration_in_ms\": 208126, \"title\": \"Mhare Kul Ri Kuldevi\", \"display_artist\": \"Kp Karlu, Kk Karlu\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/1486654266866692/\", \"is_ads_eligible\": false}",
+   "first": "{\"audio_id\": \"1171506905275014\", \"duration_in_ms\": 262546, \"title\": \"Naginiya Banke\", \"display_artist\": \"Raushan Rohi, Khushi Kakkar\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/1171506905275014/\", \"ig_username\": \"singerraushanrohi\", \"is_ads_eligible\": false}",
    "titles": [
-    "Mhare Kul Ri Kuldevi",
-    "Gawanawa Na Jaib Re",
     "Naginiya Banke",
-    "Dheere Dheere Naach",
-    "Nayi Gadiya (feat. RaNi)",
+    "Koi Ko Garib Ladko",
     "Mor Kareja Ho",
-    "Kante Ho Ya Kaliya Ho Bus Mehboob Ki Gal",
-    "Dugo Nav Pa",
-    "नई साल मालह काई को गिफ्ट लेगी",
-    "Hazari Likhwata Hu Har Gyaras Mein"
+    "Ham Rangdar Hamar Bap Rangdar",
+    "Sariya Lucknowa",
+    "Sanwariyo Sona Ko Mandpiya Sona Ki",
+    "Ye Kya Baat Hui (feat. Khushi Verma)",
+    "Gajar Ka Halwa",
+    "Badmashi",
+    "Suta Rajau"
    ]
   },
   "music 'Monica'": {
@@ -424,7 +424,7 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwHNSaEY&_nc_oc=Adp8O0SDXUVa8y18k6DZF0l2mbpDxVDviWAClfWlxYWd-h7-ktwO5Hs7c0Iap2icdkA&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AOP_XFkEAAAA&_nc_gid=0XRSDNGeCLcHayv-a9xOMw&oh=00_AQW8NpSR8qupT_xeu-rtvlK5Zso",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwEW5_2i&_nc_oc=AdoTiYs7He4x24w-bVkAR1jKanOF0Sz9nGvppmf1sWP0XKahIywY98tYtpyldNehSfc&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AOP_XFkEAAAA&_nc_gid=J8WqpeEHzecymKy1hQozAw&oh=00_AQV7vA_w_Rsu-KLhHlXjwWWXTvq",
    "titles": [
     "Fun Factory",
     "Mostly Sunny (Instrumental)",
