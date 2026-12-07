@@ -20,7 +20,10 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   (skill `plan-reel`: crazy hook and burst, its own playful scene, an approved song that fits and covers the reel, the actor's face only from a free photo, never a poster, our voice on every screen (free Microsoft voice), our own finding (lead.finding) as the hero, no asks; the variety rule, 2 sources each); keep a morning plan only if it is still the strongest story.
   Strongest = highest in the brief's "News now" (importance + heat: what people are already liking, Harish 29 Nov); industry news competes for the same slots.
 - Analyst (light): flag rising reels and red metrics from the brief; add one follow-up lead for tomorrow.
-- Music scout (Harish, 2 Dec: "keep finding more, suggest more songs, let me approve, keep a log"): add up to 3 new hit
+- Cover scout (Harish, 7 Dec: from 8 Dec only Tamil instrumental covers from YouTube, no Instagram songs): as the brief's
+  Covers lines say, add up to 3 new covers to `niches/tamil-cinema/knowledge/covers.yaml` with status `to_hear` (a YouTube
+  link of an instrumental cover with no singing; key, song, film, star, moods, added). Never mark one approved: only Harish does.
+- Music scout (until 7 Dec only; Harish, 2 Dec): add up to 3 new hit
   songs to `niches/tamil-cinema/knowledge/song_log.csv` with status `to_hear`, as the brief's song lines say (official
   uploads of real hits only, never one already in the log, moods no approved song fits first). Never mark one approved:
   only Harish does, and the panel shows him the list.

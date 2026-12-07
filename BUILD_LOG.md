@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 7 Dec — From 8 Dec: Tamil instrumental covers in the file, no Instagram songs
+Harish: "from tomorrow, only our YouTube Tamil instrumental covers for all the reels; no more Instagram songs, the singing is a
+huge impediment." He chose: he approves each cover's YouTube link, the nightly fetch downloads it.
+- Reels dated 8 Dec on get no Instagram song (music.ig_audio.off_from) and play one approved cover in the file, picked by the
+  reel's film, star, then mood, from its strongest part; no cover twice a day while another fits; the voice stays on top.
+- covers.yaml (niche knowledge) is Harish's list; the Refresh run may suggest (to_hear), the Sync job refuses anything else.
+  Approved links go on the fetch list, land in Drive music/covers/, the music job lists them (data/music/covers.json).
+- No approved cover yet: the free tracks play, as before. The panel shows COVERS to approve. AGENT.md 5.4; tests/test_covers.py.
+
 ## 7 Dec — A planned pause no longer holds a reel; Baashha's name tags moved apart
 Harish: "from tomorrow the updates must not be stopped for this; keep the quality. Why was Baashha held?"
 - Six updates were held because the picture stood still for 1-2 s. That was the planned pause: each screen's result holds

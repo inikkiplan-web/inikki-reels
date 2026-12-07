@@ -1,0 +1,10 @@
+# Instrumental covers of Tamil songs from YouTube (Harish, 7 Dec; AGENT.md 5.4, config music.covers).
+# From 8 Dec every reel plays one of these in its file, never an Instagram song. Only Harish approves a cover:
+# he listens to the link and says yes; a Workshop session then sets status: approved. The nightly fetch downloads
+# each approved link to Drive music/covers/, and from the next day the Engine picks it for reels whose film, star or
+# mood it fits. Status: to_hear (suggested, waiting for Harish), approved, blocked (never plays, never fetched).
+# key: cover_<short name>, letters, digits and _ only; it never changes once set.
+# Fields: key, song, film, star, moods [list], link (https://www.youtube.com/watch?v=...), status, added, note.
+# Moods: mass, hype, action, tense, villain, rivalry, celebration, dance, fun, romance, feel_good, soft, emotional,
+#        nostalgia, pride, suspense.
+covers: []

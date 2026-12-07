@@ -149,7 +149,15 @@ def plan_bits(plan):
 def _songs_to_hear():
     """Songs suggested for Harish to hear (engine/ig_audio.py to_hear: the song log's suggestions)."""
     from . import ig_audio
-    return ig_audio.to_hear()
+    return ig_audio.to_hear() if ig_audio.enabled() else []      # no Instagram songs from music.ig_audio.off_from (7 Dec)
+
+
+def _covers_panel():
+    """Harish's instrumental covers (7 Dec): the ones waiting for his yes, and how many approved ones are in Drive."""
+    from .own_music import cover_list, cover_keys
+    lst = cover_list()
+    return {"to_hear": [{k: c.get(k) for k in ("key", "song", "film", "moods", "link")} for c in lst if c.get("status") == "to_hear"][:8],
+            "approved": sum(1 for c in lst if c.get("status") == "approved"), "in_drive": len(cover_keys())}
 
 
 def music_card():
@@ -459,6 +467,7 @@ def build(drive, ctl=None):
          "fresh_updates": ctl.on("fresh_updates"),
          "music": _safe(music_card, {}),
          "songs_to_hear": _safe(_songs_to_hear, []),
+         "covers": _safe(_covers_panel, {}),
          "releases": _safe(lambda: __import__("engine.releases", fromlist=["card"]).card(date), {}),
          "digest": (_safe(lambda: drive.read_text("status", "digest.md"), "") or "")[:900],
          "manual": _safe(lambda: __import__("engine.manual", fromlist=["build"]).build(drive, now), {"count": 0, "jobs": []}),
@@ -561,6 +570,11 @@ def text(P):
     if mu.get("trending"):
         L += ["", f"## TRENDING SONGS ({len(mu['trending'])} on the list; music-only reels, organic only)",
               "- " + " · ".join(f"{t.get('title')} [{t.get('key')}]" for t in mu["trending"][:8])]
+    cv = P.get("covers") or {}
+    if cv:                                       # Harish, 7 Dec: instrumental covers only, from 8 Dec
+        L += ["", f"## COVERS ({cv.get('approved', 0)} approved, {cv.get('in_drive', 0)} ready in Drive; reels play only these from 8 Dec)"]
+        L += [f"- to approve: {c.get('song')} ({c.get('film') or ''}) · fits {', '.join(c.get('moods') or []) or '-'} · {c.get('link')}"
+              for c in cv.get("to_hear") or []] or ["- none waiting"]
     if P.get("songs_to_hear"):                   # Harish, 2 Dec: suggest more songs, let him approve
         L += ["", f"## SONGS TO APPROVE ({len(P['songs_to_hear'])}; listen, then say yes or no in a Workshop session)"]
         L += [f"- {s.get('song')} ({s.get('film') or ''}) · fits {', '.join(s.get('moods') or []) or '-'} · "

@@ -93,8 +93,15 @@ def retire_track(drive, track_name, why):
         if not f:
             return
         idx = json.loads(drive.read_bytes(f["id"]).decode("utf-8"))
+        try:                                   # a reel's music is its track keys ("a → b"): find their file names (covers, 7 Dec)
+            from .drive import music_index
+            known = music_index()
+            names = {str((known.get(k.strip()) or {}).get("file") or "") for k in str(track_name).split("→")} - {""}
+        except Exception:
+            names = set()
+        names.add(track_name)
         for t in idx.get("tracks", []):
-            if t.get("name") == track_name:
+            if t.get("name") in names:
                 t["retired"], t["retired_why"] = True, why
         from googleapiclient.http import MediaInMemoryUpload
         drive.svc.files().update(fileId=f["id"], media_body=MediaInMemoryUpload(json.dumps(idx, ensure_ascii=False, indent=1).encode("utf-8"),

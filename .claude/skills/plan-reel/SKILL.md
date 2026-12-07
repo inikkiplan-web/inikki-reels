@@ -42,6 +42,11 @@ graphics from niches/tamil-cinema/motion_library.md → pictures last → music 
   End: a question that asks nothing back, "note" a fact ("IN CINEMAS TOMORROW · 4 DEC"), no "cta".
   The title picture: the film's poster from its Wikipedia page (updates only, Harish 6 Dec), else the actor's face from a free
   photo (below). Never a trailer frame or still of a lead, never maxresdefault/hqdefault. Other series: never a poster.
+- FROM 8 DEC (Harish, 7 Dec: "no more Instagram songs, the singing is a huge impediment"): every reel, every series, plays
+  ONE approved Tamil instrumental cover IN THE FILE, from the brief's Covers list: the reel's own film or star first, else its
+  mood, not one another reel has today. "music": {"sections": [{"screen": 0, "track": "<cover key>", "from": <hook_at>}]},
+  "ig_audio": {"none": "cover"}. Never an Instagram song, never singing. None listed yet: a free track; the Engine swaps in a
+  cover at Make when one fits. The two song rules below apply only to reels dated 7 Dec or earlier.
 - The song under the voice (Harish, 6 Dec: "contextually relevant, each carefully picked"): a reel that speaks gets an
   instrumental bed, never singing. Pick it from the brief's bed list: the reel's own film or star first, else a cover whose
   mood fits (romance, nostalgia), else a catchy beat; "ig_audio": {"bed": "<id>", "why": "<one line>"}; not the same bed

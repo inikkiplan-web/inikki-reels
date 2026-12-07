@@ -300,7 +300,8 @@ def song_key(name):
 def get_song(cmd, s, out):
     """The audio of one trending song: from its link (YouTube or Instagram), else the best official YouTube audio."""
     key, title = s["key"], s["song"] + (f" ({s['film']})" if s.get("film") else "")
-    base = re.sub(r'[\\/:*?"<>|]+', " ", f"song - {key} - {title}").strip()
+    kind = "cover" if s.get("kind") == "cover" else "song"      # an approved instrumental cover (Harish, 7 Dec): music/covers
+    base = re.sub(r'[\\/:*?"<>|]+', " ", f"{kind} - {key} - {title}").strip()
     if any(n.startswith(base) for n in os.listdir(out)):
         return "already there"
     url = safe_url(s.get("link"))

@@ -300,6 +300,7 @@ music:
     under_voice_db: { movie-updates: -7, default: -10 }   # while a word is spoken: the music this far under the voice
     voice_copy_lufs: -14      # the voice copy that Instagram's song is laid over: loud, so the voice leads that song too
   ig_audio:                   # Harish, 30 Nov: "post with trendy music, like I would post manually". The Plan run picks a song from Instagram's own licensed library per reel (data/music/ig_trending.json, refreshed before each Plan and Refresh run); the Post run attaches it to the Trial Reel at upload, on a copy of the reel without our music. Refused: the reel keeps our own music (engine/ig_audio.py, AGENT.md 5.4)
+    off_from: "2026-12-08"    # Harish, 7 Dec: "we will no longer use Instagram's songs: the singing is a huge impediment". Reels dated from this day get no Instagram song; our approved instrumental covers play in the file instead (music.covers)
     enabled: true             # 30 Nov, tested live: Instagram's "music" search has no Tamil film songs, but its original sounds do (the audio of the pages' reels that "Use audio" reuses): the film's own song is picked among them (ig_audio.pick: names the song and film, not a cover or mix) and Instagram took it on test Trial Reels with a clean copyright check
     backup: true              # Harish, 1 Dec ("auto, with a backup song"): a reel whose song is missing or not on Instagram gets one of the songs Instagram already took (ig_trending.json "songs"), chosen by the reel id
     voice_copy_always: true   # every reel gets its copy without our music, so Instagram's song can go on any reel
@@ -388,6 +389,13 @@ music:
     suggest_per_day: 3           # the Refresh run adds up to 3 new hits to hear, moods the approved songs do not cover first
     one_per_day: true            # a song plays on at most one reel a day
     songs_max: 12
+  covers:                     # Harish, 7 Dec: "from tomorrow, only Tamil instrumental covers from YouTube for all the reels"
+    enabled: true             # (AGENT.md 5.4). Every reel dated from `from` plays one approved cover in its file, picked by the reel's film,
+    from: "2026-12-08"        # star and mood; no Instagram song. Harish approves each cover's YouTube link (status approved in `list`);
+    list: covers.yaml         # the nightly fetch downloads it to Drive music/<folder>/ (engine/autofetch.py, tools/clip_helper.py),
+    folder: covers            # the music job tags it (data/music/covers.json). No approved cover yet: the free tracks play, as before
+    one_per_day: true         # a cover plays on one reel a day while another approved cover fits
+    max_fetch: 10             # covers fetched a night
   licensed_only: true         # Harish, 1 Dec: the "own" library was film background scores (MassTamilan files); Instagram matched them and flagged the page as not original. Only tracks marked free to use are mixed in (Drive music/<free_folder>/, or "licence": "free" in engine/music_index.json); the rest never play (engine/own_music.py). false = the old library again
   free_folder: free           # Drive music/free/: drop Pixabay, YouTube Audio Library or self-made tracks here; the music job tags them as free
   own_only: true              # Harish, 30 Nov: film songs got copyright matches and the "unoriginal" label; no song is baked into the video file any more; a reel's own music is our background-music library (the fallback when Instagram's song is not taken). A plan that names a trending song gets a library track of the same mood from its strongest part (engine/own_music.py). false = trending songs allowed again

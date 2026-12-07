@@ -29,8 +29,16 @@ def cfg():
     return (ENGINE.get("music") or {}).get("ig_audio") or {}
 
 
-def enabled():
-    return bool(cfg().get("enabled", False))
+def enabled(r=None):
+    """Instagram's songs are on. From music.ig_audio.off_from (Harish, 7 Dec: "no more Instagram songs, the singing is a huge
+    impediment") a reel dated that day or later gets none: its approved instrumental cover is in the file (engine/own_music.py)."""
+    if not cfg().get("enabled", False):
+        return False
+    off = str(cfg().get("off_from") or "")
+    if off:
+        from .own_music import day_of
+        return day_of(r) < off
+    return True
 
 
 def _first(x, *keys):
@@ -432,7 +440,7 @@ def bed_for(r):
 
 def choice(r):
     """The plan's pick for this reel, or None."""
-    if not enabled() or not for_series(r.get("series")):
+    if not enabled(r) or not for_series(r.get("series")):
         return None
     a = r.get("ig_audio")
     if isinstance(a, str):
