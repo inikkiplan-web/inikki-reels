@@ -247,7 +247,7 @@ Everything about a reel is decided **at planning**, in one small plan file. Post
 | 5 | **Package** | Marketing Expert | **Caption**, **hashtags**, cover, post time, first comment | Caption formula followed · 3–5 hashtags |
 | 6 | **Check** | Branding Expert, Virality Advisor | The standard checklist (5.10) + brand check (the series' own look, 6.6) + spoiler check + virality score out of 100 | Score ≥ 65 and Value ≥ 6 (one revision allowed) · no spoilers in Updates or Recommendations |
 | 7 | **Make** | Engine | Images, clips, voice, render | Budget cap not exceeded |
-| 8 | **Inspect** | Engine | Blank frames, text overflow, safe zones, loudness, sync, length, duplicate check, **sound in the first half-second**, no unplanned silence over 1 s, music mood matches each planned section, **no frozen picture for more than 1 s** | All pass, or the reel is held and a reserve is used |
+| 8 | **Inspect** | Engine | Blank frames, text overflow, safe zones, loudness, sync, length, duplicate check, **sound in the first half-second**, no unplanned silence over 1 s, music mood matches each planned section, **no frozen picture for more than 1 s** (a planned hold inside one screen passes: up to 3.5 s, the last screen up to 5 s, `inspection` in config/engine.yaml; a still across a screen change or longer still holds, 7 Dec) | All pass, or the reel is held and a reserve is used |
 | 9 | **Post** | Engine | Publishes at the slot time | Master switch = Run · respect mode off for that reel type |
 | 10 | **Learn** | Engine + Analyst | Stats at 2 h, 24 h and 7 days | — |
 
