@@ -1,0 +1,274 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
+ "design": "paper",
+ "length_reason": "One point (a debut film about two Chennai boys premiered at Toronto, then won 2 National Awards), told as the title, the Toronto first, the awards and the end: about 30 s.",
+ "lead": {
+  "topic": "Kaaka Muttai: from two Chennai boys to Toronto and two National Awards",
+  "angle": "festival_journey",
+  "point": "Kaaka Muttai, two Chennai boys craving a pizza, premiered at Toronto in 2014, then won Best Children's Film and Best Child Artist.",
+  "insight": "M. Manikandan's debut Kaaka Muttai (produced by Dhanush and Vetrimaaran) had its world premiere at the 39th Toronto International Film Festival on 5 Sep 2014, the first film by a debut Tamil director to premiere there. At the 62nd National Film Awards it won Best Children's Film, and its two young leads, Ramesh and Vignesh, shared Best Child Artist.",
+  "why_now": "Evergreen bank reel; a Tamil film not broken down before, Dhanush-produced while Dhanush is in the news.",
+  "technique": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaaka_Muttai (TIFF world premiere 5 Sep 2014; first debut Tamil director there; 62nd National Film Awards: Best Children's Film, Best Child Artist for Ramesh and Vignesh)",
+   "https://www.dnaindia.com/entertainment/report-dhanush-s-kaaka-muttai-to-premiere-at-toronto-international-film-festival-2012282 (Toronto premiere)",
+   "https://english.madhyamam.com/entertainment/2015/may/16/national-award-winner-kaakkaa-muttai-release-june (National Award winner, released June 2015)"
+  ],
+  "inspired_by": "own idea (facts checked 7 Dec by web search)",
+  "spoilers": "None: only the premise (two boys want a pizza) and the awards; no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "A small Chennai film by a debut director premiered at Toronto and won 2 National Awards.",
+  "stop": "A pizza craving that went to Toronto is a plain, surprising line.",
+  "why_now": "Evergreen; Dhanush produced it and is in the news.",
+  "send_to": "The friend who says small Tamil films never travel.",
+  "best_angle": "Yes: one journey, two plain facts, the two boys as the heroes."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_keerthana_s_dream",
+    "from": 25.9,
+    "screen": 0,
+    "mood": "emotional (two boys and a dream)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Fresh emotional track from the brief; from 8 Dec the Engine swaps in an approved Tamil instrumental cover at Make when one fits. Music under the voice, never over it."
+ },
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/kaaka-muttai/bm6RCZgptkU_maxres1.jpg",
+   "fetch": {
+    "youtube": "bm6RCZgptkU",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s1": {
+   "src": "engine/.cache/stills/kaaka-muttai/bm6RCZgptkU_maxres2.jpg",
+   "fetch": {
+    "youtube": "bm6RCZgptkU",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/kaaka-muttai/bm6RCZgptkU_maxres3.jpg",
+   "fetch": {
+    "youtube": "bm6RCZgptkU",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "KAAKA MUTTAI",
+   "type": "CHENNAI TO TORONTO",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "பீட்சா சாப்பிட ஆசைப்பட்ட ரெண்டு சென்னை பசங்க. அவங்க கதை டொரன்டோ வரைக்கும் போச்சு.",
+   "voice_tg": "Pizza saapida aasaipatta rendu Chennai pasanga. Avanga kadhai Toronto varaikkum pochu.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "A TAMIL FIRST AT TORONTO",
+   "voice": "2014 செப்டம்பர், டொரன்டோ ஃபிலிம் ஃபெஸ்டிவல்ல முதல் காட்சி. ஒரு புது தமிழ் டைரக்டருக்கு அது முதல் முறை.",
+   "voice_tg": "2014 September, Toronto film festival-la mudhal kaatchi. Oru pudhu Tamil directorukku adhu mudhal murai.",
+   "slam_text": "A TAMIL FIRST",
+   "sfx": [
+    {
+     "at": {
+      "word": "டொரன்டோ"
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "முறை."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05,
+   "center": {
+    "label": "KAAKA MUTTAI",
+    "sub": "DEBUT · 2014",
+    "image": "key"
+   },
+   "clues": [
+    {
+     "label": "TORONTO · SEP 2014",
+     "sub": "39TH FILM FESTIVAL",
+     "cue": {
+      "word": "டொரன்டோ"
+     }
+    },
+    {
+     "label": "WORLD PREMIERE",
+     "sub": "FIRST SHOW ANYWHERE",
+     "cue": {
+      "word": "காட்சி."
+     }
+    },
+    {
+     "label": "DEBUT DIRECTOR",
+     "sub": "M. MANIKANDAN",
+     "cue": {
+      "word": "டைரக்டருக்கு"
+     }
+    }
+   ],
+   "slam_cue": {
+    "word": "முறை."
+   }
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    0,
+    2
+   ],
+   "image": "s2",
+   "heading": "TWO NATIONAL AWARDS",
+   "spot": {
+    "x": 0.33,
+    "y": 0.4
+   },
+   "zoom": 1.6,
+   "cue": {
+    "word": "இந்த"
+   },
+   "label": "BEST CHILD ARTISTS",
+   "label_cue": {
+    "word": "ஆர்டிஸ்ட்."
+   },
+   "voice": "அடுத்த வருஷம் நேஷனல் அவார்ட்: பெஸ்ட் சில்ட்ரன்ஸ் ஃபிலிம். இந்த ரெண்டு பசங்களுக்கும் பெஸ்ட் சைல்ட் ஆர்டிஸ்ட்.",
+   "voice_tg": "Adutha varusham National award: best children's film. Indha rendu pasangalukkum best child artist.",
+   "sfx": [
+    {
+     "at": {
+      "word": "இந்த"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "ஒரு பீட்சா ஆசை, ரெண்டு நேஷனல் அவார்ட்.",
+   "voice_tg": "Oru pizza aasai, rendu National award.",
+   "echo": "KAAKA MUTTAI · TORONTO 2014 · 2 NATIONAL AWARDS",
+   "question": [
+    {
+     "text": "ONE PIZZA",
+     "size": 120
+    },
+    {
+     "text": "TWO AWARDS",
+     "size": 120,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Kaaka Muttai: two Chennai boys who want one pizza.",
+   "M. Manikandan's debut premiered at the Toronto International Film Festival on 5 Sep 2014, the first film by a debut Tamil director to premiere there. At the 62nd National Film Awards it won Best Children's Film, and Ramesh and Vignesh shared Best Child Artist.",
+   "Produced by Dhanush and Vetrimaaran.",
+   "Sources: Wikipedia, DNA India, Madhyamam."
+  ],
+  "hashtags": [
+   "#KaakaMuttai",
+   "#Manikandan",
+   "#NationalAwards",
+   "#TamilCinema"
+  ],
+  "cover": "KAAKA MUTTAI · CHENNAI TO TORONTO",
+  "slot": "20:00",
+  "first_comment": "Kaaka Muttai's music is by G. V. Prakash Kumar."
+ },
+ "slot_reason": "Bank breakdown (evergreen): a small Tamil film's festival journey and awards.",
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 5,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 4,
+  "original": 7,
+  "total_100": 61
+ }
+}

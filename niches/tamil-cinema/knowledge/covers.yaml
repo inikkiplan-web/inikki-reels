@@ -17,3 +17,30 @@ covers:
     status: to_hear
     added: "2026-12-07"
     note: Harish, 7 Dec, the regular tune for every update (music.covers.series_tune). No instrumental cover found on YouTube on 7 Dec; waiting for a link Harish approves.
+  - key: cover_kannazhaga_flute
+    song: Kannazhaga
+    film: 3 (Moonu)
+    star: Dhanush
+    moods: [emotional, soft, romance]
+    link: "https://www.youtube.com/watch?v=IRBEPVJnoGg"
+    status: to_hear
+    added: "2026-12-07"
+    note: Flute cover by Rajesh Cherthala (85k views); no singing in the title. Emotional first, no cover fits it yet.
+  - key: cover_munbe_vaa_piano
+    song: Munbe Vaa
+    film: Sillunu Oru Kadhal
+    star: Suriya
+    moods: [nostalgia, romance, soft]
+    link: "https://www.youtube.com/watch?v=1JKavh8vrfs"
+    status: to_hear
+    added: "2026-12-07"
+    note: Piano cover by Rejo Abraham Mathew (870k views). A Suriya song for Scene and other Suriya reels; nostalgia has no cover yet.
+  - key: cover_megham_karukatha_instrumental
+    song: Megham Karukatha
+    film: Thiruchitrambalam
+    star: Dhanush
+    moods: [feel_good, soft, romance]
+    link: "https://www.youtube.com/watch?v=qU-fpPLuU_o"
+    status: to_hear
+    added: "2026-12-07"
+    note: Instrumental cover by Gogul Ilango (700k views). A Dhanush song; please check no singing comes in.
