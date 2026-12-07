@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-07-breaking-vettuvam-teaser",
+ "series": "breaking-news",
+ "template": "flash",
+ "fps": 30,
+ "length_s": [
+  15,
+  25
+ ],
+ "badge": "TEASER",
+ "when": "7 DEC",
+ "ticker": "VETTUVAM · TEASER OUT · PA RANJITH · ARYA · V R DINESH · SOBHITA DHULIPALA · G.V. PRAKASH KUMAR · PONGAL 2027",
+ "post_at": "2026-12-07T18:55:00+05:30",
+ "lead": {
+  "film": "vettuvam",
+  "new_event": "The official teaser of Pa Ranjith's Vettuvam went up on Sony Music South's YouTube channel at 18:00 IST, 7 Dec, in Tamil (and Kannada).",
+  "topic": "Vettuvam's teaser is out: Pa Ranjith's Pongal 2027 film",
+  "facts": [
+   "Tamil teaser posted by Sony Music South, 7 Dec 18:00 IST (first source; checked the link opens and the author is Sony Music South, @SonyMusicSouthOfficial); a Kannada teaser went up at the same minute",
+   "A Pa Ranjith film; Arya, V R Dinesh and Sobhita Dhulipala lead; G.V. Prakash Kumar's music (the upload's own description)",
+   "First film to lock Pongal 2027, worldwide in five languages; no exact day yet (Adgully; Pentagan PR; releases.yaml 2027-01-14, tentative)"
+  ],
+  "first_source": {
+   "by": "Sony Music South",
+   "link": "https://www.youtube.com/watch?v=ibXQvW6R0XE"
+  },
+  "sources": [
+   "https://www.youtube.com/watch?v=ibXQvW6R0XE",
+   "https://www.adgully.com/post/23123/pa-ranjiths-vettuvam-starring-arya-set-for-worldwide-theatrical-release-during-pongal-2027",
+   "https://pentaganpr.com/2026/10/vettuvam-pongal-2027-release/"
+  ],
+  "visuals": [
+   "Teaser frames: Arya walking at the head of a crowd (maxres1), a shirtless fighter in close-up (maxres2), a woman in an orange dust storm (maxres3); thin letterbox cropped. YouTube's designed thumbnail not used."
+  ],
+  "note": "The watch's lead linked the Kannada upload; the Tamil teaser went up on the same official channel at the same minute, so the reel links the Tamil one. Vettuvam last had an update on 22 Nov (Pongal lock); a teaser is a new official drop. No spoilers: we name the teaser, not what happens in it. Breaking reels today: 1 of 2."
+ },
+ "worth_it": {
+  "confirmed": "Yes: the official upload on Sony Music South (on the first_sources list; Vettuvam is on the release calendar, so the Tamil-title rule holds) is its own proof; oEmbed shows author Sony Music South.",
+  "today": "Out at 18:00 today, the film's first teaser, five weeks before its Pongal window; fans want to see it tonight.",
+  "stills": "Three teaser frames, checked by eye; the title opens on Arya leading the crowd, not on a poster or thumbnail."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "inikki_rise",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "urgent stinger"
+   },
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 54.8,
+    "screen": 2,
+    "mood": "epic, dark"
+   }
+  ],
+  "level_db": -12.5,
+  "xfade": 0.5,
+  "fade_out": 1.0
+ },
+ "ig_audio": {
+  "bed": "4003093963296771",
+  "why": "Vettuvam's teaser is a battle film: a hype action beat, not played today"
+ },
+ "assets": {
+  "arya": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres1.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.94
+   ],
+   "shows": "scene"
+  },
+  "fighter": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres2.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.94
+   ],
+   "shows": "scene"
+  },
+  "storm": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres3.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.94
+   ],
+   "shows": "scene"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "arya",
+   "fx": 0.48,
+   "fy": 0.4,
+   "dur": 3.4,
+   "film": "VETTUVAM",
+   "what": "TEASER OUT",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.8,
+     "type": "glitch"
+    }
+   ],
+   "voice": "பா ரஞ்சித்தோட வேட்டுவம் டீசர் இப்போ தான் வந்திருக்கு.",
+   "voice_tg": "Pa Ranjithoda Vettuvam teaser ippo thaan vandhirukku."
+  },
+  {
+   "kind": "team",
+   "in": "glitch",
+   "image": "fighter",
+   "fx": 0.5,
+   "dur": 4.2,
+   "heading": "THE TEAM",
+   "gap": 0.55,
+   "people": [
+    {
+     "name": "PA RANJITH",
+     "role": "DIRECTOR"
+    },
+    {
+     "name": "ARYA",
+     "role": "STARRING"
+    },
+    {
+     "name": "V R DINESH",
+     "role": "STARRING"
+    },
+    {
+     "name": "G.V. PRAKASH KUMAR",
+     "role": "MUSIC"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.85,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.4,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.95,
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ஆர்யா, தினேஷ் நடிப்பு, ஜி.வி. பிரகாஷ் இசை.",
+   "voice_tg": "Arya, Dinesh nadippu, G.V. Prakash isai."
+  },
+  {
+   "kind": "fact",
+   "in": "glitch",
+   "image": "storm",
+   "fx": 0.45,
+   "fy": 0.4,
+   "zoom": 1.2,
+   "dur": 3.6,
+   "lines": [
+    "PONGAL 2027",
+    "IN FIVE LANGUAGES"
+   ],
+   "source": "Source: Adgully",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.55,
+     "type": "impact"
+    }
+   ],
+   "voice": "பொங்கலுக்கு அஞ்சு மொழியில ரிலீஸ் ஆகப்போகுது.",
+   "voice_tg": "Pongalukku anju mozhiyila release aagappogudhu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "arya",
+   "dur": 3.6,
+   "echo": "BREAKING · VETTUVAM: TEASER OUT",
+   "question": [
+    {
+     "text": "PONGAL WINNER:",
+     "size": 120
+    },
+    {
+     "text": "VETTUVAM?",
+     "size": 150,
+     "color": "#E5484D"
+    }
+   ],
+   "note": "PONGAL 2027 · DATE TO COME",
+   "sfx": [
+    {
+     "at": 1.15,
+     "type": "pop"
+    }
+   ],
+   "voice": "பொங்கல் ரேஸ்ல வேட்டுவம் முதல் அடி வெச்சிருக்கு.",
+   "voice_tg": "Pongal racela Vettuvam mudhal adi vechirukku."
+  }
+ ],
+ "package": {
+  "caption": [
+   "The teaser of Pa Ranjith's Vettuvam is out.",
+   "Arya, V R Dinesh and Sobhita Dhulipala lead; G.V. Prakash Kumar's music.",
+   "Vettuvam opens for Pongal 2027, in five languages; the exact date is still to come.",
+   "Figures: Sony Music South (7 Dec 18:00), Adgully.",
+   "வேட்டுவம் — டீசர்."
+  ],
+  "hashtags": [
+   "#vettuvam",
+   "#paranjith",
+   "#arya",
+   "#gvprakash",
+   "#tamilcinema"
+  ],
+  "cover": "BREAKING · VETTUVAM: TEASER OUT",
+  "slot": "as soon as rendered",
+  "first_comment": "Vettuvam is the first film to lock a Pongal 2027 release."
+ }
+}
