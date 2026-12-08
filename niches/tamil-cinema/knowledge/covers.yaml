@@ -44,3 +44,30 @@ covers:
     status: to_hear
     added: "2026-12-07"
     note: Instrumental cover by Gogul Ilango (700k views). A Dhanush song; please check no singing comes in.
+  - key: cover_hukum_piano
+    song: Hukum
+    film: Jailer
+    star: Rajinikanth
+    moods: [mass, hype, celebration]
+    link: "https://www.youtube.com/watch?v=F61Ggbdz_6E"
+    status: to_hear
+    added: "2026-12-08"
+    note: Piano cover by Cynosure Music; no singing in the title. Mass has no cover yet, and Rajinikanth's birthday is Sat 12 Dec. Please check its length (it may be a short).
+  - key: cover_vikram_title_piano
+    song: Vikram Title Track
+    film: Vikram
+    star: Kamal Haasan
+    moods: [action, tense, mass]
+    link: "https://www.youtube.com/watch?v=OI7r8frsGe8"
+    status: to_hear
+    added: "2026-12-08"
+    note: Piano cover by Bajrangan; no singing in the title. Action and tense have no cover yet; fits Lokesh Kanagaraj and Kaithi 2 news.
+  - key: cover_rolex_violin
+    song: Rolex BGM
+    film: Vikram
+    star: Suriya
+    moods: [villain, suspense, tense]
+    link: "https://www.youtube.com/watch?v=2_-lGWea7KU"
+    status: to_hear
+    added: "2026-12-08"
+    note: Violin cover by Aanya Mohan; no singing in the title. Villain and suspense have no cover yet; a Suriya piece.

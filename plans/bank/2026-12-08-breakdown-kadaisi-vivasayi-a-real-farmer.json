@@ -1,0 +1,275 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer",
+ "design": "forest",
+ "length_reason": "One point (the lead farmer was a real farmer, not an actor, and he won a National Award after he died), told as the title, the farmer, the awards and the end: about 30 s.",
+ "lead": {
+  "topic": "Kadaisi Vivasayi: the last farmer was a real farmer",
+  "angle": "casting",
+  "point": "Kadaisi Vivasayi's farmer was played by Nallandi, a real farmer near Madurai; he died before release and won a National Award special mention.",
+  "insight": "M. Manikandan wanted someone who actually farmed, so he cast Nallandi, a farmer from a village near Madurai with no acting past. Nallandi died before the film's release in February 2022. At the 69th National Film Awards the film won Best Tamil Feature Film and Nallandi got a Special Mention.",
+  "why_now": "Evergreen bank reel; a Vijay Sethupathi film, while his Train is in cinemas this week.",
+  "technique": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadaisi_Vivasayi (Nallandi cast as a real farmer; 69th National Film Awards: Best Tamil Feature Film, Special Mention for Nallandi)",
+   "https://www.dtnext.in/amp/story/i-needed-reallife-farmers-to-convey-my-story-not-reellife-stars (Manikandan: he needed real-life farmers, not reel-life stars)",
+   "https://www.lokmattimes.com/entertainment/late-actor-nallandis-family-seeks-financial-aid-from-government-after-his-national-award-win/amp (late actor Nallandi's National Award; ANI)"
+  ],
+  "inspired_by": "own idea (facts checked 8 Dec by web search)",
+  "spoilers": "None: only the casting and the awards; no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "The lead of a National Award film was a real farmer who never saw it released.",
+  "stop": "A film's hero who was never an actor is a plain, surprising line.",
+  "why_now": "Evergreen; Vijay Sethupathi's Train is in cinemas now.",
+  "send_to": "The friend who says only stars can carry a film.",
+  "best_angle": "Yes: one man, two plain facts, the farmer as the hero."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_oor_makkal",
+    "from": 71.6,
+    "screen": 0,
+    "mood": "emotional (a village and its farmer)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "All 4 free tracks played in a breakdown in the last 7 days, so a fresh emotional track from the brief; the Engine swaps in an approved cover or a free track at Make. Music under the voice, never over it."
+ },
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/kadaisi-vivasayi/7a-WaVTrsKs_maxres3.jpg",
+   "fetch": {
+    "youtube": "7a-WaVTrsKs",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s1": {
+   "src": "engine/.cache/stills/kadaisi-vivasayi/7a-WaVTrsKs_maxres1.jpg",
+   "fetch": {
+    "youtube": "7a-WaVTrsKs",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/kadaisi-vivasayi/7a-WaVTrsKs_maxres2.jpg",
+   "fetch": {
+    "youtube": "7a-WaVTrsKs",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "KADAISI VIVASAYI",
+   "type": "A REAL FARMER",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "இந்த படத்தோட கடைசி விவசாயி நடிகர் இல்ல. நிஜமான விவசாயி.",
+   "voice_tg": "Indha padathoda kadaisi vivasayi nadigar illa. Nijamaana vivasayi.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "image": "key",
+   "heading": "CAST FROM THE FIELD",
+   "spot": {
+    "x": 0.47,
+    "y": 0.45
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "நல்லாண்டி."
+   },
+   "label": "NALLANDI · FARMER",
+   "label_cue": {
+    "word": "சொன்னாரு."
+   },
+   "voice": "மதுரை பக்கத்து கிராமத்து விவசாயி நல்லாண்டி. டைரக்டர் மணிகண்டன் நடிகர் வேணாம், நிஜ விவசாயி தான் வேணும்னு சொன்னாரு.",
+   "voice_tg": "Madurai pakkathu giraamathu vivasayi Nallandi. Director Manikandan nadigar venaam, nija vivasayi thaan venumnu sonnaaru.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நல்லாண்டி."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "TWO NATIONAL AWARDS",
+   "voice": "படம் வர்றதுக்கு முன்னாடியே அவர் இறந்துட்டாரு. அப்புறம் நேஷனல் அவார்ட்ல அவருக்கு ஸ்பெஷல் மென்ஷன்.",
+   "voice_tg": "Padam varradhukku munnaadiye avar irandhuttaaru. Appuram National award-la avarukku special mention.",
+   "slam_text": "SPECIAL MENTION",
+   "tail": 0.12,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": {
+      "word": "இறந்துட்டாரு."
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "மென்ஷன்."
+     },
+     "type": "impact"
+    }
+   ],
+   "center": {
+    "label": "KADAISI VIVASAYI",
+    "sub": "M. MANIKANDAN · 2022",
+    "image": "key"
+   },
+   "clues": [
+    {
+     "label": "DIED BEFORE RELEASE",
+     "sub": "NALLANDI",
+     "cue": {
+      "word": "இறந்துட்டாரு."
+     }
+    },
+    {
+     "label": "BEST TAMIL FILM",
+     "sub": "69TH NATIONAL AWARDS",
+     "cue": {
+      "word": "நேஷனல்"
+     }
+    },
+    {
+     "label": "SPECIAL MENTION",
+     "sub": "FOR NALLANDI",
+     "cue": {
+      "word": "மென்ஷன்."
+     }
+    }
+   ],
+   "slam_cue": {
+    "word": "மென்ஷன்."
+   }
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "வயல்ல இருந்து நேரா நேஷனல் அவார்ட் மேடைக்கு.",
+   "voice_tg": "Vayalla irundhu neraa National award medaikku.",
+   "echo": "KADAISI VIVASAYI · NALLANDI · NATIONAL AWARD",
+   "question": [
+    {
+     "text": "FROM THE FIELD",
+     "size": 110
+    },
+    {
+     "text": "TO THE AWARD",
+     "size": 110,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Kadaisi Vivasayi's farmer was never an actor.",
+   "M. Manikandan cast Nallandi, a real farmer from a village near Madurai. Nallandi died before the film came out in 2022. At the 69th National Film Awards it won Best Tamil Feature Film, and Nallandi got a Special Mention.",
+   "Vijay Sethupathi plays a part in it too.",
+   "Sources: Wikipedia, DT Next, ANI via Lokmat Times."
+  ],
+  "hashtags": [
+   "#KadaisiVivasayi",
+   "#Nallandi",
+   "#Manikandan",
+   "#NationalAwards",
+   "#TamilCinema"
+  ],
+  "cover": "KADAISI VIVASAYI · A REAL FARMER",
+  "slot": "20:00",
+  "first_comment": "Kadaisi Vivasayi's music is by Santhosh Narayanan and Richard Harvey."
+ },
+ "slot_reason": "Bank breakdown (evergreen): a real farmer as a film's lead, and his award.",
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 5,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 7,
+  "total_100": 62
+ }
+}

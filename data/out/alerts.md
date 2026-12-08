@@ -67,3 +67,7 @@
 - 7 Dec 16:55 IST · Every reel's early numbers show 0.0% shares. That may be a reading problem, not real.
 - 08 Dec 06:00 IST · Plan run: 6 reels and 2 reserves planned, all pass the plan check. Updates: Kaithi 2 after Lokesh's Allu Arjun film (08:30), Train's first Monday (11:00), Love Bite on 18 Dec (12:30, outside the top films), Scene's Tamil vs Telugu run (18:00 draft for Refresh). Breakdowns: Naduvula Konjam Pakkatha Kaanom is a true story (20:00), Muthu found in a Singapore shop (21:30). Reserves: Mr. Bhaarath this Friday, Dayangaram moved to Pongal.
 - 08 Dec 06:00 IST · No Trusted Review today: today is the last day for Hello Kadhal, Makkal Kaavalan, Scene, Train and Vrushakarma, and search found no review by Baradwaj Rangan, Prashanth Rangaswamy or Sudhir Srinivasan for any of them (3 needed). They are skipped. The 2 reserves repeat a scene already used today (only 4 scenes were free); the check notes it, it does not block them.
+- 08 Dec 16:50 IST · Refresh: no news since the morning was found in 2 sources, so the 18:00 Scene update stays. Train's Tuesday figure is not out yet.
+- 08 Dec 16:50 IST · Trusted Reviews: a new search still found no Baradwaj Rangan review of Train; all 5 films end their window today without 3 trusted reviews.
+- 08 Dec 16:50 IST · Covers: 3 new to hear (Hukum piano, Vikram title piano, Rolex violin): mass, action and villain moods had none.
+- 08 Dec 16:50 IST · Every free music track played in a breakdown this week; the new bank breakdown names a library track the Engine will swap at Make.
