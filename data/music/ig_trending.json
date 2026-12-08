@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 10:42 UTC",
+ "updated": "2026-12-08 23:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
@@ -134,123 +134,123 @@
    "page": "https://www.instagram.com/reels/audio/1724405115969510/"
   },
   {
-   "id": "996478148164721",
-   "title": "Vaqueira Desgarrada (feat. Maestro Z)",
-   "artist": "Diandra Costa",
-   "ms": 149574,
+   "id": "1893470571021449",
+   "title": "Sugar Plum Fairy 15s",
+   "artist": "Man DeLorean",
+   "ms": 15440,
+   "trending": null,
+   "type": "music",
+   "user": "man__delorean",
+   "page": null
+  },
+  {
+   "id": "651719897115061",
+   "title": "Evergreen",
+   "artist": "SIRMA",
+   "ms": 169679,
+   "trending": null,
+   "type": "music",
+   "user": "sirma",
+   "page": null
+  },
+  {
+   "id": "205961738542428",
+   "title": "Comeover Remix (feat. DOSE, Jacquire King) (Ecklectic Music)",
+   "artist": "The K Club",
+   "ms": 137480,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "2080957282628377",
-   "title": "You Know You Wanna",
-   "artist": "Lightbox Music",
-   "ms": 63636,
+   "id": "701767118125930",
+   "title": "Tranquilo",
+   "artist": "Symphonic Planet",
+   "ms": 230748,
+   "trending": null,
+   "type": "music",
+   "user": "symphonicplanet",
+   "page": null
+  },
+  {
+   "id": "850550476878670",
+   "title": "Honey Baby (feat. Ben Sollee)",
+   "artist": "Jayme Stone",
+   "ms": 167120,
+   "trending": null,
+   "type": "music",
+   "user": "jaymestone",
+   "page": null
+  },
+  {
+   "id": "950192110125594",
+   "title": "The Candy Factory",
+   "artist": "Global Genius",
+   "ms": 165970,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1076019824375529",
-   "title": "Fuego! (Instrumental)",
+   "id": "1520976462603290",
+   "title": "Steady Circuit",
+   "artist": "Afterlight",
+   "ms": 63399,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "26147594391539063",
+   "title": "Orch Amapiano (Peace Of Mind) (feat. TheRealPhoenix) (Instrumental)",
+   "artist": "Afro Sound Machine",
+   "ms": 165924,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1420898148615968",
+   "title": "So Fly (feat. Kent Osborne)",
+   "artist": "Company Money",
+   "ms": 173050,
+   "trending": null,
+   "type": "music",
+   "user": "companymoneymusic",
+   "page": null
+  },
+  {
+   "id": "1399964401825200",
+   "title": "Better Not Harder",
    "artist": "Giulio Cercato",
-   "ms": 113290,
+   "ms": 21250,
    "trending": null,
    "type": "music",
    "user": "giuliocercato",
    "page": null
   },
   {
-   "id": "1069155102760244",
-   "title": "Getting Worried",
-   "artist": "Vestevent",
-   "ms": 63585,
+   "id": "1688948992182109",
+   "title": "Vira Dice",
+   "artist": "Afterlight",
+   "ms": 63751,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1070202782328321",
-   "title": "Fog City Drip",
-   "artist": "Magnetic Sirens",
-   "ms": 62634,
+   "id": "2729103440771177",
+   "title": "Que Suerte (Lucky Me) (Instrumental)",
+   "artist": "Kolektivo",
+   "ms": 149370,
    "trending": null,
    "type": "music",
    "user": null,
-   "page": null
-  },
-  {
-   "id": "1136738330646812",
-   "title": "Same",
-   "artist": "Global Genius",
-   "ms": 189550,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "1156776545807979",
-   "title": "Amor Fati Remix (Azam Ali)",
-   "artist": "Sleeping Lion",
-   "ms": 220410,
-   "trending": null,
-   "type": "music",
-   "user": "sleepinglionmusic",
-   "page": null
-  },
-  {
-   "id": "1265020142291183",
-   "title": "One Chance (Instrumental)",
-   "artist": "Tony Dark Eyes",
-   "ms": 151485,
-   "trending": null,
-   "type": "music",
-   "user": "tonydarkeyes",
-   "page": null
-  },
-  {
-   "id": "1163667331866237",
-   "title": "Kairo Sill Man Jan Faa",
-   "artist": "Mike Block",
-   "ms": 191400,
-   "trending": null,
-   "type": "music",
-   "user": "blockcello",
-   "page": null
-  },
-  {
-   "id": "773435218029489",
-   "title": "Settle Up",
-   "artist": "Lance Taber",
-   "ms": 231710,
-   "trending": null,
-   "type": "music",
-   "user": "lancetaber",
-   "page": null
-  },
-  {
-   "id": "1707383173817754",
-   "title": "Ready To Pounce",
-   "artist": "Jim Hustwit",
-   "ms": 63800,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "1723877611365392",
-   "title": "Today Was A Good Day",
-   "artist": "CaroMia",
-   "ms": 171040,
-   "trending": null,
-   "type": "music",
-   "user": "caromia_music",
    "page": null
   }
  ],
@@ -423,7 +423,7 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwFpMTeZ&_nc_oc=AdpSn3eLMXDF_QFxe0-NiaVe6WUA6jYzp7dOpqxfyZP7ksCloE0dnapsKGy7WC2Zjlw&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=5RI6z3jbt32l0flSYKiEHA&oh=00_AQXSj_7tyUsnqzinRNgXBplnycH",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwEO_PQc&_nc_oc=AdqOWKtrnlE2Z2N3dIkyHzyjcuSQ8kskIrcdXe5BYI65Pa-gZb5fvZfTEmzmgJvE24U&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&edm=AOP_XFkEAAAA&_nc_gid=3HP_wyBEIyl8YVpOMTZbwQ&oh=00_AQW9VCeRMofUEhiGf8t88F4-TLw",
    "titles": [
     "Fun Factory",
     "Beautiful",
@@ -449,7 +449,7 @@
     "Original audio",
     "Original audio",
     "Original audio",
-    "Original audio",
+    "Comeback SavejTyagi",
     "Original audio",
     "મેલડી માવતર મેલડી �",
     "Manwa Laage - Radha Krishna Version",
