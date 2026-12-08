@@ -2,6 +2,14 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Mani on Rishikanth's Success❤️💯 | #manikandan #shorts
+- Channel: World Filmology · views 1,097,531 · 36 s · 0.8 words a second
+- Link: https://www.youtube.com/shorts/fxSRapRkupE
+- Creator's description: Manikandan praises Rishikanth for his remarkable success, highlighting his humble, reserved personality and dedication to his craft. Despite having no major background or industry support, he relied entirely on his talen
+- Hook: எந்த கணகலேஷட்டுலம நாங்கள் வேசமாக தலைவும் சமங்கிட்டோம்
+- Beats: 0s எந்த கணகலேஷட்டுலம நாங்கள் வேசமாக தலைவும் சமங்கிட்டோம்… | 3s வேலை செய்திருந்துராதோ,… | 5s அவர் ரிஸி.… | 6s ரிஸி's வுட்டி இன்னும் பயங்கக் கிட்டது… | 10s போ இன்றால் நானும் காதலாரம் பேசுவோம்… | 12s policies பேசநக்… | 14s காதல தலைவுличக்கு மிகவும் Interesting… | 16s குறைத்தின் ஒரு காலத்திவு…
+- Studied: 2026-12-08 (full text: Drive study/world-filmology/fxSRapRkupE.txt)
+
 ## Rishikanth's Success Without his Mother🥹💔
 - Channel: World Filmology (Instagram) · views 1,737 (1.6× the channel's median) · 51 s · 2.5 words a second
 - Link: https://www.instagram.com/reel/Dfj6MK3Ts9v/
