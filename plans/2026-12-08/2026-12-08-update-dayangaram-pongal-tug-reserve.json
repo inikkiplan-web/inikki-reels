@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-08-update-dayangaram-pongal-tug-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "dayangaram",
+  "new_event": "VJ Siddhu's Dayangaram moved from 11 Dec to Pongal 2027 (teaser announced the Pongal window: Only Kollywood, NewsBytes, Hollywood Reporter India).",
+  "topic": "Dayangaram: from 11 Dec to Pongal",
+  "facts": [
+   "Moved from 11 Dec to Pongal 2027 (Only Kollywood; NewsBytes; Hollywood Reporter India)",
+   "The exact Pongal day differs by listing (Filmibeat 12 Jan, Letterboxd 15 Jan)"
+  ],
+  "sources": [
+   "https://www.onlykollywood.com/",
+   "https://www.newsbytesapp.com/",
+   "https://www.hollywoodreporterindia.com/"
+  ],
+  "angle_type": "long_wait",
+  "analysis": "Our own count: 11 Dec → 14 Jan (Pongal) is 34 days.",
+  "finding": "Dayangaram waits about 34 more days by moving to Pongal (11 Dec → 14 Jan; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "VJ Siddhu's YouTube fans waited for Friday; the date moved to the biggest week of the year.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 54.8,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "DAYANGARAM PONGAL CLASH 🌾",
+     "size": 96
+    },
+    {
+     "text": "NOW A PONGAL FILM",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🌾",
+     "🔥",
+     "🎬"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "DAYANGARAM",
+   "number": {
+    "value": 2027,
+    "unit": " PONGAL",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "வீஜே சித்துவோட தயங்கரம், டிசம்பர்ல இருந்து பொங்கலுக்கு மாறிடுச்சு.",
+   "voice_tg": "VJ Sidhuvoda Dayangaram, Decemberla irundhu Pongalukku maaridichu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "tug",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "DAYANGARAM · RELEASE",
+   "bg_word": "PONGAL",
+   "left": {
+    "name": "11 DEC",
+    "color": "#40B0F0"
+   },
+   "right": {
+    "name": "PONGAL",
+    "color": "#F8C028"
+   },
+   "rounds": [
+    {
+     "label": "RELEASE DATE",
+     "left": "11 DEC",
+     "right": "14 JAN",
+     "win": "right"
+    }
+   ],
+   "result": "PONGAL WINS 🌾",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "வெள்ளிக்கிழமை ரிலீஸ் இல்ல. கயிறு பொங்கல் பக்கம் போச்சு.",
+   "voice_tg": "Velligizhamai release illa. Kayiru Pongal pakkam pochu."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "DATE MOVED · OUR COUNT",
+   "value": 34,
+   "unit": " DAYS LATER",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "11 DEC → 14 JAN"
+   ],
+   "bg_word": "PONGAL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க எண்ணினோம்: டிசம்பர் 11ல இருந்து பொங்கல் வரை 34 நாள்.",
+   "voice_tg": "Naanga enninom: December 11la irundhu Pongal varai 34 naal."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 6.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "DAYANGARAM · PONGAL",
+   "question": [
+    {
+     "text": "PONGAL",
+     "size": 130
+    },
+    {
+     "text": "CLASH? 🌾",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "VJ Siddhu",
+   "bg_word": "?",
+   "note": "PONGAL 2027 · EXACT DAY TO COME",
+   "voice": "பொங்கல் கூட்டத்துல, தயங்கரம் தனியா நிக்குமா?",
+   "voice_tg": "Pongal koottathula, Dayangaram thaniyaa nikkumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "VJ Siddhu's Dayangaram is no longer an 11 Dec release: it moves to Pongal 2027.",
+   "By our count that is about 34 days later. The exact Pongal day is not fixed yet.",
+   "A Pongal film now.",
+   "Figures: Only Kollywood, NewsBytes, Hollywood Reporter India.",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "DAYANGARAM · PONGAL",
+  "first_comment": "Listings differ on the exact day: 12 Jan or 15 Jan.",
+  "hashtags": [
+   "#Dayangaram",
+   "#VJSiddhu",
+   "#Pongal2027",
+   "#TamilCinema"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 6,
+  "send_trigger": 5,
+  "comment_trigger": 6,
+  "save_value": 3,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 6,
+  "total_100": 57
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: ONLY KOLLYWOOD · NEWSBYTES",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/dayangaram_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Dayangaram"
+   },
+   "credit": "Poster: Dayangaram makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/vj_siddhu.jpg",
+   "fetch": {
+    "commons": "person:VJ Siddhu"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "reserve": true
+}

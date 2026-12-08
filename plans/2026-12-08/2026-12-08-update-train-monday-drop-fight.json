@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-08-update-train-monday-drop-fight",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "train",
+  "new_event": "Train's first Monday (day 4, 7 Dec) made about ₹0.82 Cr net in India, after ₹2.20 Cr on Saturday; about ₹7.12 Cr net in 4 days (Sacnilk; TrackTollywood had about ₹0.85 Cr for Monday).",
+  "topic": "Train's first Monday: 37% of Saturday",
+  "facts": [
+   "Day 4 (Mon 7 Dec): about ₹0.82 Cr India net, 1,513 shows (Sacnilk)",
+   "Day 2 (Sat 5 Dec): ₹2.20 Cr net, up 12.8% on Friday's ₹1.95 Cr (Sacnilk)",
+   "4-day India net about ₹7.12 Cr (Sacnilk)",
+   "Monday about ₹0.85 Cr from 1,469 shows (TrackTollywood, live)"
+  ],
+  "sources": [
+   "https://www.sacnilk.com/quicknews/Train_2026_Box_Office_Collection_Day_4",
+   "https://www.sacnilk.com/quicknews/Train_2026_Box_Office_Collection_Day_2",
+   "https://tracktollywood.com/box-office-collection/train/",
+   "https://www.123telugu.com/mnews/poor-box-office-numbers-for-vijay-sethupathis-train-prp.html"
+  ],
+  "angle_type": "drop_or_hold",
+  "analysis": "Our own: ₹0.82 Cr ÷ ₹2.20 Cr ≈ 37%, so Monday fell about 63% from Saturday.",
+  "finding": "Train's Monday made about 37% of its Saturday (₹0.82 Cr ÷ ₹2.20 Cr; our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Vijay Sethupathi and Mysskin's thriller faced its Monday test; the numbers are new since yesterday's sneak peek reel.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 54.8,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "TRAIN'S MONDAY FIGHT 🚂",
+     "size": 96
+    },
+    {
+     "text": "4 DAYS · INDIA NET",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🚂",
+     "📉",
+     "💥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "TRAIN",
+   "number": {
+    "value": 7.12,
+    "unit": " CR",
+    "money": true,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "ட்ரெயின் முதல் வார இறுதிக்கு அப்புறம், திங்கள் டெஸ்ட் வந்தது.",
+   "voice_tg": "Train mudhal vaara irudhikku appuram, thingal test vandhadhu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "fight",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "TRAIN · INDIA NET",
+   "bg_word": "FIGHT",
+   "left": {
+    "name": "SATURDAY",
+    "color": "#F8C028"
+   },
+   "right": {
+    "name": "MONDAY",
+    "color": "#40B0F0"
+   },
+   "rounds": [
+    {
+     "label": "INDIA NET",
+     "left": "₹2.20 CR",
+     "right": "₹0.82 CR",
+     "win": "left",
+     "money": true
+    }
+   ],
+   "result": "MONDAY DOWN 63% 🥊",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "சனிக்கிழமை 2.20 கோடி. திங்கள்கிழமை வெறும் 82 லட்சம்.",
+   "voice_tg": "Sanikkizhamai 2.20 kodi. Thingalkizhamai verum 82 latcham."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "MONDAY VS SATURDAY · OUR SUM",
+   "value": 37,
+   "unit": "% OF SATURDAY",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "₹0.82 CR ÷ ₹2.20 CR"
+   ],
+   "bg_word": "TRAIN",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: திங்கள் வசூல், சனிக்கிழமையோட 37 சதவீதம் தான்.",
+   "voice_tg": "Naanga vaguthom: thingal vasool, sanikkizhamaiyoda 37 sadhaveedham thaan."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "TRAIN · MONDAY ₹0.82 CR",
+   "question": [
+    {
+     "text": "WORD OF",
+     "size": 130
+    },
+    {
+     "text": "MOUTH? 🚂",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Vijay Sethupathi · Mysskin",
+   "bg_word": "?",
+   "note": "IN CINEMAS SINCE 4 DEC",
+   "voice": "வாய்மொழி பேச்சு, இந்த வாரம் ட்ரெயினை காப்பாத்துமா?",
+   "voice_tg": "Vaaimozhi pechu, indha vaaram Train-ai kaappaathumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Train made about ₹0.82 crore net in India on its first Monday, after ₹2.20 crore on Saturday.",
+   "By our sum Monday was about 37% of Saturday. The 4-day India net is about ₹7.12 crore.",
+   "Word of mouth decides the weekdays.",
+   "Figures: Sacnilk, TrackTollywood (7 Dec).",
+   "Poster: Train makers"
+  ],
+  "cover": "TRAIN · FIRST MONDAY",
+  "slot": "11:00",
+  "first_comment": "Tamil Nadu gave about ₹2.25 crore of Saturday's ₹2.57 crore gross (Sacnilk).",
+  "hashtags": [
+   "#Train",
+   "#VijaySethupathi",
+   "#Mysskin",
+   "#BoxOffice"
+  ]
+ },
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 66
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SACNILK · TRACKTOLLYWOOD · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/train_2026_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Train (2026 film)"
+   },
+   "credit": "Poster: Train makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/vijay_sethupathi.jpg",
+   "fetch": {
+    "commons": "person:Vijay Sethupathi"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Same-day numbers (Monday's final figures) for the second morning slot; Train has real new news since yesterday."
+}

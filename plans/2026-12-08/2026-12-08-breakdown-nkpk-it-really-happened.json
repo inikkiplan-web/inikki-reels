@@ -1,0 +1,449 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-08-breakdown-nkpk-it-really-happened",
+ "design": "neon",
+ "length_reason": "One point (NKPK is the cinematographer's own true story), told as the fall, the real names, the remakes and the man who later made 96: about 32 s.",
+ "lead": {
+  "topic": "Naduvula Konjam Pakkatha Kaanom: it really happened",
+  "angle": "true_story",
+  "point": "NKPK is a true story: cinematographer Premkumar fell in a cricket match and lost his memory at his own wedding; he later directed 96.",
+  "insight": "Naduvula Konjam Pakkatha Kaanom (2012) is based on an incident in which its cinematographer C. Prem Kumar fell during a cricket match and lost his memory during his own wedding (Wikipedia, C. Prem Kumar; NKPK). In the film the friends keep their real names: Vijay Sethupathi plays C. Prem Kumar, and the director Balaji Tharaneetharan is 'Bhaji'. It was remade six times. Prem Kumar later directed '96 (2018).",
+  "why_now": "Vijay Sethupathi's Train is in its first week in cinemas (today's 11:00 update); NKPK turned 14 on 30 Nov.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naduvula_Konjam_Pakkatha_Kaanom (based on Prem Kumar's life; cast: Vijay Sethupathi as C. Prem Kumar, Balaji 'Bhaji' Tharaneetharan; remade six times)",
+   "https://en.wikipedia.org/wiki/C._Prem_Kumar (fell during a cricket match, lost his memory during his own wedding; directed '96)",
+   "https://www.filmcompanion.in/features/indepth-stories/naduvula-konjam-pakkatha-kaanom-vija-sethupathi-a-tiny-dropped-catch-in-gully-cricket-one-giant-leap-for-tamil-cinema",
+   "https://silverscreenindia.com/movies/interviews/the-other-dimension-cinematographer-premkumar-chandran-on-the-real-tale-that-sparked-the-hit-comedy-naduvula-konjam-pakkatha-kaanom"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Film Companion, Silverscreen)"
+ },
+ "worth_it": {
+  "learn": "The 'pakkatha kaanom' comedy happened for real to the film's own cameraman.",
+  "stop": "NKPK is a true story.",
+  "why_now": "Vijay Sethupathi's Train is in cinemas this week.",
+  "send_to": "The friend who still says 'Enna aachu? Cricket aadinom'.",
+  "best_angle": "Yes: everyone quotes the film; few know it happened, or that the man it happened to made 96."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_doctor_theme",
+    "from": 24.6,
+    "screen": 0,
+    "mood": "confident (brief: fresh for breakdowns); not a free track, so Make swaps it for a cover or a free one"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/naduvula-konjam-pakkatha-kaanom/5uzYUM1PHDk_maxres3.jpg",
+   "fetch": {
+    "youtube": "5uzYUM1PHDk",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.07,
+    0.13,
+    0.86,
+    0.74
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/naduvula-konjam-pakkatha-kaanom/5uzYUM1PHDk_maxres2.jpg",
+   "fetch": {
+    "youtube": "5uzYUM1PHDk",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.07,
+    0.13,
+    0.86,
+    0.74
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "NADUVULA KONJAM PAKKATHA KAANOM",
+   "type": "IT REALLY HAPPENED",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "நடுவுல கொஞ்சம் பக்கத்த காணோம், உண்மையா நடந்த கதை.",
+   "voice_tg": "Naduvula konjam pakkatha kaanom, unmaiyaa nadandha kadhai.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "ONE CRICKET MATCH",
+   "ground": "floor",
+   "voice": "ஒரு கிரிக்கெட் மேட்ச்ல, கேமராமேன் பிரேம்குமார் கீழ விழுந்தார். அவரோட கல்யாணத்தப்போ, ஞாபகமே இல்ல.",
+   "voice_tg": "Oru cricket matchla, cameraman Premkumar keezha vizhundhaar. Avaroda kalyaanathappo, nyaabagame illa.",
+   "props": [
+    {
+     "id": "ball",
+     "icon": "ball",
+     "x": 0.15,
+     "y": 0.3,
+     "size": 0.5,
+     "color": "red",
+     "cue": {
+      "word": "கிரிக்கெட்"
+     },
+     "enter": "pop",
+     "path": [
+      [
+       0.15,
+       0.3
+      ],
+      [
+       0.45,
+       0.15
+      ],
+      [
+       0.7,
+       0.35
+      ]
+     ],
+     "move": 1.0,
+     "move_cue": {
+      "word": "மேட்ச்ல,"
+     }
+    },
+    {
+     "id": "prem",
+     "icon": "runner",
+     "x": 0.62,
+     "y": 0.62,
+     "size": 1.0,
+     "color": "accent",
+     "cue": {
+      "word": "கேமராமேன்"
+     },
+     "enter": "slide",
+     "label": "PREMKUMAR",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "fall",
+       "cue": {
+        "word": "விழுந்தார்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ring",
+     "icon": "heart",
+     "x": 0.3,
+     "y": 0.55,
+     "size": 0.8,
+     "color": "second",
+     "cue": {
+      "word": "கல்யாணத்தப்போ,"
+     },
+     "enter": "pop",
+     "label": "WEDDING",
+     "label_at": "above"
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.3,
+     "y": 0.2,
+     "size": 0.8,
+     "color": "white",
+     "cue": {
+      "word": "ஞாபகமே"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "இல்ல."
+       }
+      }
+     ]
+    }
+   ],
+   "focus": {
+    "on": "prem",
+    "to": 1.3,
+    "cue": {
+     "word": "விழுந்தார்."
+    },
+    "d": 0.8
+   },
+   "slam_text": "MEMORY GONE",
+   "slam_cue": {
+    "word": "இல்ல."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "விழுந்தார்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "source",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "SAME NAMES ON SCREEN",
+   "voice": "படத்துல எல்லாருக்கும் நிஜ பேரு. விஜய் சேதுபதி தான் பிரேம். டைரக்டர் பாலாஜி தான் பஜ்ஜி.",
+   "voice_tg": "Padathula ellaarukkum nija peru. Vijay Sethupathi thaan Prem. Director Balaji thaan Bhaji.",
+   "left": {
+    "title": "REAL LIFE",
+    "beats": [
+     {
+      "label": "PREMKUMAR · CAMERA",
+      "cue": {
+       "word": "பிரேம்."
+      }
+     },
+     {
+      "label": "BALAJI · DIRECTOR",
+      "cue": {
+       "word": "பாலாஜி"
+      }
+     }
+    ]
+   },
+   "right": {
+    "title": "THE FILM",
+    "beats": [
+     {
+      "label": "VIJAY SETHUPATHI",
+      "cue": {
+       "word": "சேதுபதி"
+      }
+     },
+     {
+      "label": "'BHAJI'",
+      "cue": {
+       "word": "பஜ்ஜி."
+      }
+     }
+    ]
+   },
+   "links": [
+    {
+     "from": 0,
+     "to": 0,
+     "cue": {
+      "word": "பிரேம்."
+     }
+    },
+    {
+     "from": 1,
+     "to": 1,
+     "cue": {
+      "word": "பஜ்ஜி."
+     }
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "ONE TRUE STORY, SIX REMAKES",
+   "ground": "none",
+   "voice": "இந்த ஒரு விழுகை கதை, ஆறு தடவை வேற மொழிகள்ல ரீமேக் ஆச்சு.",
+   "voice_tg": "Indha oru vizhugai kadhai, aaru thadavai vera mozhigalla remake aachu.",
+   "props": [
+    {
+     "id": "orig",
+     "icon": "film",
+     "x": 0.5,
+     "y": 0.25,
+     "size": 1.0,
+     "color": "accent",
+     "cue": {
+      "word": "கதை,"
+     },
+     "enter": "pop",
+     "label": "NKPK 2012",
+     "label_at": "above"
+    },
+    {
+     "id": "remakes",
+     "icon": "film",
+     "x": 0.12,
+     "y": 0.62,
+     "count": 6,
+     "gap": 0.15,
+     "size": 0.6,
+     "color": "second",
+     "cue": {
+      "word": "ஆறு"
+     },
+     "enter": "rise",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "ஆச்சு."
+       }
+      }
+     ]
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 6,
+    "unit": "REMAKES",
+    "cue": {
+     "word": "தடவை"
+    },
+    "d": 1.0,
+    "x": 0.5,
+    "y": 0.85
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஆச்சு."
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1
+   ],
+   "image": "s2",
+   "spot": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "96"
+   },
+   "label": "C. PREM KUMAR",
+   "label_cue": {
+    "word": "டைரக்ட்"
+   },
+   "heading": "THE CAMERAMAN WHO MADE '96",
+   "voice": "அந்த கேமராமேன் தான், பின்னாடி 96 படத்தை டைரக்ட் பண்ணார்.",
+   "voice_tg": "Andha cameraman thaan, pinnaadi 96 padathai direct pannaar.",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "கிரிக்கெட்ல ஒரு விழுகை, தமிழ் சினிமாவுக்கு ஒரு கல்ட் காமெடி.",
+   "voice_tg": "Cricket-la oru vizhugai, Tamil cinemavukku oru cult comedy.",
+   "echo": "NKPK · IT REALLY HAPPENED",
+   "question": [
+    {
+     "text": "A TRUE",
+     "size": 130
+    },
+    {
+     "text": "STORY",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "note": "C. PREM KUMAR · NKPK (2012) → '96 (2018)",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Naduvula Konjam Pakkatha Kaanom is a true story: its cinematographer C. Prem Kumar fell during a cricket match and lost his memory during his own wedding.",
+   "In the film the friends keep their real names: Vijay Sethupathi plays Prem, and director Balaji Tharaneetharan is 'Bhaji'. It was remade six times.",
+   "The cameraman later directed '96.",
+   "Vijay Sethupathi's Train is in cinemas this week.",
+   "Sources: Wikipedia, Film Companion, Silverscreen India."
+  ],
+  "hashtags": [
+   "#NaduvulaKonjamPakkathaKaanom",
+   "#VijaySethupathi",
+   "#PremKumar",
+   "#BalajiTharaneetharan"
+  ],
+  "cover": "NKPK · IT REALLY HAPPENED",
+  "slot": "20:00",
+  "first_comment": "Prem Kumar went on to direct '96 (2018) and Meiyazhagan (2024)."
+ },
+ "slot_reason": "Evening evergreen breakdown at 20:00 (TONIGHT): ties to Vijay Sethupathi's Train, in today's 11:00 update.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 6,
+  "original": 8,
+  "total_100": 72
+ },
+ "ig_audio": {
+  "none": "cover"
+ }
+}

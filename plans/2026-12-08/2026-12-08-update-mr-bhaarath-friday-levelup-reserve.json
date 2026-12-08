@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-08-update-mr-bhaarath-friday-levelup-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "mr-bhaarath",
+  "new_event": "Mr. Bhaarath (Niranjan, presented by Lokesh Kanagaraj's G Squad) opens in cinemas on Friday 11 Dec; the makers count down with #MrBhaarathFromDec11 (IANS via NewKerala, Filmibeat; Only Kollywood).",
+  "topic": "Mr. Bhaarath: Friday, 35 days after its trailer",
+  "facts": [
+   "In cinemas 11 Dec (IANS via NewKerala; Filmibeat)",
+   "Trailer of 6 Nov announced the date (IANS via NewKerala)",
+   "Presented by Lokesh Kanagaraj (G Squad) (IANS via NewKerala)",
+   "Kolar lyric video out 6 Dec (knowledge/releases.yaml, checked 7 Dec)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mr._Bhaarath",
+   "https://www.filmibeat.com/tamil/movies/mr-bhaarath.html",
+   "https://x.com/OnlyKollywood"
+  ],
+  "angle_type": "what_next",
+  "analysis": "Our own count: 6 Nov → 11 Dec is 35 days.",
+  "finding": "Mr. Bhaarath reaches cinemas 35 days after its trailer (6 Nov → 11 Dec; our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Lokesh's G Squad presents it, and Lokesh is in today's news (Kaithi 2).",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 61.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "LOKESH'S FRIDAY SHOWDOWN 🔥",
+     "size": 96
+    },
+    {
+     "text": "THIS FRIDAY",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎬",
+     "💥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "MR. BHAARATH",
+   "number": {
+    "value": 11,
+    "unit": " DEC",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "லோகேஷ் வழங்கும் மிஸ்டர் பாரத், இந்த வெள்ளிக்கிழமை தியேட்டர்ல.",
+   "voice_tg": "Lokesh vazhangum Mister Bhaarath, indha velligizhamai theatre-la.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "levelup",
+   "in": "whip",
+   "dur": 6.2,
+   "kicker": "MR. BHAARATH · TRAILER TO CINEMAS",
+   "name": "MR. BHAARATH",
+   "level": 3,
+   "label": "DAYS TO GO",
+   "unlocks": [
+    "TRAILER · 6 NOV",
+    "SONG · 6 DEC",
+    "CINEMAS · 11 DEC"
+   ],
+   "shout": "RELEASE WEEK 🎬",
+   "color": "#F8C028",
+   "bg_word": "LEVEL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 2.4,
+     "type": "impact"
+    },
+    {
+     "at": 3.6,
+     "type": "pop"
+    }
+   ],
+   "voice": "ட்ரெய்லர், பாட்டு, இப்போ ரிலீஸ். இன்னும் மூணு நாள் தான்.",
+   "voice_tg": "Trailer, paattu, ippo release. Innum moonu naal thaan."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "TRAILER TO CINEMAS · OUR COUNT",
+   "value": 35,
+   "unit": " DAYS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "6 NOV → 11 DEC"
+   ],
+   "bg_word": "FRIDAY",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க எண்ணினோம்: ட்ரெய்லர்ல இருந்து ரிலீஸ் வரை 35 நாள்.",
+   "voice_tg": "Naanga enninom: trailer-la irundhu release varai 35 naal."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 6.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "MR. BHAARATH · 11 DEC",
+   "question": [
+    {
+     "text": "FRIDAY'S",
+     "size": 130
+    },
+    {
+     "text": "PICK? 🎬",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Niranjan · G Squad",
+   "bg_word": "?",
+   "note": "IN CINEMAS 11 DEC",
+   "voice": "இந்த வெள்ளிக்கிழமை, லோகேஷ் பேனர் புது முகத்துக்கு கைகொடுக்குமா?",
+   "voice_tg": "Indha velligizhamai, Lokesh banner pudhu mugathukku kaikodukkumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Mr. Bhaarath, presented by Lokesh Kanagaraj's G Squad, opens in cinemas this Friday, 11 Dec.",
+   "By our count it arrives 35 days after its trailer of 6 Nov.",
+   "Release week.",
+   "Figures: IANS via NewKerala, Filmibeat.",
+   "Poster: G Squad"
+  ],
+  "cover": "MR. BHAARATH · 11 DEC",
+  "first_comment": "Mr. Bhaarath is presented by Lokesh Kanagaraj's banner G Squad.",
+  "hashtags": [
+   "#MrBhaarath",
+   "#LokeshKanagaraj",
+   "#GSquad",
+   "#TamilCinema"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 6,
+  "send_trigger": 5,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 6,
+  "total_100": 58
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: IANS · FILMIBEAT",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/mr_bhaarath_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Mr. Bhaarath"
+   },
+   "credit": "Poster: G Squad",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/lokesh_kanagaraj.jpg",
+   "fetch": {
+    "commons": "person:Lokesh Kanagaraj"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "reserve": true
+}

@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-08-update-scene-tamil-vs-telugu-match",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "scene",
+  "new_event": "Suriya's Scene ends its theatre run near ₹155 Cr India net (Tamil about ₹124.36 Cr, Telugu about ₹31.00 Cr by day 31, 6 Dec, Sacnilk), now on Netflix in 5 languages since 4 Dec (Sacnilk news, Filmibeat).",
+  "topic": "Scene: the Telugu share of a ₹155 Cr run",
+  "facts": [
+   "Tamil India net about ₹124.36 Cr, Telugu about ₹31.00 Cr, by day 31 (Sacnilk)",
+   "On Netflix from 4 Dec in Tamil, Hindi, Telugu, Kannada and Malayalam (Sacnilk news; Filmibeat)",
+   "Released in cinemas on 6 Nov (Diwali) (Sacnilk)"
+  ],
+  "sources": [
+   "https://www.sacnilk.com/news/Scene_2026_Box_Office_Collection_Day_Wise_Worldwide",
+   "https://www.sacnilk.com/news/suriyas-scene-to-stream-on-netflix-from-december-4-in-five-languages",
+   "https://www.filmibeat.com/tamil/news/2026/scene-ott-release-time-when-to-watch-suriya-naslen-nazriya-nazim-film-on-netflix-540119.html"
+  ],
+  "angle_type": "money_math",
+  "analysis": "Our own: ₹124.36 Cr + ₹31.00 Cr = ₹155.36 Cr India net; Telugu ₹31.00 ÷ ₹155.36 ≈ 20%.",
+  "finding": "About 1 in 5 rupees of Scene's India net came from the Telugu version (₹31.00 Cr of ₹155.36 Cr; our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Suriya's biggest recent run is now on Netflix; the Telugu share is a number nobody stated.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 54.8,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "SCENE'S LANGUAGE BATTLE 🔥",
+     "size": 96
+    },
+    {
+     "text": "NOW ON NETFLIX",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🎬",
+     "💥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "SCENE",
+   "number": {
+    "value": 155.36,
+    "unit": " CR",
+    "money": true,
+    "decimals": 2
+   },
+   "land": 1.5,
+   "voice": "ஸீன் படம் தியேட்டர்ல முடிச்சு, இப்போ நெட்ஃப்ளிக்ஸ்ல ஓடுது.",
+   "voice_tg": "Scene padam theatre-la mudichu, ippo Netflix-la odudhu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "match",
+   "in": "push",
+   "bg_word": "VS",
+   "heading": "SCENE · INDIA NET BY LANGUAGE",
+   "left": {
+    "name": "TAMIL",
+    "color": "#F8C028"
+   },
+   "right": {
+    "name": "TELUGU",
+    "color": "#78E0D0"
+   },
+   "rounds": [
+    {
+     "label": "INDIA NET",
+     "left": "₹124.36 CR",
+     "right": "₹31 CR",
+     "win": "left",
+     "money": true
+    }
+   ],
+   "result": "TAMIL WINS · TELUGU 20% 🎾",
+   "dur": 7.4,
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    }
+   ],
+   "voice": "தமிழ்ல 124 கோடி. தெலுங்குல 31 கோடி. தெலுங்கும் சும்மா இல்ல.",
+   "voice_tg": "Tamizhla 124 kodi. Telugula 31 kodi. Telugum summaa illa."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "TELUGU SHARE · OUR SUM",
+   "value": 20,
+   "unit": "% OF INDIA NET",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "₹31 CR ÷ ₹155.36 CR"
+   ],
+   "bg_word": "SCENE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: அஞ்சுல ஒரு ரூபாய் தெலுங்குல இருந்து வந்தது.",
+   "voice_tg": "Naanga vaguthom: anjula oru roobaai Telugula irundhu vandhadhu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "SCENE · ₹155 CR INDIA NET",
+   "question": [
+    {
+     "text": "THEATRE OR",
+     "size": 130
+    },
+    {
+     "text": "NETFLIX? 🍿",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Suriya · Nazriya · Naslen",
+   "bg_word": "?",
+   "note": "ON NETFLIX SINCE 4 DEC · 5 LANGUAGES",
+   "voice": "தியேட்டர்ல மிஸ் பண்ணவங்களுக்கு, இப்போ வீட்லயே ஸீன்.",
+   "voice_tg": "Theatre-la miss pannavangalukku, ippo veetlaye Scene."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Suriya's Scene made about ₹124.36 crore net in Tamil and about ₹31 crore in Telugu in its first 31 days (Sacnilk).",
+   "By our sum that is about ₹155 crore India net, and about 1 in 5 rupees came from Telugu. It is on Netflix since 4 Dec in 5 languages.",
+   "A big run, now at home.",
+   "Figures: Sacnilk (6 Dec), Filmibeat.",
+   "Poster: Scene makers"
+  ],
+  "cover": "SCENE · TAMIL VS TELUGU",
+  "slot": "18:00",
+  "first_comment": "Scene streams on Netflix in Tamil, Hindi, Telugu, Kannada and Malayalam (Sacnilk).",
+  "hashtags": [
+   "#Scene",
+   "#Suriya",
+   "#Nazriya",
+   "#Netflix"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 6,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 60
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SACNILK · 6 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/scene_2026_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Scene (2026 film)"
+   },
+   "credit": "Poster: Scene makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/suriya.jpg",
+   "fetch": {
+    "commons": "person:Suriya"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Evening slot (TONIGHT): a draft for the Refresh run to replace with the day's fresh news; an OTT story people watch tonight."
+}

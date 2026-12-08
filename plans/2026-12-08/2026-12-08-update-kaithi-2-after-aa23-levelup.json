@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-08-update-kaithi-2-after-aa23-levelup",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "kaithi-2",
+  "new_event": "Lokesh Kanagaraj said Kaithi 2 (Karthi) will be his film right after his Allu Arjun film AA23 (Mythri Movie Makers, in the script stage), and that the sequel is not shelved (reports of 7 Dec: Filmibeat, Social News XYZ; Sacnilk).",
+  "topic": "Kaithi 2 is on: right after Lokesh's Allu Arjun film",
+  "facts": [
+   "Lokesh: Kaithi 2 comes after AA23, his Allu Arjun film (Filmibeat; Social News XYZ, 7 Dec; Sacnilk)",
+   "AA23 is produced by Mythri Movie Makers and is in the script stage (Social News XYZ, 7 Dec)",
+   "Lokesh's films since Kaithi (25 Oct 2019): Master, Vikram, Leo, Coolie (Wikipedia, Lokesh Kanagaraj)"
+  ],
+  "sources": [
+   "https://www.filmibeat.com/tamil/news/2026/kaithi-2-update-lokesh-kanagaraj-confirms-sequel-is-not-shelved-reveals-why-the-film-is-delayed-540479.html",
+   "https://www.socialnews.xyz/2026/12/07/lokesh-kanagaraj-confirms-kaithi-2-after-allu-arjun-film-karthis-dilli-set-to-return",
+   "https://www.sacnilk.com/news/lokesh-kanagaraj-confirms-kaithi-2-will-come-after-his-film-with-allu-arjun",
+   "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj"
+  ],
+  "angle_type": "long_wait",
+  "analysis": "Our own count: Master, Vikram, Leo, Coolie and AA23 sit between Kaithi and Kaithi 2: 5 films. Kaithi came out on 25 Oct 2019, about 7.1 years ago.",
+  "finding": "Kaithi 2 comes after 5 other Lokesh films since Kaithi (Master, Vikram, Leo, Coolie, AA23), and Kaithi is already about 7.1 years old (our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Dilli's return is the LCU question every Tamil fan asks; Lokesh finally answered it.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 61.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "KAITHI 2 BREAKS SILENCE 🔥",
+     "size": 96
+    },
+    {
+     "text": "AFTER THE ALLU ARJUN FILM",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "💥",
+     "🎬"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "KAITHI 2",
+   "number": {
+    "value": 5,
+    "unit": " FILMS IN BETWEEN",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "கைதி 2 வருது, அல்லு அர்ஜுன் படத்துக்கு அப்புறம் தான்னு லோகேஷ் சொல்லிட்டார்.",
+   "voice_tg": "Kaithi 2 varudhu, Allu Arjun padathukku appuram thaannu Lokesh sollittaar.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "levelup",
+   "in": "whip",
+   "dur": 6.4,
+   "kicker": "LOKESH · FILMS AFTER KAITHI",
+   "name": "KAITHI 2",
+   "level": 6,
+   "label": "FILM IN LINE",
+   "unlocks": [
+    "MASTER · VIKRAM",
+    "LEO · COOLIE",
+    "AA23 → KAITHI 2"
+   ],
+   "shout": "DILLI RETURNS 🔥",
+   "color": "#F8C028",
+   "bg_word": "LEVEL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 2.4,
+     "type": "impact"
+    },
+    {
+     "at": 3.6,
+     "type": "pop"
+    }
+   ],
+   "voice": "மாஸ்டர், விக்ரம், லியோ, கூலி, இப்போ AA23. நடுவுல அஞ்சு படம்.",
+   "voice_tg": "Master, Vikram, Leo, Coolie, ippo AA23. Naduvula anju padam."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "SINCE KAITHI · OUR COUNT",
+   "value": 7.1,
+   "unit": " YEARS",
+   "money": false,
+   "decimals": 1,
+   "land": 1.5,
+   "tag": [
+    "25 OCT 2019 → TODAY"
+   ],
+   "bg_word": "DILLI",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க கணக்கு போட்டோம்: கைதி வந்து கிட்டத்தட்ட ஏழு வருஷம்.",
+   "voice_tg": "Naanga kanakku pottom: Kaithi vandhu kittathatta ezhu varusham."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "KAITHI 2 · AFTER AA23",
+   "question": [
+    {
+     "text": "DILLI'S",
+     "size": 130
+    },
+    {
+     "text": "WAIT 🔥",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Karthi · Lokesh Kanagaraj",
+   "bg_word": "?",
+   "note": "AA23 FIRST · THEN KAITHI 2",
+   "voice": "டில்லி திரும்ப வர்றதுக்கு, இன்னும் எவ்ளோ காத்திருக்கணும்?",
+   "voice_tg": "Dilli thirumba varradhukku, innum evlo kaathirukkanum?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Lokesh Kanagaraj says Kaithi 2 is not shelved: it is his next film after AA23, his film with Allu Arjun.",
+   "By our count that makes 5 Lokesh films between Kaithi and Kaithi 2 (Master, Vikram, Leo, Coolie, AA23). Kaithi came out on 25 Oct 2019.",
+   "Dilli's story waits a little longer.",
+   "Figures: Filmibeat, Social News XYZ, Sacnilk (7 Dec).",
+   "Poster: Dream Warrior Pictures"
+  ],
+  "cover": "KAITHI 2 · AFTER AA23",
+  "slot": "08:30",
+  "first_comment": "AA23 is produced by Mythri Movie Makers and is still in the script stage (Social News XYZ).",
+  "hashtags": [
+   "#Kaithi2",
+   "#LokeshKanagaraj",
+   "#Karthi",
+   "#LCU"
+  ]
+ },
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 68
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: FILMIBEAT · SACNILK · 7 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/kaithi_2019_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Kaithi (2019 film)"
+   },
+   "credit": "Poster: Dream Warrior Pictures",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/karthi.jpg",
+   "fetch": {
+    "commons": "person:Karthi"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "First morning slot (TODAY): the freshest, hottest story on the news watch (LCU, 7 Dec reports); same-day news goes first."
+}

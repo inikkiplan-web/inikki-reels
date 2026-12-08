@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-08-update-love-bite-wrap-to-screen-rocket",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 8 DEC 2026",
+ "lead": {
+  "film": "love-bite",
+  "new_event": "Santhanam's horror comedy Love Bite (dir. Selvin Raj Xavier, AGS) opens in cinemas on 18 Dec, 10 days from today; its shoot wrapped in late October (DT Next, The Hans India, News Today 24 Oct).",
+  "topic": "Love Bite: from wrap to cinemas in 55 days",
+  "facts": [
+   "Love Bite opens worldwide on 18 Dec, Santhanam announced (DT Next; The Hans India)",
+   "Shooting wrapped, news of 24 Oct (News Today; DT Next)",
+   "A horror comedy directed by Selvin Raj Xavier (DT Next)"
+  ],
+  "sources": [
+   "https://www.dtnext.in/entertainment/cinema/santhanams-horror-comedy-love-bite-to-hit-screens-on-december-18",
+   "https://www.thehansindia.com/cinema/santhanams-horror-comedy-love-bite-to-hit-screens-on-december-18-1146650",
+   "https://newstodaynet.com/2026/10/24/santhanams-love-bite-wraps-filming-december-release-planned/",
+   "https://www.dtnext.in/entertainment/cinema/santhanams-love-bite-unit-wraps-up-shooting"
+  ],
+  "angle_type": "milestone_pace",
+  "analysis": "Our own count: 24 Oct → 8 Dec is 45 days; 24 Oct → 18 Dec is 55 days.",
+  "finding": "Love Bite goes from wrap news (24 Oct) to cinemas (18 Dec) in about 55 days (our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Santhanam's horror comedies are a family favourite; his next lands in 10 days.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 61.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 5.0,
+   "lines": [
+    {
+     "text": "LOVE BITE SHOWDOWN 🧛",
+     "size": 96
+    },
+    {
+     "text": "IN CINEMAS 18 DEC",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🧛",
+     "😂",
+     "🔥"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "LOVE BITE",
+   "number": {
+    "value": 10,
+    "unit": " DAYS TO GO",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "சந்தானத்தோட ஹாரர் காமெடி லவ் பைட், இன்னும் பத்து நாள்ல.",
+   "voice_tg": "Santhanathoda horror comedy Love Bite, innum pathu naalla.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "rocket",
+   "in": "whip",
+   "dur": 8.5,
+   "kicker": "LOVE BITE · DAYS FROM WRAP",
+   "unit": " DAYS",
+   "money": false,
+   "max": 60,
+   "stops": [
+    {
+     "label": "WRAP · 24 OCT",
+     "value": 0
+    },
+    {
+     "label": "TODAY · 8 DEC",
+     "value": 45
+    },
+    {
+     "label": "CINEMAS · 18 DEC",
+     "value": 55
+    }
+   ],
+   "result": "10 DAYS TO GO 🚀",
+   "bg_word": "BITE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 3.0,
+     "type": "whoosh"
+    },
+    {
+     "at": 6.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "அக்டோபர் 24ல ஷூட்டிங் முடிஞ்சது. டிசம்பர் 18ல தியேட்டர்ல.",
+   "voice_tg": "October 24la shooting mudinjadhu. December 18la theatre-la."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "WRAP TO SCREEN · OUR COUNT",
+   "value": 55,
+   "unit": " DAYS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "24 OCT → 18 DEC"
+   ],
+   "bg_word": "BITE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க எண்ணினோம்: ஷூட்டிங் முடிஞ்சு தியேட்டருக்கு, வெறும் 55 நாள்.",
+   "voice_tg": "Naanga enninom: shooting mudinju theatrekku, verum 55 naal."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 6.0,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "LOVE BITE · 18 DEC",
+   "question": [
+    {
+     "text": "HORROR OR",
+     "size": 130
+    },
+    {
+     "text": "HA-HA? 🧛",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Santhanam · Selvin Raj Xavier",
+   "bg_word": "?",
+   "note": "IN CINEMAS 18 DEC",
+   "voice": "பயமுறுத்துமா, இல்ல சிரிக்க வைக்குமா? பதினெட்டாம் தேதி தெரியும்.",
+   "voice_tg": "Bayamuruthumaa, illa sirikka vaikkumaa? Padhinettaam thedhi theriyum."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Santhanam's horror comedy Love Bite, directed by Selvin Raj Xavier, opens in cinemas on 18 Dec.",
+   "The shoot wrapped in late October: by our count about 55 days from wrap to the big screen.",
+   "Ten days to go.",
+   "Figures: DT Next, The Hans India, News Today.",
+   "Poster: AGS Entertainment"
+  ],
+  "cover": "LOVE BITE · 18 DEC",
+  "slot": "12:30",
+  "first_comment": "Love Bite is a horror comedy, Santhanam's genre since the Dhilluku Dhuddu films.",
+  "hashtags": [
+   "#LoveBite",
+   "#Santhanam",
+   "#HorrorComedy",
+   "#TamilCinema"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 61
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: DT NEXT · THE HANS INDIA",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/love_bite_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Love Bite"
+   },
+   "credit": "Poster: AGS Entertainment",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/santhanam.jpg",
+   "fetch": {
+    "commons": "person:Santhanam (actor)"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Afternoon slot (AFTER WORK): the day's update from outside the top films, built from the checked release calendar (no hotter story with 2 sources left)."
+}
