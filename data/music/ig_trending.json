@@ -1,37 +1,117 @@
 {
- "updated": "2026-12-07 23:42 UTC",
+ "updated": "2026-12-08 10:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
   {
-   "id": "1171506905275014",
-   "title": "Naginiya Banke",
-   "artist": "Raushan Rohi, Khushi Kakkar",
-   "ms": 262546,
+   "id": "4809703539300125",
+   "title": "Bara Rangdar Va Hamar Marda",
+   "artist": "Sannu Kumar",
+   "ms": 204593,
    "trending": null,
    "type": "music",
-   "user": "singerraushanrohi",
-   "page": "https://www.instagram.com/reels/audio/1171506905275014/"
+   "user": "singersannukumar",
+   "page": "https://www.instagram.com/reels/audio/4809703539300125/"
   },
   {
-   "id": "1170173005870060",
-   "title": "Koi Ko Garib Ladko",
-   "artist": "Manraj Gurjar Didwari",
-   "ms": 349627,
+   "id": "1037784568591990",
+   "title": "Tur Deli Dil Ke Armanwa Ge",
+   "artist": "Aashish Yadav, Khushi Kakkar",
+   "ms": 284651,
    "trending": null,
    "type": "music",
-   "user": "aazad.gurjar__",
-   "page": "https://www.instagram.com/reels/audio/1170173005870060/"
+   "user": "singer_aashish_yadav6262",
+   "page": "https://www.instagram.com/reels/audio/1037784568591990/"
   },
   {
-   "id": "1796800074950696",
-   "title": "Mor Kareja Ho",
-   "artist": "Pawan Singh",
-   "ms": 163043,
+   "id": "1130023742829607",
+   "title": "फिर से उसी अंदाज़ में",
+   "artist": "SurRaaz Studios",
+   "ms": 66581,
    "trending": null,
    "type": "music",
-   "user": "singhpawan999",
-   "page": "https://www.instagram.com/reels/audio/1796800074950696/"
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/1130023742829607/"
+  },
+  {
+   "id": "2097023830925396",
+   "title": "Ishq Ka Qatl",
+   "artist": "Arijit Singh Bora",
+   "ms": 389050,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/2097023830925396/"
+  },
+  {
+   "id": "1525359779448353",
+   "title": "Hariye Jai",
+   "artist": "Satyhiut Ray",
+   "ms": 61204,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/1525359779448353/"
+  },
+  {
+   "id": "1428790485680470",
+   "title": "Haar Gyo M Tut Gyo Sawariya",
+   "artist": "Samay Singh Peelwal",
+   "ms": 443665,
+   "trending": null,
+   "type": "music",
+   "user": "samay_singh_peelwal_official",
+   "page": "https://www.instagram.com/reels/audio/1428790485680470/"
+  },
+  {
+   "id": "1724389032250986",
+   "title": "You & Me (ft. Preeti Kakas)",
+   "artist": "Khasa Aala Chahar, Komal Chaudhary, Dj Sky",
+   "ms": 187792,
+   "trending": null,
+   "type": "music",
+   "user": "khasa_aala_chahar",
+   "page": "https://www.instagram.com/reels/audio/1724389032250986/"
+  },
+  {
+   "id": "1741606800743834",
+   "title": "परण्या को चत पाडोसण प",
+   "artist": "Singer Krishan Patan",
+   "ms": 612307,
+   "trending": null,
+   "type": "music",
+   "user": "singer_krishan_patan__",
+   "page": "https://www.instagram.com/reels/audio/1741606800743834/"
+  },
+  {
+   "id": "1487969013284793",
+   "title": "Semada Ni Sajan",
+   "artist": "Rajni Dabhi",
+   "ms": 327154,
+   "trending": null,
+   "type": "music",
+   "user": "rajnidabhiofficial_0024",
+   "page": "https://www.instagram.com/reels/audio/1487969013284793/"
+  },
+  {
+   "id": "1198172454064918",
+   "title": "Naihar Nagariya",
+   "artist": "Madhukar Anand",
+   "ms": 264066,
+   "trending": null,
+   "type": "music",
+   "user": "anand.madhukar",
+   "page": "https://www.instagram.com/reels/audio/1198172454064918/"
+  },
+  {
+   "id": "1015015747550408",
+   "title": "कान्हा तुझे कहाँ मैं ढूँढूँ",
+   "artist": "Anju Kataria",
+   "ms": 334356,
+   "trending": null,
+   "type": "music",
+   "user": "anjukatariaofficial",
+   "page": "https://www.instagram.com/reels/audio/1015015747550408/"
   },
   {
    "id": "2606816276491766",
@@ -44,213 +124,133 @@
    "page": "https://www.instagram.com/reels/audio/2606816276491766/"
   },
   {
-   "id": "2381393532631270",
-   "title": "Sariya Lucknowa",
-   "artist": "Sanjay Yaduvanshi",
-   "ms": 206829,
+   "id": "1724405115969510",
+   "title": "Photo",
+   "artist": "Mann Deep, Sidhu Jajjal, Faqir Music",
+   "ms": 177750,
    "trending": null,
    "type": "music",
-   "user": "sanjayaduvanshi2",
-   "page": "https://www.instagram.com/reels/audio/2381393532631270/"
+   "user": "official_mann_deep",
+   "page": "https://www.instagram.com/reels/audio/1724405115969510/"
   },
   {
-   "id": "2341011176748716",
-   "title": "Sanwariyo Sona Ko Mandpiya Sona Ki",
-   "artist": "Om Vaishnav",
-   "ms": 265714,
-   "trending": null,
-   "type": "music",
-   "user": "singer_om_vaishnav_",
-   "page": "https://www.instagram.com/reels/audio/2341011176748716/"
-  },
-  {
-   "id": "1488116662897021",
-   "title": "Ye Kya Baat Hui (feat. Khushi Verma)",
-   "artist": "Bintu Pabra, Shiva Choudhary, Sihag Muzik, Navdeep Yadav",
-   "ms": 191176,
-   "trending": null,
-   "type": "music",
-   "user": "bintu_pabra",
-   "page": "https://www.instagram.com/reels/audio/1488116662897021/"
-  },
-  {
-   "id": "39420664717578502",
-   "title": "Gajar Ka Halwa",
-   "artist": "Pawan Bhargav",
-   "ms": 95381,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/39420664717578502/"
-  },
-  {
-   "id": "1741735660895073",
-   "title": "Badmashi",
-   "artist": "Bintu Pabra, Virat, Pradeep Solanki, Shiva Choudhary",
-   "ms": 177250,
-   "trending": null,
-   "type": "music",
-   "user": "bintu_pabra",
-   "page": "https://www.instagram.com/reels/audio/1741735660895073/"
-  },
-  {
-   "id": "1503725341612750",
-   "title": "Suta Rajau",
-   "artist": "Samar Singh",
-   "ms": 188000,
-   "trending": null,
-   "type": "music",
-   "user": "samarsinghh",
-   "page": "https://www.instagram.com/reels/audio/1503725341612750/"
-  },
-  {
-   "id": "1562235392239022",
-   "title": "What Is Bass",
-   "artist": "anonymous audio",
-   "ms": 64849,
+   "id": "996478148164721",
+   "title": "Vaqueira Desgarrada (feat. Maestro Z)",
+   "artist": "Diandra Costa",
+   "ms": 149574,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1649920116393803",
-   "title": "The Best Fit (Reels Sound - Listicle)",
-   "artist": "Indigoe",
-   "ms": 24299,
-   "trending": null,
-   "type": "music",
-   "user": "indigoemusic",
-   "page": null
-  },
-  {
-   "id": "1075231887305593",
-   "title": "Jeje (Instrumental)",
-   "artist": "Afro Sound Machine",
-   "ms": 171150,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "676553584164254",
-   "title": "Happy-Go-Lucky",
-   "artist": "Lyle Workman",
-   "ms": 220714,
-   "trending": null,
-   "type": "music",
-   "user": "lyle.workman",
-   "page": null
-  },
-  {
-   "id": "2916694515127399",
-   "title": "Easy On Me",
-   "artist": "Jonny Houlihan",
-   "ms": 246613,
-   "trending": null,
-   "type": "music",
-   "user": "jonnyhoulihan",
-   "page": null
-  },
-  {
-   "id": "677025967445830",
-   "title": "Suroor",
-   "artist": "Brinda",
-   "ms": 199250,
-   "trending": null,
-   "type": "music",
-   "user": "brindasmi",
-   "page": null
-  },
-  {
-   "id": "1313670712842752",
-   "title": "Communion",
-   "artist": "Azam Ali",
-   "ms": 236555,
-   "trending": null,
-   "type": "music",
-   "user": "azamaliofficial",
-   "page": null
-  },
-  {
-   "id": "1632814590508215",
-   "title": "Maati (feat. Chris Votek)",
-   "artist": "Dhruv Goel",
-   "ms": 148342,
-   "trending": null,
-   "type": "music",
-   "user": "dhruvgoel",
-   "page": null
-  },
-  {
-   "id": "2383094891892284",
-   "title": "O Come O Come Emmanuel (Latin Version)",
-   "artist": "Ecklectic Music",
-   "ms": 188768,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "3643998675736463",
-   "title": "J Pop Memories",
-   "artist": "bbox",
-   "ms": 164046,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "553484021168596",
-   "title": "Punjab",
-   "artist": "stereogully",
-   "ms": 132865,
-   "trending": null,
-   "type": "music",
-   "user": "stereogully",
-   "page": null
-  },
-  {
-   "id": "737330485256927",
-   "title": "Squish It",
-   "artist": "PiNKSHGRFNGR",
-   "ms": 156360,
-   "trending": null,
-   "type": "music",
-   "user": "pinkshgrfngr",
-   "page": null
-  },
-  {
-   "id": "1035303666061396",
-   "title": "Boom Bap",
+   "id": "2080957282628377",
+   "title": "You Know You Wanna",
    "artist": "Lightbox Music",
-   "ms": 68043,
+   "ms": 63636,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1524000175073376",
-   "title": "Guitars Down River",
+   "id": "1076019824375529",
+   "title": "Fuego! (Instrumental)",
+   "artist": "Giulio Cercato",
+   "ms": 113290,
+   "trending": null,
+   "type": "music",
+   "user": "giuliocercato",
+   "page": null
+  },
+  {
+   "id": "1069155102760244",
+   "title": "Getting Worried",
+   "artist": "Vestevent",
+   "ms": 63585,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1070202782328321",
+   "title": "Fog City Drip",
+   "artist": "Magnetic Sirens",
+   "ms": 62634,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1136738330646812",
+   "title": "Same",
+   "artist": "Global Genius",
+   "ms": 189550,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "1156776545807979",
+   "title": "Amor Fati Remix (Azam Ali)",
+   "artist": "Sleeping Lion",
+   "ms": 220410,
+   "trending": null,
+   "type": "music",
+   "user": "sleepinglionmusic",
+   "page": null
+  },
+  {
+   "id": "1265020142291183",
+   "title": "One Chance (Instrumental)",
+   "artist": "Tony Dark Eyes",
+   "ms": 151485,
+   "trending": null,
+   "type": "music",
+   "user": "tonydarkeyes",
+   "page": null
+  },
+  {
+   "id": "1163667331866237",
+   "title": "Kairo Sill Man Jan Faa",
+   "artist": "Mike Block",
+   "ms": 191400,
+   "trending": null,
+   "type": "music",
+   "user": "blockcello",
+   "page": null
+  },
+  {
+   "id": "773435218029489",
+   "title": "Settle Up",
    "artist": "Lance Taber",
-   "ms": 185537,
+   "ms": 231710,
    "trending": null,
    "type": "music",
    "user": "lancetaber",
    "page": null
   },
   {
-   "id": "2497840700730096",
-   "title": "The Voyage",
-   "artist": "Summer Islands",
-   "ms": 89560,
+   "id": "1707383173817754",
+   "title": "Ready To Pounce",
+   "artist": "Jim Hustwit",
+   "ms": 63800,
    "trending": null,
    "type": "music",
    "user": null,
+   "page": null
+  },
+  {
+   "id": "1723877611365392",
+   "title": "Today Was A Good Day",
+   "artist": "CaroMia",
+   "ms": 171040,
+   "trending": null,
+   "type": "music",
+   "user": "caromia_music",
    "page": null
   }
  ],
@@ -321,9 +321,9 @@
    "film": "Moonwalk",
    "why": "A.R. Rahman; 24.8 lakh views, 4.6x the usual pace (news watch, 6 Dec); film out 24 Dec",
    "search": "Mayile Moonwalk",
-   "id": "29584085361225554",
-   "title": "Mayile A.R.Rahman song from Moonwalk",
-   "artist": "shwin_vibes"
+   "id": "26108321252152724",
+   "title": "Mayile- Moon walk Vsharp",
+   "artist": "vsharptheband"
   },
   {
    "song": "Gujili Masthu",
@@ -370,34 +370,33 @@
    "Winter In Delhi (feat. Nuno Silva) · Dhruv Goel",
    "Pyar Ka Kalma (Instrumental) · Prateek Gandhi",
    "Knockout · Adam Griffith",
-   "Arabic Guitar · Giulio Cercato"
+   "Dil Aasmaan · Saee Tembhekar"
   ],
   "search 'Anirudh'": [
    "Vayam · Satish Raghunathan",
-   "All My Life · Global Genius",
    "Velvet · stereogully",
    "Friday The 13th (feat. dark eyes, 31 Ronin) (Reels Sound - L",
+   "Tera Mera Saath (feat. Ishita Sinha) · Sashank Navaladi",
    "Dark (Slowed) · Tony Dark Eyes",
    "Real Life · Giulio Cercato",
-   "Fun In The Sun · SIMRIT",
-   "Aura (feat. dark eyes) · Tony Dark Eyes"
+   "Aura (feat. dark eyes) · Tony Dark Eyes",
+   "Fun In The Sun · SIMRIT"
   ],
   "search 'Kuthu'": [
-   "Vaa Nanba (feat. Lokeshwaran) · Jose Franklin",
    "Move · LAVLO"
   ],
   "search 'Tamil mass BGM'": [
    "Peaceful Piano · Dr. Pheel",
+   "Hold Me Down · Giulio Cercato",
    "Friday The 13th (feat. dark eyes, 31 Ronin) (Reels Sound - L",
-   "New Horizons · Giulio Cercato",
    "Flip Flip · Tupakeys",
    "Dark (Slowed) · Tony Dark Eyes",
+   "New Horizons · Giulio Cercato",
    "Traka (Instrumental) · Tony Dark Eyes",
-   "Big Screen Blockbuster · Global Genius",
-   "New Beginnings · Dhruv Goel"
+   "Big Screen Blockbuster · Global Genius"
   ],
   "search 'Kollywood'": [
-   "Vaanam (feat. Kamalaja Rajagopalan) · Vijay Karthigeyan"
+   "All Night Long (Instrumental) · Tony Dark Eyes"
   ],
   "music trending": {
    "keys": [
@@ -405,18 +404,18 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"1171506905275014\", \"duration_in_ms\": 262546, \"title\": \"Naginiya Banke\", \"display_artist\": \"Raushan Rohi, Khushi Kakkar\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/1171506905275014/\", \"ig_username\": \"singerraushanrohi\", \"is_ads_eligible\": false}",
+   "first": "{\"audio_id\": \"4809703539300125\", \"duration_in_ms\": 204593, \"title\": \"Bara Rangdar Va Hamar Marda\", \"display_artist\": \"Sannu Kumar\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/4809703539300125/\", \"ig_username\": \"singersannukumar\", \"is_ads_eligible\": false}",
    "titles": [
-    "Naginiya Banke",
-    "Koi Ko Garib Ladko",
-    "Mor Kareja Ho",
-    "Ham Rangdar Hamar Bap Rangdar",
-    "Sariya Lucknowa",
-    "Sanwariyo Sona Ko Mandpiya Sona Ki",
-    "Ye Kya Baat Hui (feat. Khushi Verma)",
-    "Gajar Ka Halwa",
-    "Badmashi",
-    "Suta Rajau"
+    "Bara Rangdar Va Hamar Marda",
+    "Tur Deli Dil Ke Armanwa Ge",
+    "फिर से उसी अंदाज़ में",
+    "Ishq Ka Qatl",
+    "Hariye Jai",
+    "Haar Gyo M Tut Gyo Sawariya",
+    "You & Me (ft. Preeti Kakas)",
+    "परण्या को चत पाडोसण प",
+    "Semada Ni Sajan",
+    "Naihar Nagariya"
    ]
   },
   "music 'Monica'": {
@@ -424,15 +423,15 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwG1ntpD&_nc_oc=AdqtokKcG7PsE_ewIrIzeqt7lfPTJKMuEgv_CzeSOMuayHVsFwuW_PmI_b1eqQsevEk&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=eRg3y7x0FNF2QIzx67YplQ&oh=00_AQVirxdKVGGD12X38D4W6ZCuaUn",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwFpMTeZ&_nc_oc=AdpSn3eLMXDF_QFxe0-NiaVe6WUA6jYzp7dOpqxfyZP7ksCloE0dnapsKGy7WC2Zjlw&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=5RI6z3jbt32l0flSYKiEHA&oh=00_AQXSj_7tyUsnqzinRNgXBplnycH",
    "titles": [
     "Fun Factory",
+    "Beautiful",
     "Mostly Sunny (Instrumental)",
     "Children's Playground (Reels Sound - Pho",
     "Over and Over (Instrumental)",
-    "Being Me",
+    "I Wanna",
     "Birthday Wish",
-    "Na Jaane Kyun (feat. Ishita Sinha)",
     "William Tell Overture",
     "We Can Make It (feat. Erika Davies)",
     "Skylight"
@@ -444,7 +443,7 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"28905491045797035\", \"duration_in_ms\": 20000, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/28905491045797035/\", \"ig_username\": \"merajhepy\"}",
+   "first": "{\"audio_id\": \"29359114597064991\", \"duration_in_ms\": 36000, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/29359114597064991/\", \"ig_username\": \"punamkumari_077\"}",
    "titles": [
     "Original audio",
     "Original audio",
@@ -452,8 +451,8 @@
     "Original audio",
     "Original audio",
     "Original audio",
-    "Original audio",
-    "Original audio",
+    "મેલડી માવતર મેલડી �",
+    "Manwa Laage - Radha Krishna Version",
     "Original audio",
     "Original audio"
    ]
@@ -893,6 +892,21 @@
    "trending": false
   },
   {
+   "id": "3180983265388837",
+   "title": "Overdrive (Instrumental)",
+   "by": "Giulio Cercato",
+   "song": "",
+   "kind": "beat",
+   "band": "full",
+   "moods": [
+    "hype",
+    "mass",
+    "action"
+   ],
+   "seconds": 137,
+   "trending": false
+  },
+  {
    "id": "1628848314386700",
    "title": "Memphis Tires (Instrumental)",
    "by": "Company Money",
@@ -905,6 +919,21 @@
     "action"
    ],
    "seconds": 177,
+   "trending": false
+  },
+  {
+   "id": "1360431568466923",
+   "title": "I Like It Like That (Instrumental)",
+   "by": "GEEZ",
+   "song": "",
+   "kind": "beat",
+   "band": "full",
+   "moods": [
+    "hype",
+    "mass",
+    "action"
+   ],
+   "seconds": 191,
    "trending": false
   },
   {
@@ -923,21 +952,6 @@
    "trending": false
   },
   {
-   "id": "263212660001549",
-   "title": "It's All Good (Instrumental)",
-   "by": "Global Genius",
-   "song": "",
-   "kind": "beat",
-   "band": "full",
-   "moods": [
-    "hype",
-    "mass",
-    "action"
-   ],
-   "seconds": 166,
-   "trending": false
-  },
-  {
    "id": "1846059299408059",
    "title": "Traka (Instrumental)",
    "by": "Tony Dark Eyes",
@@ -950,36 +964,6 @@
     "action"
    ],
    "seconds": 121,
-   "trending": false
-  },
-  {
-   "id": "1392368834824673",
-   "title": "Slow It Down (Instrumental)",
-   "by": "Deuxhyun",
-   "song": "",
-   "kind": "beat",
-   "band": "full",
-   "moods": [
-    "hype",
-    "mass",
-    "action"
-   ],
-   "seconds": 137,
-   "trending": false
-  },
-  {
-   "id": "473815599863496",
-   "title": "Glass Piano",
-   "by": "Ella Joy Meir",
-   "song": "",
-   "kind": "beat",
-   "band": "full",
-   "moods": [
-    "hype",
-    "mass",
-    "action"
-   ],
-   "seconds": 164,
    "trending": false
   }
  ]
