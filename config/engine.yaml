@@ -256,6 +256,19 @@ voice:
   pitch: "-2Hz"
   microsoft_prefixes: ["ta-", "en-", "hi-"]          # a voice name that starts like this is a Microsoft voice
   smoke_text: "வணக்கம். இது iNiKKi Reels குரல் சோதனை."
+  # Studio voice (AGENT.md 4.4, Harish 9 Dec): the free voice coached to speak like a storyteller in a studio, measured
+  # against our ElevenLabs takes: pauses between phrases, a wider melody, key words lifted, warmth and air.
+  # Off until Harish has heard the samples. A plan or screen may name a mood ("mood": "suspense").
+  studio:
+    on: false
+    mood: narrator
+    moods:          # rate/pitch: the free voice's own; melody: how much wider the tune (1 = as is); pause: x the phrase pauses
+      narrator:  { rate: "+30%", pitch: "-2Hz", melody: 1.4,  pause: 1.0, max_words: 6, emphasis_db: 4.0, warmth_db: 2.0, air_db: 2.5 }
+      suspense:  { rate: "+18%", pitch: "-6Hz", melody: 1.25, pause: 1.5, max_words: 4, emphasis_db: 3.0, warmth_db: 3.0, air_db: 1.5 }
+      hype:      { rate: "+40%", pitch: "+2Hz", melody: 1.5,  pause: 0.6, max_words: 7, emphasis_db: 5.0, warmth_db: 1.5, air_db: 3.5 }
+      calm:      { rate: "+22%", pitch: "-3Hz", melody: 1.2,  pause: 1.2, max_words: 6, emphasis_db: 2.0, warmth_db: 3.0, air_db: 2.0 }
+      reveal:    { rate: "+24%", pitch: "-4Hz", melody: 1.45, pause: 1.3, max_words: 5, emphasis_db: 5.0, warmth_db: 2.5, air_db: 2.5, final_pause: 0.4 }
+      emotional: { rate: "+18%", pitch: "-4Hz", melody: 1.3,  pause: 1.4, max_words: 5, emphasis_db: 2.5, warmth_db: 3.5, air_db: 1.5 }
   elevenlabs:
     base: "https://api.elevenlabs.io"
     key_names: [ELEVENLABS_API_KEY, ELEVEN_LABS_API_KEY, ELEVENLABS_KEY, ELEVEN_API_KEY, XI_API_KEY]   # the first one set is used
