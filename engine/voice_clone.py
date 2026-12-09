@@ -1,6 +1,5 @@
-"""Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY: makes sample lines for him to hear.
-
-The Engine does not speak with this voice while config/voice-clone.yaml enabled is false (Harish approves first).
+"""Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4): the main voice of every reel since 9 Dec (batch, below),
+and the test job that makes sample lines for him to hear (config/voice-clone.yaml enabled false: the Engine never uses it).
 Run by the voice-clone workflow (by itself when its code or settings change), never on a schedule:
   python -m engine.voice_clone --space   fast and free first: AI4Bharat's Space (shared graphics card)
   python -m engine.voice_clone --local   the lines still missing, with the same model on this computer (free, slower)
@@ -10,6 +9,7 @@ Exit 3 from --space means some lines are still missing (the workflow then instal
 The recording and its transcript live only in Drive voice-clone/ (the repository is public: CLAUDE.md rule 10).
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -187,3 +187,139 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------- the Engine's main voice (Harish approved, 9 Dec)
+# The model runs in its own Python (CLONE_PY, set up by the make jobs from requirements-voice-clone-local.txt), through
+# engine/clone_speak.py, so its packages never touch the reel maker's. No CLONE_PY: the backup voice speaks.
+
+SPEAKER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "clone_speak.py")
+_REF = {}
+
+
+def on():
+    return bool(CFG.get("enabled")) and bool(os.environ.get("CLONE_PY"))
+
+
+def tone(plan):
+    """deeper or higher: the plan's own choice ("voice": {"tone": ...}), else its mood, else its series, else the default."""
+    tones = CFG.get("tones") or {}
+    t = str((plan or {}).get("tone") or "").lower()
+    if t in tones:
+        return t
+    mood = str((plan or {}).get("mood") or "").lower()
+    if any(m in mood for m in CFG.get("deeper_moods") or []):
+        return "deeper"
+    if any(m in mood for m in CFG.get("higher_moods") or []):
+        return "higher"
+    if str((plan or {}).get("series") or "") in (CFG.get("deeper_series") or []):
+        return "deeper"
+    return CFG.get("default_tone", "higher")
+
+
+def words_even(text, secs):
+    """The clone gives no word times: each word gets a share of the line by its length (subtitles and cues follow)."""
+    toks = [w.strip(".,!?;:\"'“”‘’()[]…-–—|") for w in str(text).split()]
+    toks = [w for w in toks if w]
+    total = sum(len(w) + 1 for w in toks) or 1
+    out, t = [], 0.0
+    for w in toks:
+        d = secs * (len(w) + 1) / total
+        out.append({"w": w, "t": round(t, 3), "d": round(max(0.05, d * 0.92), 3)})
+        t += d
+    return out
+
+
+def reference(drive, workdir):
+    """The voice sample (the recording's first seconds, cut) and its words, once per job."""
+    if _REF.get("ref") and os.path.exists(_REF["ref"]):
+        return _REF["ref"], _REF["text"]
+    fid = drive.folder(CFG["drive_folder"], create=False)
+    rec = drive.find_child(fid, CFG["recording"]) if fid else None
+    tr = drive.find_child(fid, CFG["transcript"]) if fid else None
+    if not rec or not tr:
+        raise RuntimeError(f"the voice recording is missing from Drive {CFG['drive_folder']}/")
+    os.makedirs(workdir, exist_ok=True)
+    full = drive.download(rec["id"], os.path.join(workdir, "recording" + os.path.splitext(CFG["recording"])[1]))
+    a, b = float(CFG["ref_from"]), float(CFG["ref_to"])
+    ref = os.path.join(workdir, "ref.wav")
+    subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", full, "-ss", str(a), "-to", str(b), "-ac", "1",
+                    "-ar", str(CFG.get("sample_rate", 24000)), ref], check=True)
+    os.remove(full)
+    _REF.update(ref=ref, text=ref_text(parse_transcript(drive.read_bytes(tr["id"]).decode("utf-8")), a, b))
+    return _REF["ref"], _REF["text"]
+
+
+def finish(raw, out, semitones):
+    """One change, once: the clone's line trimmed at its edges, its pitch moved by resampling, its speed set to `speed`."""
+    sr = int(CFG.get("sample_rate", 24000))
+    p = 2 ** (float(semitones) / 12)
+    trim = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
+    tempo = float(CFG.get("speed", 1.25)) / p
+    for rs in (":resampler=soxr:precision=28", ""):              # the clean resampler when this ffmpeg has it
+        af = f"{trim},asetrate={sr}*{p:.6f},aresample={sr}{rs},atempo={tempo:.6f}"
+        r = subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), "-c:a", "pcm_s16le", out])
+        if r.returncode == 0:
+            return out
+    raise RuntimeError("the voice line could not be finished")
+
+
+def _seconds(path):
+    r = subprocess.run([_ffmpeg(), "-i", path, "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r"time=(\d+):(\d+):(\d+(?:\.\d+)?)", r.stderr or "")
+    h, mi, s = m[-1] if m else (0, 0, 0)
+    return int(h) * 3600 + int(mi) * 60 + float(s)
+
+
+def batch(plan, outdir, drive=None, reel_id=None):
+    """Every line of a reel in Harish's voice. → {"ok", "provider": "clone", "tone", "clips": [{"line","file","seconds","words"}]}
+    or {"ok": False, "error"}. Lines made before (Drive work/voice-cache) are reused; one failed line fails the reel (one voice per reel)."""
+    if not CFG.get("enabled"):
+        return {"ok": False, "error": "our cloned voice is switched off (config/voice-clone.yaml)"}
+    if not os.environ.get("CLONE_PY"):
+        return {"ok": False, "error": "our cloned voice is not set up on this job"}
+    from . import voice as V
+    os.makedirs(outdir, exist_ok=True)
+    tn = tone(plan)
+    semis = (CFG.get("tones") or {}).get(tn, 0)
+    texts = [str(l["text"]).strip() for l in plan["lines"]]
+    seed = int(hashlib.md5(str(reel_id or "reel").encode()).hexdigest()[:7], 16)           # same plan, same reel (rule 2)
+    clips, todo = [], []
+    for i, t in enumerate(texts):
+        key = hashlib.md5(json.dumps([t, CFG.get("model"), CFG.get("recording"), CFG.get("ref_from"), CFG.get("ref_to"), semis,
+                                      CFG.get("speed")], ensure_ascii=False).encode()).hexdigest()[:20]
+        name = f"clone_{key}.wav"
+        out = os.path.join(outdir, name)
+        clips.append({"line": i, "file": out, "name": name})
+        if not (os.path.exists(out) and os.path.getsize(out) > 1000 and os.path.exists(out + ".json")) and not V._cache_get(drive, name, out):
+            todo.append(i)
+    if todo:
+        try:
+            ref, rtext = reference(drive, os.path.join(outdir, "_ref"))
+        except Exception as e:
+            return {"ok": False, "error": f"the voice sample could not be read ({str(e)[:120]})"}
+        job = {"model": CFG["model"], "ref": ref, "ref_text": rtext, "sample_rate": int(CFG.get("sample_rate", 24000)),
+               "lines": [{"text": texts[i], "out": clips[i]["file"] + ".raw.wav", "seed": seed + i} for i in todo]}
+        jp = os.path.join(outdir, "job.json")
+        with open(jp, "w", encoding="utf-8") as f:
+            json.dump(job, f, ensure_ascii=False)
+        try:
+            subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=int(CFG.get("max_seconds_per_reel", 1200)))
+        except subprocess.TimeoutExpired:
+            return {"ok": False, "error": "our cloned voice took too long on this job"}
+        except Exception as e:
+            return {"ok": False, "error": f"our cloned voice did not answer ({str(e)[:120]})"}
+        for i in todo:
+            c = clips[i]
+            if not os.path.exists(c["file"] + ".raw.wav"):
+                return {"ok": False, "error": f"our cloned voice could not say line {i + 1}"}
+            finish(c["file"] + ".raw.wav", c["file"], semis)
+            os.remove(c["file"] + ".raw.wav")
+            with open(c["file"] + ".json", "w", encoding="utf-8") as f:
+                json.dump(words_even(texts[i], _seconds(c["file"])), f, ensure_ascii=False)
+            V._cache_put(drive, c["name"], c["file"])
+    out = []
+    for c in clips:
+        with open(c["file"] + ".json", encoding="utf-8") as f:
+            out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": _seconds(c["file"]), "words": json.load(f)})
+    return {"ok": True, "provider": "clone", "tone": tn, "reused": len(texts) - len(todo), "clips": out}

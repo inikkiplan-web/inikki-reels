@@ -263,13 +263,13 @@ def usage(ctl, drive, money_card):
     from .voice import NO_KEY
     real = [r for r in v.get("recent") or [] if r.get("why") != NO_KEY]        # the automatic look check runs without the key: not a reel
     if v.get("recent"):
-        reels = {p: len({r.get("reel_id") for r in real if r.get("voice") == p}) for p in ("elevenlabs", "microsoft")}
+        reels = {p: len({r.get("reel_id") for r in real if r.get("voice") == p}) for p in ("clone", "elevenlabs", "microsoft")}
     el = reels.get("elevenlabs", 0)
     per_reel = round(v.get("credits_by_engine", 0) / el) if el else None
     now = status.now()
     voice = {"main": (ctl.settings.get("voice") or {}).get("provider"), "now": v.get("provider_now"), "used": sub.get("used"), "limit": sub.get("limit"),
              "left": sub.get("left"), "resets": sub.get("resets"), "tier": sub.get("tier"), "read": sub.get("read"),
-             "reels_elevenlabs": el, "reels_microsoft": reels.get("microsoft", 0), "per_reel": per_reel,
+             "reels_clone": reels.get("clone", 0), "reels_elevenlabs": el, "reels_microsoft": reels.get("microsoft", 0), "per_reel": per_reel,
              "covers_reels": int(sub["left"] / per_reel) if per_reel and sub.get("left") is not None else None,
              "reused_lines": v.get("lines_reused"), "last_backup": next((r for r in real if r.get("voice") == "microsoft" and r.get("why")), None)}
     try:
@@ -537,8 +537,8 @@ def text(P):
     elif r.get("forecast"):
         L.append(f"Runner minutes are heading for {r['forecast']} of {r.get('limit')} by month end ({r.get('stage')})." + (f" At this pace they run out on {r['runs_out']}." if r.get("runs_out") else ""))
     if v.get("limit"):
-        n_el, n_ms = v.get("reels_elevenlabs", 0), v.get("reels_microsoft", 0)
-        L.append(f"Voice: ElevenLabs {v.get('used')} of {v.get('limit')} credits used, new credits on {v.get('resets')} · this month {n_el} reel{'s' if n_el != 1 else ''} with ElevenLabs, {n_ms} with the Microsoft backup")
+        n_cl, n_el, n_ms = v.get("reels_clone", 0), v.get("reels_elevenlabs", 0), v.get("reels_microsoft", 0)
+        L.append(f"Voice: this month {n_cl} reel{'s' if n_cl != 1 else ''} in our own voice, {n_el} with ElevenLabs, {n_ms} with the Microsoft backup · ElevenLabs {v.get('used')} of {v.get('limit')} credits used, new credits on {v.get('resets')}")
     if m.get("per_reel"):
         L.append(f"Per posted reel this month ({m.get('posted_month')} reels): ₹{m['per_reel'].get('images_inr')} images · {m['per_reel'].get('runner_min', '?')} runner minutes")
     t = m.get("thinking") or {}

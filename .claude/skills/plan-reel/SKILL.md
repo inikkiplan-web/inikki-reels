@@ -32,7 +32,7 @@ graphics from niches/tamil-cinema/motion_library.md → pictures last → music 
   "fallback": "<the actor's free photo asset>"}) → ONE playful scene → at most one `number` → end, about 22-32 s. The Engine
   draws the clean look from 7 Dec (no "burst" needed, no crop on a poster). Every screen speaks: Tamil
   "voice" + Tanglish "voice_tg" (same word count), our take in 6-12 words, never reading the screen; "voice": {"on": true,
-  "provider": "microsoft", "voice": "ta-IN-ValluvarNeural"}. lead.finding: our own number that no source states. The
+  "provider": "microsoft", "voice": "ta-IN-ValluvarNeural"} (Harish's own voice speaks it; add "tone": "deeper" for an important topic, "higher" for a light one, or leave it out). lead.finding: our own number that no source states. The
   title: "film_name" typed by us, 2 short lines in capitals with a hype word and one emoji, "burst",
   and "number" {value, unit, money, decimals}: our own number is the hero. A versus angle: title.vs (left and right names, no images).
   Scene (templates/README.md, bulletin) by the story: head to head → match, fight or tug (1-3 rounds, names ≤10,

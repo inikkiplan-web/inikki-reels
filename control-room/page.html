@@ -518,7 +518,7 @@ const openBlk = new Set(store("blk", ["structure"]));
 const show = v => v === true ? "on" : v === false ? "off" : Array.isArray(v) ? v.join(" · ") : v && typeof v === "object" ? Object.entries(v).map(([k, x]) => `${k}: ${typeof x === "object" ? JSON.stringify(x) : x}`).join(" · ") : v == null || v === "" ? "—" : String(v);
 const raw = v => v == null ? "" : Array.isArray(v) ? v.join("\n") : typeof v === "object" ? JSON.stringify(v) : String(v);
 const rawf = (f, v) => f.type === "range" && Array.isArray(v) ? v.join(", ") : raw(v);
-const NICE = { elevenlabs: "ElevenLabs", microsoft: "Microsoft", autopilot: "Autopilot", check_in: "Check-in", hands_on: "Hands-on", best: "Best", economy: "Economy",
+const NICE = { clone: "Our own voice", auto: "Auto", deeper: "Deeper", higher: "Higher", elevenlabs: "ElevenLabs", microsoft: "Microsoft", autopilot: "Autopilot", check_in: "Check-in", hands_on: "Hands-on", best: "Best", economy: "Economy",
   draft: "Draft", trial: "Trial", live: "Live", retired: "Retired", case_by_case: "Case by case", none_when_music_only: "None when music only", tamil_tanglish_subtitles: "Tamil + Tanglish" };
 const nice = (o, key) => NICE[o] || (key === "voice.speed" || (key || "").endsWith("speed") ? o + "×" : String(o));
 const voiceName = v => (FW().voice_labels || {})[v] || v;
@@ -655,7 +655,7 @@ function vUsage() {
     <div class="card"><div class="sub">GitHub runner minutes${r.month ? " · " + esc(r.month) : ""}</div>${r.free ? runnerFree(r) : runnerCapped(r, st, big)}
     <div class="card"><div class="sub">Voice · ElevenLabs credits${v.tier ? " · " + esc(v.tier) + " plan" : ""}</div>${big(v.used, v.limit, "credits")}${bar2(v.limit ? v.used / v.limit * 100 : 0)}
       <div><span class="dot ${v.now === "microsoft" ? "amber" : "green"}"></span>Main voice: ${esc(v.main || "—")}${v.now ? ` · last reel spoken by ${esc(v.now)}` : ""}</div>
-      <div class="sub">${v.resets ? `New credits on ${esc(v.resets)}. ` : ""}This month: ${num(v.reels_elevenlabs || 0)} reel${v.reels_elevenlabs === 1 ? "" : "s"} with ElevenLabs${v.per_reel ? ` (about ${num(v.per_reel)} credits each)` : ""}, ${num(v.reels_microsoft || 0)} with the Microsoft backup.${v.covers_reels != null ? ` The credits left cover about <b>${num(v.covers_reels)}</b> more reels.` : ""}</div>
+      <div class="sub">${v.resets ? `New credits on ${esc(v.resets)}. ` : ""}This month: ${num(v.reels_clone || 0)} reel${v.reels_clone === 1 ? "" : "s"} in our own voice, ${num(v.reels_elevenlabs || 0)} with ElevenLabs${v.per_reel ? ` (about ${num(v.per_reel)} credits each)` : ""}, ${num(v.reels_microsoft || 0)} with the Microsoft backup.${v.covers_reels != null ? ` The credits left cover about <b>${num(v.covers_reels)}</b> more reels.` : ""}</div>
       ${v.enough === false ? `<div class="banner bad">At this pace the credits end before ${esc(v.resets)}; the rest of the reels would use the Microsoft voice. Economy quality (Setup) uses about half.</div>` : ""}
       ${v.last_backup ? `<div class="sub">Last time the backup spoke: ${esc(v.last_backup.at || "")} · ${esc(v.last_backup.why || "")}</div>` : ""}
       <div class="sub">Every line is recorded once and kept${v.reused_lines ? ` (${num(v.reused_lines)} lines reused, free)` : ""}: a retry or a word change never pays twice.</div></div></div>

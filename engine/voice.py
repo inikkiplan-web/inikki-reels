@@ -1,4 +1,4 @@
-"""Voice (AGENT.md 4.4). Main voice: ElevenLabs. Backup, always kept: Microsoft, through Harish's tools/voice_tool.py
+"""Voice (AGENT.md 4.4). Main voice: Harish's own (cloned, engine/voice_clone.py, 9 Dec); backups ElevenLabs, then Microsoft, through Harish's tools/voice_tool.py
 (call it, never rewrite it). Which one speaks is a setting (config/agent.yaml `voice`, a series' `voice_cfg`, or a plan).
 
 One take, never two drafts: every line is recorded once and kept by its exact words (Drive work/voice-cache), so a
@@ -23,7 +23,7 @@ from . import status
 TOOL = str(ROOT / ENGINE["voice"]["tool"])
 CACHE_FOLDER = "work/voice-cache"
 NO_KEY = "no ElevenLabs key on this job"        # only test runs (the automatic look check) render without the key
-PROVIDERS = ("elevenlabs", "microsoft")
+PROVIDERS = ("clone", "elevenlabs", "microsoft")      # clone: Harish's own voice (engine/voice_clone.py, 9 Dec)
 
 
 # ---------------------------------------------------------------- settings
@@ -376,12 +376,21 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
 
 # ---------------------------------------------------------------- one reel's voice
 def order(want=None, drive=None):
-    """Which voice first, which second. `want` is a plan's or a series' own choice; else Harish's setting; else the file."""
+    """Which voice first, then the backups. `want` is a plan's or a series' own choice; else Harish's setting; else the file.
+    Harish, 9 Dec: his own voice first, ElevenLabs then Microsoft as backups. Plans write "microsoft" to mean "a free voice";
+    while his own voice is the main voice it speaks those too (it is free). Microsoft is always the last backup."""
     lv = live(drive)
-    first = str(want or lv.get("provider") or cfg().get("provider") or "elevenlabs").lower()
-    first = first if first in PROVIDERS else "elevenlabs"
-    backup = str(lv.get("backup") or cfg().get("backup") or "microsoft").lower()
-    return [first] + ([backup] if backup in PROVIDERS and backup != first else [])
+    main = str(lv.get("provider") or cfg().get("provider") or "elevenlabs").lower()
+    first = str(want or main).lower()
+    if main == "clone" and first == "microsoft":
+        first = "clone"
+    first = first if first in PROVIDERS else (main if main in PROVIDERS else "elevenlabs")
+    out = [first]
+    for b in list(lv.get("backups") or cfg().get("backups") or []) + [lv.get("backup") or cfg().get("backup") or "microsoft", "microsoft"]:
+        b = str(b).lower()
+        if b in PROVIDERS and b not in out:
+            out.append(b)
+    return out
 
 
 def job_drive():
@@ -424,11 +433,52 @@ def pace_block(need, sub, drive):
 
 
 def main_voice(plan, outdir, drive=None, reel_id=None):
-    """The ElevenLabs take of a reel's lines, when ElevenLabs is the voice to use and it answers.
-    → (result or None, why). None means: the Microsoft voice speaks this reel; `why` says why in plain words."""
-    first = order(plan.get("provider"), drive)[0]
-    if first != "elevenlabs":
-        return None, None
+    """The reel's lines in the first voice that answers, before the Microsoft backup: Harish's own voice, then ElevenLabs
+    (in the order of order()). → (result or None, why). None means: the Microsoft voice speaks this reel; `why` says why.
+    One voice per reel: a voice that cannot say every line hands the whole reel on."""
+    whys = []
+    for prov in order(plan.get("provider"), drive):
+        if prov == "microsoft":
+            break
+        if prov == "clone":
+            r = clone_voice(plan, os.path.join(os.path.dirname(outdir.rstrip(os.sep)) or ".", "clone"), drive, reel_id)
+        else:
+            r, why = eleven_voice(plan, outdir, drive, reel_id)
+            if why:
+                whys.append(why)
+        if r and r.get("ok"):
+            if whys:
+                r["note"] = f"{NAMES.get(prov, prov)} spoke this reel: {'; '.join(whys)}."
+            return r, None
+        if r and r.get("error"):
+            whys.append(r["error"])
+    return None, "; ".join(whys) or None
+
+
+NAMES = {"clone": "Our own voice", "elevenlabs": "ElevenLabs", "microsoft": "The Microsoft voice"}
+
+
+def clone_voice(plan, outdir, drive=None, reel_id=None):
+    """Harish's own voice (engine/voice_clone.py). → the result, ok or not (its error says why in plain words)."""
+    try:
+        from . import voice_clone as VC
+        t = str(live(drive).get("clone_tone") or "auto").lower()
+        p = dict(plan, tone=plan.get("tone") or (t if t != "auto" else None))       # the Control Room's tone, unless the plan chose
+        r = VC.batch(p, outdir, drive, reel_id)
+    except Exception as ex:                                   # fail soft: the next voice speaks (CLAUDE.md rule 4)
+        r = {"ok": False, "error": f"our cloned voice failed ({str(ex)[:120]})"}
+    if r.get("ok"):
+        try:
+            note_use(drive, "clone", reel_id, 0, r.get("reused", 0))
+        except Exception:
+            pass
+    else:
+        print(f"voice: our own voice did not record ({r.get('error')})", file=sys.stderr)
+    return r
+
+
+def eleven_voice(plan, outdir, drive=None, reel_id=None):
+    """The ElevenLabs take of a reel's lines. → (result or None, why)."""
     sub, lv, p = subscription(), live(drive), dict(plan)
     if not p.get("voice") or str(p["voice"]).startswith(tuple(cfg().get("microsoft_prefixes") or ["ta-", "en-"])):
         p["voice"] = plan.get("elevenlabs_voice") or lv.get("elevenlabs_voice")     # a Microsoft name in a plan is for the backup only
