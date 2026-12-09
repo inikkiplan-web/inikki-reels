@@ -38,7 +38,9 @@ def trending_have():
 
 def songs_wanted():
     """Songs the Weekly run listed (niches/<niche>/knowledge/trending_songs.yaml) that are not in the library yet."""
-    from .settings import load_yaml
+    from .settings import load_yaml, AGENT
+    if (AGENT.get("paused_jobs") or {}).get("covers_fetch"):      # Breakdowns v3 (9 Dec): song downloads paused with the covers
+        return []
     p = niche_dir() / "knowledge" / "trending_songs.yaml"
     try:
         data = load_yaml(p.relative_to(ROOT)) if p.exists() else {}
@@ -102,6 +104,9 @@ def covers_wanted():
     """Covers Harish approved (covers.yaml, status approved, a YouTube link) that are not in Drive music/covers/ yet
     (Harish, 7 Dec: "YouTube links, fetched for me"). Named "cover - <key> - <song>" so the sort puts them in music/covers."""
     from .own_music import cover_list, covers_cfg, _tracks
+    from .settings import AGENT
+    if (AGENT.get("paused_jobs") or {}).get("covers_fetch"):      # Breakdowns v3 (9 Dec): cover downloads paused
+        return []
     have = {t.get("key") for t in _tracks("covers.json")}
     out = []
     for c in cover_list():

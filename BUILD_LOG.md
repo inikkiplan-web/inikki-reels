@@ -1,5 +1,13 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Breakdowns v3, part 1: watched to the end
+Harish: retention is our weakest point. Our 45 breakdowns: people watch about 9 s whatever the length, the first 3 s decide
+almost everything, and the 20:00/21:30 slots got a seventh of the daytime views. New: the retention forecast (engine/retention.py,
+no AI) that reads a plan second by second, predicts the share watched (±5 points on our reels) and refuses a breakdown below
+27%; the v3 plan form (BREAKDOWN #n, open question, late payoff, next, labels); the premium standard (5.10 #20). 5 breakdowns
+are booked for 10-12 Dec at 12:30 and 18:00; every other series and the news watch, Breaking, Refresh, evening Make, music
+tagging, Instagram songs and cover downloads are paused, not deleted. AGENT.md 5.16, 9.5.
+
 ## 9 Dec — Music: hear each style before paying for all of it
 The compose job can make one sample per style (tick "samples") so Harish approves a sound before its other tracks are made, and it records the credits each track cost. Quality stays at the best ElevenLabs offers (music_v1, 192 kbps).
 

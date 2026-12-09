@@ -1,0 +1,55 @@
+# Retention forecast (AGENT.md 5.16, engine/retention.py). Plain code, no AI cost.
+# It reads a plan second by second, says how much of the reel people will watch, and marks the seconds that lose them.
+# Every number here is a setting: the Weekly run re-tunes `calibration` from measured reels (python -m engine.retention --calibrate).
+since: "2026-12-10"          # plans dated from here are refused below `min_share` (breakdown series only)
+series: [film-breakdown, trailer-breakdown]
+min_share: 0.27              # predicted share watched (average watch time / length): at least our best past plans (0.27); breakdowns averaged 0.21 to 9 Dec
+target_share: 0.32           # what a v3 breakdown aims for on this (cautious) scale; measured best so far: Baashha 0.41
+
+timing:                      # how long a screen lasts, from its words (fitted on the December breakdowns: about 2.5 s off on average)
+  s_per_word: 0.54           # Tanglish word in voice_tg; the clone at 1.25x is re-fitted from rendered lengths each week
+  s_per_screen: 0.17         # lead + tail around each line
+  min_screen_s: 1.6
+
+limits:                      # Breakdowns v3 retention rules (AGENT.md 5.16), each a cause of a risky second
+  new_visual_s: 3.0          # a new visual beat (a screen, or a graphic landing on a word) at least every 3 s
+  new_fact_s: 6.0            # no stretch longer than 6 s without a new fact
+  question_by_s: 3.0         # the open question is set by second 3
+  words_on_screen: 6         # at most 6 words in one text block on screen
+  fast_wps: 2.7              # Tanglish words a second above this is too fast to follow
+  slow_wps: 1.1              # below this the voice drags
+  silence_s: 1.2             # a gap with no voice longer than this
+  payoff_min_frac: 0.55      # the payoff lands after this share of the reel (earlier: people leave once answered)
+  payoff_max_frac: 0.92      # and before this share (later: most are gone before it lands)
+  end_card_max_s: 3.2        # an end card longer than this feels finished, so people swipe
+  first_words: 9             # the first spoken line says the hook in at most 9 words
+
+model:                       # a survival curve: share still watching at each second
+  hook_loss: 0.50            # share gone by second 3 for a plain hook (our breakdowns: 58% skip rate on average)
+  hook_bonus:                # less loss when the first 3 seconds do these
+    question_open: 0.06
+    face_or_frame: 0.03
+    short_first_line: 0.03
+    music_hook: 0.02
+  base_hazard: 0.050         # share of those still watching who leave each second after second 3
+  risk:                      # multiplies the hazard at a risky second
+    stale_visual: 1.25
+    no_fact: 1.70
+    dense_text: 1.25
+    fast_voice: 1.30
+    slow_voice: 1.20
+    silence: 1.40
+    after_payoff: 1.60
+    end_card: 1.50
+  open_question: 0.85        # while the question is open and not yet answered, people stay (hazard x this)
+  loop_bonus: 0.04           # a last line that flows into the hook adds rewatch time (share of length)
+
+calibration:                 # measured = a + b x raw (fitted by --calibrate; n and the error are shown with every forecast)
+  a: 0.0464
+  b: 0.5498
+  n: 44
+  mae: 0.0541
+  fitted: "2026-12-09"
+  r: 0.394                  # how well it ranks reels (1 = perfectly, 0 = not at all)
+  mae_guess_average: 0.0562  # the error of just guessing the average, to compare
+  length_error_s: 3.9       # how far the predicted length was from the rendered length

@@ -1,0 +1,420 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-10-breakdown-scene-three-debuts",
+ "design": "blueprint",
+ "lead": {
+  "topic": "Scene: three Malayalam hitmakers' first Tamil film",
+  "angle": "behind_the_scenes",
+  "point": "Suriya's Scene is the first Tamil film for three Malayalam hitmakers: Aavesham's director, Premalu's hero and Manjummel Boys' composer.",
+  "insight": "Scene (2026), led by Suriya, is written and directed by Jithu Madhavan (Aavesham, 2024), with Naslen (Premalu, 2024) and music by Sushin Shyam (Manjummel Boys, 2024); for all three it is their Tamil debut. Suriya and Jyotika produced it (Zhagaram Studios, 2D Entertainment). After its theatrical run it streams on Netflix from 4 Dec in five languages.",
+  "why_now": "Scene started streaming on Netflix on 4 Dec in five languages; it is the most-watched Tamil film online this week.",
+  "sources": [
+   "https://www.khaleejtimes.com/scene-ott-release-date-suriya-nazriya-nazim-naslen-jithu-madhavan (Jithu Madhavan writes and directs; Tamil debut of Jithu Madhavan, Naslen and Sushin Shyam; Netflix)",
+   "https://www.filmibeat.com/tamil/news/2026/scene-ott-release-time-when-to-watch-suriya-naslen-nazriya-nazim-film-on-netflix-540119.html (Netflix 4 Dec; produced by Suriya and Jyotika)",
+   "https://www.sacnilk.com/news/suriyas-scene-to-stream-on-netflix-from-december-4-in-five-languages (five languages)",
+   "https://en.wikipedia.org/wiki/Aavesham (directed by Jithu Madhavan) · https://en.wikipedia.org/wiki/Premalu (Naslen) · https://en.wikipedia.org/wiki/Manjummel_Boys (music: Sushin Shyam)"
+  ],
+  "inspired_by": "own idea (facts from Khaleej Times, Filmibeat, Sacnilk, Wikipedia)"
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/scene/1Zydh3CSMYA_maxres1.jpg",
+   "fetch": {
+    "youtube": "1Zydh3CSMYA",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    0.86,
+    0.76
+   ]
+  },
+  "s2": {
+   "src": "engine/.cache/stills/scene/1Zydh3CSMYA_maxres3.jpg",
+   "fetch": {
+    "youtube": "1Zydh3CSMYA",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    0.86,
+    0.76
+   ]
+  },
+  "s3": {
+   "src": "engine/.cache/stills/scene/LM4ByXufv2w_maxres2.jpg",
+   "fetch": {
+    "youtube": "LM4ByXufv2w",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "SCENE",
+   "type": "3 HITMAKERS, 1ST TAMIL FILM",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "சீன் படத்துக்கு பின்னாடி, மூணு மலையாள ஹிட் மேக்கர்ஸ்.",
+   "voice_tg": "Scene padathukku pinnaadi, moonu Malayalam hit makers.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    0,
+    3
+   ],
+   "heading": "WHO MADE SCENE",
+   "center": {
+    "label": "SCENE",
+    "sub": "SURIYA",
+    "image": "s1"
+   },
+   "clues": [
+    {
+     "label": "JITHU MADHAVAN",
+     "sub": "AAVESHAM",
+     "cue": {
+      "word": "ஜித்து"
+     }
+    },
+    {
+     "label": "NASLEN",
+     "sub": "PREMALU",
+     "cue": {
+      "word": "நஸ்லென்."
+     }
+    },
+    {
+     "label": "SUSHIN SHYAM",
+     "sub": "MANJUMMEL BOYS",
+     "cue": {
+      "word": "சுஷின்"
+     }
+    }
+   ],
+   "voice": "ஆவேஷம் டைரக்டர் ஜித்து மாதவன். பிரேமலு ஹீரோ நஸ்லென். மஞ்சும்மல் பாய்ஸ் மியூசிக் சுஷின் ஷ்யாம்.",
+   "voice_tg": "Aavesham director Jithu Madhavan. Premalu hero Naslen. Manjummel Boys music Sushin Shyam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஜித்து"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "நஸ்லென்."
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "சுஷின்"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "THEIR FIRST TAMIL FILM",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "a",
+     "icon": "clapper",
+     "x": 0.2,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "மூணு"
+     },
+     "enter": "pop",
+     "label": "DIRECTOR",
+     "label_at": "below"
+    },
+    {
+     "id": "b",
+     "icon": "person",
+     "x": 0.5,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "பேருக்கும்,"
+     },
+     "enter": "pop",
+     "label": "HERO",
+     "label_at": "below"
+    },
+    {
+     "id": "c",
+     "icon": "note",
+     "x": 0.8,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "இது"
+     },
+     "enter": "pop",
+     "label": "MUSIC",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "தமிழ்"
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "ALL 3: TAMIL DEBUT",
+   "slam_cue": {
+    "word": "படம்."
+   },
+   "voice": "மூணு பேருக்கும், இது தான் முதல் தமிழ் படம்.",
+   "voice_tg": "Moonu perukkum, idhu thaan mudhal Tamil padam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "படம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "NOW ON NETFLIX",
+   "ground": "none",
+   "props": [
+    {
+     "id": "tv",
+     "icon": "screen",
+     "x": 0.5,
+     "y": 0.45,
+     "size": 1.3,
+     "color": "accent",
+     "cue": {
+      "word": "நெட்ஃப்ளிக்ஸ்ல,"
+     },
+     "enter": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 5,
+    "unit": "LANGUAGES",
+    "cue": {
+     "word": "அஞ்சு"
+    },
+    "d": 0.8,
+    "x": 0.5,
+    "y": 0.78
+   },
+   "voice": "தியேட்டர்ல ஹிட். இப்போ நெட்ஃப்ளிக்ஸ்ல, அஞ்சு மொழிகள்ல.",
+   "voice_tg": "Theatre-la hit. Ippo Netflix-la, anju mozhigalla.",
+   "sfx": [
+    {
+     "at": {
+      "word": "அஞ்சு"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1
+   ],
+   "image": "s2",
+   "spot": {
+    "x": 0.45,
+    "y": 0.4
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "சூர்யாவே."
+   },
+   "label": "PRODUCED BY SURIYA",
+   "label_cue": {
+    "word": "ஜோதிகாவோட"
+   },
+   "heading": "WHO TOOK THE RISK",
+   "voice": "இந்த ரிஸ்க்க எடுத்தது யாரு? சூர்யாவே. ஜோதிகாவோட சேர்ந்து, அவரே தயாரிச்சார்.",
+   "voice_tg": "Indha risk-a eduthadhu yaaru? Suriya-ve. Jyotika-voda serndhu, avare thayaarichaar.",
+   "sfx": [
+    {
+     "at": {
+      "word": "சூர்யாவே."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s3",
+   "voice": "நல்ல டீமுக்கு, மொழி தடை இல்ல.",
+   "voice_tg": "Nalla team-ku, mozhi thadai illa.",
+   "echo": "SCENE · 3 HITMAKERS, 1ST TAMIL FILM",
+   "question": [
+    {
+     "text": "NO LANGUAGE",
+     "size": 120
+    },
+    {
+     "text": "BARRIER",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE TRAIN THAT WAS NEVER A TRAIN",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_mass_swagger",
+    "from": 0,
+    "mood": "confident · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_mass_swagger",
+    "from": 28,
+    "mood": "turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_mass_swagger",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Scene is the Tamil debut of Aavesham's director, Premalu's hero and Manjummel Boys' composer.",
+  "stop": "Three Malayalam hitmakers made Suriya's Scene.",
+  "why_now": "Scene is on Netflix from 4 Dec.",
+  "send_to": "The friend who watched Aavesham, Premalu and Manjummel Boys back to back.",
+  "best_angle": "Yes: everyone saw the film; few know it was a first Tamil film for three of its makers."
+ },
+ "package": {
+  "caption": [
+   "Suriya's Scene is the first Tamil film for three Malayalam hitmakers: director Jithu Madhavan (Aavesham), Naslen (Premalu) and composer Sushin Shyam (Manjummel Boys).",
+   "Suriya and Jyotika produced it themselves. It streams on Netflix from 4 Dec in five languages.",
+   "Breakdown #1: the detail you missed, in every Tamil film.",
+   "Aavesham, Premalu or Manjummel Boys: which one did you watch first?",
+   "Sources: Khaleej Times, Filmibeat, Sacnilk, Wikipedia."
+  ],
+  "hashtags": [
+   "#Scene",
+   "#Suriya",
+   "#JithuMadhavan",
+   "#Naslen",
+   "#SushinShyam"
+  ],
+  "cover": "BREAKDOWN #1 · SCENE: 3 HITMAKERS",
+  "slot": "12:30",
+  "first_comment": "Jithu Madhavan also wrote Romancham (2023)."
+ },
+ "slot_reason": "Breakdowns v3: 12:30 is our best daytime hour (breakdowns median 1,345 views at 12:xx vs 191 at 20:00).",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "number": 1,
+  "tag": "BREAKDOWN #1",
+  "signature": "An evidence board: three makers pinned around Suriya, each string landing on the name.",
+  "question": {
+   "screen": 1,
+   "text": "Who are the three hitmakers behind Scene?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "THE TRAIN THAT WAS NEVER A TRAIN",
+  "comment_q": "Aavesham, Premalu or Manjummel Boys: which one did you watch first?",
+  "loop": true,
+  "labels": {
+   "topic_type": "ott_drop",
+   "hook_style": "real_person",
+   "story_shape": "reveal_at_end",
+   "ending_type": "relatable",
+   "visual_idea": "evidence_board"
+  }
+ },
+ "booked": true
+}

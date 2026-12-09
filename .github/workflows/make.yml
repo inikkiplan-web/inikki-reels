@@ -14,7 +14,7 @@ on:
       retry: { description: "Make held or failed reels again", type: boolean, default: false }
   schedule:
     - cron: "12 1 * * *"      # 06:42 IST, after the Plan run
-    - cron: "52 11 * * *"     # 17:22 IST, after the Refresh run
+    # - cron: "52 11 * * *"   # 17:22 IST, after the Refresh run: paused with it (Breakdowns v3, 9 Dec; paused_jobs.evening_make)
 
 permissions:
   contents: read

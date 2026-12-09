@@ -415,6 +415,7 @@ This is the one way every reel is made, in every series, every day, Lab pilots i
 | 17 | **A catchy beat, never singing, under our voice (Harish, 5 Dec: Monica under the Rajini voiceover; "Tamil song covers without singing are very important"):** a reel that speaks never carries a sung song. The plan names the song its mood wants, as before; the Post run puts an instrumental bed under the voice instead: that song's instrumental cover (flute, piano, violin, BGM), else another Tamil hit's cover, else (updates) an instrumental beat from Instagram's library, which need not be Tamil. The Engine finds these covers every day (`music.ig_audio.beds`, engine/ig_audio.py `beds`), no approval needed; a blocked id is never used. **Picked for the story (Harish, 6 Dec: "a Tamil song contextually relevant, each carefully picked"):** every song the Engine searches carries its film, star and moods (`music.ig_audio.beds.songs`); the brief lists the beds and the Plan run picks one with a reason (`"ig_audio": {"bed": "<id>", "why": "..."}`; the plan check refuses an unknown bed, no reason, or the same bed twice a day). With no pick the Engine chooses: the reel's own film's song, else its star's, else a cover whose mood a beat cannot carry (romance, nostalgia, soft), else (updates) a catchy beat, never another star's song by chance (`engine/ig_audio.py fit`). Levels follow 5.4 Fit. A music-only reel may still carry a sung hit. | 5.4 |
 | 18 | **The Endgame style for breakdowns (Harish, 6 Dec: "the Endgame reel worked and was not flagged; follow that style from now on"):** one surprising true point tied to today's news (Endgame: "I am Iron Man" was not in the script, on the day Doomsday's advance broke records), six screens, one idea per screen, our voice throughout, about 25–45 s (`length_s` [25, 45]; it ran 28 s). Reference `plans/reference/breakdown-endgame-short.json`; the F1 reel stays as the example of a longer one. Length is still never a reason to refuse or hold a breakdown. | 5.7, 5.9 |
 | 19 | **The clean look for updates (Harish, 6 Dec: "sleeker, less crowded, a UX element, aesthetic"):** from 7 Dec the Engine sets `"style": "clean"` on every movie update (`looks.clean` in config/engine.yaml; `engine/make.py`). The Bulletin template then draws a calm navy page with one soft light, a small header row (kind left, date right, a thin rule, the source under it), the poster in one rounded card with a soft shadow, at most two title lines, soft fades between screens, the number as the hero, and an end card with the question, a fact pill and the handle. No dot grid, big faint words, grain, glows, emoji bursts, rings, flashes or shakes. The scenes (match, race, speedo...) and the subtitles stay. | 6.6 |
+| 20 | **Premium (Harish, 9 Dec; every breakdown from 10 Dec):** (1) one **signature visual idea** carries the whole reel (`v3.signature`); (2) **real film material, treated**: trailer frames and official stills, graded, with depth, light and a slow push or parallax; no clip art, and no AI picture where a real frame exists; (3) **at most 6 words a screen**, a clear hierarchy (one big line, one small), words that land with the voice, readable at a glance on a phone; (4) **purposeful motion on the beat** of our music, a new visual beat every 2-3 s; (5) **sound design**: a hit on each cut, a whoosh into each turn, silence used once for impact, the voice always on top; (6) the same 1-second signature opening (title + BREAKDOWN #n badge) and end card (promise + next), so the page is recognisable; (7) nothing cheap: no stretched picture (crops keep the frame's shape), no clutter, nothing in Instagram's covered zones (`instagram_safe`) | 5.16 |
 
 **The fix-it loop (Harish, 29 Nov; `engine/visual.py`).** Before a reel is held for a visual fault, the Engine fixes what it can by itself and looks again: emojis that sit on words are taken away and the reel is made again (5 Dec: a decoration never holds a reel); a ₹ on a date or count is taken off before the plan check (the plan in the repository is not changed; the Plan run's own check stays strict); after the reel is made, each screen whose picture has a clear face is looked at again, and a face that went missing gets its crop centred on it and the reel is made once more with the same voice (no new voice credits); a weak cover moment is swapped for the best moment of the title screen. At most `visual.fix_rounds` (1) remake; what still fails is held with a plain reason and a spare takes the slot. Every fix is listed in the reel's notes ("Fixed by itself"), and anything still worth a look under "Worth a look".
 
@@ -488,6 +489,85 @@ Every reel posted on Instagram also goes to the page's YouTube channel as a Shor
 | Cap | `youtube.max_per_day` (8), inside the free allowance. |
 | Key | GitHub secret `YOUTUBE_OAUTH_REFRESH_TOKEN`: a one-time sign-in with the Google account that owns the channel (19.2). Without it nothing is tried and the panel says "YouTube: not connected". |
 
+
+### 5.16 Breakdowns v3: built to be watched to the end (Harish, 9 Dec)
+**Why.** The page is a business. North star: **followers gained per 1,000 people reached**, and the **average share of the
+reel watched** (average watch time ÷ length). Target: 10,000 views a reel. Our weakest point is retention: people leave
+before the end. Everything in this section serves the last second.
+
+**What our own numbers say (45 breakdowns, 14 Nov to 8 Dec; `python -m engine.retention --calibrate`, data/retention/).**
+| Finding | Evidence |
+| --- | --- |
+| People watch about **9 seconds**, whatever the length | median average watch time 8.8 s; length and watch time barely move together (r 0.23) |
+| So **shorter reels keep a bigger share** | under 36 s: 27% watched; 36-46 s: 21%; over 46 s: 19% (length vs share r -0.48) |
+| **The first 3 seconds decide almost everything** | skip rate vs share watched r -0.79; reels with 1,000+ views: 52% skip, 26% watched; under 500 views: 62% skip, 19% |
+| **The evening slots starve breakdowns** | 20:00 and 21:30: median ~190 views (34 reels); daytime 08:30-18:00: median ~1,300 (10 reels) |
+| **Stories beat lessons** | true story / behind the scenes: 24% watched (25 reels); screenplay or camera technique: 18% (19 reels) |
+| The 6 Dec switch to short (Endgame style) worked | Dec: 27% watched, 51% skip (14 reels); Nov: 19%, 62% (31 reels) |
+| One picture held too long | our screens lasted 5-10 s each (median 7 s) with one image; the eye had nothing new for most of a screen |
+
+**What the best channels do (channel study, data/study/cards.md, 30 timed shorts; the "greats" we learn from, never copy).**
+Winners (2x their channel's median or more, 12 shorts): about 52 s, **1.7 words a second**, a new spoken beat about every
+6 s, the hook names one thing everyone knows and promises the surprise behind it, the end is the payoff line (no recap).
+World Filmology's story shorts turn every 4-7 s. A technique alone travels less than a story (Kadhai Club). Our voice runs at
+about 1.85 words a second: right. What we take: their order (known thing → surprise → payoff last), not their words.
+Limit: the study timings come from speech, not cuts; the Instagram app's retention graphs (below) will show the real drop points.
+
+**The retention rules (each a risky second in the forecast; settings in config/retention.yaml).**
+1. The hook line says the question in **9 words or fewer**, and the open question is set **by second 3**.
+2. **A new visual beat every 2-3 seconds**: a new screen, or a graphic landing on a word (a cue). Never 3 s of the same picture.
+3. **A new fact at least every 6 seconds**: a name, a number, a place, a date on screen.
+4. **At most 6 words in one text block**; labels 3 words or fewer (5.8).
+5. The voice between 1.1 and 2.7 Tanglish words a second; no silence over 1.2 s.
+6. **The payoff lands late**: after 55% of the reel and before 92%. Nothing after the payoff but the end card.
+7. **The end card under about 3 s**, and the last line flows into the hook (the loop).
+8. A story over a lesson; a technique only inside a story.
+9. **Post in daylight**: 12:30 and 18:00, never 20:00 or 21:30 for breakdowns (re-tested weekly from the insights by hour).
+10. Length is set by the forecast: about 22-32 s now; longer only when the forecast says people stay.
+
+**The retention forecast (engine/retention.py; plain code, no AI cost).** It lays the plan out second by second (each
+screen's length from its words, each cue at its word), marks the risky seconds (rules 1-7), and runs a survival curve:
+the share still watching after each second. The predicted share watched is the area under that curve, mapped through a
+calibration fitted on our measured breakdowns. Every forecast shows its error: on 44 reels it is ±5.4 points (guessing the
+average would be ±5.6) and it ranks reels only roughly (r 0.39). It is a guide to fix the weak seconds, not a promise;
+we never claim more precision than this. **The plan check refuses a breakdown dated from 10 Dec below 27%** (our best past
+plans' level; `min_share`) and names the seconds to fix. The Weekly run re-fits it (`--calibrate`) and shows how far off it was.
+
+**Where people leave: the retention graph.** Instagram's API gives no second-by-second graph. Harish uploads the app's
+retention graph screenshots for a few reels a week (Control Room → Breakdowns → "Retention graph"; into Drive
+`control/graphs/`). `engine/dropgraph.py` reads the curve from the picture by code, finds the drop points, and matches each
+to what was on screen and in the voice at that second (from the plan). The nightly job lists the most common drop points.
+
+**The plan form adds `v3`** (the Plan run copies `plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json`):
+`number` and `tag` (BREAKDOWN #n), `signature` (one visual idea that carries the reel), `question` and `payoff` (their
+screens), `next` (the next breakdown, also on the end card), `comment_q` (a plain question for the caption), `loop`, and
+`labels` (topic type, hook style, story shape, ending type, visual idea; the forecast adds question and payoff seconds,
+music track and family, length and slot). The plan check refuses a v3 breakdown without them.
+
+**What makes people follow and come back.**
+| Driver | How |
+| --- | --- |
+| Series identity | "BREAKDOWN #n" on the title and end card, same place and look every time (`v3.tag`, the Stage template's badge) |
+| A payoff worth repeating | the point is one surprising true fact a viewer can tell a friend in one line |
+| A relatable ending | the last line ties the fact to the viewer's own life, often as a plain question |
+| A reason to come back | the end card names the next breakdown ("NEXT: ...", `v3.next`) |
+| A follow reason tied to value | the end card's promise: "THE DETAIL YOU MISSED · EVERY TAMIL FILM". Said as a promise, never "follow for ..." (the 3 Dec no-asks rule still holds: Meta does not recommend reels that ask for follows) |
+| An easy comment | a plain question in the caption (`v3.comment_q`), never "comment" |
+| A grid that looks like a set | the cover title starts "BREAKDOWN #n ·" in the same type |
+
+**The daily system from 11 Dec (Harish, 9 Dec).** Only breakdowns post: 2 a day at 12:30 and 18:00 (Control Room day plan;
+`volume.min` 2). Every other series is paused, not deleted. Paused jobs (`paused_jobs` in config/agent.yaml; the clock lines
+in runs/renew/tasks.json "paused"): the news watch, the Breaking run, the evening Refresh run and evening Make, music
+tagging, Instagram song suggestions and cover downloads. Kept: the release calendar, trailers, channel study, nightly stats,
+the Weekly and Monthly runs. The **breakdown scout** (`engine/scout.py`, by code, no AI) replaces the news watch: each
+morning it lists birthdays and anniversaries, releases, OTT drops, new trailers and old films trending again, in the brief.
+The Plan run writes both daily breakdowns on Opus, high effort, one at a time; each passes the forecast. Cost per reel stays
+on the panel; no reruns without a reason; the cost guards stay on.
+
+**Score and learning (9.5).** Each breakdown gets a score out of 100 in 3 parts: **hook** (stayed past 3 s: 100 − skip
+rate), **retention** (share watched) and **payoff** (shares, saves and follows per reach), each against the page's own range.
+Nightly, by code, every label is compared on share watched, skip rate, shares, saves, follows and views
+(`engine/bdscore.py` → data/out/breakdowns.json, the Control Room's Breakdowns screen).
 
 ---
 
@@ -667,6 +747,19 @@ The loop is: **post → measure → insights → decide → change → post**. T
 1. **Measure:** the nightly job reads Instagram's numbers for every posted reel (as before).
 2. **Insights:** `engine/insights.py` turns them into findings in plain words: which series earn their slot (against the page's middle reel), which hour works, which first frames lose people, what gets sent to friends, and a short **"do next"** list with the number behind each line. With fewer than 10 measured reels every line is called an early signal.
 3. **Decide:** the Control Room's Insights tab shows it. One tap sends a line to the agent; the weekly brief carries the same lines, so the weekly run starts from findings, checks them, and outputs at most 5 numbered changes (9.1 to 9.3 still apply).
+
+### 9.5 Breakdowns v3: the loop that learns what works (Harish, 9 Dec)
+1. **Labels:** every breakdown plan carries its labels (5.16): topic type, hook style, story shape, when the question opens,
+   when the payoff comes, ending type, music track and family, visual idea, length and posting time.
+2. **Nightly, by code** (`engine/bdscore.py`, no AI): each posted breakdown's score out of 100 (hook 35, retention 40,
+   payoff 25) and, for every label value, the reels, average share watched, skip rate, shares, saves and follows per
+   1,000 reached, and views. Plain lines for the Control Room: what is working, what is not, what we try next, each
+   with the reels that prove it. Fewer than 3 reels for a value: "too early to say".
+3. **Predicted against actual:** each reel's forecast is kept in its plan's record; the nightly job puts it next to the
+   measured share watched, so the error is always on screen.
+4. **Weekly run:** re-fits the forecast (`python -m engine.retention --calibrate`) and says how far off it was; keeps what wins,
+   drops what loses, and tries **one new thing on about 1 reel in 5** (`v3.test`, one variable). A change becomes a rule only
+   after **10 reels or 2 weeks**, and is undone if its results fall **20%** (9.3).
 
 ## 10. Radar: trends, breaking news, competitors
 

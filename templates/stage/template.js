@@ -78,9 +78,11 @@ function fadeBand(ctx, y0, h, bottom = 320) {
 }
 
 // PART n/of: a film week's badge (plan.part = [n, of], AGENT.md 5.7), on the title and end screens
+// or the series number (plan.v3.tag, e.g. "BREAKDOWN #4", from the series file; AGENT.md 5.16): same place, same look
 function partBadge(env, ctx, lt, y) {
-  const pt = env.plan.part; if (!Array.isArray(pt) || lt < 0) return;
-  pill(ctx, `PART ${pt[0]}/${pt[1]}`, CX, y, lt, { size: 34, bg: INK, color: GOLD, border: GOLD, ls: .18, family: 'Anton', weight: 400, glow: rgba(GOLD, .5) });
+  const pt = env.plan.part, tag = env.plan.v3 && env.plan.v3.tag;
+  if (lt < 0 || !(Array.isArray(pt) || tag)) return;
+  pill(ctx, Array.isArray(pt) ? `PART ${pt[0]}/${pt[1]}` : String(tag), CX, y, lt, { size: 34, bg: INK, color: GOLD, border: GOLD, ls: .18, family: 'Anton', weight: 400, glow: rgba(GOLD, .5) });
 }
 
 // ---------------------------------------------------------------- icons for the story loop

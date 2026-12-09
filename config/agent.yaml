@@ -4,10 +4,10 @@ approval: autopilot         # autopilot | check_in | hands_on
 always_ask: [brand, niche, safety, budget]
 active: { brand: inikki-reels, niche: tamil-cinema, lineup: cinema-core }
 goal: { followers: 1000, by_days: 90, start_followers: 37, start_date: 2026-11-10 }
-volume: { base: 6, max: 8 }
+volume: { base: 6, max: 8, min: 2 }   # min: the fewest regular reels a day plan may set (Breakdowns v3, 9 Dec: 2 a day, set in the Control Room)
 reserves: { per_day: 2 }          # back-up reels made each morning; one posts only if a planned reel fails (Control Room → Setup)
 extras: { enabled: true }          # flex and extra series (trailer-breakdown, movie-review, artwork-quote, breaking-news); Control Room → Setup
-slots: ["08:30", "12:30", "15:30", "18:00", "20:00", "21:30"]
+slots: ["08:30", "12:30", "15:30", "18:00", "20:00", "21:30"]   # the posting timers; Breakdowns v3 posts at 12:30 and 18:00 (series file)
 flex_slots: ["11:00", "17:00"]
 timezone: Asia/Kolkata
 language: { headline: "tanglish_or_english", line2: "tamil", voice: "ta-IN-ValluvarNeural", subtitles: ["tanglish", "tamil"] }
@@ -17,13 +17,14 @@ learning: { test_share: 0.2, min_reels: 10, min_days: 14, max_changes_per_series
 gates: { lead_min: 60, virality_min: 65 }
 away_mode: false
 voice: { provider: clone, backups: [elevenlabs, microsoft], backup: microsoft, elevenlabs_voice: ashwin, quality: best, speed: 1.1, clone_tone: auto }   # provider: clone (Harish's own voice, 9 Dec) | elevenlabs | microsoft; the others are the backups in this order; quality: best | economy (AGENT.md 4.4)
-fresh_updates: { enabled: true, evening_from: "17:00" }   # the Refresh run rewrites the evening updates with the day's news (AGENT.md 4.2)
-breaking: { enabled: true }          # the news watch may wake the Breaking run (AGENT.md 10.2)
+fresh_updates: { enabled: false, evening_from: "17:00" }   # the Refresh run rewrites the evening updates with the day's news (AGENT.md 4.2)
+breaking: { enabled: false }          # the news watch may wake the Breaking run (AGENT.md 10.2)
 calendar: { enabled: true }          # day, hour, season and festivals in the brief (AGENT.md 10.5)
-scouts: { enabled: true }           # the news watch reads the fast pages in sources.yaml
+scouts: { enabled: false }           # the news watch reads the fast pages in sources.yaml
 unique_designs: { enabled: true }    # a breakdown may not repeat the last reels' design (AGENT.md 5.8)
 saver: { enabled: false }            # fewer runner minutes: no reserves, no bank reels (AGENT.md 15.3)
 respect: { allow_series: [breaking-news, artwork-quote, film-breakdown] }   # what may post on a respect day
 thinking_runs: { plan: "05:37", refresh: "16:37", weekly: "sun 22:37", monthly: "1 23:07" }   # IST; the Brain's clock (AGENT.md 4.2)
-thinking_models: { plan: "opus medium", refresh: "opus medium", weekly: "opus high", monthly: "opus high", breaking: "opus medium", selftest: "haiku low" }   # model and effort per run; Plan and Refresh on Opus medium (Harish, 26 Nov: Sonnet plans had far less motion; medium is enough and cheaper) (AGENT.md 15.1)
+thinking_models: { plan: "opus high", refresh: "opus medium", weekly: "opus high", monthly: "opus high", breaking: "opus medium", selftest: "haiku low" }   # model and effort per run; Plan and Refresh on Opus medium (Harish, 26 Nov: Sonnet plans had far less motion; medium is enough and cheaper) (AGENT.md 15.1)
 catch_up: { make_minutes: 75, refresh_until: "22:45", weekly_days: 2, monthly_days: 2 }   # missed runs run late (AGENT.md 4.2, tools/run_due.py)
+paused_jobs: { ig_songs: true, covers_fetch: true, music_tagging: true, news_watch: true, refresh_run: true, evening_make: true }   # Breakdowns v3 (Harish, 9 Dec; AGENT.md 5.16): paused, not deleted; false brings one back (the clock lines are in runs/renew/tasks.json "paused")

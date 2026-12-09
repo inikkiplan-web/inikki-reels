@@ -69,6 +69,10 @@ check(own_music.use_cover(fresh, [fresh]) == [] and fresh["music"]["sections"][0
       "no approved cover in Drive yet: the free track plays (fail soft)")
 
 own_music._tracks = lambda name: [t for t in DRIVE if t["key"] == "cover_hukum"] if name == "covers.json" else []
+from engine.settings import AGENT as _AGENT
+_AGENT.setdefault("paused_jobs", {})["covers_fetch"] = True
+check(laptop.covers_wanted() == [], "cover downloads paused (Breakdowns v3, 9 Dec): the fetch list is empty")
+_AGENT["paused_jobs"]["covers_fetch"] = False
 want = laptop.covers_wanted()
 check([w["key"] for w in want] == ["cover_megham", "cover_naa_ready"] and all(w["kind"] == "cover" for w in want),
       "the fetch list: approved covers with a YouTube link not in Drive yet (never to_hear or blocked)")
