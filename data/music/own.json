@@ -1,6 +1,132 @@
 {
  "tracks": [
   {
+   "key": "own_classic_amma",
+   "title": "Classic Amma",
+   "file": "own_classic_amma.mp3",
+   "family": "classic_strings",
+   "shape": "slow_reveal",
+   "best": [
+    "emotional_build",
+    "soft_warm"
+   ],
+   "bpm": 72,
+   "scale": "E-flat major",
+   "idea": "a mother's love, veena and flute, tender then tearful",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 3189
+  },
+  {
+   "key": "own_classic_friends",
+   "title": "Classic Friends",
+   "file": "own_classic_friends.mp3",
+   "family": "classic_strings",
+   "shape": "breakdown",
+   "best": [
+    "soft_warm",
+    "upbeat_percussive"
+   ],
+   "bpm": 108,
+   "scale": "G major",
+   "idea": "college friendship, playful flute and mridangam",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_classic_legacy",
+   "title": "Classic Legacy",
+   "file": "own_classic_legacy.mp3",
+   "family": "classic_strings",
+   "shape": "breakdown",
+   "best": [
+    "emotional_build",
+    "confident_mid"
+   ],
+   "bpm": 94,
+   "scale": "B-flat major",
+   "idea": "a legend's legacy, a proud melody that the whole orchestra joins",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
    "key": "own_classic_nostalgia",
    "title": "Classic Nostalgia",
    "file": "own_classic_nostalgia.mp3",
@@ -43,6 +169,84 @@
    "credits": 0
   },
   {
+   "key": "own_classic_romance",
+   "title": "Classic Romance",
+   "file": "own_classic_romance.mp3",
+   "family": "classic_strings",
+   "shape": "breakdown",
+   "best": [
+    "soft_warm"
+   ],
+   "bpm": 86,
+   "scale": "D major",
+   "idea": "first love, a sweet violin melody",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_classic_short",
+   "title": "Classic Short",
+   "file": "own_classic_short.mp3",
+   "family": "classic_strings",
+   "shape": "short",
+   "best": [
+    "soft_warm"
+   ],
+   "bpm": 96,
+   "scale": "C major",
+   "idea": "a short flute phrase that feels like home",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 0
+  },
+  {
    "key": "own_epic_war",
    "title": "Epic War",
    "file": "own_epic_war.mp3",
@@ -55,6 +259,170 @@
    "bpm": 125,
    "scale": "D minor",
    "idea": "a battle, taiko and thavil hits, horns calling",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_folk_gang",
+   "title": "Folk Gang",
+   "file": "own_folk_gang.mp3",
+   "family": "folk_noir",
+   "shape": "slow_reveal",
+   "best": [
+    "tension_pulse",
+    "suspense_ticks"
+   ],
+   "bpm": 98,
+   "scale": "C# minor",
+   "idea": "a gang's rise and fall, urumi drone that tightens",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_folk_raw_short",
+   "title": "Folk Raw Short",
+   "file": "own_folk_raw_short.mp3",
+   "family": "folk_noir",
+   "shape": "short",
+   "best": [
+    "stinger",
+    "tension_pulse"
+   ],
+   "bpm": 120,
+   "scale": "A minor",
+   "idea": "a raw drum stinger with a guitar snarl",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 0
+  },
+  {
+   "key": "own_folk_revenge",
+   "title": "Folk Revenge",
+   "file": "own_folk_revenge.mp3",
+   "family": "folk_noir",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse",
+    "stinger"
+   ],
+   "bpm": 104,
+   "scale": "F# minor",
+   "idea": "slow-burn revenge, a twangy guitar riff that keeps returning",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 3189
+  },
+  {
+   "key": "own_folk_soil",
+   "title": "Folk Soil",
+   "file": "own_folk_soil.mp3",
+   "family": "folk_noir",
+   "shape": "breakdown",
+   "best": [
+    "emotional_build",
+    "soft_warm"
+   ],
+   "bpm": 90,
+   "scale": "G major",
+   "idea": "the soil and the people, earthy and proud, nadaswaram lift at the payoff",
    "seconds": 75.0,
    "hook_at": 0,
    "sections": [
@@ -124,6 +492,48 @@
    "made": "2026-12-09",
    "planned_seconds": 75,
    "credits": 1876
+  },
+  {
+   "key": "own_folk_village",
+   "title": "Folk Village",
+   "file": "own_folk_village.mp3",
+   "family": "folk_noir",
+   "shape": "breakdown",
+   "best": [
+    "confident_mid",
+    "upbeat_percussive"
+   ],
+   "bpm": 118,
+   "scale": "D minor",
+   "idea": "a village festival turning tense, claps and drums",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
   },
   {
    "key": "own_grand_desert",
@@ -249,6 +659,169 @@
    "made": "2026-12-09",
    "planned_seconds": 75,
    "credits": 3189
+  },
+  {
+   "key": "own_grand_pulse",
+   "title": "Grand Pulse",
+   "file": "own_grand_pulse.mp3",
+   "family": "grand_orchestral",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse",
+    "emotional_build"
+   ],
+   "bpm": 110,
+   "scale": "G minor",
+   "idea": "electronic pulse under strings, modern and spiritual together",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_grand_rain",
+   "title": "Grand Rain",
+   "file": "own_grand_rain.mp3",
+   "family": "grand_orchestral",
+   "shape": "breakdown",
+   "best": [
+    "soft_warm",
+    "emotional_build"
+   ],
+   "bpm": 84,
+   "scale": "A major",
+   "idea": "Chennai rain, plucked strings like raindrops, then a warm swell",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_grand_sacrifice",
+   "title": "Grand Sacrifice",
+   "file": "own_grand_sacrifice.mp3",
+   "family": "grand_orchestral",
+   "shape": "slow_reveal",
+   "best": [
+    "emotional_build"
+   ],
+   "bpm": 76,
+   "scale": "F minor",
+   "idea": "a true story of sacrifice, restrained then overwhelming",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_grand_short",
+   "title": "Grand Short",
+   "file": "own_grand_short.mp3",
+   "family": "grand_orchestral",
+   "shape": "short",
+   "best": [
+    "stinger",
+    "emotional_build"
+   ],
+   "bpm": 100,
+   "scale": "D minor",
+   "idea": "a short grand opener, one sweeping phrase",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 0
   },
   {
    "key": "own_mass_boxoffice",
@@ -575,8 +1148,91 @@
    "made": "2026-12-09",
    "planned_seconds": 75,
    "credits": 0
+  },
+  {
+   "key": "own_noir_heist",
+   "title": "Noir Heist",
+   "file": "own_noir_heist.mp3",
+   "family": "noir_electronic",
+   "shape": "breakdown",
+   "best": [
+    "confident_mid",
+    "tension_pulse"
+   ],
+   "bpm": 100,
+   "scale": "D minor",
+   "idea": "a clever plan coming together, cool bass groove",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 5065
+  },
+  {
+   "key": "own_noir_hidden",
+   "title": "Noir Hidden",
+   "file": "own_noir_hidden.mp3",
+   "family": "noir_electronic",
+   "shape": "breakdown",
+   "best": [
+    "suspense_ticks"
+   ],
+   "bpm": 90,
+   "scale": "A minor",
+   "idea": "the hidden detail nobody noticed, glassy plucks and a slow beat",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
   }
  ],
- "updated": "2026-12-09 18:25 IST",
+ "updated": "2026-12-09 18:31 IST",
  "note": "Our own background scores (AGENT.md 5.4), made by the Compose job. A plan names a track by its key; 'sections' are the times its hook, build, turn, payoff and loop start."
 }
