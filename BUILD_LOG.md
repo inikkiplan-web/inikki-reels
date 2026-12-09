@@ -1,5 +1,8 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Our own music library (ElevenLabs Music)
+Harish: breakdowns get our own background scores, inspired by the great Tamil composers but never copies, so no copyright flags. 40 tracks are briefed in 6 sound families (mass fusion, grand orchestral, folk noir, classic strings, noir electronic, epic hybrid), each with a loud hook in its first second, a quiet build under the voice, a drop at the turn, a big payoff and an end that loops. No composer or film name ever goes into a prompt (the code refuses). The new compose-music job makes them 8 at a time into Drive music/own/; once there, breakdowns play only these and no covers. AGENT.md 5.4.
+
 ## 9 Dec — Fewer "Run failed: guard" emails
 Harish asked what the guard failure emails are. They came from half-finished Workshop pushes and from the Brain's plan
 branches while main had a test that broke by date on 8 Dec (fixed in #97). Now every push still gets the key check, but the

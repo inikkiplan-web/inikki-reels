@@ -220,7 +220,8 @@ def music_pool(songs=True):
     """Every track a plan may name: engine/music_index.json, the Drive library list and (songs=True) the trending songs,
     {key: mood words}. Songs have singing: not under a voice."""
     pool = {}
-    lists = [(ROOT / "engine" / "music_index.json", None), (ROOT / "data" / "music" / "library.json", "best")]
+    lists = [(ROOT / "engine" / "music_index.json", None), (ROOT / "data" / "music" / "library.json", "best"),
+             (ROOT / "data" / "music" / "own.json", "best")]      # our own scores (9 Dec)
     for path, field in lists + ([(ROOT / "data" / "music" / "trending.json", "best")] if songs else []):
         try:
             body = json.loads(path.read_text(encoding="utf-8"))

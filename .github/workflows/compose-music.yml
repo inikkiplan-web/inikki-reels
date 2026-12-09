@@ -1,0 +1,61 @@
+name: compose-music
+# Our own background scores, made once with ElevenLabs Music (Harish, 9 Dec; AGENT.md 5.4). Each run makes up to
+# music.own_library.max_per_run tracks from niches/<niche>/music/own_library.yaml, stores them in Drive music/own/ and
+# lists them in data/music/own.json. Run it by hand (Actions -> compose-music -> Run workflow) until the library is full.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Tracks to make this run (empty = the setting, 8)"
+        required: false
+        default: ""
+      only:
+        description: "Make just this track key (empty = the next ones on the list)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compose-music
+  cancel-in-progress: false
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GDRIVE_ROOT_FOLDER_ID: ${{ secrets.GDRIVE_ROOT_FOLDER_ID }}
+      GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+      GDRIVE_OAUTH_REFRESH_TOKEN: ${{ secrets.GDRIVE_OAUTH_REFRESH_TOKEN }}
+      CONTROL_ROOM_EMAIL: ${{ secrets.CONTROL_ROOM_EMAIL }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVEN_LABS_API_KEY || secrets.ELEVENLABS_KEY || secrets.ELEVEN_API_KEY || secrets.XI_API_KEY }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq >/dev/null
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q -r requirements.txt
+      - name: Compose our own tracks (ElevenLabs Music; credits checked before each)
+        run: python -m engine.compose_music ${MAX:+--max "$MAX"} ${ONLY:+--only "$ONLY"}
+        env:
+          MAX: ${{ inputs.max }}
+          ONLY: ${{ inputs.only }}
+      - name: Save the list of our tracks (data/music/own.json)
+        if: always()
+        run: |
+          git add -A data/music/own.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          python -m engine.guard staged      # the repository is public: private details are masked, a key stops the save
+          git config user.name "iNiKKi Engine" && git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "engine: own music $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4; do git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; git pull -q --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort || true; done
+          exit 1
+      - name: Status to Drive (CLAUDE.md rule 6)
+        if: always()
+        run: python -m engine.status compose-music "${{ job.status }}"

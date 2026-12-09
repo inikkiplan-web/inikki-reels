@@ -1,0 +1,93 @@
+# Our own background scores (Harish, 9 Dec; AGENT.md 5.4 "Our own scores, made once").
+# Made once with ElevenLabs Music by the Compose job (engine/compose_music.py), stored in Drive music/own/, listed in
+# data/music/own.json. Inspired by the sound of the great Tamil film composers, never a copy: every prompt describes the
+# style in musical words only. A composer's, film's or song's name never goes into a prompt (config music.own_library.never_name).
+# To add a track: add one line under `tracks` and run the compose-music job. To redo one: delete its line in data/music/own.json.
+
+# The style of each family, in musical words (what the composer is asked for).
+families:
+  mass_fusion:        # the spirit: today's Tamil mass-hero anthems; punchy, catchy, made to make people stop scrolling
+    styles: [high-energy Tamil mass fusion, punchy 808 kick and trap hi-hats locked with thavil and parai hits, a catchy whistled hook motif,
+             bright distorted nadaswaram-style synth lead, brass stabs, stadium-sized drops, swagger]
+  grand_orchestral:   # the spirit: the sweeping, spiritual, layered Tamil film score; strings, Sufi colour and electronics together
+    styles: [grand cinematic Indian orchestral fusion, soaring string section, deep warm brass, airy layered synth pads, tabla and frame drums,
+             a Carnatic violin motif, harmonium drone with Sufi colour, spiritual and sweeping, wide stereo]
+  folk_noir:          # the spirit: raw, earthy, street-level Tamil gangster and village drama scores
+    styles: [raw Tamil folk-noir, parai and urumi drums, gritty overdriven bass, nadaswaram drone, sparse twangy guitar, hand claps,
+             street-level menace, dry and close]
+  classic_strings:    # the spirit: the golden-age Tamil film score; flute, veena, lush strings, pure melody
+    styles: [warm classic Tamil film-score sound, bamboo flute lead, veena plucks, lush string section, mridangam and tabla, nostalgic,
+             heartfelt, a strong singable melody played by instruments]
+  noir_electronic:    # the spirit: moody, stylish Tamil thriller scores; slow heavy beats, synth bass, detective tension
+    styles: [dark moody electronic noir, slow heavy trip-hop beat, analog synth bass, ghostly pads, ticking clock percussion, glassy plucks,
+             detective tension, cool and stylish]
+  epic_hybrid:        # the spirit: the hero's-entry trailer score with Indian colour
+    styles: [epic hybrid trailer score with Indian colour, taiko and thavil hits, huge low braams, staccato strings, a heroic horn theme,
+             a veena riff over the pulse, builds to a massive climax]
+
+# Every track avoids these (instrumental only, never a slow or quiet opening: the first second is part of the hook).
+avoid: [vocals, singing, lyrics, spoken words, rap, choir singing words, humming, lo-fi, muddy mix, long ambient intro, fade-in, quiet start]
+
+# The shape of a track: sections in order with their length in seconds. Plans cut the reel on these times.
+shapes:
+  breakdown:          # 75 s: the main breakdown shape (title -> hook -> beats -> turn -> payoff -> loop)
+    - { name: hook,   seconds: 5,  styles: [instant loud signature motif on the very first beat, no intro, no fade-in, full band hit] }
+    - { name: build,  seconds: 23, styles: [steady pulse that sits under a narrator, sparse low-mid arrangement leaving room for a voice, the motif hinted softly] }
+    - { name: turn,   seconds: 6,  styles: [sudden drop to near silence, a rising swell, one big impact hit] }
+    - { name: payoff, seconds: 29, styles: [the full theme returns bigger and louder, peak energy, emotional lift] }
+    - { name: loop,   seconds: 12, styles: [settles back to the exact opening motif so the end flows into the start] }
+  slow_reveal:        # 75 s: for mystery and true-story breakdowns (longer build, the reveal lands late)
+    - { name: hook,   seconds: 4,  styles: [one striking signature motif hit at full volume on the first beat, no intro] }
+    - { name: build,  seconds: 30, styles: [mysterious low pulse under a narrator, ticking texture, tension slowly rising, room for a voice] }
+    - { name: turn,   seconds: 6,  styles: [everything cuts out, a single sustained note, then a deep hit] }
+    - { name: payoff, seconds: 25, styles: [the reveal: the theme blooms in full, strings and drums together, goosebumps] }
+    - { name: loop,   seconds: 10, styles: [falls back to the opening motif so the end flows into the start] }
+  short:              # 30 s: quick breakdowns and openers
+    - { name: hook,   seconds: 4,  styles: [instant loud signature motif on the first beat, no intro] }
+    - { name: build,  seconds: 10, styles: [driving pulse with room for a voice] }
+    - { name: payoff, seconds: 12, styles: [full theme, peak energy] }
+    - { name: loop,   seconds: 4,  styles: [returns to the opening motif] }
+
+# The tracks. mood: the words plans already use (tension_pulse, suspense_ticks, emotional_build, confident_mid,
+# upbeat_percussive, stinger, soft_warm). idea: what makes this one its own.
+tracks:
+  - { key: own_mass_entry,        family: mass_fusion,      shape: breakdown,   mood: [upbeat_percussive, confident_mid], bpm: 140, scale: D minor,  idea: "a hero's entry, whistle hook answered by a brass stab" }
+  - { key: own_mass_swagger,      family: mass_fusion,      shape: breakdown,   mood: [confident_mid, upbeat_percussive], bpm: 128, scale: E minor,  idea: "slow swagger groove, heavy 808 slides, cocky synth lead" }
+  - { key: own_mass_countdown,    family: mass_fusion,      shape: short,       mood: [stinger, upbeat_percussive],       bpm: 150, scale: F minor,  idea: "countdown build, four thavil hits then the drop" }
+  - { key: own_mass_boxoffice,    family: mass_fusion,      shape: breakdown,   mood: [upbeat_percussive, confident_mid], bpm: 135, scale: G minor,  idea: "victory lap, triumphant nadaswaram-style lead over a stomping beat" }
+  - { key: own_mass_villain,      family: mass_fusion,      shape: breakdown,   mood: [tension_pulse, confident_mid],     bpm: 120, scale: C minor,  idea: "the villain's theme, menacing low synth, slow brass, a dark whistle" }
+  - { key: own_mass_kuthu_twist,  family: mass_fusion,      shape: short,       mood: [upbeat_percussive],                bpm: 145, scale: A minor,  idea: "street-dance parai groove with an electronic twist" }
+  - { key: own_mass_rise,         family: mass_fusion,      shape: slow_reveal, mood: [tension_pulse, confident_mid],     bpm: 132, scale: B minor,  idea: "an underdog rising, starts with a lone whistle, ends in a stadium drop" }
+  - { key: own_grand_destiny,     family: grand_orchestral, shape: breakdown,   mood: [emotional_build, confident_mid],   bpm: 96,  scale: D major,  idea: "a sense of destiny, soaring strings over frame drums" }
+  - { key: own_grand_desert,      family: grand_orchestral, shape: slow_reveal, mood: [suspense_ticks, emotional_build],  bpm: 88,  scale: E minor,  idea: "a vast desert night, harmonium drone and a lonely violin that grows into a full orchestra" }
+  - { key: own_grand_legend,      family: grand_orchestral, shape: breakdown,   mood: [emotional_build],                  bpm: 100, scale: C major,  idea: "the legend behind the film, a noble theme that keeps climbing" }
+  - { key: own_grand_rain,        family: grand_orchestral, shape: breakdown,   mood: [soft_warm, emotional_build],       bpm: 84,  scale: A major,  idea: "Chennai rain, plucked strings like raindrops, then a warm swell" }
+  - { key: own_grand_sacrifice,   family: grand_orchestral, shape: slow_reveal, mood: [emotional_build],                  bpm: 76,  scale: F minor,  idea: "a true story of sacrifice, restrained then overwhelming" }
+  - { key: own_grand_pulse,       family: grand_orchestral, shape: breakdown,   mood: [tension_pulse, emotional_build],   bpm: 110, scale: G minor,  idea: "electronic pulse under strings, modern and spiritual together" }
+  - { key: own_grand_short,       family: grand_orchestral, shape: short,       mood: [stinger, emotional_build],         bpm: 100, scale: D minor,  idea: "a short grand opener, one sweeping phrase" }
+  - { key: own_folk_streets,      family: folk_noir,        shape: breakdown,   mood: [tension_pulse],                    bpm: 112, scale: E minor,  idea: "north Chennai streets, parai and gritty bass, danger around the corner" }
+  - { key: own_folk_gang,         family: folk_noir,        shape: slow_reveal, mood: [tension_pulse, suspense_ticks],    bpm: 98,  scale: C# minor, idea: "a gang's rise and fall, urumi drone that tightens" }
+  - { key: own_folk_village,      family: folk_noir,        shape: breakdown,   mood: [confident_mid, upbeat_percussive], bpm: 118, scale: D minor,  idea: "a village festival turning tense, claps and drums" }
+  - { key: own_folk_revenge,      family: folk_noir,        shape: breakdown,   mood: [tension_pulse, stinger],           bpm: 104, scale: F# minor, idea: "slow-burn revenge, a twangy guitar riff that keeps returning" }
+  - { key: own_folk_raw_short,    family: folk_noir,        shape: short,       mood: [stinger, tension_pulse],           bpm: 120, scale: A minor,  idea: "a raw drum stinger with a guitar snarl" }
+  - { key: own_folk_soil,         family: folk_noir,        shape: breakdown,   mood: [emotional_build, soft_warm],       bpm: 90,  scale: G major,  idea: "the soil and the people, earthy and proud, nadaswaram lift at the payoff" }
+  - { key: own_classic_nostalgia, family: classic_strings,  shape: breakdown,   mood: [soft_warm, emotional_build],       bpm: 92,  scale: F major,  idea: "an 80s and 90s memory lane, flute melody over strings" }
+  - { key: own_classic_amma,      family: classic_strings,  shape: slow_reveal, mood: [emotional_build, soft_warm],       bpm: 72,  scale: E-flat major, idea: "a mother's love, veena and flute, tender then tearful" }
+  - { key: own_classic_friends,   family: classic_strings,  shape: breakdown,   mood: [soft_warm, upbeat_percussive],     bpm: 108, scale: G major,  idea: "college friendship, playful flute and mridangam" }
+  - { key: own_classic_romance,   family: classic_strings,  shape: breakdown,   mood: [soft_warm],                        bpm: 86,  scale: D major,  idea: "first love, a sweet violin melody" }
+  - { key: own_classic_legacy,    family: classic_strings,  shape: breakdown,   mood: [emotional_build, confident_mid],   bpm: 94,  scale: B-flat major, idea: "a legend's legacy, a proud melody that the whole orchestra joins" }
+  - { key: own_classic_short,     family: classic_strings,  shape: short,       mood: [soft_warm],                        bpm: 96,  scale: C major,  idea: "a short flute phrase that feels like home" }
+  - { key: own_noir_case,         family: noir_electronic,  shape: slow_reveal, mood: [suspense_ticks, tension_pulse],    bpm: 85,  scale: C minor,  idea: "an investigation, clock ticks and a cold synth bass" }
+  - { key: own_noir_hidden,       family: noir_electronic,  shape: breakdown,   mood: [suspense_ticks],                   bpm: 90,  scale: A minor,  idea: "the hidden detail nobody noticed, glassy plucks and a slow beat" }
+  - { key: own_noir_heist,        family: noir_electronic,  shape: breakdown,   mood: [confident_mid, tension_pulse],     bpm: 100, scale: D minor,  idea: "a clever plan coming together, cool bass groove" }
+  - { key: own_noir_twist,        family: noir_electronic,  shape: slow_reveal, mood: [suspense_ticks, stinger],          bpm: 80,  scale: F minor,  idea: "the twist, everything stops, then a heavy bass drop" }
+  - { key: own_noir_night,        family: noir_electronic,  shape: breakdown,   mood: [tension_pulse],                    bpm: 94,  scale: E minor,  idea: "a night drive through the city, pulsing synth and distant pads" }
+  - { key: own_noir_short,        family: noir_electronic,  shape: short,       mood: [stinger, suspense_ticks],          bpm: 90,  scale: G minor,  idea: "a short eerie opener, one bass hit and a ticking motif" }
+  - { key: own_noir_mind,         family: noir_electronic,  shape: breakdown,   mood: [suspense_ticks, emotional_build],  bpm: 88,  scale: B minor,  idea: "inside a character's mind, warped pads and a heartbeat kick" }
+  - { key: own_epic_war,          family: epic_hybrid,      shape: breakdown,   mood: [tension_pulse, confident_mid],     bpm: 125, scale: D minor,  idea: "a battle, taiko and thavil hits, horns calling" }
+  - { key: own_epic_king,         family: epic_hybrid,      shape: slow_reveal, mood: [confident_mid, emotional_build],   bpm: 90,  scale: C minor,  idea: "a king's history, a slow royal horn theme into a massive climax" }
+  - { key: own_epic_chase,        family: epic_hybrid,      shape: breakdown,   mood: [tension_pulse],                    bpm: 140, scale: E minor,  idea: "a chase, racing staccato strings and a veena riff" }
+  - { key: own_epic_reveal,       family: epic_hybrid,      shape: breakdown,   mood: [stinger, confident_mid],           bpm: 115, scale: F minor,  idea: "the big reveal, huge braams and a heroic theme" }
+  - { key: own_epic_short,        family: epic_hybrid,      shape: short,       mood: [stinger],                          bpm: 120, scale: D minor,  idea: "a short trailer-style hit and rise" }
+  - { key: own_epic_underdog,     family: epic_hybrid,      shape: breakdown,   mood: [emotional_build, confident_mid],   bpm: 105, scale: A minor,  idea: "an underdog's comeback, quiet strings that grow into a full heroic theme" }
+  - { key: own_epic_space,        family: epic_hybrid,      shape: slow_reveal, mood: [suspense_ticks, emotional_build],  bpm: 82,  scale: E-flat minor, idea: "science and wonder, shimmering synths, a vast reveal" }

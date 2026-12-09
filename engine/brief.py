@@ -192,6 +192,12 @@ def variety_lately(card, today=None):
         lib = json.loads((ROOT / "data" / "music" / "library.json").read_text(encoding="utf-8")).get("tracks") or []
     except (OSError, ValueError):
         lib = []
+    try:
+        from .own_music import own_tracks, own_series
+        if own_series(sid):                                  # our own scores only (Harish, 9 Dec; AGENT.md 5.4)
+            lib = own_tracks()
+    except Exception:
+        pass
     pool = music_pool(songs=False)
     by_mood = {}
     for x in lib:
@@ -200,13 +206,17 @@ def variety_lately(card, today=None):
         for m in (x.get("best") or [])[:1]:
             by_mood.setdefault(m, []).append(x)
     picks = []
-    for m in ("suspense_ticks", "tension_pulse", "emotional_build", "confident_mid", "stinger"):
+    cuts = lambda x: (" · " + " ".join(f"{s['name']} {s['at']}s" for s in x["sections"])) if x.get("sections") else ""
+    for m in ("suspense_ticks", "tension_pulse", "emotional_build", "confident_mid", "stinger", "upbeat_percussive", "soft_warm"):
         xs = sorted(by_mood.get(m, []), key=lambda x: hashlib.sha1(f"{today}|{x['key']}".encode()).hexdigest())[:3]
         if xs:
-            picks.append(m.split("_")[0] + ": " + ", ".join(f"{x['key']} (from {x.get('hook_at') or 0})" for x in xs))
+            picks.append(m.split("_")[0] + ": " + ", ".join(f"{x['key']} (from {x.get('hook_at') or 0}{cuts(x)})" for x in xs))
     if not picks:                                           # no library list yet: the approved tracks not played lately
         picks = [", ".join(k for k in pool if k not in used)[:300]]
     out.append("- Fresh music for breakdowns (track · from): " + " | ".join(picks))
+    if any(x.get("sections") for x in lib):
+        out.append("- Our own scores (AGENT.md 5.4): one track for the whole reel, from 0; the title lands on its hook, "
+                   "the turn screen on its 'turn' time, the payoff line on its 'payoff' time, and the reel ends in its 'loop'.")
     last = series_plans(sid, probe, n=int(v.get("window", 4)))
     cap, heroes = int(v.get("hero_repeat_max", 0) or 0), card.get("hero_kinds") or []
     hs = [hero_of(d, heroes) for d in last[:cap]]
