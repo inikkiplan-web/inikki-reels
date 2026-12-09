@@ -1198,7 +1198,7 @@ def check_speaks(plan, screens):
     v = plan.get("voice") if isinstance(plan.get("voice"), dict) else {}
     if not v.get("on"):
         E.append("Voice: this reel speaks (\"voice\": {\"on\": true, \"provider\": \"microsoft\", \"voice\": \"ta-IN-ValluvarNeural\"}).")
-    elif str(v.get("provider") or "") != "microsoft":
+    elif str(v.get("provider") or "") not in ("microsoft", "clone"):     # a free voice: our own voice speaks "microsoft" plans (9 Dec)
         E.append("Voice: use the free Microsoft voice (\"provider\": \"microsoft\"), so it costs no ElevenLabs credits.")
     if plan.get("subtitles") is False:
         E.append("Voice: the subtitles stay on (remove \"subtitles\": false).")

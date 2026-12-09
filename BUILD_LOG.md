@@ -1,5 +1,13 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Our own voice: Harish's clone speaks every reel
+Harish: "I approve; always 1.25 speed; slightly deeper for important topics, slightly higher for updates; this is our voice
+from now on; ElevenLabs and Microsoft as backups; add it to the Control Room."
+- Every reel is spoken in his cloned voice at 1.25x, one step deeper or higher by topic and mood (config/voice-clone.yaml).
+  Backups: ElevenLabs, then Microsoft. The Make job sets the clone up in its own Python, kept between runs.
+- Control Room: "Our own voice" in Main voice, a new "Our own voice: tone" switch (auto, deeper, higher), and the count of
+  reels in our own voice. AGENT.md 4.4; tests/test_voice_clone.py.
+
 ## 9 Dec — The voice-clone test starts by itself
 Harish: "isn't this supposed to be automated?" The voice-clone job now starts by itself when its code or its settings file
 config/voice-clone.yaml change (no Run button). Still test samples only; the Engine keeps its voices until he approves.

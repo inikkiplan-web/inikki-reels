@@ -272,6 +272,14 @@ def stand_in_track(key, rid):
     return None
 
 
+def reel_mood(plan):
+    """The reel's mood in words (its music sections and its song), for our own voice's tone."""
+    m = plan.get("music") if isinstance(plan.get("music"), dict) else {}
+    parts = [str(x.get("mood") or "") for x in (m.get("sections") or []) if isinstance(x, dict)]
+    ia = plan.get("ig_audio") if isinstance(plan.get("ig_audio"), dict) else {}
+    return " ".join(parts + [str(ia.get("mood") or ""), str(plan.get("mood") or "")]).strip()
+
+
 def match_word(words, key):
     k = key.strip().lower()
     for w in words:
@@ -322,9 +330,11 @@ def main(plan_path, work):
                 if series_cfg.get(k):
                     cfg.setdefault(k, series_cfg[k])
             cfg["lines"] = [{"text": text} for text, _ in prepared]
+            cfg.update(series=plan.get("series"), tone=vcfg.get("tone"), mood=reel_mood(plan))   # our own voice's tone (deeper or higher)
             r, why = V.main_voice(cfg, os.path.join(VOICE_CACHE, "elevenlabs"), drive, plan.get("reel_id") or plan.get("id"))
             if r:
-                provider = "elevenlabs"
+                provider = r.get("provider") or "elevenlabs"
+                voice_note = r.get("note")
                 for (i, _), c, (_, jp) in zip(spoken, r["clips"], prepared):
                     voice_clips[i] = (c["file"], joined(c["words"], jp))
         except Exception as e:                       # fail soft: the backup voice speaks
@@ -351,7 +361,7 @@ def main(plan_path, work):
         longest = (plan.get("length_s") or [0, 0])[-1]
         said = sum(len(decode(mp3, ch=1)) / SR for mp3, _ in voice_clips.values())
         planned = sum((s.get("lead", 0.45 if i == 0 else 0.12) + s.get("tail", 0.3)) if i in voice_clips else float(s.get("dur", 3.0)) for i, s in enumerate(screens)) + said
-        if longest and said and planned > float(longest) - 0.3:
+        if longest and said and planned > float(longest) - 0.3 and provider != "clone":   # our own voice stays at 1.25x always (Harish, 9 Dec)
             tempo = min(1.15, said / max(1.0, said - (planned - float(longest) + 0.5)))
             if tempo > 1.01:
                 voice_clips = {i: (faster(mp3, tempo), [{"w": w["w"], "t": w["t"] / tempo, "d": w["d"] / tempo} for w in words]) for i, (mp3, words) in voice_clips.items()}

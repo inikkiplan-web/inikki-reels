@@ -1,5 +1,5 @@
-"""Cloned voice, test only (AGENT.md 4.4): the voice sample's words and the test lines come from the transcript's times,
-and the Engine stays off the cloned voice until Harish approves. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
+"""Harish's own voice (AGENT.md 4.4): the voice sample's words and the test lines come from the transcript's times, and
+since 9 Dec it is the main voice of every reel: 1.25x, deeper or higher, ElevenLabs then Microsoft as backups. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
 import sys
 
 from engine import voice_clone as vc
@@ -29,6 +29,35 @@ check(vc.ref_text(S, 0.0, 9.4) == "one two three four", "sample words: only the 
 check(vc.sample_lines(S, 0.0, 9.4, 4) == ["story two first", "story three first"], "test lines: first line of each other story")
 check(vc.sample_lines(S, 0.0, 9.4, 1) == ["story two first"], "test lines: capped")
 C = vc.CFG
-check(C.get("enabled") is False and C.get("ref_to") and not ENGINE["voice"]["clone"], "the Engine does not use the cloned voice until Harish approves")
-check(ENGINE["voice"].get("provider") != "clone", "the main voice is unchanged")
+check(C.get("enabled") is True and C.get("ref_to") and not ENGINE["voice"]["clone"], "Harish approved (9 Dec): our own voice is on")
+from engine.settings import AGENT
+check(AGENT["voice"]["provider"] == "clone" and AGENT["voice"]["backups"] == ["elevenlabs", "microsoft"], "our own voice first, then ElevenLabs, then Microsoft")
+
+# The Engine's main voice (Harish, 9 Dec): his own, at 1.25x, deeper or higher; ElevenLabs then Microsoft as backups.
+import os
+import subprocess
+import tempfile
+from engine import voice as V
+
+check(C.get("speed") == 1.25 and set(C.get("tones") or {}) == {"deeper", "higher"}, "always 1.25x, only the two approved tones")
+check(vc.tone({"series": "breaking-news"}) == "deeper" and vc.tone({"series": "movie-updates"}) == "higher", "tone by series")
+check(vc.tone({"series": "movie-updates", "mood": "emotional tribute"}) == "deeper" and vc.tone({"series": "movie-review", "mood": "fun, hype"}) == "higher",
+      "the mood decides before the series")
+check(vc.tone({"series": "breaking-news", "tone": "higher"}) == "higher", "a plan's own tone wins")
+w = vc.words_even("ரஜினி தான் கர்ணன்.", 2.0)
+check(len(w) == 3 and w[0]["t"] == 0 and w[-1]["t"] + w[-1]["d"] <= 2.0 and w[-1]["w"] == "கர்ணன்", "word times share the line")
+check(V.order("microsoft") == ["clone", "elevenlabs", "microsoft"], "plans that say microsoft (a free voice) get our own voice first")
+check(V.order("elevenlabs")[0] == "elevenlabs" and V.order(None)[-1] == "microsoft", "a plan may still ask for ElevenLabs; Microsoft is always last")
+os.environ.pop("CLONE_PY", None)
+os.environ.pop("ELEVENLABS_API_KEY", None)
+V.note_use = lambda *a, **k: None
+r, why = V.main_voice({"provider": "microsoft", "lines": [{"text": "x"}]}, tempfile.mkdtemp() + "/elevenlabs", None, "r1")
+check(r is None and "not set up" in why, "no clone on the job: the backups speak, and the reason is kept")
+tmp = tempfile.mkdtemp()
+raw, out = os.path.join(tmp, "raw.wav"), os.path.join(tmp, "out.wav")
+subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=2.5", "-ar", "24000", raw], check=True)
+for name, semis in (C.get("tones") or {}).items():
+    vc.finish(raw, out, semis)
+    s = vc._seconds(out)
+    check(abs(s - 2.5 / 1.25) < 0.08, f"{name}: the line comes out at exactly 1.25x ({s:.2f} s from 2.50 s)")
 sys.exit(1 if failed else 0)

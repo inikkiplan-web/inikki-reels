@@ -42,6 +42,7 @@ def main():
         return Reply({"audio_base64": audio, "alignment": {"characters": list(text), "character_start_times_seconds": [i * 1.2 / n for i in range(n)],
                                                            "character_end_times_seconds": [(i + 1) * 1.2 / n for i in range(n)]}})
     os.environ["ELEVENLABS_API_KEY"] = "test"
+    voice.AGENT["voice"] = {**voice.AGENT.get("voice", {}), "provider": "elevenlabs", "backups": ["microsoft"]}   # this test is about ElevenLabs as the main voice
     voice.requests.post = post
     left = {"n": 30000}
     voice.subscription = lambda: {"used": 40000 - left["n"], "limit": 40000, "left": left["n"], "tier": "starter", "resets": "2026-12-04"}

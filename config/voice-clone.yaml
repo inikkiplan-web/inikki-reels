@@ -1,6 +1,7 @@
-# Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY until he approves.
+# Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). Approved 9 Dec: the main voice of every reel.
+# ElevenLabs, then Microsoft, are the backups. The Control Room's "Main voice" switch can still pick another.
 # A change here starts the voice-clone job by itself: new samples in Drive voice-clone/samples/<date>/.
-enabled: false            # while false the Engine never speaks with it; only the voice-clone test job uses it
+enabled: true             # false: the Engine never speaks with it (ElevenLabs, then Microsoft, speak instead)
 model: ai4bharat/IndicF5  # the same model in both places, so the voice is the same wherever it is made
 space: ai4bharat/IndicF5  # first: AI4Bharat's free Space on a fast shared graphics card (a test line takes seconds)
 space_api: /synthesize_speech
@@ -12,3 +13,17 @@ ref_from: 0.0             # the sample of his voice: these seconds of the record
 ref_to: 9.4
 samples: 4                # test lines: the first line of each later story in the transcript (not in the sample)
 sample_rate: 24000
+
+# How every reel sounds (Harish, 9 Dec: "always 1.25 speed"; only these two tones, a step either side of his own voice,
+# so it is his with a personal touch and not recognised straight away). Each line is made once from the clone, then
+# changed once: pitch by resampling (no stretching effects, no echo), then the speed back to exactly `speed`.
+speed: 1.25               # always; the Engine's fit-to-length speed-up never applies on top of it
+tones:
+  deeper: -1              # semitones: important topics (breaking news, reviews, breakdowns, serious moods)
+  higher: 1               # updates and lighter, fun moods
+default_tone: higher
+deeper_series: [breaking-news, film-breakdown, trailer-breakdown, movie-review, trusted-review, artwork-quote]
+deeper_moods: [serious, tense, tension, emotional, sad, dark, grief, tribute, respect, death, controversy, warning]
+higher_moods: [fun, hype, mass, celebration, happy, light, romance, festive]
+# Guards (CLAUDE.md rules 4 and 5): a line the clone cannot make in time hands the whole reel to the backup voice.
+max_seconds_per_reel: 1200   # model load included; lines made once are kept in Drive work/voice-cache and cost nothing again

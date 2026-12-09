@@ -327,6 +327,8 @@ def _voice(res, plan, series, work, local, notes, drive=None):
             if k in ("provider", "elevenlabs_voice", "speed"):
                 cfg.setdefault(k, val)
         cfg["lines"] = [{"text": spoken(txt)} for _, txt in lines]
+        cfg.update(series=plan.get("series"), tone=(v or {}).get("tone") if isinstance(v, dict) else None,
+                   mood=" ".join(str(x) for x in (plan.get("mood"), (plan.get("ig_audio") or {}).get("mood") if isinstance(plan.get("ig_audio"), dict) else None) if x))
         r = V.batch(cfg, vdir, drive=drive, reel_id=plan.get("reel_id"))      # main voice once, then the backup voice (AGENT.md 4.4)
         if r.get("ok"):
             clips = r["clips"]

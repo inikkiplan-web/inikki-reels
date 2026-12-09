@@ -148,7 +148,7 @@ def options(spec):
         return sorted(p.name for p in (ROOT / "templates").iterdir()          # every look: the approved ones and the older ones
                       if p.is_dir() and ((p / "template.js").exists() or (p / "index.html").exists()))
     if src == "voice_providers":
-        return ["elevenlabs", "microsoft"]
+        return ["clone", "elevenlabs", "microsoft"]
     if src == "elevenlabs_voices":
         return list((ENGINE["voice"].get("elevenlabs") or {}).get("voices") or {})
     return list(spec.get("options") or [])
