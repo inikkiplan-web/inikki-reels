@@ -1,0 +1,47 @@
+{
+ "tracks": [
+  {
+   "key": "own_mass_entry",
+   "title": "Mass Entry",
+   "file": "own_mass_entry.mp3",
+   "family": "mass_fusion",
+   "shape": "breakdown",
+   "best": [
+    "upbeat_percussive",
+    "confident_mid"
+   ],
+   "bpm": 140,
+   "scale": "D minor",
+   "idea": "a hero's entry, whistle hook answered by a brass stab",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75
+  }
+ ],
+ "updated": "2026-12-09 18:09 IST",
+ "note": "Our own background scores (AGENT.md 5.4), made by the Compose job. A plan names a track by its key; 'sections' are the times its hook, build, turn, payoff and loop start."
+}
