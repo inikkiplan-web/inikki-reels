@@ -9,6 +9,7 @@ import sys
 from engine import edits, panel, relay, status
 from engine.control import Control
 from engine.day import Day, today
+from engine.settings import AGENT
 from engine.settings import ROOT
 
 
@@ -142,7 +143,7 @@ def main():
     for n, x in enumerate([x for x in log if x["do"] == "set" and x["result"] == "applied"][-2:], 40):
         d.drop(f"{n}-undo.json", {"do": "undo", "id": x["id"]})
     ctl = Control(d)
-    check("song-stories" not in ctl.series_ids(nd) and not ctl.series_changes("movie-recommendations") and ctl.settings["voice"]["provider"] == "elevenlabs" and not ctl.on("saver", False),
+    check("song-stories" not in ctl.series_ids(nd) and not ctl.series_changes("movie-recommendations") and ctl.settings["voice"]["provider"] == AGENT["voice"]["provider"] and not ctl.on("saver", False),
           "undo takes back the new series, the series changes and the switches")
 
     # 2b. the day plan: reels a day per series, their times, extras off; one Undo for all of it
