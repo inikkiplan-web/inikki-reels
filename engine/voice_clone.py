@@ -108,7 +108,7 @@ def _wav(path_in, n):
 def by_space(st):
     from gradio_client import Client, handle_file
     try:
-        client = Client(CFG["space"], hf_token=os.environ.get("HF_TOKEN") or None, verbose=False)
+        client = space_client(Client)
     except Exception as e:  # the Space is down or asleep: the local step makes every line
         print("Space not reachable:", str(e)[:200])
         return
@@ -271,6 +271,16 @@ def _seconds(path):
     return int(h) * 3600 + int(mi) * 60 + float(s)
 
 
+def space_client(Client):
+    """The Space's client. gradio_client 2.x names the key `token`; older ones `hf_token` (9 Dec: the old name stopped every
+    reel from using the Space, so the slower local copy spoke)."""
+    tok = os.environ.get("HF_TOKEN") or None
+    try:
+        return Client(CFG["space"], token=tok, verbose=False)
+    except TypeError:
+        return Client(CFG["space"], hf_token=tok, verbose=False)
+
+
 def space_lines(job):
     """Make what the Space can of a reel's lines (job["lines"][i]["out"], 24 kHz mono). Never raises: whatever is missing
     afterwards is made on this computer. Off with `space_for_reels: false` in config/voice-clone.yaml."""
@@ -278,7 +288,7 @@ def space_lines(job):
         return 0
     try:
         from gradio_client import Client, handle_file
-        client = Client(CFG["space"], hf_token=os.environ.get("HF_TOKEN") or None, verbose=False)
+        client = space_client(Client)
     except Exception as e:   # noqa: BLE001  not installed, down or asleep
         print("voice: the Space is not reachable, this computer speaks:", str(e)[:120], file=sys.stderr)
         return 0
