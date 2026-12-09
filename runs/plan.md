@@ -17,13 +17,13 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
    (2 if 4 or more times are open; none if the brief says reserves are off) and skip the bank top-up.
 
 ## Breakdowns v3 (Harish, 9 Dec; AGENT.md 5.16): the only series that posts for now
-- Two breakdowns a day, 12:30 and 18:00, on Opus with high effort, one at a time. Every other series is paused: plan
-  none of them, and no reserves. A slot that already has a `"booked": true` plan is done: plan only the empty ones
-  (the Workshop booked both slots of 11 Dec, Moonwalk and Dhruva Natchathiram, and 12:30 on 12 Dec, Rajini: plan only what is left).
+- Five breakdowns a day, at 08:30, 11:00, 12:30, 15:30 and 18:00 (Harish, 9 Dec), on Opus with high effort, one at a
+  time. Every other series is paused: plan none of them, and no reserves. A slot that already has a `"booked": true` plan
+  is done: plan only the empty ones (the Workshop booked 12:30 and 18:00 on 10 and 11 Dec and 12:30 on 12 Dec).
 - Topic: the first pick of the brief's "Breakdown scout" (birthdays, anniversaries, releases, OTT drops, new trailers,
-  old films trending again), checked in 2 sources. The two of a day take different topic types and angles.
-- The plan form adds `v3` (copy plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json): `number` and `tag`
-  ("BREAKDOWN #n", the next number after the last posted or booked one), `signature` (one visual idea that carries the reel),
+  old films trending again), checked in 2 sources. The five of a day take different angles; a topic type at most twice.
+- No series number anywhere: not on the reel, the cover or the caption (Harish, 9 Dec). The look is the identity.
+- The plan form adds `v3` (copy plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json): `signature` (one visual idea that carries the reel),
   `question` (the screen that opens it, by second 3) and `payoff` (the screen that answers it, late: 55-90% of the reel),
   `next` (the next breakdown, also on the end card's `note`), `comment_q` (a plain question, in the caption), `loop`
   (the last line flows into the hook) and `labels` (topic_type, hook_style, story_shape, ending_type, visual_idea).
@@ -31,8 +31,17 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Retention rules (AGENT.md 5.16): the hook line is 9 words or fewer and sets the question; a new visual beat every 2-3 s
   (a screen, or a graphic on a word); a new fact at least every 6 s; at most 6 words in one text block; the end card under
   3 s; our own music only, cut on the track's sections (hook on frame 1, turn under the payoff, loop under the end card).
+- **Spend the effort on what people see** (Harish, 9 Dec: "I don't see Opus high effort in the visuals"). Every screen
+  shows exactly what its line says, built for this film: a real trailer frame or still wherever one exists (at least half
+  the screens; a `scene` takes one as its `"backdrop"`, graded dark behind the drawn idea), and a screen without a frame
+  draws at least 3 things that act on the voice's words. Pick frames that show the person or place the line names; use
+  `frame` maxres1-3 of 2-3 different official videos, so neighbouring screens never share a frame. The plan check refuses
+  a thin screen.
+- Length: aim for 30-45 s when the story has the facts for it (Harish likes a little longer); shorter is fine when the
+  story is short. Never pad, and length alone never stops a plan.
 - Before saving: `python -m engine.retention plans/$TODAY/<file>` shows the predicted share watched and the risky seconds.
-  The plan check refuses a plan below the level in config/retention.yaml: fix the seconds it names, never pad.
+  The plan check refuses a plan whose forecast is below the bar for its length (config/retention.yaml, lower for longer
+  reels): fix the seconds it names.
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
 
 ## The work

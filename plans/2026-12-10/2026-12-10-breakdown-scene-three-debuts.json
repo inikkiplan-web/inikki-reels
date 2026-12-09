@@ -225,7 +225,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "s2"
   },
   {
    "kind": "scene",
@@ -272,7 +273,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "s3"
   },
   {
    "kind": "detail",
@@ -326,7 +328,7 @@
     }
    ],
    "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
-   "note": "NEXT: THE TRAIN THAT WAS NEVER A TRAIN",
+   "note": "NEXT: THE TRAIN THAT WAS NEVER A TRAIN · 6 PM",
    "tail": 0.25,
    "lead": 0.05,
    "sfx": [
@@ -386,7 +388,7 @@
    "#Naslen",
    "#SushinShyam"
   ],
-  "cover": "BREAKDOWN #1 · SCENE: 3 HITMAKERS",
+  "cover": "SCENE: 3 HITMAKERS",
   "slot": "12:30",
   "first_comment": "Jithu Madhavan also wrote Romancham (2023)."
  },
@@ -395,8 +397,6 @@
   "none": "own"
  },
  "v3": {
-  "number": 1,
-  "tag": "BREAKDOWN #1",
   "signature": "An evidence board: three makers pinned around Suriya, each string landing on the name.",
   "question": {
    "screen": 1,
@@ -405,7 +405,7 @@
   "payoff": {
    "screen": 5
   },
-  "next": "THE TRAIN THAT WAS NEVER A TRAIN",
+  "next": "THE TRAIN THAT WAS NEVER A TRAIN · 6 PM",
   "comment_q": "Aavesham, Premalu or Manjummel Boys: which one did you watch first?",
   "loop": true,
   "labels": {

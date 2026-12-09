@@ -6,3 +6,5 @@ torchaudio==2.8.0+cpu
 transformers==4.49.0
 soundfile==0.13.1
 git+https://github.com/ai4bharat/IndicF5.git@13f7c4d627cc10111aea8fe9c0039462cacacdc7
+pyarrow==17.0.0      # 9 Dec: a newer pyarrow needs NumPy 2, IndicF5 needs NumPy 1.26: the clone did not load and ElevenLabs spoke
+datasets==4.0.0      # the newest datasets that works with that pyarrow (tested: import datasets with numpy 1.26.4)

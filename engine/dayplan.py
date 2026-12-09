@@ -10,7 +10,11 @@ import yaml
 
 from .settings import niche_dir
 
-MAX_PER_SERIES = 4
+MAX_PER_SERIES = 4          # the default; config/agent.yaml volume.per_series_max wins (Harish, 9 Dec: 5 breakdowns a day)
+
+
+def per_series_max(settings):
+    return int(((settings or {}).get("volume") or {}).get("per_series_max") or MAX_PER_SERIES)
 OFF_REGULAR = "Turned off in the Control Room (0 a day)."
 OFF_EXTRAS = "Extras are off in the Control Room."
 
@@ -85,7 +89,7 @@ def card(ctl):
         slots = list(c.get("slots") or [])
         rows.append({"id": sid, "name": c.get("name", sid), "role": role, "per_day": default_count(role, entry, c) if n is None else n,
                      "slots": slots, "days": entry.get("days") or c.get("days") or [], "paused": ctl.series_paused(sid), "about": c.get("promise"),
-                     "when": entry.get("trigger"), "max": 1 if role == "story" else (3 if role == "extra" else MAX_PER_SERIES)})
+                     "when": entry.get("trigger"), "max": 1 if role == "story" else (3 if role == "extra" else per_series_max(ctl.settings))})
     vol = ctl.settings.get("volume") or {}
     return {"rows": rows, "times": sorted(times), "extras": extras_on(ctl.settings), "reserves": reserves(ctl.settings), "base": vol.get("base"),
             "min": 3, "max": int(vol.get("max", 8))}
@@ -104,7 +108,7 @@ def check(settings, overrides, want, series_card):
             raise ValueError(f"{sid}: give per_day and slots")
         role, entry = R[sid]
         c = series_card(sid)
-        top = 1 if role == "story" else (3 if role == "extra" else MAX_PER_SERIES)
+        top = 1 if role == "story" else (3 if role == "extra" else per_series_max(settings))
         try:
             n = int(w.get("per_day"))
         except (TypeError, ValueError):

@@ -34,10 +34,6 @@ def test_scout_trending_uses_page_views_and_fails_soft():
     assert scout.trending(dt.date(2026, 12, 10), {}, fetch=lambda u: None) == []
 
 
-def test_next_number_counts_on_from_the_plans():
-    assert scout.next_number() >= 6
-
-
 def _graph(path, seconds=30):
     W, H = 1080, 1920
     im = Image.new("RGB", (W, H), (18, 18, 18))
@@ -88,6 +84,50 @@ def test_score_build_writes_the_panel_file():
     res = bdscore.build()
     assert json.loads(bdscore.OUT.read_text(encoding="utf-8"))["weights"] == {"hook": 35, "retention": 40, "payoff": 25}
     assert res["forecast_n"] > 0 and res["forecast_error"] is not None
+
+
+def test_thin_screens_are_refused_and_frames_count():
+    from engine import retention as R
+    plan = json.loads(Path("plans/2026-12-11/2026-12-11-breakdown-moonwalk-rahman-acts.json").read_text(encoding="utf-8"))
+    assert R.visuals(plan) == []
+    thin = json.loads(json.dumps(plan))
+    for s in thin["screens"]:
+        s.pop("backdrop", None)
+    E = R.visuals(thin)
+    assert any("thin" in e for e in E) and any("real film frame" in e for e in E), E
+
+
+def test_length_never_refuses_by_itself():
+    from engine import retention as R
+    assert R.bar_for(20) == R.bar_for(30) == 0.27
+    assert abs(R.bar_for(45) - 0.22) < 1e-9 and R.bar_for(90) == 0.18
+    assert R.bar_for(38) < 0.27
+
+
+def test_no_series_number():
+    from engine import retention as R
+    from engine.settings import load_yaml
+    series = load_yaml("niches/tamil-cinema/series/film-breakdown/series.yaml")
+    plan = json.loads(Path("plans/2026-12-10/2026-12-10-breakdown-train-never-a-train.json").read_text(encoding="utf-8"))
+    assert R.v3_form(plan, series) == []
+    plan["v3"]["tag"] = "BREAKDOWN #2"
+    assert any("series number" in e for e in R.v3_form(plan, series))
+
+
+def test_own_voice_always_first_and_missing_it_raises_an_alert():
+    from engine import status, voice
+    old = voice.live
+    voice.live = lambda drive=None: {"provider": "clone", "backups": ["elevenlabs", "microsoft"]}
+    seen = []
+    keep = status.alert
+    status.alert = lambda *a, **k: seen.append(a)
+    try:
+        assert voice.order("elevenlabs")[0] == "clone", "no plan or series picks another voice while Harish's is the main one"
+        assert voice.order("microsoft")[0] == "clone"
+        voice.own_voice_missed(None, "2026-12-10-x", "ElevenLabs", ["the clone did not load"])
+        assert seen and "not in your voice" in seen[0][1]
+    finally:
+        voice.live, status.alert = old, keep
 
 
 if __name__ == "__main__":

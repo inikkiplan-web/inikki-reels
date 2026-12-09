@@ -321,6 +321,20 @@ def summary(plan, fc=None):
     return lines
 
 
+def bar_for(length, C=None):
+    """The lowest predicted share a plan may have at this length (min_share_by_length; else min_share)."""
+    C = C or cfg()
+    pts = sorted((float(a), float(b)) for a, b in (C.get("min_share_by_length") or []))
+    if not pts:
+        return float(C.get("min_share", .3))
+    if length <= pts[0][0]:
+        return pts[0][1]
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        if length <= x1:
+            return y0 + (y1 - y0) * (length - x0) / (x1 - x0)
+    return pts[-1][1]
+
+
 def gate(plan, rid=None):
     """The plan check's refusal (engine/plancheck.py): breakdowns dated from `since` below `min_share`."""
     C = cfg()
@@ -329,9 +343,10 @@ def gate(plan, rid=None):
             or plan.get("reference") or plan.get("dropped"):
         return [], []
     fc = forecast(plan, C)
-    W = [f"Retention forecast: {fc['share'] * 100:.0f}% watched (needs {float(C.get('min_share', .3)) * 100:.0f}%)."]
-    if fc["share"] < float(C.get("min_share", .3)):
-        return [f"Retention forecast {fc['share'] * 100:.0f}% is below {float(C.get('min_share', .3)) * 100:.0f}% "
+    bar = bar_for(fc["length"], C)
+    W = [f"Retention forecast: {fc['share'] * 100:.0f}% watched (needs {bar * 100:.0f}% at {fc['length']:.0f} s)."]
+    if fc["share"] < bar:
+        return [f"Retention forecast {fc['share'] * 100:.0f}% is below {bar * 100:.0f}% for a {fc['length']:.0f} s reel "
                 f"(AGENT.md 5.16). Fix: " + "; ".join(fc["fixes"][:5]) + "."], W
     return [], W + [f"Retention: {f}." for f in fc["fixes"][:3]]
 
@@ -347,8 +362,8 @@ def v3_form(plan, series):
     for k in V.get("need") or []:
         if not v3.get(k):
             E.append(f"Breakdowns v3: the plan has no v3.{k} (AGENT.md 5.16).")
-    if v3.get("number") and V.get("tag") and v3.get("tag") and str(v3["tag"]) != str(V["tag"]).replace("{n}", str(v3["number"])):
-        E.append(f"Breakdowns v3: v3.tag must read '{str(V['tag']).replace('{n}', str(v3['number']))}'.")
+    if v3.get("tag") or v3.get("number"):
+        E.append("Breakdowns v3: no series number on the reel (Harish, 9 Dec): drop v3.tag and v3.number.")
     lab = v3.get("labels") or {}
     for k in V.get("labels") or []:
         if not lab.get(k):
@@ -368,6 +383,57 @@ def v3_form(plan, series):
         long = [x for x in texts if len(_words(x)) > lim]
         if long:
             E.append(f"Screen {i}: '{long[0]}' is {len(_words(long[0]))} words; at most {lim} words in one block (premium standard, AGENT.md 5.10 #20).")
+    E += visuals(plan)
+    return E
+
+
+VISUAL_KEYS = ("image", "bg", "backdrop", "photo", "still")
+DRAWN = ("counter", "spot", "center", "focus", "compare", "map")
+
+
+def frames_in(s, assets):
+    """The film frames a screen shows (asset keys under image/bg/backdrop, anywhere in the screen)."""
+    out = []
+
+    def walk(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in VISUAL_KEYS and isinstance(v, str) and v in assets:
+                    out.append(v)
+                else:
+                    walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    walk(s)
+    return out
+
+
+def drawn(s):
+    """How many things are drawn on a screen without a frame: props, clues, items, rows ... plus a counter, a centre."""
+    n = sum(len(v) for k, v in s.items() if isinstance(v, list) and v and isinstance(v[0], dict) and k not in ("sfx", "cues", "src", "voice"))
+    return n + sum(1 for k in DRAWN if s.get(k))
+
+
+def visuals(plan):
+    """Visible effort (Harish, 9 Dec: "I don't see Opus high effort in the visuals"). Every screen but the end card shows a
+    real film frame or at least `min_drawn` drawn things; at least `min_frame_share` of those screens show a real frame."""
+    L = (cfg().get("visuals") or {})
+    if L.get("enabled") is False:
+        return []
+    assets, E = plan.get("assets") or {}, []
+    body = [(i, s) for i, s in enumerate(plan.get("screens") or [], 1) if isinstance(s, dict) and s.get("kind") != "end"]
+    with_frame = 0
+    for i, s in body:
+        if frames_in(s, assets):
+            with_frame += 1
+        elif drawn(s) < int(L.get("min_drawn", 3)):
+            E.append(f"Screen {i} ({s.get('kind')}) is thin: no film frame and only {drawn(s)} drawn things. Give it a real frame "
+                     f"(scene: \"backdrop\": \"<asset>\") or build the idea out (at least {int(L.get('min_drawn', 3))} things) (AGENT.md 5.10 #20).")
+    need = float(L.get("min_frame_share", 0.5))
+    if body and with_frame / len(body) < need:
+        E.append(f"Only {with_frame} of {len(body)} screens show a real film frame; at least {need:.0%} (trailer frames, stills; a scene "
+                 f"takes one as its backdrop) (AGENT.md 5.10 #20).")
     return E
 
 

@@ -82,7 +82,7 @@ def main():
     d.drop("8-bad.json", {"do": "launch_rocket"})
     ctl = Control(d)
     check(ctl.mode == "hold_posts", "switch set to hold_posts")
-    check(ctl.settings["volume"] == {"base": 4, "max": 8, "min": 2}, "one setting changed, the rest kept")
+    check(ctl.settings["volume"] == {"base": 4, "max": 8, "min": 2, "per_series_max": 6}, "one setting changed, the rest kept")
     check(ctl.series_paused("movie-updates"), "series paused")
     check(len(ctl.notes("movie-recommendations")) == 1, "standing rule stored for the series")
     check("paused" not in json.dumps(ctl.series("movie-recommendations", ROOT / "niches" / "tamil-cinema")), "rules do not leak into the series card")
@@ -151,7 +151,8 @@ def main():
     import datetime as _dt2
     base0 = Control(d).settings["volume"]["base"]
     d.drop("50-dp.json", {"do": "day_plan", "series": {"movie-updates": {"per_day": 2, "slots": ["08:30", "21:30"]}, "trailer-breakdown": {"per_day": 0},
-                                                      "breaking-news": {"per_day": 1}}, "extras": False, "reserves": 0})
+                                                      "breaking-news": {"per_day": 1}, "film-breakdown": {"per_day": 2, "slots": ["12:30", "18:00"]}},
+                     "extras": False, "reserves": 0})
     d.drop("51-dp-clash.json", {"do": "day_plan", "series": {"movie-updates": {"per_day": 3, "slots": ["08:30", "12:30", "21:30"]}}})
     d.drop("52-dp-timer.json", {"do": "day_plan", "series": {"movie-updates": {"per_day": 1, "slots": ["09:10"]}}})
     d.drop("53-dp-few.json", {"do": "day_plan", "series": {"movie-updates": {"per_day": 0}, "film-breakdown": {"per_day": 0}}})   # below volume.min

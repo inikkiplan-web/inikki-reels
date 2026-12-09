@@ -491,8 +491,9 @@ def main(plan_path, work):
         e = np.clip(e / 0.02, 0, 1)
         sm = np.zeros_like(e)
         acc = 0.0
+        rel = 1 - np.exp(-0.01 / max(0.05, float(MIX.get("release_s", 0.25))))
         for i in range(frames):
-            c = 0.5 if e[i] > acc else 0.04  # fast attack, slow release
+            c = 0.5 if e[i] > acc else rel  # fast attack, slow release (music.mix.release_s; 9 Dec: 0.7 s, held through a sentence)
             acc += c * (e[i] - acc)
             sm[i] = acc
         # Harish, 5 Dec: under the voice of an update the beat stays loud enough to feel (music.voiced_duck by series)

@@ -177,7 +177,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "d1"
   },
   {
    "kind": "detail",
@@ -284,7 +285,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "d3"
   },
   {
    "kind": "end",
@@ -364,7 +366,7 @@
    "#GauthamVasudevMenon",
    "#TamilCinema"
   ],
-  "cover": "BREAKDOWN #4 · WAITING SINCE 2017",
+  "cover": "WAITING SINCE 2017",
   "slot": "18:00",
   "first_comment": "The music is by Harris Jayaraj."
  },
@@ -373,8 +375,6 @@
   "none": "own"
  },
  "v3": {
-  "number": 4,
-  "tag": "BREAKDOWN #4",
   "signature": "Four dates as four objects: a plane to New York, a locked clapper, a dated frame, a cancelled ticket.",
   "question": {
    "screen": 1,

@@ -89,7 +89,9 @@ jobs:
         run: |
           python -c "import yaml,sys; sys.exit(0 if yaml.safe_load(open('config/voice-clone.yaml')).get('enabled') else 1)" || exit 0
           [ -x ~/clone-venv/bin/python ] || { python -m venv ~/clone-venv && ~/clone-venv/bin/pip install -q -r requirements-voice-clone-local.txt; }
-          ~/clone-venv/bin/python -c "import torch, transformers, soundfile" && echo "CLONE_PY=$HOME/clone-venv/bin/python" >> "$GITHUB_ENV"
+          ok() { ~/clone-venv/bin/python -c "import torch, transformers, soundfile, datasets, f5_tts.infer.utils_infer"; }
+          ok || { rm -rf ~/clone-venv; python -m venv ~/clone-venv && ~/clone-venv/bin/pip install -q -r requirements-voice-clone-local.txt; }   # a broken kept copy is built again (9 Dec)
+          ok && echo "CLONE_PY=$HOME/clone-venv/bin/python" >> "$GITHUB_ENV"
       - name: Make
         if: steps.c.outputs.todo == 'true'
         run: python -m engine.make ${DATE:+--date $DATE} ${ONLY:+--only $ONLY} $RETRY

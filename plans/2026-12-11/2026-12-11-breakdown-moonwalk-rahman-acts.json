@@ -245,7 +245,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "m3"
   },
   {
    "kind": "scene",
@@ -303,7 +304,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "m1"
   },
   {
    "kind": "end",
@@ -383,7 +385,7 @@
    "#Prabhudeva",
    "#Kadhalan"
   ],
-  "cover": "BREAKDOWN #3 · RAHMAN ACTS",
+  "cover": "RAHMAN ACTS",
   "slot": "12:30",
   "first_comment": "Moonwalk is directed by Manoj NS."
  },
@@ -392,8 +394,6 @@
   "none": "own"
  },
  "v3": {
-  "number": 3,
-  "tag": "BREAKDOWN #3",
   "signature": "A spotlight finds Rahman, then a mic lights up as five songs count in.",
   "question": {
    "screen": 1,
