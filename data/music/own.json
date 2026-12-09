@@ -247,6 +247,252 @@
    "credits": 0
   },
   {
+   "key": "own_epic_chase",
+   "title": "Epic Chase",
+   "file": "own_epic_chase.mp3",
+   "family": "epic_hybrid",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse"
+   ],
+   "bpm": 140,
+   "scale": "E minor",
+   "idea": "a chase, racing staccato strings and a veena riff",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 3189
+  },
+  {
+   "key": "own_epic_king",
+   "title": "Epic King",
+   "file": "own_epic_king.mp3",
+   "family": "epic_hybrid",
+   "shape": "slow_reveal",
+   "best": [
+    "confident_mid",
+    "emotional_build"
+   ],
+   "bpm": 90,
+   "scale": "C minor",
+   "idea": "a king's history, a slow royal horn theme into a massive climax",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_epic_reveal",
+   "title": "Epic Reveal",
+   "file": "own_epic_reveal.mp3",
+   "family": "epic_hybrid",
+   "shape": "breakdown",
+   "best": [
+    "stinger",
+    "confident_mid"
+   ],
+   "bpm": 115,
+   "scale": "F minor",
+   "idea": "the big reveal, huge braams and a heroic theme",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_epic_short",
+   "title": "Epic Short",
+   "file": "own_epic_short.mp3",
+   "family": "epic_hybrid",
+   "shape": "short",
+   "best": [
+    "stinger"
+   ],
+   "bpm": 120,
+   "scale": "D minor",
+   "idea": "a short trailer-style hit and rise",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 0
+  },
+  {
+   "key": "own_epic_space",
+   "title": "Epic Space",
+   "file": "own_epic_space.mp3",
+   "family": "epic_hybrid",
+   "shape": "slow_reveal",
+   "best": [
+    "suspense_ticks",
+    "emotional_build"
+   ],
+   "bpm": 82,
+   "scale": "E-flat minor",
+   "idea": "science and wonder, shimmering synths, a vast reveal",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_epic_underdog",
+   "title": "Epic Underdog",
+   "file": "own_epic_underdog.mp3",
+   "family": "epic_hybrid",
+   "shape": "breakdown",
+   "best": [
+    "emotional_build",
+    "confident_mid"
+   ],
+   "bpm": 105,
+   "scale": "A minor",
+   "idea": "an underdog's comeback, quiet strings that grow into a full heroic theme",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 3189
+  },
+  {
    "key": "own_epic_war",
    "title": "Epic War",
    "file": "own_epic_war.mp3",
@@ -1231,8 +1477,171 @@
    "made": "2026-12-09",
    "planned_seconds": 75,
    "credits": 0
+  },
+  {
+   "key": "own_noir_mind",
+   "title": "Noir Mind",
+   "file": "own_noir_mind.mp3",
+   "family": "noir_electronic",
+   "shape": "breakdown",
+   "best": [
+    "suspense_ticks",
+    "emotional_build"
+   ],
+   "bpm": 88,
+   "scale": "B minor",
+   "idea": "inside a character's mind, warped pads and a heartbeat kick",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_noir_night",
+   "title": "Noir Night",
+   "file": "own_noir_night.mp3",
+   "family": "noir_electronic",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse"
+   ],
+   "bpm": 94,
+   "scale": "E minor",
+   "idea": "a night drive through the city, pulsing synth and distant pads",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 938
+  },
+  {
+   "key": "own_noir_short",
+   "title": "Noir Short",
+   "file": "own_noir_short.mp3",
+   "family": "noir_electronic",
+   "shape": "short",
+   "best": [
+    "stinger",
+    "suspense_ticks"
+   ],
+   "bpm": 90,
+   "scale": "G minor",
+   "idea": "a short eerie opener, one bass hit and a ticking motif",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 0
+  },
+  {
+   "key": "own_noir_twist",
+   "title": "Noir Twist",
+   "file": "own_noir_twist.mp3",
+   "family": "noir_electronic",
+   "shape": "slow_reveal",
+   "best": [
+    "suspense_ticks",
+    "stinger"
+   ],
+   "bpm": 80,
+   "scale": "F minor",
+   "idea": "the twist, everything stops, then a heavy bass drop",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
   }
  ],
- "updated": "2026-12-09 18:31 IST",
+ "updated": "2026-12-09 18:35 IST",
  "note": "Our own background scores (AGENT.md 5.4), made by the Compose job. A plan names a track by its key; 'sections' are the times its hook, build, turn, payoff and loop start."
 }
