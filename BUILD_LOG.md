@@ -1,5 +1,10 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Fewer "Run failed: guard" emails
+Harish asked what the guard failure emails are. They came from half-finished Workshop pushes and from the Brain's plan
+branches while main had a test that broke by date on 8 Dec (fixed in #97). Now every push still gets the key check, but the
+full tests run on pull requests, on main and once a day on main, so a real break still mails, work in progress does not.
+
 ## 9 Dec — Our own voice: Harish's clone speaks every reel
 Harish: "I approve; always 1.25 speed; slightly deeper for important topics, slightly higher for updates; this is our voice
 from now on; ElevenLabs and Microsoft as backups; add it to the Control Room."
