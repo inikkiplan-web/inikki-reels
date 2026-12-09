@@ -276,6 +276,19 @@ voice:
     pace_month: true                                 # Harish, 5 Dec (free plan, 10,000 a month): spread the credits evenly over the month
     pace_slack: 300                                  # a day may go this far over its share, so one breakdown is not cut for a few words
     economy_below_limit: 15000                       # on a plan this small, the flash model: about half the credits a line
+  clone:                      # Harish, 9 Dec: his own voice with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY until he approves:
+    enabled: false            # while false the Engine never speaks with it; only the manual voice-clone job uses it
+    model: ai4bharat/IndicF5  # the same model in both places, so the voice is the same wherever it is made
+    space: ai4bharat/IndicF5  # first: AI4Bharat's free Space on a fast shared graphics card (a test line takes seconds)
+    space_api: /synthesize_speech
+    space_tries: 2            # busy, down or out of free time: the job makes the rest on its own computer (free, slower)
+    drive_folder: voice-clone # Drive only (private); the recording never goes into the repository
+    recording: my_voice.mp3
+    transcript: my_voice_transcript.txt
+    ref_from: 0.0             # the sample of his voice: these seconds of the recording, with the transcript lines said inside them
+    ref_to: 9.4
+    samples: 4                # test lines: the first line of each later story in the transcript (not in the sample)
+    sample_rate: 24000
 
 clips:
   max_height: 720

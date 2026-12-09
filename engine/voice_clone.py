@@ -1,0 +1,189 @@
+"""Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY: makes sample lines for him to hear.
+
+The Engine does not speak with this voice while config/engine.yaml voice.clone.enabled is false (Harish approves first).
+Run by the manual voice-clone workflow, never on a schedule:
+  python -m engine.voice_clone --space   fast and free first: AI4Bharat's Space (shared graphics card)
+  python -m engine.voice_clone --local   the lines still missing, with the same model on this computer (free, slower)
+  python -m engine.voice_clone --upload  the samples and a short report to Drive voice-clone/samples/<date>/
+Exit 3 from --space means some lines are still missing (the workflow then installs the model and runs --local).
+
+The recording and its transcript live only in Drive voice-clone/ (the repository is public: CLAUDE.md rule 10).
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import traceback
+
+from .settings import ENGINE
+
+CFG = (ENGINE.get("voice") or {}).get("clone") or {}
+WORK = os.environ.get("VOICE_CLONE_WORK", "/tmp/voice-clone")
+LINE = re.compile(r"^\[(\d+):(\d+(?:\.\d+)?)\]\s*(.+)$")
+
+
+def parse_transcript(text):
+    """'[m:ss.s] words' lines; a blank line starts a new story. Returns [[(seconds, words), ...], ...]."""
+    stories, cur = [], []
+    for raw in text.splitlines():
+        m = LINE.match(raw.strip())
+        if m:
+            cur.append((int(m.group(1)) * 60 + float(m.group(2)), m.group(3).strip()))
+        elif not raw.strip() and cur:
+            stories.append(cur)
+            cur = []
+    if cur:
+        stories.append(cur)
+    return stories
+
+
+def ref_text(stories, a, b):
+    """The words said inside the sample (a line counts if it starts inside it)."""
+    return " ".join(t for s in stories for sec, t in s if a <= sec < b)
+
+
+def sample_lines(stories, a, b, n):
+    """The first line of each story that is not in the sample, n at most."""
+    out = []
+    for s in stories:
+        if any(a <= sec < b for sec, _ in s):
+            continue
+        out.append(s[0][1])
+    return out[:n]
+
+
+def _ffmpeg():
+    return shutil.which("ffmpeg") or __import__("imageio_ffmpeg").get_ffmpeg_exe()
+
+
+def _state():
+    p = os.path.join(WORK, "state.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def _save(st):
+    with open(os.path.join(WORK, "state.json"), "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=2)
+
+
+def prepare():
+    """Fetch the recording and transcript from Drive, cut the voice sample. Done once per run."""
+    st = _state()
+    if st:
+        return st
+    from .drive import Drive
+    os.makedirs(WORK, exist_ok=True)
+    d = Drive()
+    fid = d.folder(CFG["drive_folder"], create=False)
+    if not fid:
+        raise SystemExit(f"Drive folder {CFG['drive_folder']}/ is missing: put the recording and its transcript there.")
+    rec, tr = d.find_child(fid, CFG["recording"]), d.find_child(fid, CFG["transcript"])
+    if not rec or not tr:
+        raise SystemExit(f"Drive {CFG['drive_folder']}/ needs {CFG['recording']} and {CFG['transcript']}.")
+    full = d.download(rec["id"], os.path.join(WORK, "recording" + os.path.splitext(CFG["recording"])[1]))
+    stories = parse_transcript(d.read_bytes(tr["id"]).decode("utf-8"))
+    a, b = float(CFG["ref_from"]), float(CFG["ref_to"])
+    ref = os.path.join(WORK, "ref.wav")
+    subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", full, "-ss", str(a), "-to", str(b), "-ac", "1",
+                    "-ar", str(CFG.get("sample_rate", 24000)), ref], check=True)
+    os.remove(full)
+    st = {"ref": ref, "ref_text": ref_text(stories, a, b),
+          "lines": [{"n": i + 1, "text": t, "file": None, "made_on": None, "error": None}
+                    for i, t in enumerate(sample_lines(stories, a, b, int(CFG.get("samples", 4))))]}
+    if not st["ref_text"] or not st["lines"]:
+        raise SystemExit("The transcript gave no sample words or no test lines: check its [m:ss] times and voice.clone ref_from/ref_to.")
+    _save(st)
+    return st
+
+
+def _wav(path_in, n):
+    out = os.path.join(WORK, f"sample_{n}.wav")
+    subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", path_in, "-ac", "1", "-ar", str(CFG.get("sample_rate", 24000)), out], check=True)
+    return out
+
+
+def by_space(st):
+    from gradio_client import Client, handle_file
+    try:
+        client = Client(CFG["space"], hf_token=os.environ.get("HF_TOKEN") or None, verbose=False)
+    except Exception as e:  # the Space is down or asleep: the local step makes every line
+        print("Space not reachable:", str(e)[:200])
+        return
+    for ln in st["lines"]:
+        if ln["file"]:
+            continue
+        for _ in range(int(CFG.get("space_tries", 2))):
+            try:
+                res = client.predict(ln["text"], handle_file(st["ref"]), st["ref_text"], api_name=CFG["space_api"])
+                ln.update(file=_wav(res if isinstance(res, str) else res[0], ln["n"]), made_on="space", error=None)
+                break
+            except Exception as e:  # busy or out of free time: try once more, then leave it to the local step
+                ln["error"] = str(e)[:200]
+        print(f"line {ln['n']}: {'made on the Space' if ln['file'] else 'left for this computer'}")
+        _save(st)
+
+
+def by_local(st):
+    import numpy as np
+    import soundfile as sf
+    from transformers import AutoModel
+    model = AutoModel.from_pretrained(CFG["model"], trust_remote_code=True)
+    for ln in st["lines"]:
+        if ln["file"]:
+            continue
+        try:
+            audio = model(ln["text"], ref_audio_path=st["ref"], ref_text=st["ref_text"])
+            if audio.dtype == np.int16:
+                audio = audio.astype(np.float32) / 32768.0
+            out = os.path.join(WORK, f"sample_{ln['n']}.wav")
+            sf.write(out, np.array(audio, dtype=np.float32), samplerate=int(CFG.get("sample_rate", 24000)))
+            ln.update(file=out, made_on="this computer", error=None)
+        except Exception as e:  # fail soft: one line held, the others still made (CLAUDE.md rule 4)
+            ln["error"] = str(e)[:200]
+            traceback.print_exc()
+        print(f"line {ln['n']}: {'made' if ln['file'] else 'failed'}")
+        _save(st)
+
+
+def upload(st, day):
+    from .drive import Drive
+    d = Drive()
+    folder = f"{CFG['drive_folder']}/samples/{day}"
+    rep = [f"Your cloned voice, test samples ({day}). The Engine does NOT use this voice until you approve it.", "",
+           f"Your voice sample: the first {CFG['ref_to']} seconds of {CFG['recording']} (your_sample.wav).", ""]
+    d.upload(st["ref"], folder, "your_sample.wav")
+    for ln in st["lines"]:
+        if ln["file"]:
+            mp3 = ln["file"][:-4] + ".mp3"
+            subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", ln["file"], "-b:a", "128k", mp3], check=True)
+            d.upload(mp3, folder, f"sample_{ln['n']}.mp3")
+            rep.append(f"sample_{ln['n']}.mp3 (made on {ln['made_on']}): {ln['text']}")
+        else:
+            rep.append(f"line {ln['n']} could not be made: {ln['text']}")
+    rep += ["", "Like it? Tell the Workshop chat: \"approve my cloned voice\". Not right? Say what sounds off."]
+    d.write_text(folder, "report.txt", "\n".join(rep))
+    print("\n".join(rep))
+    return sum(1 for ln in st["lines"] if ln["file"])
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--space", action="store_true")
+    ap.add_argument("--local", action="store_true")
+    ap.add_argument("--upload", metavar="DATE")
+    a = ap.parse_args(argv)
+    st = prepare()
+    if a.space:
+        by_space(st)
+        sys.exit(3 if any(not ln["file"] for ln in st["lines"]) else 0)
+    if a.local:
+        by_local(st)
+    if a.upload:
+        sys.exit(0 if upload(st, a.upload) else 1)
+
+
+if __name__ == "__main__":
+    main()

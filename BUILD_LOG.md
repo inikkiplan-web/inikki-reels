@@ -1,5 +1,11 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Harish's own voice, cloned for a test (not used by the Engine yet)
+Harish: "clone my voice with IndicF5, in the cloud, keep my recording out of GitHub, don't turn it on until I approve."
+- Recording and transcript are in Drive voice-clone/ only. New manual job voice-clone: AI4Bharat's free Space first, the job's
+  own computer if the Space is busy; samples and a report go to Drive voice-clone/samples/<date>/. Needs secret HF_TOKEN.
+- voice.clone.enabled: false: no reel uses it until Harish approves. AGENT.md 4.4; tests/test_voice_clone.py.
+
 ## 7 Dec — From 8 Dec: Tamil instrumental covers in the file, no Instagram songs
 Harish: "from tomorrow, only our YouTube Tamil instrumental covers for all the reels; no more Instagram songs, the singing is a
 huge impediment." He chose: he approves each cover's YouTube link, the nightly fetch downloads it.
