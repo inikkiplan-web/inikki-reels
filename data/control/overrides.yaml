@@ -1,13 +1,22 @@
 settings:
   volume:
-    base: 6
+    base: 5
   reserves:
-    per_day: 2
+    per_day: 0
   voice:
     elevenlabs_voice: bharadwaj
     quality: economy
   unique_designs:
     enabled: true
+  breaking:
+    enabled: false
+  fresh_updates:
+    enabled: false
+    evening_from: '17:00'
+  scouts:
+    enabled: false
+  extras:
+    enabled: false
 series:
   movie-recommendations:
     notes:
@@ -24,6 +33,7 @@ series:
       at: '2026-11-13'
       text: Make sure there are gradrail for images picked and avoid risks of random
         images being picked
+    paused: true
   film-breakdown:
     notes:
     - id: da0630
@@ -57,10 +67,13 @@ series:
       at: '2026-11-20'
       text: No word may be said twice in a row in the script or the ElevenLabs voice;
         listen back to the finished voice track and redo any line where a word repeats.
-    per_day: 2
+    per_day: 5
     slots:
-    - '20:00'
-    - '21:30'
+    - 08:30
+    - '11:00'
+    - '12:30'
+    - '15:30'
+    - '18:00'
   movie-review:
     notes:
     - id: 8eb365
@@ -70,12 +83,14 @@ series:
         a popular element like the actors face, post is on the first fram and make
         it feel richer for the visual hook and interesting visual desings to it make
         the '
+    paused: true
   viral-story:
     paused: true
   guess-the-movie:
     paused: true
   trailer-breakdown:
     status: live
+    paused: true
   artwork-quote:
     per_day: 0
     paused: true
@@ -86,7 +101,9 @@ series:
     - '11:00'
     - '12:30'
     - '18:00'
-    paused: false
+    paused: true
+  trusted-review:
+    paused: true
 notes:
 - id: 5efe4d
   at: '2026-12-01'
