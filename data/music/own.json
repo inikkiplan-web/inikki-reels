@@ -1,6 +1,173 @@
 {
  "tracks": [
   {
+   "key": "own_classic_nostalgia",
+   "title": "Classic Nostalgia",
+   "file": "own_classic_nostalgia.mp3",
+   "family": "classic_strings",
+   "shape": "breakdown",
+   "best": [
+    "soft_warm",
+    "emotional_build"
+   ],
+   "bpm": 92,
+   "scale": "F major",
+   "idea": "an 80s and 90s memory lane, flute melody over strings",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_epic_war",
+   "title": "Epic War",
+   "file": "own_epic_war.mp3",
+   "family": "epic_hybrid",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse",
+    "confident_mid"
+   ],
+   "bpm": 125,
+   "scale": "D minor",
+   "idea": "a battle, taiko and thavil hits, horns calling",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_folk_streets",
+   "title": "Folk Streets",
+   "file": "own_folk_streets.mp3",
+   "family": "folk_noir",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse"
+   ],
+   "bpm": 112,
+   "scale": "E minor",
+   "idea": "north Chennai streets, parai and gritty bass, danger around the corner",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 1876
+  },
+  {
+   "key": "own_grand_destiny",
+   "title": "Grand Destiny",
+   "file": "own_grand_destiny.mp3",
+   "family": "grand_orchestral",
+   "shape": "breakdown",
+   "best": [
+    "emotional_build",
+    "confident_mid"
+   ],
+   "bpm": 96,
+   "scale": "D major",
+   "idea": "a sense of destiny, soaring strings over frame drums",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
    "key": "own_mass_entry",
    "title": "Mass Entry",
    "file": "own_mass_entry.mp3",
@@ -40,8 +207,50 @@
    "licence": "own",
    "made": "2026-12-09",
    "planned_seconds": 75
+  },
+  {
+   "key": "own_noir_case",
+   "title": "Noir Case",
+   "file": "own_noir_case.mp3",
+   "family": "noir_electronic",
+   "shape": "slow_reveal",
+   "best": [
+    "suspense_ticks",
+    "tension_pulse"
+   ],
+   "bpm": 85,
+   "scale": "C minor",
+   "idea": "an investigation, clock ticks and a cold synth bass",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
   }
  ],
- "updated": "2026-12-09 18:09 IST",
+ "updated": "2026-12-09 18:17 IST",
  "note": "Our own background scores (AGENT.md 5.4), made by the Compose job. A plan names a track by its key; 'sections' are the times its hook, build, turn, payoff and loop start."
 }
