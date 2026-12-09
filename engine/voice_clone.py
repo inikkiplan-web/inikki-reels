@@ -271,13 +271,39 @@ def _seconds(path):
     return int(h) * 3600 + int(mi) * 60 + float(s)
 
 
+def space_lines(job):
+    """Make what the Space can of a reel's lines (job["lines"][i]["out"], 24 kHz mono). Never raises: whatever is missing
+    afterwards is made on this computer. Off with `space_for_reels: false` in config/voice-clone.yaml."""
+    if not CFG.get("space") or CFG.get("space_for_reels") is False:
+        return 0
+    try:
+        from gradio_client import Client, handle_file
+        client = Client(CFG["space"], hf_token=os.environ.get("HF_TOKEN") or None, verbose=False)
+    except Exception as e:   # noqa: BLE001  not installed, down or asleep
+        print("voice: the Space is not reachable, this computer speaks:", str(e)[:120], file=sys.stderr)
+        return 0
+    made = 0
+    for ln in job["lines"]:
+        for _ in range(int(CFG.get("space_tries", 2))):
+            try:
+                res = client.predict(ln["text"], handle_file(job["ref"]), job["ref_text"], api_name=CFG["space_api"])
+                src = res if isinstance(res, str) else res[0]
+                subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", src, "-ac", "1", "-ar", str(job["sample_rate"]), ln["out"]], check=True)
+                made += 1
+                break
+            except Exception:   # noqa: BLE001  busy or out of free time: once more, then this computer
+                continue
+        else:
+            break                            # the Space stopped answering: leave the rest to this computer
+    print(f"voice: {made} of {len(job['lines'])} lines made on the Space", file=sys.stderr)
+    return made
+
+
 def batch(plan, outdir, drive=None, reel_id=None):
     """Every line of a reel in Harish's voice. → {"ok", "provider": "clone", "tone", "clips": [{"line","file","seconds","words"}]}
     or {"ok": False, "error"}. Lines made before (Drive work/voice-cache) are reused; one failed line fails the reel (one voice per reel)."""
     if not CFG.get("enabled"):
         return {"ok": False, "error": "our cloned voice is switched off (config/voice-clone.yaml)"}
-    if not os.environ.get("CLONE_PY"):
-        return {"ok": False, "error": "our cloned voice is not set up on this job"}
     from . import voice as V
     os.makedirs(outdir, exist_ok=True)
     tn = tone(plan)
@@ -300,15 +326,20 @@ def batch(plan, outdir, drive=None, reel_id=None):
             return {"ok": False, "error": f"the voice sample could not be read ({str(e)[:120]})"}
         job = {"model": CFG["model"], "ref": ref, "ref_text": rtext, "sample_rate": int(CFG.get("sample_rate", 24000)),
                "lines": [{"text": texts[i], "out": clips[i]["file"] + ".raw.wav", "seed": seed + i} for i in todo]}
-        jp = os.path.join(outdir, "job.json")
-        with open(jp, "w", encoding="utf-8") as f:
-            json.dump(job, f, ensure_ascii=False)
-        try:
-            subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=int(CFG.get("max_seconds_per_reel", 1200)))
-        except subprocess.TimeoutExpired:
-            return {"ok": False, "error": "our cloned voice took too long on this job"}
-        except Exception as e:
-            return {"ok": False, "error": f"our cloned voice did not answer ({str(e)[:120]})"}
+        space_lines(job)                     # fast and free first: AI4Bharat's Space (the same model); the rest on this computer
+        job["lines"] = [ln for ln in job["lines"] if not os.path.exists(ln["out"])]
+        if job["lines"]:
+            if not os.environ.get("CLONE_PY"):
+                return {"ok": False, "error": "our cloned voice is not set up on this job and the Space did not answer"}
+            jp = os.path.join(outdir, "job.json")
+            with open(jp, "w", encoding="utf-8") as f:
+                json.dump(job, f, ensure_ascii=False)
+            try:
+                subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=int(CFG.get("max_seconds_per_reel", 1200)))
+            except subprocess.TimeoutExpired:
+                return {"ok": False, "error": "our cloned voice took too long on this job"}
+            except Exception as e:
+                return {"ok": False, "error": f"our cloned voice did not answer ({str(e)[:120]})"}
         for i in todo:
             c = clips[i]
             if not os.path.exists(c["file"] + ".raw.wav"):

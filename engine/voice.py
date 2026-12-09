@@ -382,8 +382,8 @@ def order(want=None, drive=None):
     lv = live(drive)
     main = str(lv.get("provider") or cfg().get("provider") or "elevenlabs").lower()
     first = str(want or main).lower()
-    if main == "clone" and first == "microsoft":
-        first = "clone"
+    if main == "clone":                 # guardrail (Harish, 9 Dec): while his own voice is the main voice, no plan or series
+        first = "clone"                 # picks another; the others speak only when his voice cannot (then an alert says so)
     first = first if first in PROVIDERS else (main if main in PROVIDERS else "elevenlabs")
     out = [first]
     for b in list(lv.get("backups") or cfg().get("backups") or []) + [lv.get("backup") or cfg().get("backup") or "microsoft", "microsoft"]:
@@ -449,10 +449,31 @@ def main_voice(plan, outdir, drive=None, reel_id=None):
         if r and r.get("ok"):
             if whys:
                 r["note"] = f"{NAMES.get(prov, prov)} spoke this reel: {'; '.join(whys)}."
+            if prov != "clone":
+                own_voice_missed(drive, reel_id, NAMES.get(prov, prov), whys)
             return r, None
         if r and r.get("error"):
             whys.append(r["error"])
     return None, "; ".join(whys) or None
+
+
+def own_voice_missed(drive, reel_id, who, whys):
+    """Guardrail (Harish, 9 Dec): a reel not in his own voice is never silent news. One alert in plain words."""
+    lv = live(drive)
+    if str(lv.get("provider") or cfg().get("provider") or "").lower() != "clone":
+        return
+    try:
+        status.alert(drive, "A reel is not in your voice",
+                     f"{reel_id}: your cloned voice could not speak it ({'; '.join(whys)[:160] or 'no reason given'}).",
+                     f"{who} spoke it, so the reel still posts on time.",
+                     "Nothing, unless you would rather hold it: press Hold on the reel and ask a Workshop chat to fix the voice.", level="warn")
+    except Exception:
+        pass
+
+
+def main_voice_missed_without_any(drive, reel_id, why):
+    """The free Microsoft voice spoke (every main voice failed): the same alert."""
+    own_voice_missed(drive, reel_id, "The free Microsoft voice", [why] if why else [])
 
 
 NAMES = {"clone": "Our own voice", "elevenlabs": "ElevenLabs", "microsoft": "The Microsoft voice"}
@@ -519,6 +540,7 @@ def batch(plan, outdir, fresh=False, drive=None, reel_id=None):
     if not r.get("ok"):                           # one fresh try for the free voice (its service drops now and then)
         r = microsoft_batch(plan, os.path.join(outdir, "microsoft"), True)
     if r.get("ok"):
+        main_voice_missed_without_any(drive, reel_id, why)
         note = backup_note(drive, reel_id, why)
         if note:
             r["note"] = note

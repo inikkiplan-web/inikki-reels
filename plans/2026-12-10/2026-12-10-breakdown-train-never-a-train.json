@@ -156,7 +156,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "t3"
   },
   {
    "kind": "detail",
@@ -271,7 +272,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "t1"
   },
   {
    "kind": "end",
@@ -351,7 +353,7 @@
    "#VijaySethupathi",
    "#TamilCinema"
   ],
-  "cover": "BREAKDOWN #2 · TRAIN: NO REAL TRAIN",
+  "cover": "TRAIN: NO REAL TRAIN",
   "slot": "18:00",
   "first_comment": "Train is shot by Fowzia Fathima, and Mysskin composed its music himself."
  },
@@ -360,8 +362,6 @@
   "none": "own"
  },
  "v3": {
-  "number": 2,
-  "tag": "BREAKDOWN #2",
   "signature": "A coach that rises on a studio floor, then rides a rail that turns out to be a screen.",
   "question": {
    "screen": 1,

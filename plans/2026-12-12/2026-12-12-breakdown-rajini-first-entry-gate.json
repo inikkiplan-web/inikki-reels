@@ -138,7 +138,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "r3"
   },
   {
    "kind": "detail",
@@ -260,7 +261,8 @@
     }
    ],
    "tail": 0.1,
-   "lead": 0.05
+   "lead": 0.05,
+   "backdrop": "r1"
   },
   {
    "kind": "detail",
@@ -315,7 +317,7 @@
     }
    ],
    "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
-   "note": "NEXT: BREAKDOWN #6 · 6 PM",
+   "note": "NEXT: ANOTHER HIDDEN DETAIL · 3:30 PM",
    "tail": 0.25,
    "lead": 0.05,
    "sfx": [
@@ -374,7 +376,7 @@
    "#ApoorvaRaagangal",
    "#KBalachander"
   ],
-  "cover": "BREAKDOWN #5 · RAJINI'S FIRST SHOT",
+  "cover": "RAJINI'S FIRST SHOT",
   "slot": "12:30",
   "first_comment": "He played Pandiyan in Apoorva Raagangal; the film won the National Award for Best Feature Film in Tamil."
  },
@@ -383,8 +385,6 @@
   "none": "own"
  },
  "v3": {
-  "number": 5,
-  "tag": "BREAKDOWN #5",
   "signature": "A gate: it shakes, swings open and a figure runs through; at the end it is still open.",
   "question": {
    "screen": 1,
@@ -393,7 +393,7 @@
   "payoff": {
    "screen": 4
   },
-  "next": "BREAKDOWN #6 · 6 PM",
+  "next": "ANOTHER HIDDEN DETAIL · 3:30 PM",
   "comment_q": "Which Rajini entry is your all-time favourite?",
   "loop": true,
   "labels": {

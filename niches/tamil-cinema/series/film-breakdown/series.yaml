@@ -7,8 +7,8 @@ status: live
 priority: 1            # the page's main product
 badge: { text: "THE SCREENPLAY BREAKDOWN", alt_texts: ["THE CINEMATOGRAPHY BREAKDOWN", "THE CAMERA BREAKDOWN", "THE SET DESIGN BREAKDOWN", "THE EDITING BREAKDOWN", "THE SOUND BREAKDOWN", "THE PERFORMANCE BREAKDOWN", "HIDDEN DETAILS", "BEHIND THE SCENES"], color: gold }
 title_screen: "{FILM} · {ANGLE} BREAKDOWN"     # e.g. "VIKRAM VEDHA · SCREENPLAY BREAKDOWN"; film's title logo from the trailer when available
-per_day: 2
-slots: ["12:30", "18:00"]   # Breakdowns v3 (9 Dec): the 2 best hours by our numbers (AGENT.md 5.16)
+per_day: 5
+slots: ["08:30", "11:00", "12:30", "15:30", "18:00"]   # Breakdowns v3 (Harish, 9 Dec): 5 a day, all in daylight (AGENT.md 5.16)
 template: stage         # its own look: dark stage, motion graphics lead (AGENT.md 6.6)
 visuals: motion_graphics_first   # clips where they truly show the point; graphics carry the rest
 voice: true
@@ -108,11 +108,9 @@ graphics: [scene, board, climb, track, layers, detail, chain, quote, source, ver
 # The plan check refuses a breakdown dated from `since` without these, or below the retention forecast (config/retention.yaml).
 v3:
   since: "2026-12-10"
-  tag: "BREAKDOWN #{n}"          # the series number, same place and look on the title and end screens (plan.v3.tag)
-  first_number: 1                # #1 is the first v3 reel (10 Dec); the brief's scout section gives the next numbers (engine/scout.py next_number)
   promise: "THE DETAIL YOU MISSED · EVERY TAMIL FILM"   # the reason to follow, said as a promise (no "follow for": the 3 Dec no-asks rule)
   next_format: "NEXT: {next}"    # the end card names the next breakdown
-  need: [number, tag, signature, question, payoff, next, comment_q, labels]
+  need: [signature, question, payoff, next, comment_q, labels]   # no series number on the reel (Harish, 9 Dec): the look is the identity
   labels: [topic_type, hook_style, story_shape, ending_type, visual_idea]
   topic_types: [birthday, anniversary, new_release, ott_drop, new_trailer, trending_again, true_story, hidden_detail]
   hook_styles: [shock_claim, hidden_detail, real_person, number, contrast, myth_bust]

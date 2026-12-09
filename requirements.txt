@@ -17,3 +17,4 @@ pillow==13.0.0
 numpy==2.5.5
 onnxruntime==1.32.0
 opencv-python-headless==4.14.0.94   # the face finder (engine/faces.py); 5.x dropped what it needs
+gradio_client==2.7.2   # our own voice on AI4Bharat's Space first, for every reel (engine/voice_clone.py, 9 Dec); same as requirements-voice-clone.txt

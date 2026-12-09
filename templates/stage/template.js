@@ -905,6 +905,8 @@ const KINDS = {
   //   loop, acts: [{do: fall|shake|blast|light|spin|grow|fade|pulse|swap, cue, to, icon, copy}]} ·
   // links: [{from, to, cue, style (line|string|beam|arrow), label}] · focus {on, to (1.1-1.6), cue, d} ·
   // counter {from, to, unit, cue, d, x, y} · slam_text, slam_cue. Same plan, same frames: everything is a function of time.
+  // backdrop (9 Dec, premium 5.10 #20): an asset key: a real film frame behind the props, graded dark with a slow push,
+  // so the drawn idea sits on the film itself. Without it the screen is drawn as before.
   scene(env, s, i, T) {
     const bx = 90, by = 450, bw = 800, bh = 780, X = x => bx + x * bw, Y = y => by + y * bh, RED = '#FF5A4E', U = 1.6;   // size 1 = a 160 px icon
     const COL = { accent: GOLD, second: TEAL, white: '#FFFFFF', red: RED };
@@ -1092,8 +1094,20 @@ const KINDS = {
       ctx.restore(); ctx.globalAlpha = 1;
     };
 
+    const bd = s.backdrop ? env.img[s.backdrop] : null;
     return (ctx, lt, t) => {
       stage(env, ctx, t);
+      if (bd) {                                               // the film frame, graded: dark, warm-cool, pushing in, edges falling to black
+        ctx.save(); ctx.globalAlpha = ep(lt, 0, .5); rrect(ctx, bx - 20, by - 20, bw + 40, bh + 40, 30); ctx.clip();
+        cover(ctx, bd, bx - 20, by - 20, bw + 40, bh + 40, { zoom: 1.06 + .06 * ep(lt, 0, 9, E.linear), fx: s.backdrop_fx ?? .5, fy: s.backdrop_fy ?? .45 });
+        const g = ctx.createLinearGradient(0, by - 20, 0, by + bh + 20);
+        g.addColorStop(0, 'rgba(6,8,14,.55)'); g.addColorStop(.55, 'rgba(6,8,14,.62)'); g.addColorStop(1, 'rgba(6,8,14,.9)');
+        ctx.fillStyle = g; ctx.fillRect(bx - 20, by - 20, bw + 40, bh + 40);
+        const v = ctx.createRadialGradient(CX, by + bh / 2, bw * .25, CX, by + bh / 2, bw * .8);
+        v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = v; ctx.fillRect(bx - 20, by - 20, bw + 40, bh + 40);
+        ctx.restore();
+        ctx.save(); ctx.globalAlpha = .5 * ep(lt, 0, .5); rrect(ctx, bx - 20, by - 20, bw + 40, bh + 40, 30); ctx.lineWidth = 3; ctx.strokeStyle = rgba(GOLD, .45); ctx.stroke(); ctx.restore();
+      }
       if (s.heading) wordsIn(ctx, s.heading, CX, 330, lt - .05, { size: fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 74, 40), family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
       const [sx, sy] = shake(lt, hits, 10);
       ctx.save(); ctx.translate(sx, sy);

@@ -297,8 +297,11 @@ music:
   voiced_duck: { movie-updates: 0.6 }   # used only when mix.auto is off (Harish, 5 Dec: 60% under an update's voice)
   mix:                        # Harish, 6 Dec: the music hits like a hook, the voice always clearly on top. Set by the Engine, not the plan
     auto: true
-    gaps_db: -2               # in the pauses (hook, intro, between lines): the music 2 dB under the voice's level
-    under_voice_db: { movie-updates: -7, default: -10 }   # while a word is spoken: the music this far under the voice
+    # Harish, 9 Dec: "some reels are super loud, almost equal to the voice. Loud enough to have an impact, quiet enough that
+    # the voice is the hero." Was gaps -2, under -10, and the music swelled back in every short gap between words.
+    gaps_db: -5               # in the real pauses (hook, intro, between lines): the music 5 dB under the voice's level, still a hit
+    under_voice_db: { movie-updates: -11, default: -15 }   # while a word is spoken: the music this far under the voice
+    release_s: 0.7            # how slowly the music comes back after a word: it stays down through the short gaps inside a sentence
     voice_copy_lufs: -14      # the voice copy that Instagram's song is laid over: loud, so the voice leads that song too
   ig_audio:                   # Harish, 30 Nov: "post with trendy music, like I would post manually". The Plan run picks a song from Instagram's own licensed library per reel (data/music/ig_trending.json, refreshed before each Plan and Refresh run); the Post run attaches it to the Trial Reel at upload, on a copy of the reel without our music. Refused: the reel keeps our own music (engine/ig_audio.py, AGENT.md 5.4)
     off_from: "2026-12-08"    # Harish, 7 Dec: "we will no longer use Instagram's songs: the singing is a huge impediment". Reels dated from this day get no Instagram song; our approved instrumental covers play in the file instead (music.covers)

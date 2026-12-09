@@ -47,6 +47,9 @@ check(v.get("full", 99) < v.get("solo", 0) <= 50 and int((base.get("voiced") or 
 mix = (ENGINE.get("music") or {}).get("mix") or {}
 check(mix.get("auto") and all(float(x) <= -5 for x in (mix.get("under_voice_db") or {}).values()) and float(mix.get("gaps_db", 0)) < 0,
       "our own music: at least 5 dB under the voice while it speaks, just under it in the pauses")
+uv = mix.get("under_voice_db") or {}
+check(float(uv.get("default", 0)) <= -14 and float(mix.get("gaps_db", 0)) <= -4 and float(mix.get("release_s", 0)) >= 0.5,
+      "Harish, 9 Dec: the voice is the hero: music 14+ dB under a spoken word, under it in the pauses, slow to come back between words")
 
 print("all passed" if not failed else f"{failed} failed")
 sys.exit(1 if failed else 0)

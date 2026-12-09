@@ -194,25 +194,12 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
     return res
 
 
-def next_number():
-    """The next "BREAKDOWN #n": one more than the highest v3 number in any plan (so a failed or unposted plan keeps its number)."""
-    import glob
-    top = 0
-    for p in glob.glob(str(ROOT / "plans" / "**" / "*.json"), recursive=True):
-        v3 = (_json(Path(p), {}) or {}).get("v3") if "breakdown" in p else None
-        if isinstance(v3, dict) and isinstance(v3.get("number"), int):
-            top = max(top, v3["number"])
-    return top + 1
-
-
 def brief_lines(date=None, n=8):
     """The brief's section: the day's topics, best first (read from the last scout; empty when there is none)."""
     res = _json(OUT, {})
     if not res.get("topics"):
         return []
-    nn = next_number()
-    L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, one topic type a day not twice)",
-         f"Next number: BREAKDOWN #{nn} (a second reel the same day is #{nn + 1}). Booked slots keep their own plans."]
+    L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, each topic type at most twice a day)"]
     for t in res["topics"][:n]:
         L.append(f"- [{t['type']}] {t['topic']}: {t['why']}")
     return L

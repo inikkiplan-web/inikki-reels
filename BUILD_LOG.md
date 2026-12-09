@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Breakdowns v3, part 3: Harish's first review
+5 breakdowns a day (08:30, 11:00, 12:30, 15:30, 18:00); no series number on any reel. The first 5 reels were spoken by
+ElevenLabs: the clone's Python could not load (a newer pyarrow needs NumPy 2). Fixed with pinned versions; every reel now
+tries AI4Bharat's fast Space first, a broken kept copy is rebuilt, no plan can pick another voice, and a reel not in
+Harish's voice raises an alert. Visible effort: a scene can carry a real film frame behind its drawing, and the plan
+check refuses thin screens. Length never stops a reel: the forecast's bar falls for longer reels; plans aim for 30-45 s.
+Music: the voice is the hero. Under a word our music sits 15 dB down (was 10), 5 dB down in pauses (was 2), and comes back
+over 0.7 s so it no longer swells between words (music.mix).
+
 ## 9 Dec — Breakdowns v3, part 2: the loop that learns
 The breakdown scout (engine/scout.py, no AI) lists each morning's timely topics: birthdays, films turning 10/20/25 years,
 releases, OTT drops, new trailers, old films trending again on Wikipedia. The nightly score (engine/bdscore.py) gives each

@@ -56,7 +56,7 @@ def test_v3_form():
     assert R.v3_form(p, series) == []
     bad = copy.deepcopy(p)
     del bad["v3"]["payoff"]
-    bad["v3"]["tag"] = "BREAKDOWN #9"
+    bad["v3"]["tag"] = "BREAKDOWN #9"            # no series number any more (Harish, 9 Dec)
     bad["screens"][0]["type"] = "ONE TWO THREE FOUR FIVE SIX SEVEN"
     E = R.v3_form(bad, series)
     assert any("payoff" in e for e in E) and any("tag" in e for e in E) and any("7 words" in e for e in E)

@@ -5,6 +5,13 @@ since: "2026-12-10"          # plans dated from here are refused below `min_shar
 series: [film-breakdown, trailer-breakdown]
 min_share: 0.27              # predicted share watched (average watch time / length): at least our best past plans (0.27); breakdowns averaged 0.21 to 9 Dec
 target_share: 0.32           # what a v3 breakdown aims for on this (cautious) scale; measured best so far: Baashha 0.41
+# Harish, 9 Dec: "generally I'd like a little longer; never hold a reel back for being short or long". A longer reel keeps a
+# smaller share by nature, so the bar falls with length: length alone never refuses a plan; empty or slow seconds still do.
+min_share_by_length: [[30, 0.27], [45, 0.22], [60, 0.18]]   # [seconds, bar]; straight lines between, flat outside
+aim_length_s: [30, 45]       # what the Plan run aims for when the story has the facts for it (a guide, never a refusal)
+visuals:                     # visible effort (Harish, 9 Dec): checked on every v3 breakdown plan (engine/retention.py visuals)
+  min_drawn: 3               # a screen with no film frame draws at least this many things
+  min_frame_share: 0.5       # at least half the screens (not the end card) show a real film frame
 
 timing:                      # how long a screen lasts, from its words (fitted on the December breakdowns: about 2.5 s off on average)
   s_per_word: 0.54           # Tanglish word in voice_tg; the clone at 1.25x is re-fitted from rendered lengths each week
