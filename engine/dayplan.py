@@ -153,7 +153,7 @@ def check(settings, overrides, want, series_card):
             used[t] = c.get("name", sid).split(" (")[0]
     total += 1 if story_on else 0
     vol = dict(settings.get("volume") or {})
-    lo, hi = 3, int(vol.get("max", 8))
+    lo, hi = int(vol.get("min", 3)), int(vol.get("max", 8))   # min: config/agent.yaml volume.min (2 from 9 Dec, Breakdowns v3)
     if not lo <= total <= hi:
         raise ValueError(f"that makes {total} regular reels a day; it can be {lo} to {hi}")
     settings_patch["volume"] = {"base": total}

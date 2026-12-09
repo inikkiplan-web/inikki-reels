@@ -761,6 +761,9 @@ def build(drive, run, date):
     if run == "refresh" and checks.get("reels"):
         L += ["", "## Early numbers (2 hours after posting)"] + [f"- {v['reel_id']}: {v.get('views')} views, share {pct(v['rates'].get('share_rate'))}, skip {pct(v['rates'].get('skip_rate'))}"
                                                                   for v in list(checks["reels"].values())[-6:]]
+    if run in ("plan", "weekly"):                        # Breakdowns v3: the code scout's topics (AGENT.md 5.16)
+        L += _safe_lines(lambda: __import__("engine.scout", fromlist=["brief_lines"]).brief_lines())
+        L += _safe_lines(lambda: __import__("engine.bdscore", fromlist=["brief_lines"]).brief_lines())
     L += news_lines(radar, safe_json(drive, "status", "scouts.json", {}), date) if run in ("plan", "refresh", "weekly") else [
         "", "## News now"] + [f"- {s['title'][:100]}" for s in sorted(radar.get("stories", []), key=lambda s: -s.get("rank", 0))[:3]]
     L += ["", "## Changes in force (newest first)"] + ([f"- {c}" for c in changes(5)] or ["- none"])
@@ -782,6 +785,13 @@ def build(drive, run, date):
         print(f"brief: about {toks} tokens, over the {budget} budget: the longest sections need trimming (Workshop)")
     status.write(drive, "brief.json", {"run": run, "date": date, "nothing_to_do": bool(nothing), "tokens": toks, "budget": budget})
     print("\n".join(L[:12]))
+
+
+def _safe_lines(fn):
+    try:
+        return fn() or []
+    except Exception:   # noqa: BLE001  fail soft: a missing scout never stops the brief
+        return []
 
 
 def news_lines(radar, scouts, date, n=8):

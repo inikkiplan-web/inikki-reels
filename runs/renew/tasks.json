@@ -1,107 +1,112 @@
 {
-  "_note": "The scheduled tasks the daily renewal (runs/renew.md) re-creates on the fresh dispatcher. \"clock\" is read by the GitHub metronome (tools/metronome.py), not by a chat. Times are IST.",
-  "clock": [
-    {
-      "name": "iNiKKi Clock · Post (08:30, 12:30, 15:30, 21:30)",
-      "cron": "CRON_TZ=Asia/Kolkata 30 8,12,15,21 * * *",
-      "prompt": "TICK post"
-    },
-    {
-      "name": "iNiKKi Clock · Post (11:00, 17:00, 18:00, 20:00)",
-      "cron": "CRON_TZ=Asia/Kolkata 0 11,17,18,20 * * *",
-      "prompt": "TICK post"
-    },
-    {
-      "name": "iNiKKi Clock · News watch (every 20 minutes, 05:00-23:40)",
-      "cron": "CRON_TZ=Asia/Kolkata 0,20,40 5-23 * * *",
-      "prompt": "TICK watch"
-    },
-    {
-      "name": "iNiKKi Clock · Brief for the Plan run (05:12)",
-      "cron": "CRON_TZ=Asia/Kolkata 12 5 * * *",
-      "prompt": "TICK daily brief-plan"
-    },
-    {
-      "name": "iNiKKi Clock · Brief for the Refresh run (16:12)",
-      "cron": "CRON_TZ=Asia/Kolkata 12 16 * * *",
-      "prompt": "TICK daily brief-refresh"
-    },
-    {
-      "name": "iNiKKi Clock · Brief for the Weekly run (Sun 22:12)",
-      "cron": "CRON_TZ=Asia/Kolkata 12 22 * * 0",
-      "prompt": "TICK daily brief-weekly"
-    },
-    {
-      "name": "iNiKKi Clock · Brief for the Monthly run (1st, 22:42)",
-      "cron": "CRON_TZ=Asia/Kolkata 42 22 1 * *",
-      "prompt": "TICK daily brief-monthly"
-    },
-    {
-      "name": "iNiKKi Clock · Trailers (04:52)",
-      "cron": "CRON_TZ=Asia/Kolkata 52 4 * * *",
-      "prompt": "TICK trailers"
-    },
-    {
-      "name": "iNiKKi Clock · Cloud fetch (23:05)",
-      "cron": "CRON_TZ=Asia/Kolkata 5 23 * * *",
-      "prompt": "TICK fetch"
-    },
-    {
-      "name": "iNiKKi Clock · Nightly (23:40)",
-      "cron": "CRON_TZ=Asia/Kolkata 40 23 * * *",
-      "prompt": "TICK daily nightly"
-    }
-  ],
-  "renewer": [
-    {
-      "name": "iNiKKi · Chat manager (daily 03:17 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 17 3 * * *",
-      "prompt": "RENEW",
-      "chat_title": "iNiKKi · Chat manager",
-      "system_prompt_file": "runs/renew/renewer.md",
-      "model": "claude-haiku-5-5",
-      "_note": "One standing chat (create_session from a Workshop session: title chat_title, model, append_system_prompt = system_prompt_file), and this task bound to it (persistent_session_id). A chat a scheduled task starts fresh gets no chat tools on this account (30 Nov). Made by a Workshop session, never by the chat manager."
-    },
-    {
-      "name": "iNiKKi · Chat manager (midday 14:47 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 47 14 * * *",
-      "prompt": "RENEW",
-      "chat_title": "iNiKKi · Chat manager",
-      "system_prompt_file": "runs/renew/renewer.md",
-      "model": "claude-haiku-5-5",
-      "_note": "Second renewal (3 Dec): the dispatcher grows about 38,000 tokens at every hourly catch-up (each wake re-loads the session), so by evening one 'nothing due' check re-reads about 800,000 tokens. A fresh dispatcher at midday halves that. Same chat manager, same RENEW card."
-    }
-  ],
-  "dispatcher": [
-    {
-      "name": "iNiKKi Brain · Plan (daily 05:37 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 37 5 * * *",
-      "prompt": "RUN plan"
-    },
-    {
-      "name": "iNiKKi Brain · Refresh (daily 16:37 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 37 16 * * *",
-      "prompt": "RUN refresh"
-    },
-    {
-      "name": "iNiKKi Brain · Weekly learning (Sun 22:37 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 37 22 * * 0",
-      "prompt": "RUN weekly"
-    },
-    {
-      "name": "iNiKKi Brain · Monthly review (1st, 23:07 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 7 23 1 * *",
-      "prompt": "RUN monthly"
-    },
-    {
-      "name": "iNiKKi Brain · Catch-up and breaking check (hourly 07:37-22:37 IST)",
-      "cron": "CRON_TZ=Asia/Kolkata 37 7-22 * * *",
-      "prompt": "RUN catchup"
-    },
-    {
-      "name": "iNiKKi Brain · Self-test (on demand)",
-      "cron": "",
-      "prompt": "RUN selftest"
-    }
-  ]
+ "_note": "The scheduled tasks the daily renewal (runs/renew.md) re-creates on the fresh dispatcher. \"clock\" is read by the GitHub metronome (tools/metronome.py), not by a chat. Times are IST. \"paused\" lists ticks and runs Harish paused (9 Dec, Breakdowns v3): nothing reads it; move an entry back to restart it.",
+ "clock": [
+  {
+   "name": "iNiKKi Clock · Post (08:30, 12:30, 15:30, 21:30)",
+   "cron": "CRON_TZ=Asia/Kolkata 30 8,12,15,21 * * *",
+   "prompt": "TICK post"
+  },
+  {
+   "name": "iNiKKi Clock · Post (11:00, 17:00, 18:00, 20:00)",
+   "cron": "CRON_TZ=Asia/Kolkata 0 11,17,18,20 * * *",
+   "prompt": "TICK post"
+  },
+  {
+   "name": "iNiKKi Clock · Brief for the Plan run (05:12)",
+   "cron": "CRON_TZ=Asia/Kolkata 12 5 * * *",
+   "prompt": "TICK daily brief-plan"
+  },
+  {
+   "name": "iNiKKi Clock · Brief for the Weekly run (Sun 22:12)",
+   "cron": "CRON_TZ=Asia/Kolkata 12 22 * * 0",
+   "prompt": "TICK daily brief-weekly"
+  },
+  {
+   "name": "iNiKKi Clock · Brief for the Monthly run (1st, 22:42)",
+   "cron": "CRON_TZ=Asia/Kolkata 42 22 1 * *",
+   "prompt": "TICK daily brief-monthly"
+  },
+  {
+   "name": "iNiKKi Clock · Trailers (04:52)",
+   "cron": "CRON_TZ=Asia/Kolkata 52 4 * * *",
+   "prompt": "TICK trailers"
+  },
+  {
+   "name": "iNiKKi Clock · Cloud fetch (23:05)",
+   "cron": "CRON_TZ=Asia/Kolkata 5 23 * * *",
+   "prompt": "TICK fetch"
+  },
+  {
+   "name": "iNiKKi Clock · Nightly (23:40)",
+   "cron": "CRON_TZ=Asia/Kolkata 40 23 * * *",
+   "prompt": "TICK daily nightly"
+  }
+ ],
+ "renewer": [
+  {
+   "name": "iNiKKi · Chat manager (daily 03:17 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 17 3 * * *",
+   "prompt": "RENEW",
+   "chat_title": "iNiKKi · Chat manager",
+   "system_prompt_file": "runs/renew/renewer.md",
+   "model": "claude-haiku-5-5",
+   "_note": "One standing chat (create_session from a Workshop session: title chat_title, model, append_system_prompt = system_prompt_file), and this task bound to it (persistent_session_id). A chat a scheduled task starts fresh gets no chat tools on this account (30 Nov). Made by a Workshop session, never by the chat manager."
+  },
+  {
+   "name": "iNiKKi · Chat manager (midday 14:47 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 47 14 * * *",
+   "prompt": "RENEW",
+   "chat_title": "iNiKKi · Chat manager",
+   "system_prompt_file": "runs/renew/renewer.md",
+   "model": "claude-haiku-5-5",
+   "_note": "Second renewal (3 Dec): the dispatcher grows about 38,000 tokens at every hourly catch-up (each wake re-loads the session), so by evening one 'nothing due' check re-reads about 800,000 tokens. A fresh dispatcher at midday halves that. Same chat manager, same RENEW card."
+  }
+ ],
+ "dispatcher": [
+  {
+   "name": "iNiKKi Brain · Plan (daily 05:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 5 * * *",
+   "prompt": "RUN plan"
+  },
+  {
+   "name": "iNiKKi Brain · Weekly learning (Sun 22:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 22 * * 0",
+   "prompt": "RUN weekly"
+  },
+  {
+   "name": "iNiKKi Brain · Monthly review (1st, 23:07 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 7 23 1 * *",
+   "prompt": "RUN monthly"
+  },
+  {
+   "name": "iNiKKi Brain · Catch-up and breaking check (hourly 07:37-22:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 7-22 * * *",
+   "prompt": "RUN catchup"
+  },
+  {
+   "name": "iNiKKi Brain · Self-test (on demand)",
+   "cron": "",
+   "prompt": "RUN selftest"
+  }
+ ],
+ "paused": [
+  {
+   "name": "iNiKKi Clock · News watch (every 20 minutes, 05:00-23:40)",
+   "cron": "CRON_TZ=Asia/Kolkata 0,20,40 5-23 * * *",
+   "prompt": "TICK watch",
+   "why": "Breakdowns v3 (9 Dec): paused; move back to restart"
+  },
+  {
+   "name": "iNiKKi Clock · Brief for the Refresh run (16:12)",
+   "cron": "CRON_TZ=Asia/Kolkata 12 16 * * *",
+   "prompt": "TICK daily brief-refresh",
+   "why": "Breakdowns v3 (9 Dec): paused; move back to restart"
+  },
+  {
+   "name": "iNiKKi Brain · Refresh (daily 16:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 16 * * *",
+   "prompt": "RUN refresh",
+   "why": "Breakdowns v3 (9 Dec): the evening Refresh run is paused"
+  }
+ ]
 }

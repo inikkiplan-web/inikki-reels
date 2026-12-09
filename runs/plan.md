@@ -16,6 +16,25 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
    `plans/bank/` so it posts on a later day; if it is time-bound news that would be stale tomorrow, drop it. Keep 1 reserve
    (2 if 4 or more times are open; none if the brief says reserves are off) and skip the bank top-up.
 
+## Breakdowns v3 (Harish, 9 Dec; AGENT.md 5.16): the only series that posts for now
+- Two breakdowns a day, 12:30 and 18:00, on Opus with high effort, one at a time. Every other series is paused: plan
+  none of them, and no reserves. A slot that already has a `"booked": true` plan is done: plan only the empty ones
+  (the Workshop booked both slots of 11 Dec, Moonwalk and Dhruva Natchathiram, and 12:30 on 12 Dec, Rajini: plan only what is left).
+- Topic: the first pick of the brief's "Breakdown scout" (birthdays, anniversaries, releases, OTT drops, new trailers,
+  old films trending again), checked in 2 sources. The two of a day take different topic types and angles.
+- The plan form adds `v3` (copy plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json): `number` and `tag`
+  ("BREAKDOWN #n", the next number after the last posted or booked one), `signature` (one visual idea that carries the reel),
+  `question` (the screen that opens it, by second 3) and `payoff` (the screen that answers it, late: 55-90% of the reel),
+  `next` (the next breakdown, also on the end card's `note`), `comment_q` (a plain question, in the caption), `loop`
+  (the last line flows into the hook) and `labels` (topic_type, hook_style, story_shape, ending_type, visual_idea).
+  About 1 plan in 5 tries one new thing: mark it `"test": "<what>"` (AGENT.md 9.5).
+- Retention rules (AGENT.md 5.16): the hook line is 9 words or fewer and sets the question; a new visual beat every 2-3 s
+  (a screen, or a graphic on a word); a new fact at least every 6 s; at most 6 words in one text block; the end card under
+  3 s; our own music only, cut on the track's sections (hook on frame 1, turn under the payoff, loop under the end card).
+- Before saving: `python -m engine.retention plans/$TODAY/<file>` shows the predicted share watched and the risky seconds.
+  The plan check refuses a plan below the level in config/retention.yaml: fix the seconds it names, never pad.
+- No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
+
 ## The work
 Wear the hats in order (the cards in `team/`): Researcher → Script Writer → Content Specialist → Marketing Expert →
 Branding Expert → Virality Advisor. Plan the lineup the brief asks for, with skill `plan-reel` and skill `score-reel`.

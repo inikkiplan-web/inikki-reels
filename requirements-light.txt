@@ -8,3 +8,4 @@ requests==2.34.2
 pyyaml==6.0.4
 edge-tts==7.4.1
 certifi==2026.11.20
+pillow==13.0.0      # the nightly retention-graph reader (engine/dropgraph.py, 9 Dec); same version as requirements.txt

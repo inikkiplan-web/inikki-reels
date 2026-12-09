@@ -8,8 +8,8 @@ on:
         description: "Tag every track again (not only new ones)"
         type: boolean
         default: false
-  schedule:
-    - cron: "17 21 * * 0"          # Sundays 02:47 IST: picks up new tracks from music/inbox
+  # schedule:                # paused (Breakdowns v3, 9 Dec; paused_jobs.music_tagging): breakdowns play only our own tracks
+  #   - cron: "17 21 * * 0"   # Sundays 02:47 IST: picks up new tracks from music/inbox
 
 permissions:
   contents: write

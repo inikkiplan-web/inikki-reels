@@ -94,6 +94,10 @@ def _music_keys():
         keys |= {t["key"] for t in json.loads((ROOT / "data" / "music" / "library.json").read_text(encoding="utf-8")).get("tracks", [])}
     except (OSError, ValueError, KeyError):
         pass
+    try:                                                     # our own scores (Harish, 9 Dec; AGENT.md 5.4): engine/own_music.py fetches them
+        keys |= {t["key"] for t in json.loads((ROOT / "data" / "music" / "own.json").read_text(encoding="utf-8")).get("tracks", [])}
+    except (OSError, ValueError, KeyError):
+        pass
     try:                                                     # approved instrumental covers in Drive (Harish, 7 Dec)
         keys |= {t["key"] for t in json.loads((ROOT / "data" / "music" / "covers.json").read_text(encoding="utf-8")).get("tracks", [])}
     except (OSError, ValueError, KeyError):
@@ -1689,6 +1693,12 @@ def check_look(plan, series):
         W.append(f"The caption has {len(tags)} hashtags (3 to 5 is the rule).")
     if not (pk.get("slot") or plan.get("slot") or plan.get("post_at")):
         W.append("No slot: the reel will be made, but it has no posting time.")
+    # Breakdowns v3 (Harish, 9 Dec; AGENT.md 5.16): the plan form and the retention forecast
+    from . import retention
+    E += retention.v3_form(plan, series)
+    RE, RW = retention.gate(plan, rid)
+    E += RE
+    W += RW
     return E, W
 
 

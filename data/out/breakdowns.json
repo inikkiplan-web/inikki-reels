@@ -1,0 +1,1714 @@
+{
+ "made": "2026-12-09 13:51",
+ "weights": {
+  "hook": 35,
+  "retention": 40,
+  "payoff": 25
+ },
+ "reels": [
+  {
+   "reel_id": "2026-12-08-breakdown-muthu-found-in-singapore",
+   "posted": "2026-12-08T21:31",
+   "views": 188,
+   "reach": 106,
+   "seconds": 35.5,
+   "share": 0.239,
+   "skip": 0.481,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 2.6,
+   "predicted": 0.269,
+   "v3": false,
+   "number": null,
+   "hook": "MUTHU · FOUND IN A SINGAPORE SHOP",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "royal",
+    "music_track": "lib_bhavani_theme",
+    "length": "mid",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 52,
+    "retention": 69,
+    "payoff": 0
+   },
+   "score": 46
+  },
+  {
+   "reel_id": "2026-12-08-breakdown-nkpk-it-really-happened",
+   "posted": "2026-12-08T20:01",
+   "views": 372,
+   "reach": 271,
+   "seconds": 28.7,
+   "share": 0.295,
+   "skip": 0.433,
+   "shares_k": 0.0,
+   "saves_k": 3.7,
+   "follows_k": 2.7,
+   "predicted": 0.27,
+   "v3": false,
+   "number": null,
+   "hook": "NKPK · IT REALLY HAPPENED",
+   "labels": {
+    "topic_type": "true_story",
+    "design": "neon",
+    "music_track": "lib_doctor_theme",
+    "length": "short",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 57,
+    "retention": 100,
+    "payoff": 1
+   },
+   "score": 60
+  },
+  {
+   "reel_id": "2026-12-07-breakdown-baashha-the-dropped-scene",
+   "posted": "2026-12-07T21:30",
+   "views": 1089,
+   "reach": 831,
+   "seconds": 27.5,
+   "share": 0.41,
+   "skip": 0.482,
+   "shares_k": 2.4,
+   "saves_k": 3.6,
+   "follows_k": 0.0,
+   "predicted": 0.272,
+   "v3": false,
+   "number": null,
+   "hook": "BAASHHA · BORN FROM A DROPPED SCENE",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "spotlight",
+    "music_track": "lib_thiruchitrambalam_title_theme",
+    "length": "short",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 52,
+    "retention": 100,
+    "payoff": 1
+   },
+   "score": 58
+  },
+  {
+   "reel_id": "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+   "posted": "2026-12-07T20:00",
+   "views": 233,
+   "reach": 190,
+   "seconds": 33.8,
+   "share": 0.23,
+   "skip": 0.591,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.254,
+   "v3": false,
+   "number": null,
+   "hook": "DEMONTE COLONY · THE STREET IS REAL",
+   "labels": {
+    "topic_type": "real_story",
+    "design": "noir",
+    "music_track": "lib_maya_nadhi_piano",
+    "length": "mid",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 41,
+    "retention": 64,
+    "payoff": 0
+   },
+   "score": 40
+  },
+  {
+   "reel_id": "2026-12-03-breakdown-lubber-pandhu-village-rivals",
+   "posted": "2026-12-07T11:02",
+   "views": 1254,
+   "reach": 1056,
+   "seconds": 35.3,
+   "share": 0.271,
+   "skip": 0.439,
+   "shares_k": 0.0,
+   "saves_k": 0.9,
+   "follows_k": 0.0,
+   "predicted": 0.227,
+   "v3": false,
+   "number": null,
+   "hook": "LUBBER PANDHU · HE GREW UP WITH THESE RIVALS",
+   "labels": {
+    "topic_type": "origin",
+    "design": "forest",
+    "music_track": "lib_maan_karate_theme",
+    "length": "mid",
+    "slot": "11:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 56,
+    "retention": 87,
+    "payoff": 0
+   },
+   "score": 54
+  },
+  {
+   "reel_id": "2026-12-02-breakdown-nayakan-real-don",
+   "posted": "2026-12-07T08:31",
+   "views": 1578,
+   "reach": 1316,
+   "seconds": 50.5,
+   "share": 0.263,
+   "skip": 0.45,
+   "shares_k": 0.0,
+   "saves_k": 1.5,
+   "follows_k": 0.0,
+   "predicted": 0.181,
+   "v3": false,
+   "number": null,
+   "hook": "NAYAKAN · THE DON WAS REAL",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "blueprint",
+    "music_track": "lib_inikki_original_night_pulse",
+    "length": "long",
+    "slot": "08:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 55,
+    "retention": 83,
+    "payoff": 0
+   },
+   "score": 52
+  },
+  {
+   "reel_id": "2026-12-05-breakdown-endgame-iron-man-line",
+   "posted": "2026-12-05T21:31",
+   "views": 63,
+   "reach": 43,
+   "seconds": 27.9,
+   "share": 0.291,
+   "skip": 0.396,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.257,
+   "v3": false,
+   "number": null,
+   "hook": "ENDGAME · THE LINE NOBODY WROTE",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "blueprint",
+    "music_track": "lib_powerhouse_x_disco",
+    "length": "short",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 60,
+    "retention": 98,
+    "payoff": 0
+   },
+   "score": 60
+  },
+  {
+   "reel_id": "2026-12-05-breakdown-visaranai-the-lockup-was-real",
+   "posted": "2026-12-05T20:01",
+   "views": 146,
+   "reach": 129,
+   "seconds": 34.4,
+   "share": 0.218,
+   "skip": 0.591,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.239,
+   "v3": false,
+   "number": null,
+   "hook": "VISARANAI · THE LOCK-UP WAS REAL",
+   "labels": {
+    "topic_type": "real_story",
+    "design": "paper",
+    "music_track": "lib_the_tragedy",
+    "length": "mid",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 41,
+    "retention": 58,
+    "payoff": 0
+   },
+   "score": 38
+  },
+  {
+   "reel_id": "2026-12-02-breakdown-asuran-novel-first",
+   "posted": "2026-12-05T18:01",
+   "views": 1351,
+   "reach": 1076,
+   "seconds": 29.8,
+   "share": 0.312,
+   "skip": 0.547,
+   "shares_k": 1.9,
+   "saves_k": 2.8,
+   "follows_k": 0.0,
+   "predicted": 0.261,
+   "v3": false,
+   "number": null,
+   "hook": "ASURAN · IT WAS A NOVEL FIRST",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "spotlight",
+    "music_track": "lib_father_son_drama",
+    "length": "short",
+    "slot": "18:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 45,
+    "retention": 100,
+    "payoff": 1
+   },
+   "score": 56
+  },
+  {
+   "reel_id": "2026-12-04-breakdown-thupparivaalan-chennai-sherlock",
+   "posted": "2026-12-04T21:30",
+   "views": 177,
+   "reach": 153,
+   "seconds": 39.0,
+   "share": 0.224,
+   "skip": 0.523,
+   "shares_k": 6.5,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.236,
+   "v3": false,
+   "number": null,
+   "hook": "THUPPARIVAALAN · CHENNAI'S SHERLOCK",
+   "labels": {
+    "topic_type": "inspiration",
+    "design": "noir",
+    "music_track": "lib_16_missing_girl_investigation",
+    "length": "mid",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 48,
+    "retention": 61,
+    "payoff": 1
+   },
+   "score": 41
+  },
+  {
+   "reel_id": "2026-12-04-breakdown-madras-the-wall",
+   "posted": "2026-12-04T20:00",
+   "views": 1229,
+   "reach": 1018,
+   "seconds": 32.9,
+   "share": 0.267,
+   "skip": 0.458,
+   "shares_k": 3.9,
+   "saves_k": 4.9,
+   "follows_k": 0.0,
+   "predicted": 0.246,
+   "v3": false,
+   "number": null,
+   "hook": "MADRAS · THE VILLAIN IS A WALL",
+   "labels": {
+    "topic_type": "real_story",
+    "design": "spotlight",
+    "music_track": "lib_revolt",
+    "length": "mid",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 54,
+    "retention": 85,
+    "payoff": 2
+   },
+   "score": 53
+  },
+  {
+   "reel_id": "2026-12-03-breakdown-jailer-cameo-map",
+   "posted": "2026-12-03T21:30",
+   "views": 333,
+   "reach": 263,
+   "seconds": 39.4,
+   "share": 0.305,
+   "skip": 0.565,
+   "shares_k": 0.0,
+   "saves_k": 3.8,
+   "follows_k": 0.0,
+   "predicted": 0.229,
+   "v3": false,
+   "number": null,
+   "hook": "JAILER · THE CAMEOS WERE A MAP",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "royal",
+    "music_track": "lib_the_chase_anxious",
+    "length": "mid",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 44,
+    "retention": 100,
+    "payoff": 1
+   },
+   "score": 56
+  },
+  {
+   "reel_id": "2026-11-25-breakdown-whiplash-short-first",
+   "posted": "2026-12-03T20:01",
+   "views": 201,
+   "reach": 170,
+   "seconds": 33.4,
+   "share": 0.193,
+   "skip": 0.605,
+   "shares_k": 11.8,
+   "saves_k": 11.8,
+   "follows_k": 0.0,
+   "predicted": 0.246,
+   "v3": false,
+   "number": null,
+   "hook": "WHIPLASH · THE SHORT THAT SOLD IT",
+   "labels": {
+    "topic_type": "making",
+    "design": "blueprint",
+    "music_track": "lone_wolf",
+    "length": "mid",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 40,
+    "retention": 44,
+    "payoff": 5
+   },
+   "score": 33
+  },
+  {
+   "reel_id": "2026-12-02-breakdown-sarpatta-real-clans",
+   "posted": "2026-12-02T20:00",
+   "views": 145,
+   "reach": 124,
+   "seconds": 47.2,
+   "share": 0.152,
+   "skip": 0.672,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 84.7,
+   "predicted": 0.197,
+   "v3": false,
+   "number": null,
+   "hook": "SARPATTA · THE CLANS WERE REAL",
+   "labels": {
+    "topic_type": "real_story",
+    "design": "paper",
+    "music_track": "lib_inikki_original_rise",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 33,
+    "retention": 21,
+    "payoff": 19
+   },
+   "score": 25
+  },
+  {
+   "reel_id": "2026-12-01-breakdown-super-deluxe-four-writers",
+   "posted": "2026-12-02T12:31",
+   "views": 1312,
+   "reach": 1010,
+   "seconds": 38.6,
+   "share": 0.294,
+   "skip": 0.549,
+   "shares_k": 4.0,
+   "saves_k": 5.9,
+   "follows_k": 84.7,
+   "predicted": 0.205,
+   "v3": false,
+   "number": null,
+   "hook": "SUPER DELUXE · FOUR WRITERS, ONE FILM",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "neon",
+    "music_track": "inikki_rise",
+    "length": "mid",
+    "slot": "12:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 45,
+    "retention": 100,
+    "payoff": 21
+   },
+   "score": 61
+  },
+  {
+   "reel_id": "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
+   "posted": "2026-12-01T14:50",
+   "views": 1975,
+   "reach": 1591,
+   "seconds": 47.9,
+   "share": 0.322,
+   "skip": 0.469,
+   "shares_k": 8.2,
+   "saves_k": 5.0,
+   "follows_k": 183.5,
+   "predicted": 0.211,
+   "v3": false,
+   "number": null,
+   "hook": "AARANYA KAANDAM · REFUSED, THEN AWARDED",
+   "labels": {
+    "topic_type": "making",
+    "design": "forest",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "14:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 53,
+    "retention": 100,
+    "payoff": 43
+   },
+   "score": 69
+  },
+  {
+   "reel_id": "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
+   "posted": "2026-11-30T21:31",
+   "views": 389,
+   "reach": 313,
+   "seconds": 52.3,
+   "share": 0.22,
+   "skip": 0.506,
+   "shares_k": 6.4,
+   "saves_k": 0.0,
+   "follows_k": null,
+   "predicted": 0.166,
+   "v3": false,
+   "number": null,
+   "hook": "PARIYERUM PERUMAL · KARUPPI WAS REAL",
+   "labels": {
+    "topic_type": "true_story",
+    "design": "paper",
+    "music_track": "lone_wolf",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 49,
+    "retention": 59,
+    "payoff": 1
+   },
+   "score": 41
+  },
+  {
+   "reel_id": "2026-11-29-breakdown-taxi-driver-unwritten-line",
+   "posted": "2026-11-30T08:31",
+   "views": 369,
+   "reach": 303,
+   "seconds": 46.6,
+   "share": 0.217,
+   "skip": 0.608,
+   "shares_k": 0.0,
+   "saves_k": 13.2,
+   "follows_k": null,
+   "predicted": 0.2,
+   "v3": false,
+   "number": null,
+   "hook": "TAXI DRIVER · THE LINE NOBODY WROTE",
+   "labels": {
+    "topic_type": "making",
+    "design": "neon",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "08:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 39,
+    "retention": 57,
+    "payoff": 3
+   },
+   "score": 37
+  },
+  {
+   "reel_id": "2026-11-28-breakdown-memento-road-trip",
+   "posted": "2026-11-29T21:31",
+   "views": 32,
+   "reach": 29,
+   "seconds": 49.1,
+   "share": 0.11,
+   "skip": 0.655,
+   "shares_k": 0.0,
+   "saves_k": 34.5,
+   "follows_k": null,
+   "predicted": 0.203,
+   "v3": false,
+   "number": null,
+   "hook": "MEMENTO · BORN ON A ROAD TRIP",
+   "labels": {
+    "topic_type": "making",
+    "design": "noir",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 34,
+    "retention": 0,
+    "payoff": 8
+   },
+   "score": 14
+  },
+  {
+   "reel_id": "2026-11-27-breakdown-parasite-house-set",
+   "posted": "2026-11-29T20:01",
+   "views": 26,
+   "reach": 26,
+   "seconds": 51.0,
+   "share": 0.168,
+   "skip": 0.56,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": null,
+   "predicted": 0.188,
+   "v3": false,
+   "number": null,
+   "hook": "PARASITE · THE HOUSE THAT WASN'T",
+   "labels": {
+    "topic_type": "making",
+    "design": "blueprint",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 44,
+    "retention": 30,
+    "payoff": 0
+   },
+   "score": 27
+  },
+  {
+   "reel_id": "2026-11-28-breakdown-shawshank-flop-to-favourite",
+   "posted": "2026-11-28T21:30",
+   "views": 53,
+   "reach": 48,
+   "seconds": 53.3,
+   "share": 0.237,
+   "skip": 0.532,
+   "shares_k": 0.0,
+   "saves_k": 41.7,
+   "follows_k": 1777.7,
+   "predicted": 0.185,
+   "v3": false,
+   "number": null,
+   "hook": "SHAWSHANK · FLOP TO FAVOURITE",
+   "labels": {
+    "topic_type": "true_story",
+    "design": "paper",
+    "music_track": "lone_wolf",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 47,
+    "retention": 68,
+    "payoff": 100
+   },
+   "score": 69
+  },
+  {
+   "reel_id": "2026-11-28-breakdown-vikram-vedha-vetal-tale",
+   "posted": "2026-11-28T20:00",
+   "views": 166,
+   "reach": 159,
+   "seconds": 50.3,
+   "share": 0.105,
+   "skip": 0.772,
+   "shares_k": 0.0,
+   "saves_k": 18.9,
+   "follows_k": 1777.8,
+   "predicted": 0.174,
+   "v3": false,
+   "number": null,
+   "hook": "VIKRAM VEDHA · THE VETAL TALE",
+   "labels": {
+    "topic_type": "true_story",
+    "design": "royal",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 23,
+    "retention": 0,
+    "payoff": 100
+   },
+   "score": 33
+  },
+  {
+   "reel_id": "2026-11-26-breakdown-prestige-bowie-no",
+   "posted": "2026-11-27T21:31",
+   "views": 163,
+   "reach": 149,
+   "seconds": 51.6,
+   "share": 0.247,
+   "skip": 0.507,
+   "shares_k": 13.4,
+   "saves_k": 26.8,
+   "follows_k": 156.0,
+   "predicted": 0.188,
+   "v3": false,
+   "number": null,
+   "hook": "THE PRESTIGE · NOLAN'S FIRST NO",
+   "labels": {
+    "topic_type": "making",
+    "design": "royal",
+    "music_track": "lone_wolf",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 49,
+    "retention": 74,
+    "payoff": 43
+   },
+   "score": 58
+  },
+  {
+   "reel_id": "2026-11-27-breakdown-master-theatres-back",
+   "posted": "2026-11-27T20:01",
+   "views": 1648,
+   "reach": 1467,
+   "seconds": 62.2,
+   "share": 0.239,
+   "skip": 0.441,
+   "shares_k": 13.6,
+   "saves_k": 2.7,
+   "follows_k": 155.9,
+   "predicted": 0.172,
+   "v3": false,
+   "number": null,
+   "hook": "MASTER · REOPENED THEATRES",
+   "labels": {
+    "topic_type": "true_story",
+    "design": "spotlight",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 56,
+    "retention": 69,
+    "payoff": 38
+   },
+   "score": 57
+  },
+  {
+   "reel_id": "2026-11-26-breakdown-se7en-wrong-draft",
+   "posted": "2026-11-26T21:30",
+   "views": 231,
+   "reach": 201,
+   "seconds": 53.4,
+   "share": 0.18,
+   "skip": 0.663,
+   "shares_k": 69.7,
+   "saves_k": 10.0,
+   "follows_k": 542.3,
+   "predicted": 0.184,
+   "v3": false,
+   "number": null,
+   "hook": "SE7EN · SAVED BY A MISTAKE",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "noir",
+    "music_track": "threat_north",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 34,
+    "retention": 37,
+    "payoff": 100
+   },
+   "score": 52
+  },
+  {
+   "reel_id": "2026-11-20-breakdown-maaveeran-voice",
+   "posted": "2026-11-24T23:54",
+   "views": 1688,
+   "reach": 1520,
+   "seconds": 39.1,
+   "share": 0.209,
+   "skip": 0.555,
+   "shares_k": 0.0,
+   "saves_k": 3.9,
+   "follows_k": 41.3,
+   "predicted": 0.223,
+   "v3": false,
+   "number": null,
+   "hook": "MAAVEERAN · THE UNSEEN HERO",
+   "labels": {
+    "topic_type": "sound_music",
+    "design": "paper",
+    "music_track": "the_story",
+    "length": "mid",
+    "slot": "23:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 44,
+    "retention": 53,
+    "payoff": 10
+   },
+   "score": 39
+  },
+  {
+   "reel_id": "2026-11-16-breakdown-jigarthanda",
+   "posted": "2026-11-24T20:01",
+   "views": 750,
+   "reach": 679,
+   "seconds": 58.1,
+   "share": 0.162,
+   "skip": 0.596,
+   "shares_k": 17.7,
+   "saves_k": 10.3,
+   "follows_k": 41.3,
+   "predicted": 0.194,
+   "v3": false,
+   "number": null,
+   "hook": "JIGARTHANDA · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "royal",
+    "music_track": "lone_wolf",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 40,
+    "retention": 27,
+    "payoff": 15
+   },
+   "score": 29
+  },
+  {
+   "reel_id": "2026-11-15-breakdown-virumaandi",
+   "posted": "2026-11-24T12:31",
+   "views": 2648,
+   "reach": 2279,
+   "seconds": 57.4,
+   "share": 0.249,
+   "skip": 0.463,
+   "shares_k": 12.7,
+   "saves_k": 24.1,
+   "follows_k": 41.3,
+   "predicted": 0.19,
+   "v3": false,
+   "number": null,
+   "hook": "VIRUMAANDI · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "spotlight",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "12:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 54,
+    "retention": 75,
+    "payoff": 17
+   },
+   "score": 53
+  },
+  {
+   "reel_id": "2026-11-23-breakdown-fallout-broken-ankle",
+   "posted": "2026-11-23T21:30",
+   "views": 36,
+   "reach": 32,
+   "seconds": 44.6,
+   "share": 0.224,
+   "skip": 0.71,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 5531.2,
+   "predicted": 0.199,
+   "v3": false,
+   "number": null,
+   "hook": "FALLOUT · THE BROKEN-ANKLE TAKE",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "neon",
+    "music_track": "hunt_begins",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 29,
+    "retention": 61,
+    "payoff": 100
+   },
+   "score": 60
+  },
+  {
+   "reel_id": "2026-11-22-breakdown-viduthalai-long-take",
+   "posted": "2026-11-22T21:44",
+   "views": 1309,
+   "reach": 1126,
+   "seconds": 60.1,
+   "share": 0.155,
+   "skip": 0.632,
+   "shares_k": 6.2,
+   "saves_k": 6.2,
+   "follows_k": 142.6,
+   "predicted": 0.19,
+   "v3": false,
+   "number": null,
+   "hook": "VIDUTHALAI · 8 MINUTES. ZERO CUTS.",
+   "labels": {
+    "topic_type": "cinematography_camera",
+    "design": "forest",
+    "music_track": "threat_north",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 37,
+    "retention": 23,
+    "payoff": 34
+   },
+   "score": 31
+  },
+  {
+   "reel_id": "2026-11-22-breakdown-f1-real-racing",
+   "posted": "2026-11-22T20:05",
+   "views": 231,
+   "reach": 192,
+   "seconds": 47.7,
+   "share": 0.264,
+   "skip": 0.613,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 142.7,
+   "predicted": 0.206,
+   "v3": false,
+   "number": null,
+   "hook": "F1 · NOT AN F1 CAR",
+   "labels": {
+    "topic_type": "behind_the_scenes",
+    "design": "blueprint",
+    "music_track": "hunt_begins",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 39,
+    "retention": 83,
+    "payoff": 32
+   },
+   "score": 55
+  },
+  {
+   "reel_id": "2026-11-21-breakdown-amaran-indhu-voice",
+   "posted": "2026-11-21T21:44",
+   "views": 282,
+   "reach": 241,
+   "seconds": 46.4,
+   "share": 0.171,
+   "skip": 0.574,
+   "shares_k": 0.0,
+   "saves_k": 12.4,
+   "follows_k": 147.0,
+   "predicted": 0.202,
+   "v3": false,
+   "number": null,
+   "hook": "AMARAN · THE HERO DOESN'T TELL HIS STORY",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "royal",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 43,
+    "retention": 32,
+    "payoff": 35
+   },
+   "score": 37
+  },
+  {
+   "reel_id": "2026-11-21-breakdown-thani-oruvan-villain",
+   "posted": "2026-11-21T20:06",
+   "views": 1652,
+   "reach": 1426,
+   "seconds": 51.1,
+   "share": 0.262,
+   "skip": 0.612,
+   "shares_k": 1.4,
+   "saves_k": 4.2,
+   "follows_k": 147.0,
+   "predicted": 0.207,
+   "v3": false,
+   "number": null,
+   "hook": "THANI ORUVAN · THE VILLAIN INSIDE THE HERO",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "spotlight",
+    "music_track": "villains_strategy",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 39,
+    "retention": 82,
+    "payoff": 34
+   },
+   "score": 55
+  },
+  {
+   "reel_id": "2026-11-20-breakdown-joker-stairs",
+   "posted": "2026-11-20T20:05",
+   "views": 191,
+   "reach": 179,
+   "seconds": 50.8,
+   "share": 0.183,
+   "skip": 0.663,
+   "shares_k": 5.6,
+   "saves_k": 5.6,
+   "follows_k": 1519.6,
+   "predicted": 0.198,
+   "v3": false,
+   "number": null,
+   "hook": "JOKER · ONE STAIRCASE. WHOLE STORY.",
+   "labels": {
+    "topic_type": "cinematography_camera",
+    "design": "neon",
+    "music_track": "suspects",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 34,
+    "retention": 38,
+    "payoff": 100
+   },
+   "score": 52
+  },
+  {
+   "reel_id": "2026-11-19-breakdown-peranbu",
+   "posted": "2026-11-19T20:05",
+   "views": 170,
+   "reach": 153,
+   "seconds": 43.1,
+   "share": 0.191,
+   "skip": 0.592,
+   "shares_k": 0.0,
+   "saves_k": 19.6,
+   "follows_k": 54.8,
+   "predicted": 0.24,
+   "v3": false,
+   "number": null,
+   "hook": "PERANBU · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "royal",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 41,
+    "retention": 43,
+    "payoff": 16
+   },
+   "score": 36
+  },
+  {
+   "reel_id": "2026-11-19-breakdown-jai-bhim",
+   "posted": "2026-11-19T20:00",
+   "views": 189,
+   "reach": 165,
+   "seconds": 40.3,
+   "share": 0.119,
+   "skip": 0.784,
+   "shares_k": 6.1,
+   "saves_k": 6.1,
+   "follows_k": 54.7,
+   "predicted": 0.239,
+   "v3": false,
+   "number": null,
+   "hook": "JAI BHIM · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "paper",
+    "music_track": "suspects",
+    "length": "mid",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 22,
+    "retention": 3,
+    "payoff": 15
+   },
+   "score": 13
+  },
+  {
+   "reel_id": "2026-11-18-breakdown-thani-oruvan",
+   "posted": "2026-11-19T17:52",
+   "views": 329,
+   "reach": 303,
+   "seconds": 48.0,
+   "share": 0.158,
+   "skip": 0.668,
+   "shares_k": 0.0,
+   "saves_k": 9.9,
+   "follows_k": 54.8,
+   "predicted": null,
+   "v3": false,
+   "number": null,
+   "hook": "THANI ORUVAN · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "slot": "17:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 33,
+    "retention": 25,
+    "payoff": 14
+   },
+   "score": 25
+  },
+  {
+   "reel_id": "2026-11-18-breakdown-aramm",
+   "posted": "2026-11-18T21:16",
+   "views": 143,
+   "reach": 115,
+   "seconds": 51.4,
+   "share": 0.083,
+   "skip": 0.738,
+   "shares_k": 8.7,
+   "saves_k": 0.0,
+   "follows_k": 4.0,
+   "predicted": 0.224,
+   "v3": false,
+   "number": null,
+   "hook": "ARAMM · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "spotlight",
+    "music_track": "the_story",
+    "length": "long",
+    "slot": "21:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 26,
+    "retention": 0,
+    "payoff": 3
+   },
+   "score": 10
+  },
+  {
+   "reel_id": "2026-11-18-breakdown-anbe-sivam",
+   "posted": "2026-11-18T20:11",
+   "views": 153,
+   "reach": 134,
+   "seconds": 54.6,
+   "share": 0.104,
+   "skip": 0.815,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 4.0,
+   "predicted": 0.205,
+   "v3": false,
+   "number": null,
+   "hook": "ANBE SIVAM · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "forest",
+    "music_track": "lone_wolf",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 19,
+    "retention": 0,
+    "payoff": 1
+   },
+   "score": 7
+  },
+  {
+   "reel_id": "2026-11-17-breakdown-soodhu-kavvum",
+   "posted": "2026-11-17T20:04",
+   "views": 183,
+   "reach": 163,
+   "seconds": 53.2,
+   "share": 0.056,
+   "skip": 0.855,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 2.2,
+   "predicted": 0.193,
+   "v3": false,
+   "number": null,
+   "hook": "SOODHU KAVVUM · SCREENPLAY BREAKDOWN",
+   "labels": {
+    "topic_type": "screenplay",
+    "design": "neon",
+    "music_track": "whats_cookin",
+    "length": "long",
+    "slot": "20:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 15,
+    "retention": 0,
+    "payoff": 0
+   },
+   "score": 5
+  }
+ ],
+ "compare": {
+  "topic_type": [
+   {
+    "value": "behind_the_scenes",
+    "n": 8,
+    "share": 0.272,
+    "skip": 0.545,
+    "shares_k": 9.013,
+    "saves_k": 2.362,
+    "follows_k": 777.35,
+    "views": 468.625,
+    "score": 54.875,
+    "reels": [
+     "2026-12-08-breakdown-muthu-found-in-singapore",
+     "2026-12-07-breakdown-baashha-the-dropped-scene",
+     "2026-12-02-breakdown-nayakan-real-don",
+     "2026-12-05-breakdown-endgame-iron-man-line",
+     "2026-12-03-breakdown-jailer-cameo-map"
+    ]
+   },
+   {
+    "value": "origin",
+    "n": 1,
+    "share": 0.271,
+    "skip": 0.439,
+    "shares_k": 0.0,
+    "saves_k": 0.9,
+    "follows_k": 0.0,
+    "views": 1254,
+    "score": 54,
+    "reels": [
+     "2026-12-03-breakdown-lubber-pandhu-village-rivals"
+    ]
+   },
+   {
+    "value": "true_story",
+    "n": 5,
+    "share": 0.219,
+    "skip": 0.537,
+    "shares_k": 4.0,
+    "saves_k": 13.4,
+    "follows_k": 928.525,
+    "views": 525.6,
+    "score": 52,
+    "reels": [
+     "2026-12-08-breakdown-nkpk-it-really-happened",
+     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
+     "2026-11-28-breakdown-shawshank-flop-to-favourite",
+     "2026-11-28-breakdown-vikram-vedha-vetal-tale",
+     "2026-11-27-breakdown-master-theatres-back"
+    ]
+   },
+   {
+    "value": "cinematography and symbols",
+    "n": 1,
+    "share": 0.252,
+    "skip": 0.484,
+    "shares_k": 0.8,
+    "saves_k": 14.9,
+    "follows_k": 2.2,
+    "views": 1378,
+    "score": 50,
+    "reels": [
+     "2026-11-17-breakdown-karnan"
+    ]
+   },
+   {
+    "value": "cinematography_camera",
+    "n": 2,
+    "share": 0.169,
+    "skip": 0.647,
+    "shares_k": 5.9,
+    "saves_k": 5.9,
+    "follows_k": 831.1,
+    "views": 750,
+    "score": 41.5,
+    "reels": [
+     "2026-11-22-breakdown-viduthalai-long-take",
+     "2026-11-20-breakdown-joker-stairs"
+    ]
+   },
+   {
+    "value": "inspiration",
+    "n": 1,
+    "share": 0.224,
+    "skip": 0.523,
+    "shares_k": 6.5,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 177,
+    "score": 41,
+    "reels": [
+     "2026-12-04-breakdown-thupparivaalan-chennai-sherlock"
+    ]
+   },
+   {
+    "value": "making",
+    "n": 6,
+    "share": 0.209,
+    "skip": 0.567,
+    "shares_k": 5.567,
+    "saves_k": 15.217,
+    "follows_k": 113.167,
+    "views": 461,
+    "score": 39.667,
+    "reels": [
+     "2026-11-25-breakdown-whiplash-short-first",
+     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
+     "2026-11-29-breakdown-taxi-driver-unwritten-line",
+     "2026-11-28-breakdown-memento-road-trip",
+     "2026-11-27-breakdown-parasite-house-set"
+    ]
+   },
+   {
+    "value": "real_story",
+    "n": 4,
+    "share": 0.217,
+    "skip": 0.578,
+    "shares_k": 0.975,
+    "saves_k": 1.225,
+    "follows_k": 21.175,
+    "views": 438.25,
+    "score": 39,
+    "reels": [
+     "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+     "2026-12-05-breakdown-visaranai-the-lockup-was-real",
+     "2026-12-04-breakdown-madras-the-wall",
+     "2026-12-02-breakdown-sarpatta-real-clans"
+    ]
+   },
+   {
+    "value": "sound_music",
+    "n": 1,
+    "share": 0.209,
+    "skip": 0.555,
+    "shares_k": 0.0,
+    "saves_k": 3.9,
+    "follows_k": 41.3,
+    "views": 1688,
+    "score": 39,
+    "reels": [
+     "2026-11-20-breakdown-maaveeran-voice"
+    ]
+   },
+   {
+    "value": "screenplay",
+    "n": 15,
+    "share": 0.179,
+    "skip": 0.643,
+    "shares_k": 3.92,
+    "saves_k": 6.58,
+    "follows_k": 42.814,
+    "views": 800.6,
+    "score": 31.067,
+    "reels": [
+     "2026-12-02-breakdown-asuran-novel-first",
+     "2026-12-01-breakdown-super-deluxe-four-writers",
+     "2026-11-16-breakdown-jigarthanda",
+     "2026-11-15-breakdown-virumaandi",
+     "2026-11-21-breakdown-amaran-indhu-voice"
+    ]
+   }
+  ],
+  "length": [
+   {
+    "value": "short",
+    "n": 4,
+    "share": 0.327,
+    "skip": 0.465,
+    "shares_k": 1.075,
+    "saves_k": 2.525,
+    "follows_k": 0.675,
+    "views": 718.75,
+    "score": 58.5,
+    "reels": [
+     "2026-12-08-breakdown-nkpk-it-really-happened",
+     "2026-12-07-breakdown-baashha-the-dropped-scene",
+     "2026-12-05-breakdown-endgame-iron-man-line",
+     "2026-12-02-breakdown-asuran-novel-first"
+    ]
+   },
+   {
+    "value": "mid",
+    "n": 12,
+    "share": 0.229,
+    "skip": 0.568,
+    "shares_k": 2.692,
+    "saves_k": 3.108,
+    "follows_k": 15.275,
+    "views": 589.917,
+    "score": 41.667,
+    "reels": [
+     "2026-12-08-breakdown-muthu-found-in-singapore",
+     "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+     "2026-12-03-breakdown-lubber-pandhu-village-rivals",
+     "2026-12-05-breakdown-visaranai-the-lockup-was-real",
+     "2026-12-04-breakdown-thupparivaalan-chennai-sherlock"
+    ]
+   },
+   {
+    "value": "long",
+    "n": 28,
+    "share": 0.19,
+    "skip": 0.608,
+    "shares_k": 6.096,
+    "saves_k": 9.461,
+    "follows_k": 542.443,
+    "views": 676.714,
+    "score": 39,
+    "reels": [
+     "2026-12-02-breakdown-nayakan-real-don",
+     "2026-12-02-breakdown-sarpatta-real-clans",
+     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
+     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
+     "2026-11-29-breakdown-taxi-driver-unwritten-line"
+    ]
+   }
+  ],
+  "slot": [
+   {
+    "value": "14:00",
+    "n": 1,
+    "share": 0.322,
+    "skip": 0.469,
+    "shares_k": 8.2,
+    "saves_k": 5.0,
+    "follows_k": 183.5,
+    "views": 1975,
+    "score": 69,
+    "reels": [
+     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award"
+    ]
+   },
+   {
+    "value": "18:00",
+    "n": 1,
+    "share": 0.312,
+    "skip": 0.547,
+    "shares_k": 1.9,
+    "saves_k": 2.8,
+    "follows_k": 0.0,
+    "views": 1351,
+    "score": 56,
+    "reels": [
+     "2026-12-02-breakdown-asuran-novel-first"
+    ]
+   },
+   {
+    "value": "11:00",
+    "n": 1,
+    "share": 0.271,
+    "skip": 0.439,
+    "shares_k": 0.0,
+    "saves_k": 0.9,
+    "follows_k": 0.0,
+    "views": 1254,
+    "score": 54,
+    "reels": [
+     "2026-12-03-breakdown-lubber-pandhu-village-rivals"
+    ]
+   },
+   {
+    "value": "12:00",
+    "n": 4,
+    "share": 0.244,
+    "skip": 0.542,
+    "shares_k": 4.375,
+    "saves_k": 11.225,
+    "follows_k": 32.05,
+    "views": 1366.75,
+    "score": 47.5,
+    "reels": [
+     "2026-12-01-breakdown-super-deluxe-four-writers",
+     "2026-11-15-breakdown-virumaandi",
+     "2026-11-17-breakdown-karnan",
+     "2026-11-15-breakdown-96"
+    ]
+   },
+   {
+    "value": "08:00",
+    "n": 2,
+    "share": 0.24,
+    "skip": 0.529,
+    "shares_k": 0.0,
+    "saves_k": 7.35,
+    "follows_k": 0.0,
+    "views": 973.5,
+    "score": 44.5,
+    "reels": [
+     "2026-12-02-breakdown-nayakan-real-don",
+     "2026-11-29-breakdown-taxi-driver-unwritten-line"
+    ]
+   },
+   {
+    "value": "21:00",
+    "n": 15,
+    "share": 0.215,
+    "skip": 0.576,
+    "shares_k": 7.553,
+    "saves_k": 9.473,
+    "follows_k": 691.95,
+    "views": 393.333,
+    "score": 43.2,
+    "reels": [
+     "2026-12-08-breakdown-muthu-found-in-singapore",
+     "2026-12-07-breakdown-baashha-the-dropped-scene",
+     "2026-12-05-breakdown-endgame-iron-man-line",
+     "2026-12-04-breakdown-thupparivaalan-chennai-sherlock",
+     "2026-12-03-breakdown-jailer-cameo-map"
+    ]
+   },
+   {
+    "value": "23:00",
+    "n": 1,
+    "share": 0.209,
+    "skip": 0.555,
+    "shares_k": 0.0,
+    "saves_k": 3.9,
+    "follows_k": 41.3,
+    "views": 1688,
+    "score": 39,
+    "reels": [
+     "2026-11-20-breakdown-maaveeran-voice"
+    ]
+   },
+   {
+    "value": "20:00",
+    "n": 19,
+    "share": 0.189,
+    "skip": 0.622,
+    "shares_k": 3.495,
+    "saves_k": 5.158,
+    "follows_k": 222.544,
+    "views": 490.526,
+    "score": 35.842,
+    "reels": [
+     "2026-12-08-breakdown-nkpk-it-really-happened",
+     "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+     "2026-12-05-breakdown-visaranai-the-lockup-was-real",
+     "2026-12-04-breakdown-madras-the-wall",
+     "2026-11-25-breakdown-whiplash-short-first"
+    ]
+   },
+   {
+    "value": "17:00",
+    "n": 1,
+    "share": 0.158,
+    "skip": 0.668,
+    "shares_k": 0.0,
+    "saves_k": 9.9,
+    "follows_k": 54.8,
+    "views": 329,
+    "score": 25,
+    "reels": [
+     "2026-11-18-breakdown-thani-oruvan"
+    ]
+   }
+  ],
+  "design": [
+   {
+    "value": "spotlight",
+    "n": 7,
+    "share": 0.26,
+    "skip": 0.534,
+    "shares_k": 6.371,
+    "saves_k": 6.043,
+    "follows_k": 49.743,
+    "views": 1394.286,
+    "score": 48.857,
+    "reels": [
+     "2026-12-07-breakdown-baashha-the-dropped-scene",
+     "2026-12-02-breakdown-asuran-novel-first",
+     "2026-12-04-breakdown-madras-the-wall",
+     "2026-11-27-breakdown-master-theatres-back",
+     "2026-11-15-breakdown-virumaandi"
+    ]
+   },
+   {
+    "value": "neon",
+    "n": 6,
+    "share": 0.211,
+    "skip": 0.636,
+    "shares_k": 1.6,
+    "saves_k": 4.733,
+    "follows_k": 1428.08,
+    "views": 410.5,
+    "score": 45.833,
+    "reels": [
+     "2026-12-08-breakdown-nkpk-it-really-happened",
+     "2026-12-01-breakdown-super-deluxe-four-writers",
+     "2026-11-29-breakdown-taxi-driver-unwritten-line",
+     "2026-11-23-breakdown-fallout-broken-ankle",
+     "2026-11-20-breakdown-joker-stairs"
+    ]
+   },
+   {
+    "value": "blueprint",
+    "n": 6,
+    "share": 0.231,
+    "skip": 0.534,
+    "shares_k": 3.017,
+    "saves_k": 3.917,
+    "follows_k": 28.54,
+    "views": 591.667,
+    "score": 43.833,
+    "reels": [
+     "2026-12-02-breakdown-nayakan-real-don",
+     "2026-12-05-breakdown-endgame-iron-man-line",
+     "2026-11-25-breakdown-whiplash-short-first",
+     "2026-11-27-breakdown-parasite-house-set",
+     "2026-11-22-breakdown-f1-real-racing"
+    ]
+   },
+   {
+    "value": "royal",
+    "n": 7,
+    "share": 0.203,
+    "skip": 0.584,
+    "shares_k": 4.443,
+    "saves_k": 13.114,
+    "follows_k": 311.357,
+    "views": 293.143,
+    "score": 42.143,
+    "reels": [
+     "2026-12-08-breakdown-muthu-found-in-singapore",
+     "2026-12-03-breakdown-jailer-cameo-map",
+     "2026-11-28-breakdown-vikram-vedha-vetal-tale",
+     "2026-11-26-breakdown-prestige-bowie-no",
+     "2026-11-16-breakdown-jigarthanda"
+    ]
+   },
+   {
+    "value": "forest",
+    "n": 4,
+    "share": 0.213,
+    "skip": 0.589,
+    "shares_k": 3.6,
+    "saves_k": 3.025,
+    "follows_k": 82.525,
+    "views": 1172.75,
+    "score": 40.25,
+    "reels": [
+     "2026-12-03-breakdown-lubber-pandhu-village-rivals",
+     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
+     "2026-11-22-breakdown-viduthalai-long-take",
+     "2026-11-18-breakdown-anbe-sivam"
+    ]
+   },
+   {
+    "value": "paper",
+    "n": 8,
+    "share": 0.199,
+    "skip": 0.6,
+    "shares_k": 1.663,
+    "saves_k": 8.325,
+    "follows_k": 280.086,
+    "views": 514.625,
+    "score": 37.625,
+    "reels": [
+     "2026-12-05-breakdown-visaranai-the-lockup-was-real",
+     "2026-12-02-breakdown-sarpatta-real-clans",
+     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
+     "2026-11-28-breakdown-shawshank-flop-to-favourite",
+     "2026-11-20-breakdown-maaveeran-voice"
+    ]
+   },
+   {
+    "value": "noir",
+    "n": 5,
+    "share": 0.182,
+    "skip": 0.604,
+    "shares_k": 15.24,
+    "saves_k": 8.9,
+    "follows_k": 140.175,
+    "views": 171.4,
+    "score": 34.8,
+    "reels": [
+     "2026-12-07-breakdown-demonte-colony-the-street-is-real",
+     "2026-12-04-breakdown-thupparivaalan-chennai-sherlock",
+     "2026-11-28-breakdown-memento-road-trip",
+     "2026-11-26-breakdown-se7en-wrong-draft",
+     "2026-11-16-breakdown-pizza"
+    ]
+   }
+  ]
+ },
+ "forecast_error": 0.054,
+ "forecast_n": 44,
+ "where_people_leave": [],
+ "working": [
+  "length 'short': score 58 against 41 on average, 33% watched, 4 reels (e.g. 2026-12-08-breakdown-nkpk-it-really-happened, 2026-12-07-breakdown-baashha-the-dropped-scene)",
+  "topic type 'behind the scenes': score 55 against 41 on average, 27% watched, 8 reels (e.g. 2026-12-08-breakdown-muthu-found-in-singapore, 2026-12-07-breakdown-baashha-the-dropped-scene)",
+  "topic type 'true story': score 52 against 41 on average, 22% watched, 5 reels (e.g. 2026-12-08-breakdown-nkpk-it-really-happened, 2026-11-30-breakdown-pariyerum-perumal-real-karuppi)",
+  "design 'spotlight': score 49 against 41 on average, 26% watched, 7 reels (e.g. 2026-12-07-breakdown-baashha-the-dropped-scene, 2026-12-02-breakdown-asuran-novel-first)",
+  "slot '12:00': score 48 against 41 on average, 24% watched, 4 reels (e.g. 2026-12-01-breakdown-super-deluxe-four-writers, 2026-11-15-breakdown-virumaandi)"
+ ],
+ "not_working": [
+  "topic type 'screenplay': score 31 against 41 on average, 18% watched, 15 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
+  "design 'noir': score 35 against 41 on average, 18% watched, 5 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-04-breakdown-thupparivaalan-chennai-sherlock)",
+  "slot '20:00': score 36 against 41 on average, 19% watched, 19 reels (e.g. 2026-12-08-breakdown-nkpk-it-really-happened, 2026-12-07-breakdown-demonte-colony-the-street-is-real)"
+ ],
+ "try_next": [
+  "Untried topic type: 'birthday' on 1 reel in 5 (v3.test).",
+  "Untried hook style: 'shock claim' on 1 reel in 5 (v3.test).",
+  "Untried story shape: 'reveal at end' on 1 reel in 5 (v3.test).",
+  "Untried ending type: 'relatable' on 1 reel in 5 (v3.test).",
+  "Too early to say (under 3 reels): topic type 'origin', topic type 'cinematography and symbols', topic type 'cinematography camera', topic type 'inspiration', topic type 'sound music', slot '14:00'."
+ ]
+}

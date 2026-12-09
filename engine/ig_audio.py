@@ -100,6 +100,10 @@ def diagnose(ig):
 
 
 def refresh():
+    from .settings import AGENT
+    if (AGENT.get("paused_jobs") or {}).get("ig_songs"):          # Breakdowns v3 (9 Dec): Instagram song suggestions paused
+        print("Instagram song suggestions are paused (config/agent.yaml paused_jobs.ig_songs).")
+        return {"ok": False, "paused": True}
     from .instagram import Instagram
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     res = {"updated": now, "ok": False, "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: "

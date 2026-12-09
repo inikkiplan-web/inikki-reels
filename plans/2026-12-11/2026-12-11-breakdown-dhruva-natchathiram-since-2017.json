@@ -1,0 +1,398 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
+ "design": "spotlight",
+ "lead": {
+  "topic": "Dhruva Natchathiram: waiting since 2017",
+  "angle": "true_story",
+  "point": "Dhruva Natchathiram was shot from January 2017, stalled for money in 2018, and stopped on its 24 Nov 2023 release day.",
+  "insight": "Gautham Vasudev Menon's Dhruva Natchathiram, with Vikram, began shooting in New York in January 2017 (Wikipedia). Financial constraints stalled the shoot in 2018. The film was finally dated for 24 Nov 2023 after seven years (Onmanorama); it was postponed that day, as the Madras High Court had asked Menon to repay ₹2 crore to All In Pictures first (DT Next, The News Minute). In December 2026 talk of a release is back (unconfirmed dates).",
+  "why_now": "Talk of a December release is back (Filmibeat lists 15 Dec; not confirmed).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dhruva_Natchathiram (shoot began January 2017 in New York; stalled 2018 for money)",
+   "https://onmanorama.com/entertainment/entertainment-news/2023/09/23/gautham-menon-vikram-movie-dhruva-natchathiram-gets-release-date.html (release date after 7 years)",
+   "https://www.thenewsminute.com/flix/we-tried-our-best-gautham-menon-apologises-as-dhruva-natchathiram-gets-postponed (postponed on 24 Nov 2023)",
+   "https://www.dtnext.in/amp/story/news/chennai/chiyaan-vikrams-dhruva-natchathiram-delayed-due-to-legal-issues-750457 (court: repay ₹2 crore to All In Pictures)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Onmanorama, The News Minute, DT Next)"
+ },
+ "assets": {
+  "d1": {
+   "src": "engine/.cache/stills/dhruva-natchathiram/Jfyjx2rOQWk_maxres3.jpg",
+   "fetch": {
+    "youtube": "Jfyjx2rOQWk",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "d2": {
+   "src": "engine/.cache/stills/dhruva-natchathiram/Jfyjx2rOQWk_maxres1.jpg",
+   "fetch": {
+    "youtube": "Jfyjx2rOQWk",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "d3": {
+   "src": "engine/.cache/stills/dhruva-natchathiram/Jfyjx2rOQWk_maxres2.jpg",
+   "fetch": {
+    "youtube": "Jfyjx2rOQWk",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "d1",
+   "film": "DHRUVA NATCHATHIRAM",
+   "type": "WAITING SINCE 2017",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "2017ல ஷூட்டிங். இன்னும் ரிலீஸ் ஆகல. ஏன்?",
+   "voice_tg": "2017-la shooting. Innum release aagala. Yen?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "image": "d3",
+   "spot": {
+    "x": 0.55,
+    "y": 0.42
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "ஷாட்,"
+   },
+   "label": "NEW YORK, 2017",
+   "label_cue": {
+    "word": "யார்க்ல."
+   },
+   "heading": "JANUARY 2017",
+   "voice": "முதல் ஷாட், நியூ யார்க்ல.",
+   "voice_tg": "Mudhal shot, New York-la.",
+   "sfx": [
+    {
+     "at": {
+      "word": "யார்க்ல."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "2018: THE MONEY RAN OUT",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "cl",
+     "icon": "clapper",
+     "x": 0.35,
+     "y": 0.6,
+     "size": 1.2,
+     "color": "accent",
+     "cue": {
+      "word": "2018ல,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "fade",
+       "cue": {
+        "word": "நின்னுச்சு."
+       }
+      }
+     ]
+    },
+    {
+     "id": "lk",
+     "icon": "lock",
+     "x": 0.68,
+     "y": 0.55,
+     "size": 1.1,
+     "color": "red",
+     "cue": {
+      "word": "நின்னுச்சு."
+     },
+     "enter": "drop",
+     "label": "SHOOT STOPS",
+     "label_at": "below"
+    }
+   ],
+   "voice": "2018ல, பணம் இல்லாம ஷூட்டிங் நின்னுச்சு.",
+   "voice_tg": "2018-la, panam illaama shooting ninnuchu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நின்னுச்சு."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1
+   ],
+   "image": "d2",
+   "spot": {
+    "x": 0.45,
+    "y": 0.42
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "நவம்பர்"
+   },
+   "label": "24 NOV 2023",
+   "label_cue": {
+    "word": "இருபத்தி"
+   },
+   "heading": "SEVEN YEARS LATER",
+   "voice": "ஏழு வருஷம் கழிச்சு, 2023 நவம்பர் இருபத்தி நாலு, ரிலீஸ் டேட்.",
+   "voice_tg": "Ezhu varusham kazhichu, 2023 November irupathi naalu, release date.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நவம்பர்"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    2,
+    3
+   ],
+   "heading": "CALLED OFF ON THE DAY",
+   "ground": "none",
+   "props": [
+    {
+     "id": "tk",
+     "icon": "ticket",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 1.2,
+     "color": "accent",
+     "cue": {
+      "word": "அன்னைக்கே,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "cross",
+       "cue": {
+        "word": "நிறுத்திட்டாங்க."
+       }
+      }
+     ]
+    },
+    {
+     "id": "court",
+     "icon": "book",
+     "x": 0.7,
+     "y": 0.45,
+     "size": 1.0,
+     "color": "white",
+     "cue": {
+      "word": "கோர்ட்"
+     },
+     "enter": "drop",
+     "label": "COURT",
+     "label_at": "below"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 2,
+    "unit": "CRORE",
+    "cue": {
+     "word": "ரெண்டு"
+    },
+    "d": 0.7,
+    "x": 0.7,
+    "y": 0.8
+   },
+   "slam_text": "NO RELEASE",
+   "slam_cue": {
+    "word": "நிறுத்திட்டாங்க."
+   },
+   "voice": "கோர்ட் சொன்ன ரெண்டு கோடி கட்டல. ரிலீஸ் அன்னைக்கே, நிறுத்திட்டாங்க.",
+   "voice_tg": "Court sonna rendu kodi kattala. Release annaikke, niruthittaanga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நிறுத்திட்டாங்க."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "d1",
+   "voice": "உங்களுக்கும் ஒரு முடியாத ப்ராஜெக்ட்?",
+   "voice_tg": "Ungalukkum oru mudiyaadha project?",
+   "echo": "DHRUVA NATCHATHIRAM · WAITING SINCE 2017",
+   "question": [
+    {
+     "text": "STILL",
+     "size": 140
+    },
+    {
+     "text": "WAITING",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: RAJINI'S FIRST SECOND ON SCREEN · 12 DEC",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_noir_heist",
+    "from": 0,
+    "mood": "suspense · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_noir_heist",
+    "from": 28,
+    "mood": "turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_noir_heist",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Dhruva Natchathiram was shot from 2017, stalled in 2018, and stopped on its 2023 release day.",
+  "stop": "A film shot in 2017, still not out.",
+  "why_now": "Release talk is back this month.",
+  "send_to": "The friend who has waited for this film since the first teaser.",
+  "best_angle": "Yes: the whole wait, in four dates."
+ },
+ "package": {
+  "caption": [
+   "Dhruva Natchathiram began shooting in New York in January 2017.",
+   "Money ran out in 2018. Seven years later it was dated for 24 Nov 2023, and stopped that day: the court had asked for ₹2 crore to be repaid first. This month, release talk is back.",
+   "Breakdown #4: the detail you missed, in every Tamil film.",
+   "Do you have a project that is still not finished?",
+   "Sources: Wikipedia, Onmanorama, The News Minute, DT Next."
+  ],
+  "hashtags": [
+   "#DhruvaNatchathiram",
+   "#ChiyaanVikram",
+   "#GauthamVasudevMenon",
+   "#TamilCinema"
+  ],
+  "cover": "BREAKDOWN #4 · WAITING SINCE 2017",
+  "slot": "18:00",
+  "first_comment": "The music is by Harris Jayaraj."
+ },
+ "slot_reason": "11 Dec, 18:00: our best evening slot.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "number": 4,
+  "tag": "BREAKDOWN #4",
+  "signature": "Four dates as four objects: a plane to New York, a locked clapper, a dated frame, a cancelled ticket.",
+  "question": {
+   "screen": 1,
+   "text": "Why is a film shot in 2017 still not out?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "RAJINI'S FIRST SECOND ON SCREEN · 12 DEC",
+  "comment_q": "Do you have a project that is still not finished?",
+  "loop": true,
+  "labels": {
+   "topic_type": "trending_again",
+   "hook_style": "number",
+   "story_shape": "chain",
+   "ending_type": "relatable",
+   "visual_idea": "dates_as_objects"
+  }
+ },
+ "booked": true
+}

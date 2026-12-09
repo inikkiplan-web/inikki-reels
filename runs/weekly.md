@@ -26,6 +26,10 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   OTT in the next 8 weeks; add or fix each in `niches/tamil-cinema/knowledge/releases.yaml` as
   `{film, date, where, status: confirmed|tentative, note}` (2 sources for confirmed). Never delete a film whose date
   moved: change its date (the Engine keeps the history).
+- Breakdowns v3 (AGENT.md 9.5): the Engine has already re-fitted the forecast (the brief's "Breakdown scores" says how far off
+  it was). From the score table: keep what wins, drop what loses, and pick **one** new thing to try on about 1 reel in 5
+  (`v3.test` names the one variable) for the coming week; write it as a numbered change in `rules/changes.md`. A change
+  becomes a rule only after 10 reels or 2 weeks, and is undone if its results fall 20%. Fewer than 3 reels: too early.
 - Advisor (skill `advisor-voice`): the weekly report (AGENT.md 16.5, one screen) to `data/out/weekly_report.md`.
 
 ## Always

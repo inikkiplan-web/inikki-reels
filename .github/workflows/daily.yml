@@ -75,6 +75,14 @@ jobs:
         run: |
           pip install -q imageio-ffmpeg==0.8.1
           python -m engine.ig_audio --probe
+      - name: Re-fit the retention forecast against measured reels (weekly; code, no AI; AGENT.md 9.5)
+        if: env.JOB == 'brief-weekly'
+        continue-on-error: true
+        run: python -m engine.retention --calibrate
+      - name: Breakdown scout (code, no AI; AGENT.md 5.16)
+        if: env.JOB == 'brief-plan' || env.JOB == 'brief-weekly'
+        continue-on-error: true
+        run: python -m engine.scout
       - name: Brief
         if: startsWith(env.JOB, 'brief-')
         run: python -m engine.brief --run "${JOB#brief-}"
@@ -82,6 +90,12 @@ jobs:
         if: env.JOB == 'nightly'
         continue-on-error: true
         run: python -m engine.measure --nightly
+      - name: Breakdown scores and where people leave (code, no AI; AGENT.md 9.5)
+        if: env.JOB == 'nightly'
+        continue-on-error: true
+        run: |
+          python -m engine.dropgraph || echo 'graphs not read (fail soft)'
+          python -m engine.bdscore
       - name: Dashboard sheet
         if: env.JOB == 'nightly'
         continue-on-error: true
@@ -114,7 +128,7 @@ jobs:
       - name: Save the text results (brief, Control Room copy, metrics, packed plans)
         if: env.JOB != 'health' && env.JOB != 'clean-dry' && env.JOB != 'watch-test' && env.JOB != 'control' && env.JOB != 'panel' && env.JOB != 'drive-copy' && env.JOB != 'youtube-check' && env.JOB != 'trial-check' && env.JOB != 'ig-music-probe' && env.JOB != 'done'
         run: |
-          git add -A data plans niches/*/series
+          git add -A data plans niches/*/series config/retention.yaml   # retention.yaml: the weekly forecast re-fit only
           git diff --cached --quiet && exit 0
           python -m engine.guard staged      # the repository is public: private details are masked, a key stops the save
           git config user.name "iNiKKi Engine" && git config user.email "41898283+github-actions[bot]@users.noreply.github.com"   # the retry below rebases: it needs a name too (30 Nov audit)
