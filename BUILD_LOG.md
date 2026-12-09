@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Studio voice: a human throat, not a machine (still off until Harish listens)
+Harish (on v2): "focus on C; I like voice 4 (big and dark); but it still sounds like a machine; the voice gets deeper
+where the vocal cords bend; study the throat."
+- Found: the pitch tool we used redraws every vocal-fold beat on a perfect curve and took away half the voice's natural
+  wobble (micro-melody 0.48 -> 0.32, jitter 3.2% -> 1.4%): a machine tell. The free voice lowers its own pitch without that.
+- Built: voice 4 = the free voice asked to speak faster and 32 Hz lower, then read 10% slower (a bigger throat); our own
+  beat-keeping reshaper only at phrase ends (sink, creak) and the meaning word (focus rules); soft pulsing breath, more at
+  phrase ends. Wobble kept (0.69 vs ElevenLabs 0.56); ends, creak and breathiness match ElevenLabs (AGENT.md 4.4).
+- Samples: the 3 lines of C and the F1 reel (52 s, fits 40-75). Tests: tests/test_voice_studio.py (exact copy where
+  nothing changes, 3-semitone drop, sink, creak, breath). tests.test_approved_songs still fails as before (not touched).
+
 ## 9 Dec — Studio voice v2: the free voice tells the story (off until Harish listens)
 Harish (on v1): "it doesn't capture how involved that voice is, it pronounces words badly, it doesn't build suspense or
 curiosity; go deeper, think of the listener; you may change the voice itself."

@@ -265,15 +265,22 @@ voice:
     roles: { hook: hook, build: narrator, tease: suspense, answer: reveal, ask: warm }   # the reel's shape -> moods
     moods:   # rate: % faster than normal; lift_*: the first word of each phrase (lift_db: louder after polish); hang_hz: a phrase inside a sentence; landing_*: a sentence's end
       # tuned 9 Dec on six ElevenLabs lines: phrase fall 5.4 semitones (ElevenLabs 5.2), reset 4.0 (3.6), melody 12.0 (11.7)
-      narrator:  { rate: 28, pitch_hz: 0,  volume: 0,   lift_hz: 2, lift_rate: -14, lift_volume: 15, hang_hz: 8, decline_hz: 3, landing_hz: -3, landing_rate: -8,  pause: 1.0,  max_words: 5 , lift_db: 4.0}
-      hook:      { rate: 32, pitch_hz: 4,  volume: 5,   lift_hz: 4, lift_rate: -12, lift_volume: 20, hang_hz: 8, decline_hz: 3, landing_hz: -3, landing_rate: -6,  pause: 0.85, max_words: 5 , lift_db: 4.5}
-      suspense:  { rate: 16, pitch_hz: -8, volume: -12, lift_hz: 0, lift_rate: -18, lift_volume: 5,  hang_hz: 5, decline_hz: 2, landing_hz: -5, landing_rate: -12, pause: 1.5,  max_words: 4 , lift_db: 2.5}
-      reveal:    { rate: 22, pitch_hz: 0,  volume: 5,   lift_hz: 4, lift_rate: -20, lift_volume: 25, hang_hz: 8, decline_hz: 3, landing_hz: -4, landing_rate: -14, pause: 1.25, max_words: 5 , lift_db: 5.0}
-      hype:      { rate: 38, pitch_hz: 6,  volume: 5,   lift_hz: 5, lift_rate: -10, lift_volume: 20, hang_hz: 9, decline_hz: 2, landing_hz: -2, landing_rate: -4,  pause: 0.65, max_words: 6 , lift_db: 5.0}
-      calm:      { rate: 22, pitch_hz: -2, volume: -4,  lift_hz: 1, lift_rate: -10, lift_volume: 8,  hang_hz: 6, decline_hz: 2, landing_hz: -3, landing_rate: -8,  pause: 1.2,  max_words: 5 , lift_db: 3.0}
-      warm:      { rate: 30, pitch_hz: 2,  volume: 0,   lift_hz: 2, lift_rate: -8,  lift_volume: 10, hang_hz: 7, decline_hz: 2, landing_hz: -2, landing_rate: -6,  pause: 0.9,  max_words: 6 , lift_db: 3.0}
-      emotional: { rate: 18, pitch_hz: -5, volume: -6,  lift_hz: 0, lift_rate: -16, lift_volume: 5,  hang_hz: 5, decline_hz: 2, landing_hz: -4, landing_rate: -14, pause: 1.4,  max_words: 5 , lift_db: 2.5}
-    character: { enabled: true, formant: 0.94, pitch_hz: 118, range: 1.0 }   # our narrator: a bigger voice (formant < 1), lower (pitch_hz); range 1 keeps the tuned melody
+      narrator:  { rate: 28, pitch_hz: 0,  volume: 0,   lift_hz: -4, lift_rate: -14, lift_volume: 15, hang_hz: 8, decline_hz: 3, landing_hz: -3, landing_rate: -8,  pause: 1.0,  max_words: 5 , lift_db: 4.0, creak: 1.0, sink: 1.0 }
+      hook:      { rate: 32, pitch_hz: 4,  volume: 5,   lift_hz: 4, lift_rate: -12, lift_volume: 20, hang_hz: 8, decline_hz: 3, landing_hz: -3, landing_rate: -6,  pause: 0.85, max_words: 5 , lift_db: 4.5, creak: 0.7, sink: 0.8 }
+      suspense:  { rate: 16, pitch_hz: -8, volume: -12, lift_hz: 0, lift_rate: -18, lift_volume: 5,  hang_hz: 5, decline_hz: 2, landing_hz: -5, landing_rate: -12, pause: 1.5,  max_words: 4 , lift_db: 2.5, creak: 1.3, sink: 1.2, breath_add_db: 3 }
+      reveal:    { rate: 22, pitch_hz: 0,  volume: 5,   lift_hz: 4, lift_rate: -20, lift_volume: 25, hang_hz: 8, decline_hz: 3, landing_hz: -4, landing_rate: -14, pause: 1.25, max_words: 5 , lift_db: 5.0, creak: 1.0, sink: 1.1 }
+      hype:      { rate: 38, pitch_hz: 6,  volume: 5,   lift_hz: 5, lift_rate: -10, lift_volume: 20, hang_hz: 9, decline_hz: 2, landing_hz: -2, landing_rate: -4,  pause: 0.65, max_words: 6 , lift_db: 5.0, creak: 0.4, sink: 0.6 }
+      calm:      { rate: 22, pitch_hz: -2, volume: -4,  lift_hz: 1, lift_rate: -10, lift_volume: 8,  hang_hz: 6, decline_hz: 2, landing_hz: -3, landing_rate: -8,  pause: 1.2,  max_words: 5 , lift_db: 3.0, creak: 1.0, sink: 1.0, breath_add_db: 2 }
+      warm:      { rate: 30, pitch_hz: 2,  volume: 0,   lift_hz: 2, lift_rate: -8,  lift_volume: 10, hang_hz: 7, decline_hz: 2, landing_hz: -2, landing_rate: -6,  pause: 0.9,  max_words: 6 , lift_db: 3.0, creak: 0.8, sink: 0.9 }
+      emotional: { rate: 18, pitch_hz: -5, volume: -6,  lift_hz: 0, lift_rate: -16, lift_volume: 5,  hang_hz: 5, decline_hz: 2, landing_hz: -4, landing_rate: -14, pause: 1.4,  max_words: 5 , lift_db: 2.5, creak: 1.3, sink: 1.2, breath_add_db: 4 }
+    # Our narrator = voice 4 "big and dark" (Harish, 9 Dec): a bigger throat (formant < 1: the free voice read slower), which
+    # the free voice makes up for by speaking faster and voice_hz lower itself; it lands near 106 Hz. Its own pitch is kept,
+    # beat by beat: a pitch tool that redraws every beat took away half the natural wobble (machine sound, measured 9 Dec).
+    character: { enabled: true, formant: 0.90, voice_hz: -32 }
+    # The human throat (measured on ElevenLabs, 9 Dec), only where it happens: the meaning word rises (accent_st, accent_db);
+    # a phrase sinks as it runs out of air (sink_st over sink_s) and ends in a creak (creak_s long, slowing to creak_ratio of
+    # the middle pitch, beats alternating by creak_jitter / creak_shimmer); soft air pulses with the voice (breath_db, more at ends).
+    human: { enabled: true, accent_st: 2.0, accent_db: 2.0, sink_s: 0.25, sink_st: 4.5, creak_s: 0.16, creak_ratio: 0.62, creak_jitter: 0.18, creak_shimmer: 0.7, breath_db: -18, breath_end_db: 8 }
     polish: { warmth_db: 2.0, presence_db: 1.5, air: 1.8, treble_db: 4.0 }   # air/treble: the top end deepening takes away
   elevenlabs:
     base: "https://api.elevenlabs.io"

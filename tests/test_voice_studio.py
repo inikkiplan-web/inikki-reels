@@ -1,5 +1,6 @@
-"""Studio voice v2 (engine/voice_studio.py, 9 Dec 2026): phrase rules, English words, the reel's shape, the requests to the
-free voice (one style change each), word times for subtitles, joining, the narrator character. No network.
+"""Studio voice (engine/voice_studio.py, 9 Dec 2026): phrase rules, English words, the reel's shape, the requests to the
+free voice (one style change each), word times for subtitles, joining, the meaning word, the narrator's size and the human
+throat (beat-keeping reshaping, breath). No network.
 Run: python -m tests.test_voice_studio"""
 import sys
 
@@ -78,8 +79,55 @@ def timing():
     check(abs(ws2[1]["t"] - (len(y) / sr + 0.3)) < 0.002, "the second phrase starts after the first and its pause")
     out = VS.lift_heads(y2, sr, ws2, [(0, 4.0), (1, 4.0)])
     check(np.max(np.abs(out)) > np.max(np.abs(y2)) * 1.4, "the head word is lifted about 4 dB")
-    ch = VS.character(y2, sr, {"character": {"enabled": True, "formant": 0.94, "pitch_hz": 118, "range": 1.0}})
-    check(len(ch) == len(y2), "our narrator keeps the length, so the word times stay right")
+
+
+def meaning():
+    check(VS.head_len(["ஒரு", "படம்", "வந்துச்சு"]) == 2, "the head of a phrase takes the word after ஒரு with it")
+    check(VS.focus_of(["இந்த", "படம்", "தியேட்டர்ல", "தான்", "ஓடுச்சு"]) == 2, "the meaning word: the one தான் points back to")
+    check(VS.focus_of(["அவன்", "எப்படி", "அங்க", "போனான்"]) == 1, "the meaning word: a question word")
+    check(VS.focus_of(["இது", "எப்படி", "நடந்துச்சு"]) is None, "a question word already in the lifted head needs no more")
+    check(VS.focus_of(["படம்", "வந்துச்சு"]) is None, "no meaning word is forced on a plain phrase")
+
+
+def size():
+    c = {"character": {"enabled": True, "formant": 0.9, "voice_hz": -32}}
+    check(VS.size_of(c) == (0.9, -32.0) and VS.size_of({}) == (1.0, 0.0), "our narrator's size is read from the settings")
+    check(VS.polish_chain(c).startswith("asetrate=43200,aresample=48000,"), "the size is set once, at the start of the polish")
+    check(not VS.polish_chain({}).startswith("asetrate"), "no size change when the character is off")
+    ph = VS.phrases("அந்த படம் ரிலீஸ் ஆச்சு. அப்புறம் என்ன ஆச்சு?", N)
+    plain, big = VS.phrase_requests(ph, N), VS.phrase_requests(ph, N, 0.9, -32)
+    rate = lambda r: int(r.rstrip("%"))
+    check(all(abs((1 + rate(b[0]) / 100) * 0.9 - (1 + rate(a[0]) / 100)) < 0.011 for a, b in zip(plain, big)),
+          "the free voice speaks 1/0.9 faster, so the slower read lands at the planned pace")
+    check(all(int(b[1][:-2]) == int(a[1][:-2]) - 32 for a, b in zip(plain, big)) and "pitch='-" in big[0][3] + big[-1][3],
+          "the free voice speaks lower by voice_hz itself (no pitch tool on the whole line)")
+
+
+def throat():
+    sr = 16000
+    rng = np.random.default_rng(5)
+    t = np.arange(int(0.8 * sr)) / sr
+    f0 = 120 * (1 + 0.01 * rng.standard_normal(len(t))).cumsum() / np.arange(1, len(t) + 1)
+    ph = 2 * np.pi * np.cumsum(f0) / sr
+    y = sum(0.3 / k * np.sin(k * ph) for k in range(1, 12)) * np.minimum(1, np.minimum(t, 0.8 - t) / 0.05)
+    y = np.concatenate([np.zeros(sr // 5), y, np.zeros(sr // 5)])
+    P = VS._pulses(y, sr)
+    same = VS.psola(y, sr, P, lambda x: np.ones_like(np.asarray(x, dtype=float)))
+    check(np.array_equal(same, y), "where nothing is reshaped the voice comes back exactly as it was")
+    low = VS.psola(y, sr, P, lambda x: np.full_like(np.asarray(x, dtype=float), 2 ** (-3 / 12)))
+    import parselmouth
+    med = lambda z: float(np.median([f for f in parselmouth.Sound(z, sr).to_pitch_ac(0.01, 50, 400).selected_array["frequency"] if f > 0]))
+    check(len(low) == len(y) and abs(12 * np.log2(med(low) / med(y)) + 3) < 0.4, "the reshaping lowers the pitch 3 semitones, same length")
+    words = [{"w": "அ", "t": 0.25, "d": 0.3}, {"w": "ஆ", "t": 0.6, "d": 0.35}]
+    out, ends = VS.humanize(y, sr, words, [(0.2, 1.0, "end")], [0], {}, N)
+    check(len(out) == len(y) and len(ends) == 1 and 0.9 < ends[0] <= 1.0, "the throat keeps the length and finds where the voice ends")
+    check(med(out[int(0.78 * sr):int(0.86 * sr)]) < med(y[int(0.78 * sr):int(0.86 * sr)]) * 0.955, "the phrase sinks as it ends")
+    steady = lambda z: float(np.mean(parselmouth.Sound(z[int(0.88 * sr):int(0.99 * sr)], sr).to_pitch_ac(0.01, 50, 400).selected_array["frequency"] > 0))
+    check(steady(out) < steady(y) * 0.5, "and ends in a creak: beats too uneven to hold a steady pitch")
+    br = VS.breath(out, sr, ends, {}, N, 7)
+    check(len(br) == len(out) and np.max(np.abs(br)) < 1.0 and np.array_equal(br[:sr // 10], out[:sr // 10]),
+          "the breath follows the voice: none in the silence, no clipping")
+    check(np.array_equal(br, VS.breath(out, sr, ends, {}, N, 7)), "same line, same breath (seeded)")
 
 
 if __name__ == "__main__":
@@ -87,5 +135,8 @@ if __name__ == "__main__":
     english_words()
     shape()
     timing()
+    meaning()
+    size()
+    throat()
     print("all ok" if not check.failed else f"{check.failed} failed")
     sys.exit(1 if check.failed else 0)
