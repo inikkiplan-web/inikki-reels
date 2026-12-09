@@ -1,5 +1,12 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — Breakdowns v3, part 2: the loop that learns
+The breakdown scout (engine/scout.py, no AI) lists each morning's timely topics: birthdays, films turning 10/20/25 years,
+releases, OTT drops, new trailers, old films trending again on Wikipedia. The nightly score (engine/bdscore.py) gives each
+breakdown a score out of 100 (hook, retention, payoff), puts the forecast next to what happened, and says in plain words what
+works, what does not and what to try next. Harish can upload Instagram's retention graph in the Control Room; the Engine reads
+the drop points (engine/dropgraph.py). The Weekly job re-fits the forecast by code. New Control Room tab: Breakdowns.
+
 ## 9 Dec — Breakdowns v3, part 1: watched to the end
 Harish: retention is our weakest point. Our 45 breakdowns: people watch about 9 s whatever the length, the first 3 s decide
 almost everything, and the 20:00/21:30 slots got a seventh of the daytime views. New: the retention forecast (engine/retention.py,

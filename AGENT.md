@@ -535,8 +535,10 @@ plans' level; `min_share`) and names the seconds to fix. The Weekly run re-fits 
 
 **Where people leave: the retention graph.** Instagram's API gives no second-by-second graph. Harish uploads the app's
 retention graph screenshots for a few reels a week (Control Room → Breakdowns → "Retention graph"; into Drive
-`control/graphs/`). `engine/dropgraph.py` reads the curve from the picture by code, finds the drop points, and matches each
-to what was on screen and in the voice at that second (from the plan). The nightly job lists the most common drop points.
+`control/graphs/`, named `<reel id>.png`; a picture from another account is skipped). `engine/dropgraph.py` reads the curve
+from the picture by code, finds the drop points, and matches each to what was on screen and in the voice at that second (from
+the plan). The reading is approximate (a screenshot has no numbers). Text results only: `data/retention/graphs/<reel id>.json`.
+The nightly job lists the most common drop points (Control Room → Breakdowns → "Where people leave").
 
 **The plan form adds `v3`** (the Plan run copies `plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json`):
 `number` and `tag` (BREAKDOWN #n), `signature` (one visual idea that carries the reel), `question` and `payoff` (their
@@ -560,14 +562,19 @@ music track and family, length and slot). The plan check refuses a v3 breakdown 
 in runs/renew/tasks.json "paused"): the news watch, the Breaking run, the evening Refresh run and evening Make, music
 tagging, Instagram song suggestions and cover downloads. Kept: the release calendar, trailers, channel study, nightly stats,
 the Weekly and Monthly runs. The **breakdown scout** (`engine/scout.py`, by code, no AI) replaces the news watch: each
-morning it lists birthdays and anniversaries, releases, OTT drops, new trailers and old films trending again, in the brief.
+morning it lists birthdays and anniversaries, films turning 10, 20, 25 ... this year, releases, OTT drops, new trailers, and old
+films trending again (Wikipedia's free daily page views, last 3 days against the month before), ranked, without films that
+already have a breakdown, in the brief ("## Breakdown scout", with the next BREAKDOWN number counted from the plans) and the
+Control Room. `data/out/scout.json`.
 The Plan run writes both daily breakdowns on Opus, high effort, one at a time; each passes the forecast. Cost per reel stays
 on the panel; no reruns without a reason; the cost guards stay on.
 
 **Score and learning (9.5).** Each breakdown gets a score out of 100 in 3 parts: **hook** (stayed past 3 s: 100 − skip
 rate), **retention** (share watched) and **payoff** (shares, saves and follows per reach), each against the page's own range.
 Nightly, by code, every label is compared on share watched, skip rate, shares, saves, follows and views
-(`engine/bdscore.py` → data/out/breakdowns.json, the Control Room's Breakdowns screen).
+(`engine/bdscore.py` → data/out/breakdowns.json, the Control Room's Breakdowns screen, and the Plan and Weekly briefs).
+Follows per reel are estimated (the day's follower gain split over that day's reels by reach: Instagram gives no per-reel
+follows). The slot label is the real posting hour.
 
 ---
 
@@ -757,7 +764,8 @@ The loop is: **post → measure → insights → decide → change → post**. T
    with the reels that prove it. Fewer than 3 reels for a value: "too early to say".
 3. **Predicted against actual:** each reel's forecast is kept in its plan's record; the nightly job puts it next to the
    measured share watched, so the error is always on screen.
-4. **Weekly run:** re-fits the forecast (`python -m engine.retention --calibrate`) and says how far off it was; keeps what wins,
+4. **Weekly run:** the Engine re-fits the forecast by code before the Weekly brief (`python -m engine.retention --calibrate`,
+   saved to `config/retention.yaml`) and the brief says how far off it was; the Weekly run keeps what wins,
    drops what loses, and tries **one new thing on about 1 reel in 5** (`v3.test`, one variable). A change becomes a rule only
    after **10 reels or 2 weeks**, and is undone if its results fall **20%** (9.3).
 

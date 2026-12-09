@@ -12,6 +12,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import os
 import sys
 
 import yaml
@@ -409,6 +410,39 @@ class Once:
         return json.loads(t) if t else default
 
 
+def breakdowns_card(ctl, date):
+    """Breakdowns v3 (AGENT.md 5.16, 9.5): scores, predicted against actual, where people leave, what works, the next
+    plans with their forecast, the scout's topics, the paused series and jobs. All from the repository (no Drive call)."""
+    import glob
+
+    from . import retention, scout
+    sc = json.loads((ROOT / "data" / "out" / "breakdowns.json").read_text(encoding="utf-8")) if (ROOT / "data" / "out" / "breakdowns.json").exists() else {}
+    upcoming = []
+    for p in sorted(glob.glob(str(ROOT / "plans" / "20*" / "*breakdown*.json"))):
+        rid = os.path.basename(p)[:-5]
+        if rid[:10] < date:
+            continue
+        plan = json.loads(open(p, encoding="utf-8").read())
+        fc = retention.forecast(plan)
+        v3 = plan.get("v3") or {}
+        upcoming.append({"id": rid, "date": rid[:10], "slot": (plan.get("package") or {}).get("slot"), "tag": v3.get("tag"),
+                         "hook": str((plan.get("package") or {}).get("cover") or (plan.get("lead") or {}).get("topic") or "")[:60],
+                         "predicted": fc["share"], "length": round(fc["length"]), "risky": [s for s, _ in fc["risky"]][:4],
+                         "question_at": fc["question_at"], "payoff_at": fc["payoff_at"]})
+    have = {os.path.basename(p)[:-5] for p in glob.glob(str(ROOT / "data" / "retention" / "graphs" / "*.json"))}
+    want = [r["reel_id"] for r in (sc.get("reels") or []) if r.get("v3") and r["reel_id"] not in have][:6]
+    paused = sorted(k for k, v in (ctl.overrides.get("series") or {}).items() if isinstance(v, dict) and v.get("paused")) if hasattr(ctl, "overrides") else []
+    cal = (retention.cfg().get("calibration") or {})
+    return {"reels": (sc.get("reels") or [])[:14], "weights": sc.get("weights"), "made": sc.get("made"),
+            "forecast_error": sc.get("forecast_error"), "forecast_n": sc.get("forecast_n"), "fit": {k: cal.get(k) for k in ("n", "mae", "r", "fitted")},
+            "min_share": retention.cfg().get("min_share"), "where_people_leave": sc.get("where_people_leave") or [],
+            "working": sc.get("working") or [], "not_working": sc.get("not_working") or [], "try_next": sc.get("try_next") or [],
+            "upcoming": upcoming[:6], "graphs_wanted": want, "graphs_read": len(have),
+            "scout": (json.loads((ROOT / "data" / "out" / "scout.json").read_text(encoding="utf-8")).get("topics") or [])[:8] if (ROOT / "data" / "out" / "scout.json").exists() else [],
+            "next_number": scout.next_number(), "paused_series": paused,
+            "paused_jobs": sorted(k for k, v in (ENGINE.get("paused_jobs") or {}).items() if v)}
+
+
 def build(drive, ctl=None):
     ctl = ctl or Control(drive)             # the real Drive: this takes in the Control Room's inbox first
     if hasattr(drive, "find_child") and hasattr(drive, "_is_mine"):
@@ -472,6 +506,8 @@ def build(drive, ctl=None):
          "digest": (_safe(lambda: drive.read_text("status", "digest.md"), "") or "")[:900],
          "manual": _safe(lambda: __import__("engine.manual", fromlist=["build"]).build(drive, now), {"count": 0, "jobs": []}),
          "actions": _safe(lambda: actions(drive), []),
+         "breakdowns": _safe(lambda: breakdowns_card(ctl, date), {}),
+         "graphs": _safe(lambda: drive.folder("control/graphs"), None),
          "inbox": _safe(lambda: drive.folder("control/inbox"), None), "lineup": lineup_name}
     return P
 

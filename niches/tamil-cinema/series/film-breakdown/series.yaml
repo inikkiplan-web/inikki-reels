@@ -109,7 +109,7 @@ graphics: [scene, board, climb, track, layers, detail, chain, quote, source, ver
 v3:
   since: "2026-12-10"
   tag: "BREAKDOWN #{n}"          # the series number, same place and look on the title and end screens (plan.v3.tag)
-  first_number: 1                # #1 is the first v3 reel (10 Dec); the Plan run counts on from data/v3_numbers.json
+  first_number: 1                # #1 is the first v3 reel (10 Dec); the brief's scout section gives the next numbers (engine/scout.py next_number)
   promise: "THE DETAIL YOU MISSED · EVERY TAMIL FILM"   # the reason to follow, said as a promise (no "follow for": the 3 Dec no-asks rule)
   next_format: "NEXT: {next}"    # the end card names the next breakdown
   need: [number, tag, signature, question, payoff, next, comment_q, labels]
