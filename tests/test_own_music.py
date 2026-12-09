@@ -31,6 +31,8 @@ except ValueError:
 check(compose_music.named("dramatic strings") is None and compose_music.named("anirudh style") == "anirudh", "the name check finds names, not words")
 check(compose_music.due(lib, {"tracks": [{"key": tracks[0]["key"]}]})[0]["key"] == tracks[1]["key"], "a track already made is not made again")
 check(compose_music.run(dry=True, most=2)["dry"], "a dry run needs no key")
+smp = compose_music.due(lib, {"tracks": [{"key": tracks[0]["key"], "family": tracks[0]["family"]}]}, samples=True)
+check(len(smp) == len(lib["families"]) - 1 and len({t["family"] for t in smp}) == len(smp), "samples: one per style not yet heard")
 
 OWN = [{"key": "own_noir_case", "best": ["suspense_ticks"], "hook_at": 0, "sections": [{"name": "hook", "at": 0}, {"name": "turn", "at": 34}], "licence": "own"}]
 keep = own_music._tracks

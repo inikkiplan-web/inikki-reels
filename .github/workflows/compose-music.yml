@@ -9,6 +9,10 @@ on:
         description: "Tracks to make this run (empty = the setting, 8)"
         required: false
         default: ""
+      samples:
+        description: "One track per style not yet heard (listen before making the rest)"
+        type: boolean
+        default: false
       only:
         description: "Make just this track key (empty = the next ones on the list)"
         required: false
@@ -42,10 +46,11 @@ jobs:
           sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q -r requirements.txt
       - name: Compose our own tracks (ElevenLabs Music; credits checked before each)
-        run: python -m engine.compose_music ${MAX:+--max "$MAX"} ${ONLY:+--only "$ONLY"}
+        run: python -m engine.compose_music ${MAX:+--max "$MAX"} ${ONLY:+--only "$ONLY"} ${SAMPLES:+--samples}
         env:
           MAX: ${{ inputs.max }}
           ONLY: ${{ inputs.only }}
+          SAMPLES: ${{ inputs.samples && '1' || '' }}
       - name: Save the list of our tracks (data/music/own.json)
         if: always()
         run: |

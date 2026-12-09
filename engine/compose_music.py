@@ -83,9 +83,20 @@ def plan_for(track, lib):
     return plan, times, at
 
 
-def due(lib, lst, only=None):
+def due(lib, lst, only=None, samples=False):
+    """Tracks still to make. samples=True: one per family that has none yet, so Harish hears each sound before the rest
+    of it is made (no credits spent on a style he would reject)."""
     have = {t.get("key") for t in lst.get("tracks") or []}
-    return [t for t in lib.get("tracks") or [] if t.get("key") and t["key"] not in have and (not only or t["key"] == only)]
+    todo = [t for t in lib.get("tracks") or [] if t.get("key") and t["key"] not in have and (not only or t["key"] == only)]
+    if samples:
+        heard = {t.get("family") for t in lst.get("tracks") or []}
+        out = []
+        for t in todo:
+            if t.get("family") not in heard:
+                out.append(t)
+                heard.add(t.get("family"))
+        return out
+    return todo
 
 
 def _api():
@@ -142,9 +153,9 @@ def entry(track, times, total, secs_long):
             "made": dt.date.today().isoformat(), "planned_seconds": total}
 
 
-def run(only=None, most=None, dry=False):
+def run(only=None, most=None, dry=False, samples=False):
     c, lib, lst = cfg(), briefs(), made()
-    todo = due(lib, lst, only)
+    todo = due(lib, lst, only, samples)
     most = int(most or c.get("max_per_run") or 8)
     print(f"Own library: {len(lst.get('tracks') or [])} made, {len(todo)} to make; this run makes up to {most}.")
     if dry:
@@ -171,7 +182,12 @@ def run(only=None, most=None, dry=False):
             path = CACHE / (t["key"] + ".mp3")
             path.write_bytes(compose(plan, t["key"]))
             upload(drive, path, t["key"] + ".mp3")
-            lst.setdefault("tracks", []).append(entry(t, times, total, seconds(path, total)))
+            e = entry(t, times, total, seconds(path, total))
+            after = voice.subscription()
+            if sub is not None and after is not None:      # what this track cost, so the whole library's cost is known
+                e["credits"] = max(0, sub["left"] - after["left"])
+                print(f"credits: {e['credits']} for {t['key']}, {after['left']} left this month")
+            lst.setdefault("tracks", []).append(e)
             save_list(lst)                              # after each track: a stop half-way keeps what was made
             done.append(t["key"])
             print("made", t["key"])
@@ -195,6 +211,7 @@ def main(argv=None):
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--only")
     ap.add_argument("--max", type=int)
+    ap.add_argument("--samples", action="store_true", help="one track per style not yet heard")
     a = ap.parse_args(argv)
     if not a.dry:
         from .drive import Drive
@@ -202,7 +219,7 @@ def main(argv=None):
         if Control(Drive()).mode == "sleep":            # the master switch first (CLAUDE.md rule 6)
             print("Asleep: no music made.")
             return 0
-    out = run(a.only, a.max, a.dry)
+    out = run(a.only, a.max, a.dry, a.samples)
     print(json.dumps(out, ensure_ascii=False)[:1500])
     return 0
 
