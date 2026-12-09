@@ -93,6 +93,16 @@ def main():
     check(not d.children(relay.INBOX) and len(d.binned) == 8, "inbox emptied into the bin")
     check(relay.run(d) == 0, "nothing is applied twice")
 
+    # 1b. a caption changed on a made reel: only its day's record changes, the plan (and so the reel) is never made again
+    d.write_json("status/days", "2026-01-05.json", {"date": "2026-01-05", "reels": [
+        {"reel_id": "2026-01-05-breakdown-x", "state": "ready", "hash": "abc", "caption": "Breakdown #1: old"}]})
+    d.drop("c1.json", {"do": "caption", "reel_id": "2026-01-05-breakdown-x", "caption": "The detail you missed."})
+    d.drop("c2.json", {"do": "caption", "reel_id": "2026-01-05-breakdown-gone", "caption": "x"})
+    relay.run(d)
+    r0 = d.read_json("status/days", "2026-01-05.json")["reels"][0]
+    check(r0["caption"] == "The detail you missed." and r0["hash"] == "abc" and r0["state"] == "ready", "caption changed, reel not made again")
+    check([json.loads(l)["result"] for l in d.read_text("control", "log.jsonl").splitlines()][-1] == "refused", "a reel that is not waiting to post is refused")
+
     # 2. undo
     for name, what in (("9-undo.json", "switch"), ("10-undo.json", "series"), ("11-undo.json", "note"), ("12-undo.json", "set")):
         d.drop(name, {"do": "undo", "id": next(x["id"] for x in log if x["do"] == what)})
