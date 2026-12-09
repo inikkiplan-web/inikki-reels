@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 23:42 UTC",
+ "updated": "2026-12-09 10:42 UTC",
  "ok": true,
  "note": "Instagram's own licensed music (engine/ig_audio.py). Plans pick by mood: \"ig_audio\": {\"id\", \"title\", \"why\"}. Posted with the reel, never baked into the file.",
  "trending": [
@@ -14,94 +14,14 @@
    "page": "https://www.instagram.com/reels/audio/4809703539300125/"
   },
   {
-   "id": "1037784568591990",
-   "title": "Tur Deli Dil Ke Armanwa Ge",
-   "artist": "Aashish Yadav, Khushi Kakkar",
-   "ms": 284651,
+   "id": "942334145631153",
+   "title": "Kekara Se Rusab Kekara Se Ladab",
+   "artist": "Gulshan Yadav, Shilpi Raj",
+   "ms": 236145,
    "trending": null,
    "type": "music",
-   "user": "singer_aashish_yadav6262",
-   "page": "https://www.instagram.com/reels/audio/1037784568591990/"
-  },
-  {
-   "id": "1130023742829607",
-   "title": "फिर से उसी अंदाज़ में",
-   "artist": "SurRaaz Studios",
-   "ms": 66581,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/1130023742829607/"
-  },
-  {
-   "id": "2097023830925396",
-   "title": "Ishq Ka Qatl",
-   "artist": "Arijit Singh Bora",
-   "ms": 389050,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/2097023830925396/"
-  },
-  {
-   "id": "1525359779448353",
-   "title": "Hariye Jai",
-   "artist": "Satyhiut Ray",
-   "ms": 61204,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": "https://www.instagram.com/reels/audio/1525359779448353/"
-  },
-  {
-   "id": "1428790485680470",
-   "title": "Haar Gyo M Tut Gyo Sawariya",
-   "artist": "Samay Singh Peelwal",
-   "ms": 443665,
-   "trending": null,
-   "type": "music",
-   "user": "samay_singh_peelwal_official",
-   "page": "https://www.instagram.com/reels/audio/1428790485680470/"
-  },
-  {
-   "id": "1724389032250986",
-   "title": "You & Me (ft. Preeti Kakas)",
-   "artist": "Khasa Aala Chahar, Komal Chaudhary, Dj Sky",
-   "ms": 187792,
-   "trending": null,
-   "type": "music",
-   "user": "khasa_aala_chahar",
-   "page": "https://www.instagram.com/reels/audio/1724389032250986/"
-  },
-  {
-   "id": "1741606800743834",
-   "title": "परण्या को चत पाडोसण प",
-   "artist": "Singer Krishan Patan",
-   "ms": 612307,
-   "trending": null,
-   "type": "music",
-   "user": "singer_krishan_patan__",
-   "page": "https://www.instagram.com/reels/audio/1741606800743834/"
-  },
-  {
-   "id": "1487969013284793",
-   "title": "Semada Ni Sajan",
-   "artist": "Rajni Dabhi",
-   "ms": 327154,
-   "trending": null,
-   "type": "music",
-   "user": "rajnidabhiofficial_0024",
-   "page": "https://www.instagram.com/reels/audio/1487969013284793/"
-  },
-  {
-   "id": "1198172454064918",
-   "title": "Naihar Nagariya",
-   "artist": "Madhukar Anand",
-   "ms": 264066,
-   "trending": null,
-   "type": "music",
-   "user": "anand.madhukar",
-   "page": "https://www.instagram.com/reels/audio/1198172454064918/"
+   "user": "i_am__gulshan_yadav09",
+   "page": "https://www.instagram.com/reels/audio/942334145631153/"
   },
   {
    "id": "1015015747550408",
@@ -114,143 +34,223 @@
    "page": "https://www.instagram.com/reels/audio/1015015747550408/"
   },
   {
-   "id": "2606816276491766",
-   "title": "Ham Rangdar Hamar Bap Rangdar",
-   "artist": "Amit Aashik, Srishti Bharti",
-   "ms": 215132,
+   "id": "2097023830925396",
+   "title": "Ishq Ka Qatl",
+   "artist": "Arijit Singh Bora",
+   "ms": 389050,
    "trending": null,
    "type": "music",
-   "user": "amit_aashik_0052",
-   "page": "https://www.instagram.com/reels/audio/2606816276491766/"
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/2097023830925396/"
   },
   {
-   "id": "1724405115969510",
-   "title": "Photo",
-   "artist": "Mann Deep, Sidhu Jajjal, Faqir Music",
-   "ms": 177750,
+   "id": "1130023742829607",
+   "title": "फिर से उसी अंदाज़ में",
+   "artist": "SurRaaz Studios",
+   "ms": 66581,
    "trending": null,
    "type": "music",
-   "user": "official_mann_deep",
-   "page": "https://www.instagram.com/reels/audio/1724405115969510/"
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/1130023742829607/"
   },
   {
-   "id": "1893470571021449",
-   "title": "Sugar Plum Fairy 15s",
-   "artist": "Man DeLorean",
-   "ms": 15440,
+   "id": "1037784568591990",
+   "title": "Tur Deli Dil Ke Armanwa Ge",
+   "artist": "Aashish Yadav, Khushi Kakkar",
+   "ms": 284651,
    "trending": null,
    "type": "music",
-   "user": "man__delorean",
-   "page": null
+   "user": "singer_aashish_yadav6262",
+   "page": "https://www.instagram.com/reels/audio/1037784568591990/"
   },
   {
-   "id": "651719897115061",
-   "title": "Evergreen",
-   "artist": "SIRMA",
-   "ms": 169679,
+   "id": "1688059832872300",
+   "title": "Rasoladi",
+   "artist": "Dinesh Dewasi, Isha Bhati",
+   "ms": 312255,
    "trending": null,
    "type": "music",
-   "user": "sirma",
-   "page": null
+   "user": "dineshdewasi.in",
+   "page": "https://www.instagram.com/reels/audio/1688059832872300/"
   },
   {
-   "id": "205961738542428",
-   "title": "Comeover Remix (feat. DOSE, Jacquire King) (Ecklectic Music)",
-   "artist": "The K Club",
-   "ms": 137480,
+   "id": "1197314029686530",
+   "title": "Perfume Chunni Me (feat. Manisha Meena)",
+   "artist": "Milan Thakur, Komal Chaudhary, Harjeet Deewana",
+   "ms": 154285,
+   "trending": null,
+   "type": "music",
+   "user": "milan_thakur____",
+   "page": "https://www.instagram.com/reels/audio/1197314029686530/"
+  },
+  {
+   "id": "1183745710770409",
+   "title": "Siyaal",
+   "artist": "Prem Dhillon, Opi Music",
+   "ms": 228750,
+   "trending": null,
+   "type": "music",
+   "user": "dhillonprem",
+   "page": "https://www.instagram.com/reels/audio/1183745710770409/"
+  },
+  {
+   "id": "1505708034957489",
+   "title": "kya baat hai gadi ghode ki",
+   "artist": "Sheru Bhai",
+   "ms": 144233,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": "https://www.instagram.com/reels/audio/1505708034957489/"
+  },
+  {
+   "id": "1335236235384989",
+   "title": "Satat Naikh Raja",
+   "artist": "Khesari Lal Yadav, Shilpi Raj",
+   "ms": 178192,
+   "trending": null,
+   "type": "music",
+   "user": "khesari_yadav",
+   "page": "https://www.instagram.com/reels/audio/1335236235384989/"
+  },
+  {
+   "id": "1680758787110785",
+   "title": "Khushiyan",
+   "artist": "Amar Sehmbi, Kaptaan, Black Virus",
+   "ms": 198750,
+   "trending": null,
+   "type": "music",
+   "user": "iamamarsehmbiofficial",
+   "page": "https://www.instagram.com/reels/audio/1680758787110785/"
+  },
+  {
+   "id": "2008625336357636",
+   "title": "Sodalicious Remix (Melody The Superstar) (Instrumental)",
+   "artist": "Sleeping Lion",
+   "ms": 174883,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "701767118125930",
-   "title": "Tranquilo",
-   "artist": "Symphonic Planet",
-   "ms": 230748,
+   "id": "3243337306057458",
+   "title": "Photocopy (feat. My City Glory)",
+   "artist": "Ross Lara",
+   "ms": 167521,
    "trending": null,
    "type": "music",
-   "user": "symphonicplanet",
+   "user": null,
    "page": null
   },
   {
-   "id": "850550476878670",
-   "title": "Honey Baby (feat. Ben Sollee)",
-   "artist": "Jayme Stone",
-   "ms": 167120,
+   "id": "6137855142950395",
+   "title": "Featherweight",
+   "artist": "Alric Carter",
+   "ms": 226610,
    "trending": null,
    "type": "music",
-   "user": "jaymestone",
+   "user": "acecarterkeys",
    "page": null
   },
   {
-   "id": "950192110125594",
-   "title": "The Candy Factory",
+   "id": "777770893304150",
+   "title": "Complicated",
+   "artist": "Jacob Noah",
+   "ms": 159650,
+   "trending": null,
+   "type": "music",
+   "user": "jacobnoahsortino",
+   "page": null
+  },
+  {
+   "id": "1905319623261535",
+   "title": "Swag (Instrumental)",
+   "artist": "Tony Dark Eyes",
+   "ms": 162930,
+   "trending": null,
+   "type": "music",
+   "user": "tonydarkeyes",
+   "page": null
+  },
+  {
+   "id": "1540203780902701",
+   "title": "Mistletoe Memories",
+   "artist": "Magnetic Sirens",
+   "ms": 63010,
+   "trending": null,
+   "type": "music",
+   "user": null,
+   "page": null
+  },
+  {
+   "id": "770713399241130",
+   "title": "Tears In The Rain",
+   "artist": "Bryan Todd",
+   "ms": 172249,
+   "trending": null,
+   "type": "music",
+   "user": "btmusic",
+   "page": null
+  },
+  {
+   "id": "9808650369159177",
+   "title": "Chiquitica",
+   "artist": "Daza",
+   "ms": 140160,
+   "trending": null,
+   "type": "music",
+   "user": "soydazza",
+   "page": null
+  },
+  {
+   "id": "492674097021610",
+   "title": "Doin' Alright (Reels Sound Immersive - Reactions)",
+   "artist": "Megan Hamilton",
+   "ms": 20950,
+   "trending": null,
+   "type": "music",
+   "user": "meganfknhamilton",
+   "page": null
+  },
+  {
+   "id": "1480079772893511",
+   "title": "Love Sick (Reels Sound - Photo Dump)",
    "artist": "Global Genius",
-   "ms": 165970,
+   "ms": 26430,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "1520976462603290",
-   "title": "Steady Circuit",
-   "artist": "Afterlight",
-   "ms": 63399,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "26147594391539063",
-   "title": "Orch Amapiano (Peace Of Mind) (feat. TheRealPhoenix) (Instrumental)",
-   "artist": "Afro Sound Machine",
-   "ms": 165924,
-   "trending": null,
-   "type": "music",
-   "user": null,
-   "page": null
-  },
-  {
-   "id": "1420898148615968",
-   "title": "So Fly (feat. Kent Osborne)",
+   "id": "1037964465285587",
+   "title": "Strange Things",
    "artist": "Company Money",
-   "ms": 173050,
-   "trending": null,
-   "type": "music",
-   "user": "companymoneymusic",
-   "page": null
-  },
-  {
-   "id": "1399964401825200",
-   "title": "Better Not Harder",
-   "artist": "Giulio Cercato",
-   "ms": 21250,
-   "trending": null,
-   "type": "music",
-   "user": "giuliocercato",
-   "page": null
-  },
-  {
-   "id": "1688948992182109",
-   "title": "Vira Dice",
-   "artist": "Afterlight",
-   "ms": 63751,
+   "ms": 64050,
    "trending": null,
    "type": "music",
    "user": null,
    "page": null
   },
   {
-   "id": "2729103440771177",
-   "title": "Que Suerte (Lucky Me) (Instrumental)",
-   "artist": "Kolektivo",
-   "ms": 149370,
+   "id": "925914116514650",
+   "title": "Hidden Hope",
+   "artist": "Fellow Travelers",
+   "ms": 63058,
    "trending": null,
    "type": "music",
    "user": null,
+   "page": null
+  },
+  {
+   "id": "1283093315883676",
+   "title": "Goodbye",
+   "artist": "Maxsickboy",
+   "ms": 175750,
+   "trending": null,
+   "type": "music",
+   "user": "maxsickboy",
    "page": null
   }
  ],
@@ -407,15 +407,15 @@
    "first": "{\"audio_id\": \"4809703539300125\", \"duration_in_ms\": 204593, \"title\": \"Bara Rangdar Va Hamar Marda\", \"display_artist\": \"Sannu Kumar\", \"audio_type\": \"music\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/4809703539300125/\", \"ig_username\": \"singersannukumar\", \"is_ads_eligible\": false}",
    "titles": [
     "Bara Rangdar Va Hamar Marda",
-    "Tur Deli Dil Ke Armanwa Ge",
-    "फिर से उसी अंदाज़ में",
+    "Kekara Se Rusab Kekara Se Ladab",
+    "कान्हा तुझे कहाँ मैं ढूँढूँ",
     "Ishq Ka Qatl",
-    "Hariye Jai",
-    "Haar Gyo M Tut Gyo Sawariya",
-    "You & Me (ft. Preeti Kakas)",
-    "परण्या को चत पाडोसण प",
-    "Semada Ni Sajan",
-    "Naihar Nagariya"
+    "फिर से उसी अंदाज़ में",
+    "Tur Deli Dil Ke Armanwa Ge",
+    "Rasoladi",
+    "Perfume Chunni Me (feat. Manisha Meena)",
+    "Siyaal",
+    "kya baat hai gadi ghode ki"
    ]
   },
   "music 'Monica'": {
@@ -423,7 +423,7 @@
     "audio"
    ],
    "rows": 10,
-   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-iCKawcr45MQ7kNvwEO_PQc&_nc_oc=AdqOWKtrnlE2Z2N3dIkyHzyjcuSQ8kskIrcdXe5BYI65Pa-gZb5fvZfTEmzmgJvE24U&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&edm=AOP_XFkEAAAA&_nc_gid=3HP_wyBEIyl8YVpOMTZbwQ&oh=00_AQW9VCeRMofUEhiGf8t88F4-TLw",
+   "first": "{\"audio_id\": \"2608427329186072\", \"duration_in_ms\": 173376, \"title\": \"Fun Factory\", \"cover_artwork_thumbnail_uri\": \"https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=rLpuoBYhQQ8Q7kNvwGrffBp&_nc_oc=AdorLWN8458PA-NcCwg6FMdi8T6AFZW1lYFHlg-HMCQEoAHGHcYVWT2g1OJXcOf9Nss&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Wviln_f1xuPEd7BgenX8lQ&oh=00_AQU-6OFdlDneVimWWvuvmCkzXlK",
    "titles": [
     "Fun Factory",
     "Beautiful",
@@ -443,16 +443,16 @@
     "paging"
    ],
    "rows": 25,
-   "first": "{\"audio_id\": \"29359114597064991\", \"duration_in_ms\": 36000, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/29359114597064991/\", \"ig_username\": \"punamkumari_077\"}",
+   "first": "{\"audio_id\": \"41613398638259274\", \"duration_in_ms\": 30000, \"title\": \"Original audio\", \"audio_type\": \"original_sound\", \"on_platform_audio_preview_link\": \"https://www.instagram.com/reels/audio/41613398638259274/\", \"ig_username\": \"arbaj__gahluiyalwala\"}",
    "titles": [
     "Original audio",
     "Original audio",
     "Original audio",
     "Original audio",
-    "Comeback SavejTyagi",
     "Original audio",
-    "મેલડી માવતર મેલડી �",
-    "Manwa Laage - Radha Krishna Version",
+    "Original audio",
+    "The Reality of Life ✨❤",
+    "Original audio",
     "Original audio",
     "Original audio"
    ]
