@@ -12,6 +12,7 @@ One action is one JSON object:
     {"do": "note", "series": "<series>" | "all", "text": "a standing rule in one sentence"}
     {"do": "hold" | "unhold" | "skip" | "post_now" | "retry", "reel_id": "..."}
     {"do": "edit", "reel_id": "...", "hook": "LINE ONE / LINE TWO", "caption": "...", "set": {"screens.0.what": "..."}}
+    {"do": "caption", "reel_id": "...", "caption": "..."}   the caption of a made reel changes in its day's record; never made again
     {"do": "remake", "reel_id": "...", "hook": "..."}        a posted reel made again as a new one; it waits for "post_now"
     {"do": "feedback", "reel_id": "...", "rating": 1-5, "reasons": ["Hook slow"], "text": "..."}
     {"do": "idea", "text": "cover this: ..."}
@@ -412,6 +413,19 @@ def apply_one(st, a, aid, at):
         home.setdefault("notes", []).append({"id": aid, "at": at[:10], "text": text[:300]})
         st.dirty.add("overrides")
         return f"Standing rule for {'every series' if sid == 'all' else sid}: {text[:120]}", {"note": aid}
+    if do == "caption":
+        from .day import Day
+        rid = str(a.get("reel_id") or "").strip()
+        cap = str(a.get("caption") or "").strip()
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-.+", rid) or not cap:
+            raise ValueError("give the reel and its new caption")
+        day = Day(st.drive, a.get("date") or rid[:10])
+        r = day.get(rid)
+        if not r or r.get("state") != "ready":
+            raise ValueError(f"{rid} is not made and waiting to post on {day.date}")
+        day.upsert(rid, caption=cap)
+        day.save()
+        return f"New caption for {rid} (the reel itself is not made again)", None
     if do in REEL_CMDS:
         rid = str(a.get("reel_id") or "").strip()
         if not rid:

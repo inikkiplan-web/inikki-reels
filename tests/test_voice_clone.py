@@ -1,5 +1,5 @@
 """Harish's own voice (AGENT.md 4.4): the voice sample's words and the test lines come from the transcript's times, and
-since 9 Dec it is the main voice of every reel: 1.25x, deeper or higher, ElevenLabs then Microsoft as backups. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
+since 9 Dec it is the main voice of every reel: 1.0x, deeper or higher, ElevenLabs then Microsoft as backups. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
 import sys
 
 from engine import voice_clone as vc
@@ -33,13 +33,13 @@ check(C.get("enabled") is True and C.get("ref_to") and not ENGINE["voice"]["clon
 from engine.settings import AGENT
 check(AGENT["voice"]["provider"] == "clone" and AGENT["voice"]["backups"] == ["elevenlabs", "microsoft"], "our own voice first, then ElevenLabs, then Microsoft")
 
-# The Engine's main voice (Harish, 9 Dec): his own, at 1.25x, deeper or higher; ElevenLabs then Microsoft as backups.
+# The Engine's main voice (Harish, 9 Dec): his own, at 1.0x, deeper or higher; ElevenLabs then Microsoft as backups.
 import os
 import subprocess
 import tempfile
 from engine import voice as V
 
-check(C.get("speed") == 1.25 and set(C.get("tones") or {}) == {"deeper", "higher"}, "always 1.25x, only the two approved tones")
+check(C.get("speed") == 1.0 and set(C.get("tones") or {}) == {"deeper", "higher"}, "always 1.0x (his natural pace), only the two approved tones")
 check(vc.tone({"series": "breaking-news"}) == "deeper" and vc.tone({"series": "movie-updates"}) == "higher", "tone by series")
 check(vc.tone({"series": "movie-updates", "mood": "emotional tribute"}) == "deeper" and vc.tone({"series": "movie-review", "mood": "fun, hype"}) == "higher",
       "the mood decides before the series")
@@ -59,7 +59,7 @@ subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=fr
 for name, semis in (C.get("tones") or {}).items():
     vc.finish(raw, out, semis)
     s = vc._seconds(out)
-    check(abs(s - 2.5 / 1.25) < 0.08, f"{name}: the line comes out at exactly 1.25x ({s:.2f} s from 2.50 s)")
+    check(abs(s - 2.5 / float(C["speed"])) < 0.08, f"{name}: the line comes out at exactly {C['speed']}x ({s:.2f} s from 2.50 s)")
 seen = {}
 class _New:                       # gradio_client 2.x: the key is `token`
     def __init__(self, space, token=None, verbose=True):

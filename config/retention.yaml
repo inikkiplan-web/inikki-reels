@@ -14,7 +14,7 @@ visuals:                     # visible effort (Harish, 9 Dec): checked on every 
   min_frame_share: 0.5       # at least half the screens (not the end card) show a real film frame
 
 timing:                      # how long a screen lasts, from its words (fitted on the December breakdowns: about 2.5 s off on average)
-  s_per_word: 0.54           # Tanglish word in voice_tg; the clone at 1.25x is re-fitted from rendered lengths each week
+  s_per_word: 0.67           # Tanglish word in voice_tg; the clone at 1.0x (was 0.54 at 1.25x), re-fitted from rendered lengths each week
   s_per_screen: 0.17         # lead + tail around each line
   min_screen_s: 1.6
 

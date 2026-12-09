@@ -23,6 +23,7 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Topic: the first pick of the brief's "Breakdown scout" (birthdays, anniversaries, releases, OTT drops, new trailers,
   old films trending again), checked in 2 sources. The five of a day take different angles; a topic type at most twice.
 - No series number anywhere: not on the reel, the cover or the caption (Harish, 9 Dec). The look is the identity.
+  The example plans' captions still open their third paragraph with "Breakdown #1:" (posted fixed): never copy it.
 - The plan form adds `v3` (copy plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json): `signature` (one visual idea that carries the reel),
   `question` (the screen that opens it, by second 3) and `payoff` (the screen that answers it, late: 55-90% of the reel),
   `next` (the next breakdown, also on the end card's `note`), `comment_q` (a plain question, in the caption), `loop`

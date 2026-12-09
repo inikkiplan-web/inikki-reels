@@ -14,10 +14,10 @@ ref_to: 9.4
 samples: 4                # test lines: the first line of each later story in the transcript (not in the sample)
 sample_rate: 24000
 
-# How every reel sounds (Harish, 9 Dec: "always 1.25 speed"; only these two tones, a step either side of his own voice,
+# How every reel sounds (Harish, 9 Dec: his natural speed, 1.0; earlier the same day "always 1.25", then "the voice went fast"; only these two tones, a step either side of his own voice,
 # so it is his with a personal touch and not recognised straight away). Each line is made once from the clone, then
 # changed once: pitch by resampling (no stretching effects, no echo), then the speed back to exactly `speed`.
-speed: 1.25               # always; the Engine's fit-to-length speed-up never applies on top of it
+speed: 1.0                # always; the Engine's fit-to-length speed-up never applies on top of it
 tones:
   deeper: -1              # semitones: important topics (breaking news, reviews, breakdowns, serious moods)
   higher: 1               # updates and lighter, fun moods

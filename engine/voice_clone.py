@@ -255,7 +255,7 @@ def finish(raw, out, semitones):
     sr = int(CFG.get("sample_rate", 24000))
     p = 2 ** (float(semitones) / 12)
     trim = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
-    tempo = float(CFG.get("speed", 1.25)) / p
+    tempo = float(CFG.get("speed", 1.0)) / p
     for rs in (":resampler=soxr:precision=28", ""):              # the clean resampler when this ffmpeg has it
         af = f"{trim},asetrate={sr}*{p:.6f},aresample={sr}{rs},atempo={tempo:.6f}"
         r = subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), "-c:a", "pcm_s16le", out])
