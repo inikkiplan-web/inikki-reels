@@ -1,5 +1,9 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — The voice-clone test starts by itself
+Harish: "isn't this supposed to be automated?" The voice-clone job now starts by itself when its code or its settings file
+config/voice-clone.yaml change (no Run button). Still test samples only; the Engine keeps its voices until he approves.
+
 ## 9 Dec — Harish's own voice, cloned for a test (not used by the Engine yet)
 Harish: "clone my voice with IndicF5, in the cloud, keep my recording out of GitHub, don't turn it on until I approve."
 - Recording and transcript are in Drive voice-clone/ only. New manual job voice-clone: AI4Bharat's free Space first, the job's

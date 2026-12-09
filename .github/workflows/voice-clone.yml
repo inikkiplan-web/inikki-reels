@@ -1,11 +1,18 @@
 name: voice-clone
-# Harish's own voice with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY, run by hand: Actions → voice-clone → Run workflow.
+# Harish's own voice with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY. Starts by itself when its code or config/voice-clone.yaml changes.
 # It makes a few sample lines in his voice and puts them in Drive voice-clone/samples/<date>/ for him to hear.
 # Fast and free first: AI4Bharat's Space (shared graphics card). Busy or out of free time: the same model on this computer
 # (free, slower). The recording stays in Drive; nothing goes into the repository. The Engine does not use this voice
-# until Harish approves (config/engine.yaml voice.clone.enabled).
+# until Harish approves (config/voice-clone.yaml enabled).
 on:
   workflow_dispatch:
+  push:                       # starts by itself when the voice-clone job or its settings change (Harish, 9 Dec: "automated")
+    branches: [main]
+    paths:
+      - ".github/workflows/voice-clone.yml"
+      - "engine/voice_clone.py"
+      - "requirements-voice-clone*.txt"
+      - "config/voice-clone.yaml"
 
 permissions:
   contents: read
