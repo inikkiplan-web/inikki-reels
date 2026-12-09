@@ -8,6 +8,7 @@ Harish's voice raises an alert. Visible effort: a scene can carry a real film fr
 check refuses thin screens. Length never stops a reel: the forecast's bar falls for longer reels; plans aim for 30-45 s.
 Music: the voice is the hero. Under a word our music sits 15 dB down (was 10), 5 dB down in pauses (was 2), and comes back
 over 0.7 s so it no longer swells between words (music.mix).
+Space fix: the newer Space library names its key `token`, not `hf_token`; every line fell to the slower local copy (still his voice).
 
 ## 9 Dec — Breakdowns v3, part 2: the loop that learns
 The breakdown scout (engine/scout.py, no AI) lists each morning's timely topics: birthdays, films turning 10/20/25 years,

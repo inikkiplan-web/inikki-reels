@@ -60,4 +60,9 @@ for name, semis in (C.get("tones") or {}).items():
     vc.finish(raw, out, semis)
     s = vc._seconds(out)
     check(abs(s - 2.5 / 1.25) < 0.08, f"{name}: the line comes out at exactly 1.25x ({s:.2f} s from 2.50 s)")
+seen = {}
+class _New:                       # gradio_client 2.x: the key is `token`
+    def __init__(self, space, token=None, verbose=True):
+        seen["token"] = True
+check(isinstance(vc.space_client(_New), _New) and seen.get("token"), "the Space is called with the key name its current library takes")
 sys.exit(1 if failed else 0)
