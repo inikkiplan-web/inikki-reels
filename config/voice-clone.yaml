@@ -1,0 +1,14 @@
+# Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY until he approves.
+# A change here starts the voice-clone job by itself: new samples in Drive voice-clone/samples/<date>/.
+enabled: false            # while false the Engine never speaks with it; only the voice-clone test job uses it
+model: ai4bharat/IndicF5  # the same model in both places, so the voice is the same wherever it is made
+space: ai4bharat/IndicF5  # first: AI4Bharat's free Space on a fast shared graphics card (a test line takes seconds)
+space_api: /synthesize_speech
+space_tries: 2            # busy, down or out of free time: the job makes the rest on its own computer (free, slower)
+drive_folder: voice-clone # Drive only (private); the recording never goes into the repository
+recording: my_voice.mp3
+transcript: my_voice_transcript.txt
+ref_from: 0.0             # the sample of his voice: these seconds of the recording, with the transcript lines said inside them
+ref_to: 9.4
+samples: 4                # test lines: the first line of each later story in the transcript (not in the sample)
+sample_rate: 24000

@@ -28,7 +28,7 @@ check(len(S) == 3 and S[0][1] == (4.4, "three four"), "transcript: stories and t
 check(vc.ref_text(S, 0.0, 9.4) == "one two three four", "sample words: only the lines said inside the sample")
 check(vc.sample_lines(S, 0.0, 9.4, 4) == ["story two first", "story three first"], "test lines: first line of each other story")
 check(vc.sample_lines(S, 0.0, 9.4, 1) == ["story two first"], "test lines: capped")
-C = ENGINE["voice"]["clone"]
-check(C.get("enabled") is False, "the Engine does not use the cloned voice until Harish approves")
+C = vc.CFG
+check(C.get("enabled") is False and C.get("ref_to") and not ENGINE["voice"]["clone"], "the Engine does not use the cloned voice until Harish approves")
 check(ENGINE["voice"].get("provider") != "clone", "the main voice is unchanged")
 sys.exit(1 if failed else 0)

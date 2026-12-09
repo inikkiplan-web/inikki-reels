@@ -1,7 +1,7 @@
 """Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). TEST ONLY: makes sample lines for him to hear.
 
-The Engine does not speak with this voice while config/engine.yaml voice.clone.enabled is false (Harish approves first).
-Run by the manual voice-clone workflow, never on a schedule:
+The Engine does not speak with this voice while config/voice-clone.yaml enabled is false (Harish approves first).
+Run by the voice-clone workflow (by itself when its code or settings change), never on a schedule:
   python -m engine.voice_clone --space   fast and free first: AI4Bharat's Space (shared graphics card)
   python -m engine.voice_clone --local   the lines still missing, with the same model on this computer (free, slower)
   python -m engine.voice_clone --upload  the samples and a short report to Drive voice-clone/samples/<date>/
@@ -18,9 +18,9 @@ import subprocess
 import sys
 import traceback
 
-from .settings import ENGINE
+from .settings import load_yaml
 
-CFG = (ENGINE.get("voice") or {}).get("clone") or {}
+CFG = load_yaml("config/voice-clone.yaml")
 WORK = os.environ.get("VOICE_CLONE_WORK", "/tmp/voice-clone")
 LINE = re.compile(r"^\[(\d+):(\d+(?:\.\d+)?)\]\s*(.+)$")
 
