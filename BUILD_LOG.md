@@ -1,5 +1,10 @@
 # Build log (plain words, newest first)
 
+## 9 Dec — The free voice cannot be tuned into a storyteller; Sarvam chosen as the everyday narrator (not built yet)
+Harish: "it is a world apart; find the root cause." The Microsoft voice reads punctuation, not meaning; no tuning fixes that.
+Sarvam's voices (Varun 1.25x, Aditya) understand the line, at about Rs 150 a month for every reel. Next: build it, switched off.
+Findings and decisions: lab/results/2026-12-09-voice-choice.md.
+
 ## 7 Dec — From 8 Dec: Tamil instrumental covers in the file, no Instagram songs
 Harish: "from tomorrow, only our YouTube Tamil instrumental covers for all the reels; no more Instagram songs, the singing is a
 huge impediment." He chose: he approves each cover's YouTube link, the nightly fetch downloads it.
