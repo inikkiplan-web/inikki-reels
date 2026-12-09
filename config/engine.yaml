@@ -390,6 +390,20 @@ music:
     suggest_per_day: 3           # the Refresh run adds up to 3 new hits to hear, moods the approved songs do not cover first
     one_per_day: true            # a song plays on at most one reel a day
     songs_max: 12
+  own_library:                # Harish, 9 Dec: our own scores, made once with ElevenLabs Music, then the plan can be cancelled (AGENT.md 5.4)
+    enabled: true
+    briefs: music/own_library.yaml   # under the niche folder: families, shapes and the tracks to make
+    list: own.json            # data/music/own.json: what was made (key, file, moods, section times)
+    folder: own               # Drive music/own/
+    series: [film-breakdown, trailer-breakdown]   # these play only our own tracks once the library has some (no covers, no songs)
+    prefer: true              # every series picks our own tracks first when the mood fits
+    model: music_v1
+    output_format: mp3_44100_192
+    max_per_run: 8            # tracks made per run (cost guard, CLAUDE.md rule 5)
+    reserve_credits: 2000     # stop before the month's ElevenLabs credits fall below this
+    never_name: [rahman, a.r. rahman, anirudh, ravichander, ilaiyaraaja, ilayaraja, yuvan, harris jayaraj, santhosh narayanan,
+                 g.v. prakash, gv prakash, sai abhyankkar, hiphop tamizha, d. imman, vidyasagar, devi sri prasad, sam c.s,
+                 hans zimmer, john williams, ennio morricone, ludwig goransson]   # never in a prompt: inspired, never a copy
   covers:                     # Harish, 7 Dec: "from tomorrow, only Tamil instrumental covers from YouTube for all the reels"
     enabled: true             # (AGENT.md 5.4). Every reel dated from `from` plays one approved cover in its file, picked by the reel's film,
     from: "2026-12-08"        # star and mood; no Instagram song. Harish approves each cover's YouTube link (status approved in `list`);

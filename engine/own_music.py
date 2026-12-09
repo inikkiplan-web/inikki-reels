@@ -23,6 +23,23 @@ def _tracks(name):
         return []
 
 
+def own_cfg():
+    return (ENGINE.get("music") or {}).get("own_library") or {}
+
+
+def own_tracks():
+    """Our own scores, made once with ElevenLabs Music (data/music/own.json; Harish, 9 Dec; AGENT.md 5.4)."""
+    if not own_cfg().get("enabled", True):
+        return []
+    return [t for t in _tracks(str(own_cfg().get("list") or "own.json")) if t.get("key") and not t.get("retired")]
+
+
+def own_series(plan_or_series):
+    """True when this reel's series plays only our own scores and the library has some."""
+    sid = plan_or_series.get("series") if isinstance(plan_or_series, dict) else plan_or_series
+    return bool(sid) and sid in (own_cfg().get("series") or []) and bool(own_tracks())
+
+
 def trending_keys():
     return {t["key"] for t in _tracks("trending.json") if t.get("key")}
 
@@ -95,6 +112,7 @@ def licensed_only():
 def free_keys():
     keys = {t["key"] for t in _tracks("library.json") if t.get("key") and t.get("licence") == "free"}
     keys |= {k for k, t in _approved().items() if isinstance(t, dict) and t.get("licence") == "free"}
+    keys |= {t["key"] for t in own_tracks()}             # our own scores (9 Dec) are ours to use
     return keys
 
 
@@ -107,8 +125,11 @@ def allowed(key):
 def free_stand_in(key, rid, avoid=()):
     """A free track instead of `key` (same mood first), chosen by the reel id; (track key, from second) or (None, 0)."""
     lib = [t for t in _tracks("library.json") if t.get("key") in free_keys() and t["key"] not in avoid]
+    own = [t for t in own_tracks() if t["key"] not in avoid]
     lib += [{"key": k, "best": [], "mood": t.get("mood"), "hook_at": 0} for k, t in _approved().items()      # our own tracks (1 Dec)
             if isinstance(t, dict) and t.get("licence") == "free" and k not in avoid]
+    if own:                                             # our own scores first, or only (9 Dec)
+        lib = own if own_cfg().get("prefer", True) else own + lib
     old = next((t for t in _tracks("library.json") + _tracks("trending.json") if t.get("key") == key), {})
     moods = set(old.get("best") or [])
     same = [t for t in lib if moods & set(t.get("best") or [])]
@@ -165,6 +186,8 @@ def day_of(plan_or_id):
 
 def covers_on(plan_or_id=None):
     c = covers_cfg()
+    if isinstance(plan_or_id, dict) and own_series(plan_or_id):   # breakdowns: our own scores only, no covers (9 Dec)
+        return False
     return bool(c.get("enabled")) and day_of(plan_or_id) >= str(c.get("from") or "0000")
 
 
