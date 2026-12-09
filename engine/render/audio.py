@@ -331,27 +331,38 @@ def main(plan_path, work):
             why = str(e)[:160]
             print("voice: main voice skipped:", why, file=sys.stderr)
         if not voice_clips:
-            try:                                   # studio voice: the free voice coached like a storyteller (AGENT.md 4.4)
+            try:                                   # studio voice: the free voice performs like a storyteller (AGENT.md 4.4)
                 from engine import voice_studio as VS
-                studio_on = bool(vcfg.get("studio", VS.cfg().get("on")))
+                studio_on = bool(vcfg.get("studio", VS.cfg().get("enabled")))
             except Exception as e:
                 VS, studio_on = None, False
                 print("voice: studio voice off:", str(e)[:120], file=sys.stderr)
+            name = vcfg.get("voice", "ta-IN-ValluvarNeural") if str(vcfg.get("voice", "ta-")).startswith(("ta-", "en-", "hi-")) else "ta-IN-ValluvarNeural"
+
+            async def studio_lines():                # the whole reel as our narrator, or none of it (one voice per reel)
+                texts = [t for t, _ in prepared]
+                got = {}
+                for k, ((i, _), (text, jp)) in enumerate(zip(spoken, prepared)):
+                    role, mood = VS.role_for(k, len(texts), texts, screens[i].get("kind")), screens[i].get("mood")
+                    out = os.path.join(VOICE_CACHE, "studio", VS.cache_key(text, name, role, mood) + ".wav")
+                    if os.path.exists(out) and os.path.exists(out + ".json"):
+                        wav, words = out, json.load(open(out + ".json", encoding="utf-8"))
+                    else:
+                        os.makedirs(os.path.dirname(out), exist_ok=True)
+                        wav, words = await VS.speak_line(text, name, out, role, mood)
+                    got[i] = (wav, joined(words, jp))
+                return got
 
             async def all_lines():
+                if studio_on:
+                    try:
+                        voice_clips.update(await studio_lines())
+                        return
+                    except Exception as e:           # fail soft: the plain free voice for the whole reel
+                        voice_clips.clear()
+                        print("voice: studio voice failed, plain free voice:", str(e)[:160], file=sys.stderr)
                 for (i, _), (text, jp) in zip(spoken, prepared):
-                    name = vcfg.get("voice", "ta-IN-ValluvarNeural") if str(vcfg.get("voice", "ta-")).startswith(("ta-", "en-", "hi-")) else "ta-IN-ValluvarNeural"
-                    mood = screens[i].get("mood") or vcfg.get("mood")
-                    ms = VS.mood_settings(mood) if studio_on else {}
-                    rate = screens[i].get("rate", ms.get("rate") or vcfg.get("rate", "+25%"))
-                    pitch = vcfg.get("pitch", ms.get("pitch", "-2Hz"))
-                    mp3, words = await speak(text, name, rate, pitch)
-                    if studio_on:
-                        out = os.path.join(VOICE_CACHE, VS.cache_key(f"{rate}|{pitch}|{text}", name, mood) + ".wav")
-                        if os.path.exists(out) and os.path.exists(out + ".json"):
-                            mp3, words = out, json.load(open(out + ".json", encoding="utf-8"))
-                        else:
-                            mp3, words = VS.studio(mp3, words, text, out, mood)
+                    mp3, words = await speak(text, name, screens[i].get("rate", vcfg.get("rate", "+25%")), vcfg.get("pitch", "-2Hz"))
                     voice_clips[i] = (mp3, joined(words, jp))
             asyncio.run(all_lines())
             provider = "microsoft"

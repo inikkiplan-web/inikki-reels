@@ -1,11 +1,14 @@
 # Build log (plain words, newest first)
 
-## 9 Dec — Studio voice: the free voice coached like a storyteller (off until Harish listens)
-Harish: "find what makes the ElevenLabs voice what it is and bring those qualities into the free voice; no money to spend."
-- Measured 6 ElevenLabs lines vs the same lines in the free voice; built `engine/voice_studio.py` (pauses by Tamil phrase rules,
-  wider melody, key-word lift, studio polish, 6 moods), wired into the free-voice path in `engine/render/audio.py` behind
-  `voice.studio.on` (false). After: 3.5 pauses a line (ElevenLabs 3.5, before 0), melody step 3.0 (3.3, before 2.1),
-  emphasis 2.4 dB (2.9, before 1.5). Tests: `tests/test_voice_studio.py`. New package: praat-parselmouth (skipped if missing).
+## 9 Dec — Studio voice v2: the free voice tells the story (off until Harish listens)
+Harish (on v1): "it doesn't capture how involved that voice is, it pronounces words badly, it doesn't build suspense or
+curiosity; go deeper, think of the listener; you may change the voice itself."
+- Found: the free service takes one style change per request (not word-level SSML), gives 96 kbps if asked; English words
+  in Tamil letters (1 in 6 of our spoken words) were the bad pronunciation. ElevenLabs' secret is the phrase arc + reset.
+- Built: English words in English for the free voice (196-word niche list), phrase-by-phrase takes with a lifted head word,
+  spoken pauses, the reel's shape (hook/build/tease/answer/ask -> moods), our own deeper narrator, polish, key-word lift.
+  Tuned on six ElevenLabs lines (AGENT.md 4.4). Wired into engine/render/audio.py behind `voice.studio.enabled` (false).
+  Tests: tests/test_voice_studio.py. tests.test_approved_songs already failed before this change (not touched).
 
 ## 7 Dec — From 8 Dec: Tamil instrumental covers in the file, no Instagram songs
 Harish: "from tomorrow, only our YouTube Tamil instrumental covers for all the reels; no more Instagram songs, the singing is a

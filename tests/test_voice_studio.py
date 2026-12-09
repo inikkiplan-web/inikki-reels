@@ -1,25 +1,19 @@
-"""Studio voice (engine/voice_studio.py, 9 Dec 2026): pauses land where ElevenLabs puts them, never inside a number,
-before தான் or after ஒரு; the take gets longer by the pauses and the word times move with it; any failure gives the plain
-take. No network: a made-up "speech" signal stands in for the free voice. Run: python -m tests.test_voice_studio"""
-import json
-import os
-import subprocess
+"""Studio voice v2 (engine/voice_studio.py, 9 Dec 2026): phrase rules, English words, the reel's shape, the requests to the
+free voice (one style change each), word times for subtitles, joining, the narrator character. No network.
+Run: python -m tests.test_voice_studio"""
 import sys
-import tempfile
 
 import numpy as np
 
 from tests.test_control_room import check
 from engine import voice_studio as VS
 
-
-def words_of(text, step=0.45):
-    return [{"w": w, "t": round(0.1 + k * step, 3), "d": round(step - 0.02, 3)} for k, w in enumerate(text.split())]
+N = VS.mood_settings("narrator")
 
 
 def cuts_of(text):
-    w = words_of(text)
-    return [w[i]["w"] for i, _ in VS.breaks(w, text, VS.mood_settings("narrator"))]
+    w = [{"w": t} for t in text.split()]
+    return [w[i]["w"] for i, _ in VS.breaks(w, text, N)]
 
 
 def pause_rules():
@@ -29,47 +23,69 @@ def pause_rules():
     check(not any(x in c for x in ("ஒரே", "ஒரு")), "never a pause after ஒரு / ஒரே")
     c = cuts_of("விஜய் சேதுபதி தான் பிரேம் டைரக்டர் பாலாஜி தான் பஜ்ஜி சொன்னாரு")
     check("சேதுபதி" not in c and "பாலாஜி" not in c, f"never a pause before தான்: {c}")
-    c = cuts_of("படம் வந்தது, எல்லாரும் பார்த்தாங்க. அப்புறம் என்ன ஆச்சு?")
-    check(c == ["வந்தது,", "பார்த்தாங்க."], f"commas and full stops pause: {c}")
-    w = words_of("ஒண்ணு ரெண்டு மூணு நாலு அஞ்சு ஆறு ஏழு எட்டு ஒம்பது பத்து பதினொண்ணு பன்னெண்டு")
-    gaps = VS.breaks(w, " ".join(x["w"] for x in w), VS.mood_settings("narrator"))
-    check(all(i < len(w) - 2 for i, _ in gaps), "never a pause that leaves one word alone at the end")
+    c = cuts_of("டாப் கன் மேவரிக்ல நடிகர்களை நிஜ ஜெட்ல ஏத்தினார். இப்போ அதே ஃபார்முலா")
+    check("ஜெட்ல" not in c, f"never a phrase of one word left before a full stop: {c}")
     check(VS.mood_settings("suspense")["pause"] > VS.mood_settings("hype")["pause"], "suspense pauses longer than hype")
     check(VS.mood_settings("no-such-mood")["name"] == "narrator", "an unknown mood falls back to the narrator")
 
 
-def take():
-    tmp = tempfile.mkdtemp()
-    sr, text = 24000, "மதுரை பக்கத்துல ஒரு விவசாயி இருந்தாரு, அவர் பேரு நல்லாண்டி"
-    w = words_of(text)
-    t = np.arange(int((w[-1]["t"] + w[-1]["d"] + 0.2) * sr)) / sr
-    y = np.zeros_like(t)
-    for x in w:                              # a voiced "word": a 130 Hz buzz with harmonics, faded in and out
-        m = (t >= x["t"]) & (t < x["t"] + x["d"] - 0.04)
-        y[m] = sum(np.sin(2 * np.pi * 130 * h * t[m] * (1 + 0.05 * np.sin(2 * np.pi * 3 * t[m]))) / h for h in range(1, 6)) * 0.2
-    raw = os.path.join(tmp, "plain.wav")
-    import wave
-    with wave.open(raw, "wb") as f:
-        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((y * 32767).astype("<i2").tobytes())
-    mp3 = os.path.join(tmp, "plain.mp3")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, mp3], check=True)
-    out, w2 = VS.studio(mp3, w, text, os.path.join(tmp, "studio.wav"), "narrator")
-    check(out.endswith("studio.wav") and os.path.exists(out), "the studio take is written")
-    n = len(VS.breaks(w, text, VS.mood_settings("narrator")))
-    longer = w2[-1]["t"] - w[-1]["t"]
-    check(n >= 2 and longer > 0.2 * n, f"{n} pauses make the take {longer:.2f} s longer")
-    check(all(b["t"] >= a["t"] for a, b in zip(w2, w2[1:])) and [x["w"] for x in w2] == [x["w"] for x in w],
-          "the words keep their order and their text; only their times move")
-    check(json.load(open(out + ".json", encoding="utf-8")) == w2, "the word times are saved beside the take")
-    y2 = VS._read(out, VS.SR)
-    check(float(np.max(np.abs(y2))) <= 0.9, "the studio take never clips")
-    bad, w3 = VS.studio(os.path.join(tmp, "missing.mp3"), w, text, os.path.join(tmp, "x.wav"))
-    check(bad.endswith("missing.mp3") and w3 == w, "a take that cannot be read gives the plain take back (fail soft)")
-    check(VS.cache_key("a", "v", "suspense") != VS.cache_key("a", "v", "hype"), "each mood is kept as its own take")
+def english_words():
+    t = {"டைரக்டர்": "director", "ஸ்கிரிப்ட்": "script", "ஹீரோ": "hero", "கார்": "car", "பாடி": "body", "ரிசல்ட்": "result"}
+    T = sorted(t.items(), key=lambda kv: -len(kv[0]))
+    e = lambda w: VS.english(w, T)
+    check(e("டைரக்டர்") == "director" and e("டைரக்டருக்கு") == "directorஉக்கு", "director, and director + its Tamil ending")
+    check(e("ஸ்கிரிப்ட்லயே") == "scriptலயே" and e("ஹீரோவோட") == "heroவோட", "Tamil endings stay in Tamil")
+    check(e("ரிசல்ட்?") == "result?", "punctuation is kept")
+    check(e("கார்த்திக்") == "கார்த்திக்" and e("பாடினார்") == "பாடினார்", "a Tamil word that only starts like one stays (Karthik, sang)")
+    full = dict(VS.english_table())
+    check(len(full) > 150 and "சீன்" not in full, "the niche list is read; சீன் is left out (சீனா is China)")
+
+
+def shape():
+    texts = ["F1 படத்துல பிராட் பிட் ஓட்டின கார், F1 காரே இல்ல.", "ஆனா ட்ராக் நிஜம். அப்போ எது பொய்?",
+             "அது F2 கார்.", "அடுத்த ரகசியம், காருக்குள்ள ஒளிஞ்சிருக்கு.", "கமெண்ட்ல சொல்லுங்க."]
+    roles = [VS.role_for(k, len(texts), texts, kind) for k, kind in enumerate(["title", "track", "layers", "standoff", "end"])]
+    check(roles == ["hook", "build", "answer", "tease", "ask"], f"the reel's shape: {roles}")
+    check(VS.role_mood("tease") == "suspense" and VS.role_mood("tease", "calm") == "calm", "a screen's own mood wins over its role")
+    ph = VS.phrases("இதுக்கு பேரு ப்ராக்டிகல் ஃபிலிம்மேக்கிங். ரிசல்ட்? பிராட் பிட் கேரியர்லயே பெரிய ஹிட்.", N)
+    check([p["end"] for p in ph] == ["sentence", "question", "line"], f"sentence, question, line: {[p['end'] for p in ph]}")
+    check(ph[2]["answer"] and not ph[0]["answer"], "the phrase after a question is its answer")
+    reqs = VS.phrase_requests(ph, N)
+    check(all(r[3].count("<prosody") <= 1 for r in reqs), "one style change per request (the service refuses two)")
+    check(reqs[1][4][-1].endswith("?") and reqs[2][4][-1].endswith("."), "a question keeps its ?, the line ends with a full stop")
+    check("practical filmmaking." in " ".join(reqs[0][4]), "English words go to the free voice in English")
+    head_hz = lambda r: int(r[1].replace("Hz", ""))
+    check(head_hz(reqs[2]) > head_hz(reqs[0]), "the answer starts higher than an ordinary phrase")
+    check(VS.cache_key("a", "v", "hook") != VS.cache_key("a", "v", "tease"), "each role is kept as its own take")
+    c = VS.cfg()
+    check(c.get("enabled") is False and all(isinstance(k, str) for k in c), "the switch is read (enabled: false until Harish says yes)")
+
+
+def timing():
+    spoken = ["directorஉக்கு", "ஜோசப்"]
+    said = [{"w": "director", "t": 0.1, "d": 0.4}, {"w": "உக்கு", "t": 0.5, "d": 0.2}, {"w": "ஜோசப்", "t": 0.8, "d": 0.3}]
+    w = VS.align(["டைரக்டருக்கு", "ஜோசப்,"], spoken, said)
+    check(len(w) == 2 and w[0]["w"] == "டைரக்டருக்கு" and abs(w[0]["d"] - 0.6) < 1e-6, "an English word said as two pieces times one written word")
+    check(w[1]["w"] == "ஜோசப்", "subtitle words carry no punctuation")
+    w = VS.align(["அ", "ஆ"], ["அ", "ஆ"], [{"w": "அ", "t": 0.0, "d": 0.2}])
+    check(w[1]["t"] >= 0.2, "a word the service did not time sits right after the one before")
+    sr = VS.SR
+    tone = lambda s: 0.3 * np.sin(2 * np.pi * 150 * np.arange(int(s * sr)) / sr)
+    p1 = (np.concatenate([np.zeros(int(0.15 * sr)), tone(0.5), np.zeros(int(0.2 * sr))]), [{"w": "அ", "t": 0.15, "d": 0.5}])
+    y, ws = VS.trim(p1[0], sr, p1[1])
+    check(abs(ws[0]["t"] - 0.02) < 0.01 and len(y) / sr < 0.62, "the service's own silence is cut; word times move with it")
+    y2, ws2 = VS.assemble([(y, ws), (tone(0.4), [{"w": "ஆ", "t": 0.0, "d": 0.4}])], [0.3, 0.0])
+    check(abs(ws2[1]["t"] - (len(y) / sr + 0.3)) < 0.002, "the second phrase starts after the first and its pause")
+    out = VS.lift_heads(y2, sr, ws2, [(0, 4.0), (1, 4.0)])
+    check(np.max(np.abs(out)) > np.max(np.abs(y2)) * 1.4, "the head word is lifted about 4 dB")
+    ch = VS.character(y2, sr, {"character": {"enabled": True, "formant": 0.94, "pitch_hz": 118, "range": 1.0}})
+    check(len(ch) == len(y2), "our narrator keeps the length, so the word times stay right")
 
 
 if __name__ == "__main__":
     pause_rules()
-    take()
+    english_words()
+    shape()
+    timing()
     print("all ok" if not check.failed else f"{check.failed} failed")
     sys.exit(1 if check.failed else 0)
