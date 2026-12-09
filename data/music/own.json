@@ -126,6 +126,48 @@
    "credits": 1876
   },
   {
+   "key": "own_grand_desert",
+   "title": "Grand Desert",
+   "file": "own_grand_desert.mp3",
+   "family": "grand_orchestral",
+   "shape": "slow_reveal",
+   "best": [
+    "suspense_ticks",
+    "emotional_build"
+   ],
+   "bpm": 88,
+   "scale": "E minor",
+   "idea": "a vast desert night, harmonium drone and a lonely violin that grows into a full orchestra",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
    "key": "own_grand_destiny",
    "title": "Grand Destiny",
    "file": "own_grand_destiny.mp3",
@@ -168,6 +210,127 @@
    "credits": 0
   },
   {
+   "key": "own_grand_legend",
+   "title": "Grand Legend",
+   "file": "own_grand_legend.mp3",
+   "family": "grand_orchestral",
+   "shape": "breakdown",
+   "best": [
+    "emotional_build"
+   ],
+   "bpm": 100,
+   "scale": "C major",
+   "idea": "the legend behind the film, a noble theme that keeps climbing",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 3189
+  },
+  {
+   "key": "own_mass_boxoffice",
+   "title": "Mass Boxoffice",
+   "file": "own_mass_boxoffice.mp3",
+   "family": "mass_fusion",
+   "shape": "breakdown",
+   "best": [
+    "upbeat_percussive",
+    "confident_mid"
+   ],
+   "bpm": 135,
+   "scale": "G minor",
+   "idea": "victory lap, triumphant nadaswaram-style lead over a stomping beat",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_mass_countdown",
+   "title": "Mass Countdown",
+   "file": "own_mass_countdown.mp3",
+   "family": "mass_fusion",
+   "shape": "short",
+   "best": [
+    "stinger",
+    "upbeat_percussive"
+   ],
+   "bpm": 150,
+   "scale": "F minor",
+   "idea": "countdown build, four thavil hits then the drop",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 1313
+  },
+  {
    "key": "own_mass_entry",
    "title": "Mass Entry",
    "file": "own_mass_entry.mp3",
@@ -207,6 +370,169 @@
    "licence": "own",
    "made": "2026-12-09",
    "planned_seconds": 75
+  },
+  {
+   "key": "own_mass_kuthu_twist",
+   "title": "Mass Kuthu Twist",
+   "file": "own_mass_kuthu_twist.mp3",
+   "family": "mass_fusion",
+   "shape": "short",
+   "best": [
+    "upbeat_percussive"
+   ],
+   "bpm": 145,
+   "scale": "A minor",
+   "idea": "street-dance parai groove with an electronic twist",
+   "seconds": 30.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "payoff",
+     "at": 14
+    },
+    {
+     "name": "loop",
+     "at": 26
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 30,
+   "credits": 1876
+  },
+  {
+   "key": "own_mass_rise",
+   "title": "Mass Rise",
+   "file": "own_mass_rise.mp3",
+   "family": "mass_fusion",
+   "shape": "slow_reveal",
+   "best": [
+    "tension_pulse",
+    "confident_mid"
+   ],
+   "bpm": 132,
+   "scale": "B minor",
+   "idea": "an underdog rising, starts with a lone whistle, ends in a stadium drop",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 4
+    },
+    {
+     "name": "turn",
+     "at": 34
+    },
+    {
+     "name": "payoff",
+     "at": 40
+    },
+    {
+     "name": "loop",
+     "at": 65
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_mass_swagger",
+   "title": "Mass Swagger",
+   "file": "own_mass_swagger.mp3",
+   "family": "mass_fusion",
+   "shape": "breakdown",
+   "best": [
+    "confident_mid",
+    "upbeat_percussive"
+   ],
+   "bpm": 128,
+   "scale": "E minor",
+   "idea": "slow swagger groove, heavy 808 slides, cocky synth lead",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
+  },
+  {
+   "key": "own_mass_villain",
+   "title": "Mass Villain",
+   "file": "own_mass_villain.mp3",
+   "family": "mass_fusion",
+   "shape": "breakdown",
+   "best": [
+    "tension_pulse",
+    "confident_mid"
+   ],
+   "bpm": 120,
+   "scale": "C minor",
+   "idea": "the villain's theme, menacing low synth, slow brass, a dark whistle",
+   "seconds": 75.0,
+   "hook_at": 0,
+   "sections": [
+    {
+     "name": "hook",
+     "at": 0
+    },
+    {
+     "name": "build",
+     "at": 5
+    },
+    {
+     "name": "turn",
+     "at": 28
+    },
+    {
+     "name": "payoff",
+     "at": 34
+    },
+    {
+     "name": "loop",
+     "at": 63
+    }
+   ],
+   "licence": "own",
+   "made": "2026-12-09",
+   "planned_seconds": 75,
+   "credits": 0
   },
   {
    "key": "own_noir_case",
@@ -251,6 +577,6 @@
    "credits": 0
   }
  ],
- "updated": "2026-12-09 18:17 IST",
+ "updated": "2026-12-09 18:25 IST",
  "note": "Our own background scores (AGENT.md 5.4), made by the Compose job. A plan names a track by its key; 'sections' are the times its hook, build, turn, payoff and loop start."
 }
