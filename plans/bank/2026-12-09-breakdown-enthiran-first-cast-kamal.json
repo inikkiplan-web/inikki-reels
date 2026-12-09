@@ -1,0 +1,297 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-09-breakdown-enthiran-first-cast-kamal",
+ "design": "blueprint",
+ "length_reason": "One point (Robot was first announced in 2001 with Kamal Haasan and Preity Zinta, shelved, then made in 2010 with Rajinikanth), told as the title, the two casts on a timeline, Chitti and the end: about 32 s.",
+ "lead": {
+  "topic": "Enthiran: the robot was first meant for Kamal Haasan",
+  "angle": "behind_the_scenes",
+  "point": "Shankar first announced Robot in 2001 with Kamal Haasan and Preity Zinta; it was shelved, and in 2010 Rajinikanth became Chitti.",
+  "insight": "After Nayak (2001), Shankar announced Robot with Kamal Haasan and Preity Zinta; the project was shelved (Wikipedia: scheduling conflicts with Haasan). Years later Rajinikanth took it, and Enthiran (2010) won two National Awards: Best Special Effects and Best Production Design (Sabu Cyril).",
+  "why_now": "Evergreen bank reel; Rajinikanth's birthday is Sat 12 Dec.",
+  "technique": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enthiran (Robot announced after Nayak with Kamal Haasan and Preity Zinta; shelved; Rajinikanth stars in 2010)",
+   "https://www.koimoi.com/south-indian-cinema/not-rajinikanth-but-this-legendary-actor-was-the-first-choice-for-s-shankars-superhit-film-robot/ (Kamal Haasan was Shankar's first choice)",
+   "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Enthiran (58th National Film Awards: Best Special Effects, Best Production Design for Sabu Cyril)"
+  ],
+  "inspired_by": "own idea (facts checked 9 Dec by web search)",
+  "spoilers": "None: only the casting story and the awards; no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "Chitti was first meant to be Kamal Haasan, nine years before Enthiran.",
+  "stop": "Kamal as Chitti is a plain, surprising picture for any Rajini fan.",
+  "why_now": "Rajinikanth's birthday on Saturday 12 Dec.",
+  "send_to": "The friend who cannot imagine Chitti without Rajini.",
+  "best_angle": "Yes: one swap, two dates, one robot."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_rolling_action",
+    "from": 43.1,
+    "screen": 0,
+    "mood": "suspense (a robot, a project that almost was)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Fresh suspense track from the brief; the Engine swaps in an approved cover or a free track at Make. Music under the voice, never over it."
+ },
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/enthiran/sY_F6issHsU_maxres1.jpg",
+   "fetch": {
+    "youtube": "sY_F6issHsU",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  },
+  "s1": {
+   "src": "engine/.cache/stills/enthiran/sY_F6issHsU_maxres2.jpg",
+   "fetch": {
+    "youtube": "sY_F6issHsU",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.125,
+    1.0,
+    0.75
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "ENTHIRAN",
+   "type": "CHITTI WAS KAMAL'S",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "சிட்டி ரோபோ முதல்ல ரஜினிக்கு இல்ல. கமலுக்கு.",
+   "voice_tg": "Chitti robot mudhalla Rajinikku illa. Kamalukku.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "timeline",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "ONE ROBOT · TWO CASTS",
+   "voice": "2001ல ஷங்கர் ரோபோனு ஒரு படம் அறிவிச்சாரு. கமல், ப்ரீத்தி ஜிந்தா. படம் நின்னு போச்சு.",
+   "voice_tg": "2001la Shankar Robotnu oru padam arivichaaru. Kamal, Preity Zinta. Padam ninnu pochu.",
+   "events": [
+    {
+     "label": "2001 · ROBOT",
+     "sub": "KAMAL · PREITY ZINTA",
+     "cue": {
+      "word": "அறிவிச்சாரு."
+     }
+    },
+    {
+     "label": "SHELVED",
+     "sub": "SCHEDULE CLASH",
+     "cue": {
+      "word": "போச்சு."
+     }
+    },
+    {
+     "label": "2010 · ENTHIRAN",
+     "sub": "RAJINI · AISHWARYA",
+     "cue": {
+      "word": "போச்சு."
+     }
+    }
+   ],
+   "links": [
+    [
+     0,
+     2
+    ]
+   ],
+   "footer": "SOURCE: WIKIPEDIA · KOIMOI",
+   "tail": 0.12,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": {
+      "word": "அறிவிச்சாரு."
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "போச்சு."
+     },
+     "type": "impact"
+    }
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "image": "key",
+   "heading": "NINE YEARS LATER",
+   "spot": {
+    "x": 0.47,
+    "y": 0.42
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "ரஜினி"
+   },
+   "label": "CHITTI · 2010",
+   "label_cue": {
+    "word": "சிட்டி"
+   },
+   "voice": "ஒன்பது வருஷம் கழிச்சு ரஜினி தான் சிட்டி ஆனாரு.",
+   "voice_tg": "Onbadhu varusham kazhichu Rajini thaan Chitti aanaaru.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ரஜினி"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "timeline",
+   "in": "push",
+   "src": [
+    2
+   ],
+   "heading": "WHAT IT WON",
+   "voice": "எந்திரனுக்கு ரெண்டு நேஷனல் அவார்ட். ஸ்பெஷல் எஃபெக்ட்ஸ், ப்ரொடக்ஷன் டிசைன்.",
+   "voice_tg": "Enthiranukku rendu National award. Special effects, production design.",
+   "events": [
+    {
+     "label": "BEST SPECIAL EFFECTS",
+     "sub": "58TH NATIONAL AWARDS",
+     "cue": {
+      "word": "எஃபெக்ட்ஸ்,"
+     }
+    },
+    {
+     "label": "BEST PRODUCTION DESIGN",
+     "sub": "SABU CYRIL",
+     "cue": {
+      "word": "டிசைன்."
+     }
+    }
+   ],
+   "footer": "SOURCE: WIKIPEDIA",
+   "tail": 0.12,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": {
+      "word": "டிசைன்."
+     },
+     "type": "impact"
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "கமலுக்கு எழுதின ரோபோ, ரஜினியோட அடையாளம் ஆச்சு.",
+   "voice_tg": "Kamalukku ezhudhina robot, Rajiniyoda adaiyaalam aachu.",
+   "echo": "ENTHIRAN · 2001 → 2010 · CHITTI",
+   "question": [
+    {
+     "text": "WRITTEN FOR KAMAL",
+     "size": 100
+    },
+    {
+     "text": "MADE FOR RAJINI",
+     "size": 110,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Before Enthiran, there was Robot.",
+   "After Nayak (2001), Shankar announced Robot with Kamal Haasan and Preity Zinta. It was shelved. In 2010 Rajinikanth became Chitti, and Enthiran won two National Awards: Best Special Effects and Best Production Design (Sabu Cyril).",
+   "Rajinikanth's birthday is on Saturday.",
+   "Sources: Wikipedia, Koimoi."
+  ],
+  "hashtags": [
+   "#Enthiran",
+   "#Chitti",
+   "#Rajinikanth",
+   "#Shankar",
+   "#TamilCinema"
+  ],
+  "cover": "ENTHIRAN · CHITTI WAS KAMAL'S",
+  "slot": "20:00",
+  "first_comment": "Enthiran's music is by A.R. Rahman; it was Sun Pictures' first production."
+ },
+ "slot_reason": "Bank breakdown (evergreen): the robot first meant for Kamal Haasan; good near Rajinikanth's birthday (12 Dec).",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 6,
+  "original": 7,
+  "total_100": 66
+ }
+}

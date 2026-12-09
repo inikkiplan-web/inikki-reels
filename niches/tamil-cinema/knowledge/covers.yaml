@@ -71,3 +71,30 @@ covers:
     status: to_hear
     added: "2026-12-08"
     note: Violin cover by Aanya Mohan; no singing in the title. Villain and suspense have no cover yet; a Suriya piece.
+  - key: cover_aalaporan_thamizhan_instrumental
+    song: Aalaporan Thamizhan
+    film: Mersal
+    star: Vijay
+    moods: [pride, celebration, mass]
+    link: "https://www.youtube.com/watch?v=9lJ7i9n_33w"
+    status: to_hear
+    added: "2026-12-09"
+    note: Instrumental cover by Gogul Ilango (150k views, 2:41). Pride has no cover yet; please check no singing comes in.
+  - key: cover_arabic_kuthu_veena
+    song: Arabic Kuthu
+    film: Beast
+    star: Vijay
+    moods: [dance, fun, celebration]
+    link: "https://www.youtube.com/watch?v=wvRU3IhNx20"
+    status: to_hear
+    added: "2026-12-09"
+    note: Veena cover by Veena Srivani (4.2M views); only 57 s long, so short reels only. Dance and fun have no cover yet.
+  - key: cover_vaathi_coming_bgm
+    song: Vaathi Coming
+    film: Master
+    star: Vijay
+    moods: [dance, hype, fun]
+    link: "https://www.youtube.com/watch?v=qP8CBGAI7t8"
+    status: to_hear
+    added: "2026-12-09"
+    note: Instrumental by Raj Bharath (1.4M views, 2:20); no singing in the title, please check. Dance and fun have no cover yet.
