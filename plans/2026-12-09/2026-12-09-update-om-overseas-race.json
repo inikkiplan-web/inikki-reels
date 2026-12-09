@@ -1,0 +1,256 @@
+{
+ "id": "2026-12-09-update-om-overseas-race",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "om-operation-mole",
+  "new_event": "Dhanush and Mammootty's O.M: Operation Mole reached about ₹132.65 crore worldwide gross after 16 days, ₹32.55 crore of it overseas (Feedzop; Filmibeat had ₹131 crore by day 13).",
+  "topic": "OM past ₹132 crore: how much came from abroad",
+  "facts": [
+   "About ₹132.65 Cr worldwide gross after 16 days, ₹32.55 Cr overseas (Feedzop)",
+   "Crossed ₹131 Cr worldwide by day 13 (Filmibeat)",
+   "In cinemas since 20 Nov (releases calendar; Koimoi day 1 report)"
+  ],
+  "sources": [
+   "https://www.feedzop.com/en-in/news/arts-and-entertainment/mammoottys-om-hits-100-crore-globally",
+   "https://www.filmibeat.com/tamil/news/2026/om-box-office-collection-day-13-dhanush-mammootty-film-crosses-131-crore-worldwide-540073.html",
+   "https://www.koimoi.com/box-office/om-worldwide-box-office-day-1-dhanush-mammootty-storm-into-top-5-biggest-kollywood-openers-of-2026/"
+  ],
+  "angle_type": "money_math",
+  "analysis": "Our own: ₹132.65 Cr - ₹32.55 Cr = ₹100.10 Cr from India; ₹32.55 ÷ ₹132.65 = 24.5% from overseas.",
+  "finding": "About 24.5% of OM's worldwide gross, roughly one rupee in four, came from overseas (our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "OM is still the biggest Tamil film in cinemas; the overseas share is a new angle.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 30.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "OM BREAKS ₹132 CR 🔥",
+     "size": 96
+    },
+    {
+     "text": "ONE RUPEE IN FOUR FROM ABROAD",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "🌍",
+     "💰"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "O.M",
+   "number": {
+    "value": 24.5,
+    "unit": "% FROM OVERSEAS",
+    "money": false,
+    "decimals": 1
+   },
+   "land": 1.5,
+   "voice": "தனுஷ், மம்மூட்டியோட ஓஎம், உலகம் முழுக்க 132 கோடி தாண்டிடுச்சு.",
+   "voice_tg": "Dhanush, Mammoottiyoda OM, ulagam muzhukka 132 kodi thaandiduchu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "race",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "OM · WORLDWIDE GROSS · 16 DAYS",
+   "bg_word": "RACE",
+   "lanes": [
+    {
+     "name": "INDIA",
+     "value": 100.1,
+     "color": "#F8C028",
+     "unit": " CR",
+     "money": true,
+     "decimals": 1
+    },
+    {
+     "name": "OVERSEAS",
+     "value": 32.55,
+     "color": "#40B0F0",
+     "unit": " CR",
+     "money": true,
+     "decimals": 2
+    }
+   ],
+   "result": "INDIA LEADS · ABROAD 24.5% 🏁",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "இந்தியால நூறு கோடி. வெளிநாட்டுல முப்பத்தி ரெண்டரை கோடி.",
+   "voice_tg": "Indiaala nooru kodi. Velinaattula muppaththi rendarai kodi."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "OVERSEAS SHARE · OUR SUM",
+   "value": 24.5,
+   "unit": "% OF WORLDWIDE",
+   "money": false,
+   "decimals": 1,
+   "land": 1.5,
+   "tag": [
+    "₹32.55 CR ÷ ₹132.65 CR"
+   ],
+   "bg_word": "OM",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: நாலுல ஒரு ரூபாய் வெளிநாட்டுல இருந்து.",
+   "voice_tg": "Naanga vaguthom: naalula oru roobaai velinaattula irundhu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "OM · ₹132 CR",
+   "question": [
+    {
+     "text": "A GLOBAL",
+     "size": 130
+    },
+    {
+     "text": "COMBO 🌍",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Dhanush · Mammootty",
+   "bg_word": "?",
+   "note": "IN CINEMAS SINCE 20 NOV",
+   "voice": "ஓவர்சீஸ்லயும் தனுஷ், மம்மூட்டி காம்போ வேலை செய்யுது.",
+   "voice_tg": "Overseaslayum Dhanush, Mammootty combo velai seiyyudhu."
+  }
+ ],
+ "package": {
+  "caption": [
+   "O.M: Operation Mole has grossed about ₹132.65 crore worldwide in 16 days.",
+   "₹32.55 crore of it came from overseas: by our sum about 24.5%, roughly one rupee in four.",
+   "Dhanush and Mammootty's film has been in cinemas since 20 Nov.",
+   "Figures: Feedzop, Filmibeat (Dec).",
+   "Poster: OM makers"
+  ],
+  "cover": "OM · ₹132 CR WORLDWIDE",
+  "slot": "18:00",
+  "first_comment": "OM opened with about ₹31.89 crore worldwide on day 1 (Koimoi).",
+  "hashtags": [
+   "#OM",
+   "#OperationMole",
+   "#Dhanush",
+   "#Mammootty"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 61
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: FEEDZOP · FILMIBEAT · DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/om_operation_mole_poster.jpg",
+   "fetch": {
+    "wiki_poster": "O.M: Operation Mole"
+   },
+   "credit": "Poster: OM makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/dhanush.jpg",
+   "fetch": {
+    "commons": "person:Dhanush"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Evening update slot (TONIGHT): a draft; the Refresh run rewrites it with the day's freshest news if something hotter lands."
+}

@@ -1,0 +1,256 @@
+{
+ "id": "2026-12-09-update-scene-netflix-deal-rocket-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "scene",
+  "new_event": "Suriya's Scene is streaming on Netflix (from 4 Dec, five languages); the streaming rights were reported at about ₹88 crore, nearly three times its reported ₹30 crore budget (Sacnilk, Filmibeat).",
+  "topic": "Scene on Netflix: a deal almost 3 times its budget",
+  "facts": [
+   "Netflix rights reported at about ₹88 Cr (Sacnilk, citing Filmibeat; some reports say over ₹85 Cr)",
+   "Budget reported at about ₹30 Cr, Suriya's fee not included (Sacnilk)",
+   "Streaming on Netflix from 4 Dec in five languages, after a four-week window from 6 Nov (Sacnilk; Esquire India)"
+  ],
+  "sources": [
+   "https://www.sacnilk.com/news/suriya-starrer-scene-reportedly-fetches-88-cr-from-netflix-nearly-3x-its-production-budget",
+   "https://www.sacnilk.com/news/suriyas-scene-to-stream-on-netflix-from-december-4-in-five-languages",
+   "https://www.esquireindia.co.in/entertainment/what-to-stream/scene-ott-release-date-when-and-where-to-watch-suriya-nazriya-and-naslen-tamil-film-online-netflix"
+  ],
+  "angle_type": "first_time",
+  "analysis": "Our own: ₹88 Cr ÷ ₹30 Cr = 2.9 times.",
+  "finding": "Scene's reported Netflix deal is about 2.9 times its reported budget (₹88 Cr ÷ ₹30 Cr, our own sum)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Scene is the big Suriya film of the season and OTT news is what our viewers like most.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 30.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "SCENE'S MONSTER DEAL 🔥",
+     "size": 96
+    },
+    {
+     "text": "NOW ON NETFLIX",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "💰",
+     "📺"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "SCENE",
+   "number": {
+    "value": 2.9,
+    "unit": "X ITS BUDGET",
+    "money": false,
+    "decimals": 1
+   },
+   "land": 1.5,
+   "voice": "சூர்யாவோட சீன், நெட்ஃப்ளிக்ஸ்ல வந்தாச்சு. டீல் பெருசு.",
+   "voice_tg": "Suriyaavoda Scene, Netflixla vandhaachu. Deal perusu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "rocket",
+   "in": "whip",
+   "dur": 8.0,
+   "kicker": "SCENE · REPORTED",
+   "unit": " CR",
+   "money": true,
+   "max": 100,
+   "stops": [
+    {
+     "label": "BUDGET",
+     "value": 30
+    },
+    {
+     "label": "NETFLIX DEAL",
+     "value": 88
+    }
+   ],
+   "result": "ALMOST 3X 🚀",
+   "bg_word": "DEAL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 3.0,
+     "type": "whoosh"
+    },
+    {
+     "at": 6.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "பட்ஜெட் முப்பது கோடி. நெட்ஃப்ளிக்ஸ் டீல் எண்பத்தி எட்டு கோடியாம்.",
+   "voice_tg": "Budget muppadhu kodi. Netflix deal enbaththi ettu kodiyaam."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "DEAL ÷ BUDGET · OUR SUM",
+   "value": 2.9,
+   "unit": "X THE BUDGET",
+   "money": false,
+   "decimals": 1,
+   "land": 1.5,
+   "tag": [
+    "₹88 CR ÷ ₹30 CR"
+   ],
+   "bg_word": "SCENE",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க வகுத்தோம்: பட்ஜெட்டை விட கிட்டத்தட்ட மூணு மடங்கு.",
+   "voice_tg": "Naanga vaguthom: budgetai vida kittathatta moonu madangu."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "SCENE · ₹88 CR DEAL",
+   "question": [
+    {
+     "text": "NOW",
+     "size": 130
+    },
+    {
+     "text": "STREAMING 🍿",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Suriya · Nazriya · Naslen",
+   "bg_word": "?",
+   "note": "NETFLIX · 5 LANGUAGES",
+   "voice": "தியேட்டர்ல மிஸ் பண்ணீங்கன்னா, இப்போ வீட்லயே சீன்.",
+   "voice_tg": "Theatrela miss panneenganaa, ippo veetlaye Scene."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Suriya's Scene is now streaming on Netflix in five languages.",
+   "Its streaming rights were reported at about ₹88 crore, against a reported budget of about ₹30 crore: about 2.9 times, by our sum.",
+   "Both figures are trade reports, not official numbers.",
+   "Figures: Sacnilk, Esquire India (Dec).",
+   "Poster: Scene makers"
+  ],
+  "cover": "SCENE · ₹88 CR DEAL",
+  "slot": "reserve",
+  "first_comment": "Scene opened in cinemas on 6 Nov and reached Netflix four weeks later, on 4 Dec (Sacnilk).",
+  "hashtags": [
+   "#SceneOnNetflix",
+   "#Suriya",
+   "#Nazriya",
+   "#Naslen"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 61
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SACNILK · ESQUIRE INDIA · DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/scene_2026_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Scene (2026 film)"
+   },
+   "credit": "Poster: Scene makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/suriya.jpg",
+   "fetch": {
+    "commons": "person:Suriya"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Reserve: evergreen enough for any update slot this week (OTT is the kind our viewers like most).",
+ "reserve": true
+}

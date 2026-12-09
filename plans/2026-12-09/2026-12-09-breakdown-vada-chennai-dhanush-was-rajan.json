@@ -1,0 +1,346 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "ig_audio": {
+  "none": "cover"
+ },
+ "id": "2026-12-09-breakdown-vada-chennai-dhanush-was-rajan",
+ "design": "noir",
+ "length_reason": "One point (Dhanush was first offered Rajan; Anbu was written for Simbu), told as the first cast, the 15 years, the restart and today's prequel: about 32 s.",
+ "lead": {
+  "topic": "Vada Chennai: Dhanush was first offered Rajan",
+  "angle": "what_almost_was",
+  "point": "In Vada Chennai's first cast, Anbu was Simbu's role and Dhanush was offered Rajan; he held out for Anbu, and it took 15 years.",
+  "insight": "Dhanush said Vetrimaaran first told him the story in 2003, planned Simbu as Anbu and offered him Rajan; he wanted Anbu, which came to him when Simbu could not do it (Gulf News, 18 Oct 2018). Vetrimaaran said Simbu was meant to play the lead but was not available (Scroll). The film restarted in May 2015 with Dhanush as lead and producer, and released on 17 Oct 2018; Ameer played Rajan (Wikipedia). On 3 Dec 2026 the prequel Rajan Vagaiyaraa was announced with Ken Karunaas as young Rajan (Hollywood Reporter India).",
+  "why_now": "The Rajan Vagaiyaraa prequel was announced on 3 Dec, and Dhanush is in cinemas in OM (today's 18:00 update).",
+  "sources": [
+   "https://www.pressreader.com/uae/gulf-news/20181018/282626033654522 (Dhanush: story first told in 2003; Simbu planned as Anbu; he was offered Rajan)",
+   "https://scroll.in/reel/898398/my-films-make-themselves-im-only-a-medium-says-vada-chennai-director-vetri-maaran (Simbu was to play the lead, was not available)",
+   "https://en.wikipedia.org/wiki/Vada_Chennai (relaunched May 2015 with Dhanush; released 17 Oct 2018; Ameer as Rajan; Wunderbar Films co-produced)",
+   "https://www.hollywoodreporterindia.com/features/insight/rajan-vagaiyaraa-vetrimaaran-announces-vada-chennai-prequel-starring-ken-karunaas"
+  ],
+  "inspired_by": "own idea (Dhanush's Gulf News interview, Vetrimaaran's Scroll interview)"
+ },
+ "worth_it": {
+  "learn": "Dhanush was first offered Rajan, not Anbu.",
+  "stop": "Anbu was written for Simbu.",
+  "why_now": "Rajan's own film was just announced.",
+  "send_to": "The friend who still argues Rajan is the best character in Vada Chennai.",
+  "best_angle": "Yes: the cast that almost was, tied to this week's prequel news."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_arasiyal",
+    "from": 30.4,
+    "screen": 0,
+    "mood": "suspense (brief: fresh for breakdowns); not a free track, so Make swaps it for a cover or a free one"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "v1": {
+   "src": "engine/.cache/stills/vada-chennai/q5GG5HJ1hVk_maxres1.jpg",
+   "fetch": {
+    "youtube": "q5GG5HJ1hVk",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "v2": {
+   "src": "engine/.cache/stills/vada-chennai/q5GG5HJ1hVk_maxres2.jpg",
+   "fetch": {
+    "youtube": "q5GG5HJ1hVk",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "v2",
+   "film": "VADA CHENNAI",
+   "type": "DHANUSH WAS RAJAN FIRST",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "வடசென்னைல தனுஷுக்கு முதல்ல சொன்ன ரோல், அன்பு இல்ல. ராஜன்.",
+   "voice_tg": "Vadachennaila Dhanushukku mudhalla sonna role, Anbu illa. Rajan.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "layers",
+   "in": "whip",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "THE FIRST CAST",
+   "voice": "அன்பு ரோல், சிம்புக்கு எழுதினது. தனுஷுக்கு ராஜன். ஆனா தனுஷ் கேட்டது அன்பு.",
+   "voice_tg": "Anbu role, Simbukku ezhudhinadhu. Dhanushukku Rajan. Aanaa Dhanush kettadhu Anbu.",
+   "layers": [
+    {
+     "label": "ANBU",
+     "sub": "WRITTEN FOR SIMBU",
+     "cue": {
+      "word": "சிம்புக்கு"
+     }
+    },
+    {
+     "label": "RAJAN",
+     "sub": "OFFERED TO DHANUSH",
+     "cue": {
+      "word": "ராஜன்."
+     }
+    }
+   ],
+   "split_cue": {
+    "word": "ஆனா"
+   },
+   "slam_text": "HE WANTED ANBU",
+   "slam_cue": {
+    "word": "கேட்டது"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ராஜன்."
+     },
+     "type": "impact"
+    },
+    {
+     "at": {
+      "word": "கேட்டது"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "climb",
+   "in": "push",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "2003 → 2018",
+   "rain": false,
+   "steps": 15,
+   "voice": "2003ல கதை சொன்னார். சிம்பு வரல, படம் நின்னுச்சு. 2018ல தான் ரிலீஸ்.",
+   "voice_tg": "2003la kadhai sonnaar. Simbu varala, padam ninnuchu. 2018la thaan release.",
+   "phases": [
+    {
+     "dir": "up",
+     "label": "2003",
+     "sub": "THE STORY IS TOLD",
+     "cue": {
+      "word": "கதை"
+     }
+    },
+    {
+     "dir": "up",
+     "label": "2018",
+     "sub": "IN CINEMAS",
+     "cue": {
+      "word": "ரிலீஸ்."
+     }
+    }
+   ],
+   "slam_text": "15 YEARS",
+   "slam_cue": {
+    "word": "ரிலீஸ்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "நின்னுச்சு."
+     },
+     "type": "tick"
+    },
+    {
+     "at": {
+      "word": "ரிலீஸ்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1,
+    2
+   ],
+   "image": "v1",
+   "spot": {
+    "x": 0.2,
+    "y": 0.6
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "தனுஷே"
+   },
+   "label": "DHANUSH · PRODUCER",
+   "label_cue": {
+    "word": "தயாரிப்பாளரா"
+   },
+   "heading": "THE RESTART",
+   "voice": "2015ல தனுஷே தயாரிப்பாளரா வந்தப்புறம் தான், படம் திரும்ப ஓடுச்சு.",
+   "voice_tg": "2015la Dhanushe thayaarippaalaraa vandhappuram thaan, padam thirumba oduchu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "தனுஷே"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "versus",
+   "in": "push",
+   "src": [
+    2,
+    3
+   ],
+   "heading": "WHO PLAYED RAJAN",
+   "voice": "ராஜனா நடிச்சது அமீர். இப்போ இளம் ராஜனா, கென் கருணாஸ்.",
+   "voice_tg": "Rajanaa nadichadhu Ameer. Ippo ilam Rajanaa, Ken Karunaas.",
+   "left": {
+    "label": "AMEER",
+    "sub": "RAJAN · 2018",
+    "cue": {
+     "word": "அமீர்."
+    }
+   },
+   "right": {
+    "label": "KEN KARUNAAS",
+    "sub": "YOUNG RAJAN · PREQUEL",
+    "cue": {
+     "word": "கருணாஸ்."
+    }
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அமீர்."
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "கருணாஸ்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "v2",
+   "voice": "தனுஷ் ராஜனா இருந்திருந்தா, வடசென்னை எப்படி இருந்திருக்கும்?",
+   "voice_tg": "Dhanush Rajanaa irundhirundhaa, Vadachennai eppadi irundhirukkum?",
+   "echo": "VADA CHENNAI · DHANUSH WAS RAJAN FIRST",
+   "question": [
+    {
+     "text": "DHANUSH",
+     "size": 130
+    },
+    {
+     "text": "AS RAJAN?",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "recap": "FIRST CAST · SIMBU AS ANBU",
+   "note": "VADA CHENNAI (2018) → RAJAN VAGAIYARAA",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "In Vada Chennai's first cast, Anbu was written for Simbu, and Dhanush was offered Rajan.",
+   "Dhanush says Vetrimaaran first told him the story in 2003; he held out for Anbu, which came to him when Simbu could not do it. The film restarted in 2015 with Dhanush as lead and producer, and released in 2018.",
+   "Ameer played Rajan. This week Rajan got his own prequel, Rajan Vagaiyaraa, with Ken Karunaas.",
+   "Dhanush is in cinemas in OM.",
+   "Sources: Gulf News (Dhanush interview), Scroll (Vetrimaaran interview), Wikipedia, The Hollywood Reporter India."
+  ],
+  "hashtags": [
+   "#VadaChennai",
+   "#Dhanush",
+   "#Vetrimaaran",
+   "#RajanVagaiyaraa"
+  ],
+  "cover": "VADA CHENNAI · DHANUSH WAS RAJAN",
+  "slot": "21:30",
+  "first_comment": "Vada Chennai was planned as the first part of a trilogy (Wikipedia)."
+ },
+ "slot_reason": "Late-night evergreen breakdown at 21:30 (BEFORE YOU SLEEP): ties to the Rajan Vagaiyaraa prequel (3 Dec) and Dhanush's OM.",
+ "virality": {
+  "value": 8,
+  "hook": 9,
+  "send_trigger": 8,
+  "comment_trigger": 8,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 8,
+  "total_100": 76
+ }
+}

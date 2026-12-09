@@ -1,0 +1,254 @@
+{
+ "id": "2026-12-09-update-john-doe-netflix-tug",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "john-doe",
+  "new_event": "Arjun Das's crime thriller John Doe, in cinemas since 13 Nov, is reported to stream on Netflix from Friday 11 Dec in five languages; Netflix has not announced it yet (Filmibeat, Andhra Vilas).",
+  "topic": "John Doe: from cinemas to Netflix this Friday",
+  "facts": [
+   "John Doe opened in cinemas on 13 Nov (Filmibeat)",
+   "Reported to stream on Netflix from 11 Dec; not yet officially announced (Filmibeat; Andhra Vilas)",
+   "Five languages: Tamil, Telugu, Malayalam, Kannada, Hindi (Filmibeat)"
+  ],
+  "sources": [
+   "https://www.filmibeat.com/tamil/news/2026/john-doe-ott-release-date-update-when-where-to-watch-arjun-das-sanchana-natarajan-film-online-540421.html",
+   "https://andhravilas.net/arjun-das-john-doe-ott-release-netflix/",
+   "https://www.filmibeat.com/tamil/news/2026/john-doe-ott-release-where-to-watch-arjun-das-sanchana-natarajan-film-after-its-theatrical-run-538373.html"
+  ],
+  "angle_type": "what_next",
+  "analysis": "Our own count: 13 Nov to 11 Dec is exactly 28 days, the four-week window.",
+  "finding": "John Doe reaches Netflix exactly 28 days after its cinema release (13 Nov to 11 Dec, our own count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "OTT news is what our viewers like most (10x heat); a smaller thriller many missed in cinemas.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 30.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "NETFLIX TAKEOVER 🍿",
+     "size": 96
+    },
+    {
+     "text": "JOHN DOE · THIS FRIDAY",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🍿",
+     "🔥",
+     "📺"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "JOHN DOE",
+   "number": {
+    "value": 28,
+    "unit": " DAYS AFTER CINEMAS",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "அர்ஜுன் தாஸோட ஜான் டோ, இந்த வெள்ளிக்கிழமை நெட்ஃப்ளிக்ஸ்ல வருதாம்.",
+   "voice_tg": "Arjun Dhaasoda John Doe, indha velligizhamai Netflixla varudhaam.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "tug",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "JOHN DOE · WHERE TO WATCH",
+   "bg_word": "HOME",
+   "left": {
+    "name": "CINEMAS",
+    "color": "#40B0F0"
+   },
+   "right": {
+    "name": "NETFLIX",
+    "color": "#F06060"
+   },
+   "rounds": [
+    {
+     "label": "RELEASE",
+     "left": "13 NOV",
+     "right": "11 DEC",
+     "win": "right"
+    }
+   ],
+   "result": "HOME BY FRIDAY 🍿",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "நவம்பர் 13ல தியேட்டர். டிசம்பர் 11ல வீட்டுக்கே.",
+   "voice_tg": "November 13la theatre. December 11la veettukke."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "CINEMA TO NETFLIX · OUR COUNT",
+   "value": 28,
+   "unit": " DAYS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "13 NOV → 11 DEC"
+   ],
+   "bg_word": "OTT",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "நாங்க எண்ணினோம்: தியேட்டர்ல இருந்து சரியா இருபத்தி எட்டு நாள்.",
+   "voice_tg": "Naanga enninom: theatrela irundhu sariyaa irubaththi ettu naal."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "JOHN DOE · ON NETFLIX",
+   "question": [
+    {
+     "text": "FRIDAY",
+     "size": 130
+    },
+    {
+     "text": "NIGHT 🍿",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Arjun Das · Sanchana Natarajan",
+   "bg_word": "?",
+   "note": "REPORTED · NETFLIX · 11 DEC · 5 LANGUAGES",
+   "voice": "தியேட்டர்ல மிஸ் பண்ணவங்களுக்கு, வெள்ளிக்கிழமை ராத்திரி ரெடி.",
+   "voice_tg": "Theatrela miss pannavangalukku, velligizhamai raathiri ready."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Arjun Das's crime thriller John Doe is reported to stream on Netflix from Friday, 11 Dec, in Tamil, Telugu, Malayalam, Kannada and Hindi.",
+   "It opened in cinemas on 13 Nov: exactly 28 days from the big screen to your phone, by our count.",
+   "Netflix has not announced the date itself yet.",
+   "Figures: Filmibeat, Andhra Vilas (Dec).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "JOHN DOE · NETFLIX FRIDAY",
+  "slot": "11:00",
+  "first_comment": "John Doe opened in cinemas on 13 Nov; the Netflix date is from reports, not yet from Netflix.",
+  "hashtags": [
+   "#JohnDoe",
+   "#ArjunDas",
+   "#NetflixTamil",
+   "#TamilOTT"
+  ]
+ },
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 6,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 67
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: FILMIBEAT · ANDHRA VILAS · DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/john_doe_2026_poster.jpg",
+   "fetch": {
+    "wiki_poster": "John Doe (2026 film)"
+   },
+   "credit": "Poster: John Doe makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/arjun_das.jpg",
+   "fetch": {
+    "commons": "person:Arjun Das"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Second morning slot (THIS WEEK): OTT news is the kind our viewers like most; this is today's update from outside the top films."
+}

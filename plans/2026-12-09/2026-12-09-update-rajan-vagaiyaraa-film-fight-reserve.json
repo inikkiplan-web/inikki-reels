@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-09-update-rajan-vagaiyaraa-film-fight-reserve",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "rajan-vagaiyaraa",
+  "new_event": "Vetrimaaran's Vada Chennai prequel Rajan Vagaiyaraa was announced as a feature film with a title promo on 3 Dec; Ken Karunaas plays young Rajan, the role Ameer played in Vada Chennai (Hollywood Reporter India, DT Next, The Week). It was earlier planned as a web series.",
+  "topic": "Rajan Vagaiyaraa: Vada Chennai's prequel is a film, not a series",
+  "facts": [
+   "Title promo out 3 Dec; a feature film, not a series (The Week; Hollywood Reporter India)",
+   "Ken Karunaas plays young Rajan; Ameer played Rajan in Vada Chennai (DT Next; Hollywood Reporter India)",
+   "Earlier planned as a web series (The News Minute)",
+   "Vada Chennai released 17 Oct 2018 (Wikipedia)"
+  ],
+  "sources": [
+   "https://www.hollywoodreporterindia.com/features/insight/rajan-vagaiyaraa-vetrimaaran-announces-vada-chennai-prequel-starring-ken-karunaas",
+   "https://www.dtnext.in/entertainment/cinema/vada-chennai-prequel-rajan-vagaiyaraa-announced",
+   "https://www.theweek.in/news/entertainment/2026/12/03/rajan-vagaiyara-vetrimaaran-vada-chennai-prequel.html",
+   "https://www.thenewsminute.com/flix/vada-chennai-prequel-rajan-vagaira-planned-web-series-90739"
+  ],
+  "angle_type": "long_wait",
+  "analysis": "Our own count: Vada Chennai (Oct 2018) to the prequel's announcement (Dec 2026) is about 8 years.",
+  "finding": "Rajan's story comes back about 8 years after Vada Chennai, and as a film rather than the web series first planned (our count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "Vada Chennai is a cult film and Rajan its favourite character.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 30.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "VADA CHENNAI PREQUEL BOOM 🔥",
+     "size": 96
+    },
+    {
+     "text": "RAJAN'S STORY · ON THE BIG SCREEN",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "⚓",
+     "🎬"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "RAJAN VAGAIYARAA",
+   "number": {
+    "value": 8,
+    "unit": " YEARS AFTER VADA CHENNAI",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "வடசென்னை ராஜன் கதை, இப்போ தனி படமா வருது.",
+   "voice_tg": "Vadachennai Rajan kadhai, ippo thani padamaa varudhu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "fight",
+   "in": "whip",
+   "dur": 7.0,
+   "heading": "RAJAN VAGAIYARAA · FORMAT",
+   "bg_word": "RAJAN",
+   "left": {
+    "name": "SERIES",
+    "color": "#40B0F0"
+   },
+   "right": {
+    "name": "FILM",
+    "color": "#F8C028"
+   },
+   "rounds": [
+    {
+     "label": "THE PLAN",
+     "left": "WEB",
+     "right": "CINEMA",
+     "win": "right"
+    }
+   ],
+   "result": "BIG SCREEN WINS 🥊",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 4.0,
+     "type": "impact"
+    }
+   ],
+   "voice": "முதல்ல வெப் சீரிஸ்னு சொன்னாங்க. இப்போ பெரிய திரையில.",
+   "voice_tg": "Mudhalla web seriesnu sonnaanga. Ippo periya thiraiyila."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "SINCE VADA CHENNAI · OUR COUNT",
+   "value": 8,
+   "unit": " YEARS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "OCT 2018 → DEC 2026"
+   ],
+   "bg_word": "RAJAN",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "வடசென்னை வந்து எட்டு வருஷம் கழிச்சு, ராஜன் திரும்ப வர்றார்.",
+   "voice_tg": "Vadachennai vandhu ettu varusham kazhichu, Rajan thirumba varraar."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "RAJAN VAGAIYARAA · A FILM",
+   "question": [
+    {
+     "text": "YOUNG",
+     "size": 130
+    },
+    {
+     "text": "RAJAN 🔥",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Vetrimaaran · Ken Karunaas",
+   "bg_word": "?",
+   "note": "PROMO OUT · 3 DEC",
+   "voice": "அமீர் பண்ண ராஜனா, இப்போ கென் கருணாஸ்.",
+   "voice_tg": "Ameer panna Rajanaa, ippo Ken Karunaas."
+  }
+ ],
+ "package": {
+  "caption": [
+   "Vetrimaaran's Vada Chennai prequel, Rajan Vagaiyaraa, is a feature film: the title promo came out on 3 Dec.",
+   "Ken Karunaas plays young Rajan, the role Ameer played in Vada Chennai. It was once planned as a web series.",
+   "By our count Rajan's story returns about 8 years after Vada Chennai. No release date yet.",
+   "Figures: The Hollywood Reporter India, DT Next, The Week (3 Dec).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "RAJAN VAGAIYARAA · A FILM",
+  "slot": "reserve",
+  "first_comment": "Vada Chennai was planned as the first part of a trilogy (Wikipedia).",
+  "hashtags": [
+   "#RajanVagaiyaraa",
+   "#KenKarunaas",
+   "#VadaChennaiPrequel",
+   "#Ameer"
+  ]
+ },
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 6,
+  "original": 7,
+  "total_100": 64
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: THR INDIA · DT NEXT · 3 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/vada_chennai_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Vada Chennai"
+   },
+   "credit": "Poster: Wunderbar Films",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/ken_karunas.jpg",
+   "fetch": {
+    "commons": "person:Ken Karunas"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Reserve: still fresh this week (announced 3 Dec); fits any update slot.",
+ "reserve": true
+}

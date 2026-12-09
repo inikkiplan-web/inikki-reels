@@ -1,0 +1,303 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "ig_audio": {
+  "none": "cover"
+ },
+ "id": "2026-12-09-breakdown-thalapathi-rajini-was-karna",
+ "design": "spotlight",
+ "length_reason": "One point (Thalapathi is the Mahabharata told in a modern city: Rajini is Karna, Mammootty is Duryodhana), told as the cast map, the name, the life story: about 28 s.",
+ "lead": {
+  "topic": "Thalapathi: Rajini was Karna",
+  "angle": "hidden_source",
+  "point": "Thalapathi retells the Mahabharata: Rajini's Surya is Karna, Mammootty's Deva is Duryodhana, and Arvind Swamy's Arjun is Arjuna, his half-brother.",
+  "insight": "Mani Ratnam's Thalapathi (1991) is based on the friendship of Karna and Duryodhana from the Mahabharata (Wikipedia). Surya (Rajinikanth) is abandoned as an infant, grows up poor and becomes the friend and right hand of Devaraj (Mammootty); the collector Arjun (Arvind Swamy) is his rival and half-brother (Wikipedia; The News Minute). Surya is named after the sun god, Karna's father (The News Minute; Mythlok).",
+  "why_now": "Mammootty is in cinemas in OM (today's 18:00 update), and Rajinikanth's birthday is on Saturday 12 Dec.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thalapathi (based on the friendship of Karna and Duryodhana; Surya abandoned as an infant; Arjun is his half-brother)",
+   "https://www.thenewsminute.com/article/thalapathi-turns-25-how-mani-ratnam-gave-us-our-favourite-karna-rajinikanth-52555",
+   "https://www.deccanherald.com/entertainment/thalapathi-turns-30-rajinikanth-mammoottys-movie-has-a-rich-legacy-1047525.html",
+   "https://mythlok.com/movies/thalapathi/"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, The News Minute, Deccan Herald)"
+ },
+ "worth_it": {
+  "learn": "Every lead of Thalapathi is a Mahabharata character.",
+  "stop": "Rajini was Karna.",
+  "why_now": "Mammootty's OM is in cinemas; Rajini's birthday is Saturday.",
+  "send_to": "The friend who knows every Thalapathi dialogue.",
+  "best_angle": "Yes: everyone loves the friendship; fewer see the epic under it, character by character."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_kabali_s_reunion",
+    "from": 31.8,
+    "screen": 0,
+    "mood": "emotional (brief: fresh for breakdowns); not a free track, so Make swaps it for a cover or a free one"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Harish 13 Nov: music under the voice, never over it."
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/thalapathi/9ecVVVx0dX4_maxres2.jpg",
+   "fetch": {
+    "youtube": "9ecVVVx0dX4",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.12,
+    0.12,
+    0.52,
+    0.76
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "THALAPATHI",
+   "type": "RAJINI WAS KARNA",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "தளபதி படத்துல ரஜினி தான் கர்ணன். மம்மூட்டி துரியோதனன்.",
+   "voice_tg": "Thalapathi padathula Rajini thaan Karnan. Mammootty Duryodhanan.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "THE EPIC UNDER THE FILM",
+   "voice": "சூர்யா தான் கர்ணன். தேவா தான் துரியோதனன். கலெக்டர் அர்ஜுன் தான், அர்ஜுனன்.",
+   "voice_tg": "Surya thaan Karnan. Deva thaan Duryodhanan. Collector Arjun thaan, Arjunan.",
+   "center": {
+    "label": "MAHABHARATA",
+    "sub": "KARNA & DURYODHANA",
+    "image": "s1"
+   },
+   "clues": [
+    {
+     "label": "SURYA = KARNA",
+     "sub": "RAJINIKANTH",
+     "cue": {
+      "word": "கர்ணன்."
+     }
+    },
+    {
+     "label": "DEVA = DURYODHANA",
+     "sub": "MAMMOOTTY",
+     "cue": {
+      "word": "துரியோதனன்."
+     }
+    },
+    {
+     "label": "ARJUN = ARJUNA",
+     "sub": "ARVIND SWAMY",
+     "cue": {
+      "word": "அர்ஜுனன்."
+     }
+    }
+   ],
+   "slam_text": "SAME STORY",
+   "slam_cue": {
+    "word": "அர்ஜுனன்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "துரியோதனன்."
+     },
+     "type": "tick"
+    },
+    {
+     "at": {
+      "word": "அர்ஜுனன்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1,
+    3
+   ],
+   "image": "s1",
+   "spot": {
+    "x": 0.45,
+    "y": 0.35
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "சூர்யா."
+   },
+   "label": "SURYA = SUN",
+   "label_cue": {
+    "word": "பகவான்."
+   },
+   "heading": "EVEN THE NAME",
+   "voice": "ரஜினி பேரு சூர்யா. கர்ணனோட அப்பா யாரு? சூரிய பகவான்.",
+   "voice_tg": "Rajini peru Surya. Karnanoda appa yaaru? Sooriya Bagavaan.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பகவான்."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "KARNA'S LIFE IS SURYA'S LIFE",
+   "voice": "பிறந்ததும் கைவிடப்பட்டவன். ஏழையா வளர்ந்தவன். ராஜாவுக்கு நண்பன். எதிரி, சொந்த தம்பி.",
+   "voice_tg": "Pirandhadhum kaividappattavan. Ezhaiyaa valarndhavan. Raajaavukku nanban. Edhiri, sondha thambi.",
+   "steps": [
+    {
+     "label": "LEFT AT BIRTH",
+     "cue": {
+      "word": "கைவிடப்பட்டவன்."
+     }
+    },
+    {
+     "label": "RAISED POOR",
+     "cue": {
+      "word": "வளர்ந்தவன்."
+     }
+    },
+    {
+     "label": "KING'S FRIEND",
+     "cue": {
+      "word": "நண்பன்."
+     }
+    },
+    {
+     "label": "BROTHER IS RIVAL",
+     "cue": {
+      "word": "தம்பி."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "நண்பன்."
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "தம்பி."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s1",
+   "voice": "மகாபாரதம் தெரிஞ்சா, தளபதி வேற மாதிரி தெரியும்.",
+   "voice_tg": "Mahaabhaaradham therinjaa, Thalapathi vera maadhiri theriyum.",
+   "echo": "THALAPATHI · RAJINI WAS KARNA",
+   "question": [
+    {
+     "text": "RAJINI",
+     "size": 130
+    },
+    {
+     "text": "WAS KARNA",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "",
+   "recap": "MAHABHARATA · KARNA & DURYODHANA",
+   "note": "THALAPATHI (1991) · MANI RATNAM",
+   "tail": 0.35,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Thalapathi is the Mahabharata in a modern city: Rajinikanth's Surya is Karna, Mammootty's Deva is Duryodhana.",
+   "Arvind Swamy's collector Arjun is Arjuna, Surya's own half-brother. Like Karna, Surya is left as a baby and grows up poor, and his name means the sun, Karna's father.",
+   "Mani Ratnam built the whole film on one friendship from the epic.",
+   "Mammootty is in cinemas in OM; Rajinikanth's birthday is on Saturday.",
+   "Sources: Wikipedia, The News Minute, Deccan Herald, Mythlok."
+  ],
+  "hashtags": [
+   "#Thalapathi",
+   "#Rajinikanth",
+   "#Mammootty",
+   "#ManiRatnam"
+  ],
+  "cover": "THALAPATHI · RAJINI WAS KARNA",
+  "slot": "20:00",
+  "first_comment": "Thalapathi came out on 5 Nov 1991; Ilaiyaraaja did the music and Santosh Sivan the camera."
+ },
+ "slot_reason": "Evening evergreen breakdown at 20:00 (TONIGHT): ties to Mammootty's OM (18:00 update) and Rajinikanth's birthday on Saturday.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 73
+ }
+}

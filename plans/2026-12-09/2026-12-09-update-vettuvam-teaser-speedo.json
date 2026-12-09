@@ -1,0 +1,247 @@
+{
+ "id": "2026-12-09-update-vettuvam-teaser-speedo",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "vettuvam",
+  "new_event": "Pa. Ranjith's Vettuvam (Arya, Sobhita Dhulipala, Dinesh; Neelam Productions) released its teaser on 7 Dec; the film aims at Pongal 2027, no exact date yet (Pinkvilla, Only Kollywood, OTTweek). Its Kannada teaser on Sony Music South had 34.0 lakh views by this morning (the official upload).",
+  "topic": "Vettuvam's teaser is flying, even in Kannada",
+  "facts": [
+   "Teaser out 7 Dec: Arya, Sobhita Dhulipala and Dinesh in a clan war for a throne (Pinkvilla; Only Kollywood)",
+   "Aimed at Pongal 2027, no exact date announced (Pinkvilla; OTTweek)",
+   "Kannada teaser, Sony Music South: 3,402,339 views by 9 Dec morning (the official upload)",
+   "Five languages planned: Tamil, Telugu, Hindi, Malayalam, Kannada (DT Next; NewKerala)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=atudEuJViuU",
+   "https://www.pinkvilla.com/entertainment/south/vettuvam-teaser-arya-sobhita-dhulipala-and-dinesh-embark-on-ultimate-battle-for-a-throne-in-post-apocalyptic-world-1406845",
+   "https://www.onlykollywood.com/vettuvam-teaser-pa-ranjith-unveils-a-dystopian-world-of-power-and-conflict/",
+   "https://ottweek.com/news/vettuvam-teaser-pa-ranjith-arya-sobhita-dhulipala-dinesh-pongal-2027"
+  ],
+  "angle_type": "record",
+  "analysis": "Our own: the news watch measured the Kannada teaser's pace at about 86 times the channel's usual (85.88x). Pongal (14 Jan) is 36 days from today.",
+  "finding": "Vettuvam's Kannada teaser is drawing about 86 times the channel's usual pace (our news watch), with Pongal 36 days away and no date fixed (our count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "The hottest trailer of the week: a Pa. Ranjith world, and it is pulling views in Kannada too.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_night_pulse",
+    "from": 30.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "VETTUVAM TEASER STORM 🔥",
+     "size": 96
+    },
+    {
+     "text": "EVEN THE KANNADA CUT FLIES",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "🔥",
+     "⚔️",
+     "🎬"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "VETTUVAM",
+   "number": {
+    "value": 86,
+    "unit": "X THE USUAL PACE",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "பா ரஞ்சித்தோட வெட்டுவம் டீசர், கன்னடத்துல மட்டுமே பறக்குது.",
+   "voice_tg": "Pa Ranjithoda Vettuvam teaser, Kannadathula mattume parakkudhu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "speedo",
+   "in": "whip",
+   "dur": 6.0,
+   "kicker": "KANNADA TEASER · VIEWS",
+   "value": 34.0,
+   "max": 40,
+   "unit": " L",
+   "money": false,
+   "decimals": 1,
+   "label": "IN 2 DAYS",
+   "note": "86X THE USUAL PACE",
+   "redline": 30,
+   "bg_word": "SPEED",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 3.2,
+     "type": "impact"
+    }
+   ],
+   "voice": "கன்னட டீசருக்கே முப்பத்தி நாலு லட்சம் வியூஸ்.",
+   "voice_tg": "Kannada teaserukke muppaththi naalu latcham views."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "PONGAL 14 JAN · OUR COUNT",
+   "value": 36,
+   "unit": " DAYS",
+   "money": false,
+   "decimals": 0,
+   "land": 1.5,
+   "tag": [
+    "NO EXACT DATE YET"
+   ],
+   "bg_word": "PONGAL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "பொங்கலுக்கு இன்னும் முப்பத்தி ஆறு நாள் தான், தேதி இன்னும் சொல்லல.",
+   "voice_tg": "Pongalukku innum muppaththi aaru naal thaan, thedhi innum sollala."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "VETTUVAM · TEASER STORM",
+   "question": [
+    {
+     "text": "ARYA OR",
+     "size": 130
+    },
+    {
+     "text": "DINESH? ⚔️",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Pa. Ranjith · Neelam Productions",
+   "bg_word": "?",
+   "note": "PONGAL 2027 · 5 LANGUAGES",
+   "voice": "சிம்மாசனம் யாருக்கு, ஆர்யாவுக்கா தினேஷுக்கா?",
+   "voice_tg": "Simmaasanam yaarukku, Aaryaavukkaa Dhineshukkaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Pa. Ranjith's Vettuvam teaser is out: Arya, Sobhita Dhulipala and Dinesh fight over a throne.",
+   "Its Kannada teaser alone had 34 lakh views in about two days, around 86 times the channel's usual pace by our count.",
+   "The film aims at Pongal 2027; the exact date is not out yet.",
+   "Figures: Sony Music South (YouTube), Pinkvilla, Only Kollywood (7-9 Dec).",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "VETTUVAM · TEASER STORM",
+  "slot": "08:30",
+  "first_comment": "Vettuvam is planned in five languages: Tamil, Telugu, Hindi, Malayalam and Kannada (DT Next).",
+  "hashtags": [
+   "#Vettuvam",
+   "#PaRanjith",
+   "#Arya",
+   "#SobhitaDhulipala"
+  ]
+ },
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 9,
+  "original": 7,
+  "total_100": 68
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SONY MUSIC SOUTH · PINKVILLA · 9 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/vettuvam_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Vettuvam"
+   },
+   "credit": "Poster: Neelam Productions",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/arya.jpg",
+   "fetch": {
+    "commons": "person:Arya (actor)"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "First morning slot (TODAY): the hottest story on the news watch (heat 86x, 7 sources); no film is out today, so the hottest same-day story goes first."
+}

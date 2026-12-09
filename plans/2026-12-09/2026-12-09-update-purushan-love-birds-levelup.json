@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-09-update-purushan-love-birds-levelup",
+ "series": "movie-updates",
+ "template": "bulletin",
+ "fps": 30,
+ "length_s": [
+  18,
+  35
+ ],
+ "dateline": "MOVIE UPDATE · 9 DEC 2026",
+ "lead": {
+  "film": "purushan",
+  "new_event": "Saregama Tamil released the 'Love Birds' song promo of Sundar C's Purushan (Vishal, Tamannaah Bhatia, Yogi Babu; music Hiphop Tamizha) on 8 Dec; 6.0 lakh views by this morning (the official upload).",
+  "topic": "Purushan: the Love Birds promo, and Vishal and Sundar C's fourth film",
+  "facts": [
+   "'Love Birds' song promo out 8 Dec on Saregama Tamil, 600,851 views by 9 Dec morning (the official upload)",
+   "Purushan: Sundar C directs Vishal and Tamannaah, music by Hiphop Tamizha (Hollywood Reporter India; IANS)",
+   "Their earlier films: Madha Gaja Raja (released 2025), Aambala (2015), Action (2019); the announced fourth was 'Vishal 36', titled Purushan (Hollywood Reporter India; Wikipedia)"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=5wTJGziVqZE",
+   "https://www.hollywoodreporterindia.com/features/insight/purushan-vishal-sundar-c-reunite-for-new-action-entertainer-also-starring-tamannaah-bhatia",
+   "https://www.hollywoodreporterindia.com/features/insight/vishal-36-the-tamil-actor-to-collaborate-with-sundar-c",
+   "https://en.wikipedia.org/wiki/Madha_Gaja_Raja"
+  ],
+  "angle_type": "momentum",
+  "analysis": "Our own count: Purushan is the fourth Vishal film Sundar C directs (Madha Gaja Raja, Aambala, Action, Purushan; a cameo not counted).",
+  "finding": "Purushan is the 4th film Vishal and Sundar C make together, and the Love Birds promo crossed 6 lakh views in about a day (our count)."
+ },
+ "worth_it": {
+  "fan_opens_because": "A fresh promo with 65x heat on the news watch, and a comedy pair fans know well.",
+  "spoilers": "None.",
+  "voice": "On: our take, the free Microsoft voice."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+25%",
+  "pitch": "-2Hz"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "lib_inikki_original_rise",
+    "from": 61.0,
+    "screen": 0,
+    "mood": "ours, free to use (no approved cover in Drive yet)"
+   }
+  ],
+  "level_db": -10.0,
+  "fade_out": 1.0
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "dur": 4.8,
+   "lines": [
+    {
+     "text": "VISHAL × SUNDAR C LEVEL 4 💥",
+     "size": 96
+    },
+    {
+     "text": "LOVE BIRDS PROMO IS OUT",
+     "size": 72,
+     "color": "#F8C028",
+     "glow": "rgba(248,192,40,.5)"
+    }
+   ],
+   "burst": {
+    "emoji": [
+     "💥",
+     "💘",
+     "🎬"
+    ],
+    "n": 7
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    },
+    {
+     "at": 0.45,
+     "type": "whoosh"
+    },
+    {
+     "at": 0.9,
+     "type": "pop"
+    }
+   ],
+   "hook": "badge",
+   "film_name": "PURUSHAN",
+   "number": {
+    "value": 4,
+    "unit": " FILMS TOGETHER",
+    "money": false,
+    "decimals": 0
+   },
+   "land": 1.5,
+   "voice": "விஷால், சுந்தர் சி, தமன்னா. லவ் பேர்ட்ஸ் ப்ரோமோ வந்தாச்சு.",
+   "voice_tg": "Vishal, Sundar C, Tamannaa. Love Birds promo vandhaachu.",
+   "image": "poster",
+   "still_s": 3,
+   "still_face": 0.6
+  },
+  {
+   "kind": "levelup",
+   "in": "whip",
+   "dur": 6.4,
+   "kicker": "VISHAL × SUNDAR C · FILMS",
+   "name": "PURUSHAN",
+   "level": 4,
+   "label": "FILM TOGETHER",
+   "unlocks": [
+    "MADHA GAJA RAJA",
+    "AAMBALA · ACTION",
+    "PURUSHAN 💘"
+   ],
+   "shout": "LEVEL 4 💥",
+   "color": "#F06090",
+   "bg_word": "LEVEL",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "riser"
+    },
+    {
+     "at": 2.4,
+     "type": "impact"
+    },
+    {
+     "at": 3.6,
+     "type": "pop"
+    }
+   ],
+   "voice": "மதகஜராஜா, ஆம்பள, ஆக்‌ஷன், இப்போ புருஷன். நாலாவது படம்.",
+   "voice_tg": "Madhagajaraja, Aambala, Action, ippo Purushan. Naalaavadhu padam."
+  },
+  {
+   "kind": "number",
+   "in": "push",
+   "dur": 4.4,
+   "kicker": "LOVE BIRDS PROMO · 1 DAY",
+   "value": 6.0,
+   "unit": " L VIEWS",
+   "money": false,
+   "decimals": 1,
+   "land": 1.5,
+   "tag": [
+    "SAREGAMA TAMIL · 8 DEC"
+   ],
+   "bg_word": "PROMO",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.5,
+     "type": "impact"
+    }
+   ],
+   "voice": "ஒரே நாள்ல, ப்ரோமோவுக்கு ஆறு லட்சம் வியூஸ்.",
+   "voice_tg": "Ore naalla, promovukku aaru latcham views."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "dur": 5.6,
+   "sfx": [
+    {
+     "at": 0.95,
+     "type": "pop"
+    }
+   ],
+   "echo": "PURUSHAN · LEVEL 4",
+   "question": [
+    {
+     "text": "FOURTH",
+     "size": 130
+    },
+    {
+     "text": "TIME 💥",
+     "size": 150,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "Vishal · Tamannaah · Sundar C",
+   "bg_word": "?",
+   "note": "MUSIC · HIPHOP TAMIZHA",
+   "voice": "ஆம்பள காம்போ, நாலாவது தடவையும் ஜெயிக்குமா?",
+   "voice_tg": "Aambala combo, naalaavadhu thadavaiyum jeyikkumaa?"
+  }
+ ],
+ "package": {
+  "caption": [
+   "The 'Love Birds' song promo from Sundar C's Purushan is out: Vishal and Tamannaah, music by Hiphop Tamizha.",
+   "It crossed 6 lakh views in about a day. By our count Purushan is the 4th film Vishal and Sundar C make together, after Madha Gaja Raja, Aambala and Action.",
+   "The full song and the release date are still to come.",
+   "Figures: Saregama Tamil (YouTube), The Hollywood Reporter India.",
+   "Photo: Wikimedia Commons"
+  ],
+  "cover": "PURUSHAN · LEVEL 4",
+  "slot": "12:30",
+  "first_comment": "Madha Gaja Raja was shot in 2012-13 but reached cinemas only in January 2025 (Wikipedia).",
+  "hashtags": [
+   "#Purushan",
+   "#Vishal",
+   "#SundarC",
+   "#Tamannaah"
+  ]
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 4,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 64
+ },
+ "backdrop": "ours",
+ "source_line": "SOURCE: SAREGAMA TAMIL · THR INDIA · 9 DEC",
+ "subtitles": true,
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "poster": {
+   "src": "engine/.cache/stills/posters/purushan_poster.jpg",
+   "fetch": {
+    "wiki_poster": "Purushan (film)"
+   },
+   "credit": "Poster: Purushan makers",
+   "fallback": "face"
+  },
+  "face": {
+   "src": "engine/.cache/stills/commons/vishal.jpg",
+   "fetch": {
+    "commons": "person:Vishal (actor)"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "none"
+  }
+ },
+ "style": "clean",
+ "slot_reason": "Afternoon slot (AFTER WORK): a fresh promo from last night, lighter than the morning's news."
+}
