@@ -66,7 +66,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     outdir, notes = OUT / "reels" / rid, []
     os.makedirs(outdir, exist_ok=True)
     from .own_music import swap                             # our own music only (Harish, 30 Nov; AGENT.md 5.4)
-    swapped = swap(plan)
+    swapped = swap(plan, bank=os.sep + "bank" + os.sep in os.path.abspath(str(plan_path)))   # bank: our own scores (10 Dec)
     if swapped:
         with open(plan_path, "w", encoding="utf-8") as f:
             json.dump(plan, f, ensure_ascii=False, indent=1)

@@ -1,5 +1,11 @@
 # Build log (plain words, newest first)
 
+## 10 Dec — Bank and reserve reels: our own ElevenLabs music, never an Instagram song
+Harish: bank and reserve reels still went out with Instagram songs. Cause: Instagram songs stopped only for reels dated 8 Dec
+or later, and the bank reels were made in November. Now the posting day counts, so no reel gets one. A bank or reserve reel
+plays one of our own ElevenLabs scores in its file: chosen at Make, or, for one made earlier, laid under its voice-only copy
+at Post (engine/own_mix.py). One without that copy is skipped; one whose mix fails is held. AGENT.md 5.4; tests/test_bank_music.py.
+
 ## 9 Dec — Breakdowns v3, part 3: Harish's first review
 5 breakdowns a day (08:30, 11:00, 12:30, 15:30, 18:00); no series number on any reel. The first 5 reels were spoken by
 ElevenLabs: the clone's Python could not load (a newer pyarrow needs NumPy 2). Fixed with pinned versions; every reel now
