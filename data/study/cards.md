@@ -2,6 +2,30 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Sathish on Vijay's Rolls-Royce Story😂💥 | #sathish #shorts
+- Channel: World Filmology · views 2,325,394 · 56 s · 2.3 words a second
+- Link: https://www.youtube.com/shorts/11VTx2_cKTc
+- Creator's description: Actor Sathish recalls a memorable incident from the Bairavaa shooting days when Thalapathy Vijay offered him a ride in his newly purchased Rolls-Royce. At a traffic signal, fans recognised Sathish, while he remained unaw
+- Hook: பகிழ்துவிட்டால் ஒரு பிரகடம Mercury
+- Beats: 0s பகிழ்துவிட்டால் ஒரு பிரகடம Mercury… | 5s கேட்டிருந்து ஓர்ந்தது… | 9s பொருட்ரு彞்டங்கள் செய்கினேன்… | 11s ுமகர் அ칠 ஒன்றை கையாதது… | 13s இல்லை நான் ஓய் செடபடρω… | 18s சிங்கனல் எங்காக நிறுத்தும் போது, அவர் கணாடியை… | 35s எனக்கு என்ன சான்க், என்ன ஓடியா, யாரோ… | 43s அப்படி திருப்பி, இன்னொரு அடுச் சிங்லேன்னு எல்லார்…
+- Studied: 2026-12-10 (full text: Drive study/world-filmology/11VTx2_cKTc.txt)
+
+## Steal these 5 things to prepare a treatment note for your film! 
+- Channel: Kadhai Club · views 2,104 (4.5× the channel's median) · 93 s · 1.6 words a second
+- Link: https://www.instagram.com/reel/Dgr9IiPxZLr/
+- Creator's description: Steal these 5 things to prepare a treatment note for your film! (How to do a treatment note, how to do a pitch deck, pitch deck for a script, pitch deck, content creation, how to enter the film industry, cinema, movies,
+- Hook: நீங்க ஒரு Berlin director ஆகணும்னா
+- Beats: 0s நீங்க ஒரு Berlin director ஆகணும்னா… | 8s ஒரு producer approach பண்டு தெரியுங்க,… | 26s 1.இப்பரோச்… | 40s கொப்போம் போல் இதை மீண்டும் வாழ்ந்தோம்,… | 46s நம்மை வழக்காட்டிட்டால் நாஅலிந்தீர் பதடல் வாய்டியைத்தைச் சமாள்வா… | 53s கூள் லைடிங்களாண்ம போல் வாலம் லைடிங்கை லை… | 72s ... refresh of the ender… | 76s Cool, Warm, Desaturated, Vibrant…
+- Studied: 2026-12-10 (full text: Drive study/kadhai-club/18235342087335680.txt)
+
+## Amitabh Mama Wig Secret😂🔥
+- Channel: World Filmology (Instagram) · views 1,326 (1.5× the channel's median) · 43 s · 1.5 words a second
+- Link: https://www.instagram.com/reel/DfcgbIfzUBv/
+- Creator's description: Amitabh Mama Wig Secret😂🔥 Director Sundar C reveals the interesting backstory behind Amitabh Mama’s iconic wig in Kalakalappu, which was originally used for Ilavarasu’s character in Vadivelu’s Nagaram. Since Ilavarasu wa
+- Hook: அது ஒரு சில உணவு கொள்ளபோகிறோம்
+- Beats: 0s அது ஒரு சில உணவு கொள்ளபோகிறோம்… | 2s அவர் கெட்டேன் கு spawn நனமன்… | 4s ரூப்பாக ஷீனைக்க對不對… | 5s ஆனால் ரூப்பாக ஒரு விகைaleயின் கொள்ளபோகிறோம்… | 9s அதில் இருந்த அவச்சக் சின்னது,… | 10s இதற்கு உணர்ச்சியதிலிருக்கென்ற ifruv Mind company… | 12s அதில் movie… | 14s ஆஹா, அந்தப் பத்தில dotted…
+- Studied: 2026-12-10 (full text: Drive study/world-filmology-instagram/18115097714132930.txt)
+
 ## This is what we do on a working Saturday 😂
 - Channel: Kadhai Club · views 1,888 (3.5× the channel's median) · 96 s · 2.3 words a second
 - Link: https://www.instagram.com/reel/DgpobgjRamh/
