@@ -37,7 +37,10 @@ def enabled(r=None):
     off = str(cfg().get("off_from") or "")
     if off:
         from .own_music import day_of
-        return day_of(r) < off
+        from . import status
+        # Harish, 10 Dec: a bank or reserve reel made before that day still got an Instagram song. Now the posting day counts
+        # too: from off_from no reel gets one, whatever day it was made (it plays our own ElevenLabs music in its file).
+        return day_of(r) < off and status.now().strftime("%Y-%m-%d") < off
     return True
 
 

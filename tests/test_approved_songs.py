@@ -7,6 +7,9 @@ import tempfile
 from pathlib import Path
 
 from engine import ig_audio, plancheck
+import datetime as _dt
+from engine import status as _status
+_status.now = lambda: _dt.datetime(2026, 12, 7, 12, 0, tzinfo=_status.IST)   # songs were still on that day (posting day counts since 10 Dec)
 
 failed = 0
 

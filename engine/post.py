@@ -345,7 +345,16 @@ def publish_trial(ig, drive, r, cid, tr, err, stack):
 
 def publish(drive, day, r, ctl, dry=False, forced=False):
     """Upload and publish one made reel. With dry=True: upload, let Instagram process and check it, never publish.
-    A Trial Reel's Drive link stays open until it is published; it is removed when this returns."""
+    A Trial Reel's Drive link stays open until it is published; it is removed when this returns.
+    A bank or reserve reel first gets our own ElevenLabs score in its file (Harish, 10 Dec; engine/own_mix.py)."""
+    from .own_mix import guard
+    r, why = guard(drive, day, r, ctl)
+    if why:
+        if not dry:
+            day.upsert(r["reel_id"], state="held", reason=why)
+        status.alert(drive, "A bank reel was not posted", f"{r['reel_id']}: {why}", "It was held; the next slot carries on.",
+                     "Nothing.", level="warn")
+        return False
     with contextlib.ExitStack() as stack:
         return _publish(drive, day, r, ctl, dry, forced, stack)
 
@@ -515,7 +524,8 @@ def choose(day, bank, now, ctl, early_min=5):
             return r
         kind, sub = pick_filler(day, bank, r.get("slot"), skip=(r["reel_id"],), series=r.get("series"), now=now, for_id=r["reel_id"])
         if kind in ("fresh", "reserve"):
-            day.upsert(sub["reel_id"], post_at=r["post_at"], slot=r.get("slot"), reserve=False, reason=f"Took the slot of {r['reel_id']}.")
+            day.upsert(sub["reel_id"], post_at=r["post_at"], slot=r.get("slot"), reserve=False, reason=f"Took the slot of {r['reel_id']}.",
+                       **({"was_reserve": True} if kind == "reserve" else {}))
             day.upsert(r["reel_id"], state="skipped", reason=(r.get("reason") or "") + (" A reel made today that missed its time took its slot."
                                                                                           if kind == "fresh" else " A reserve took its slot."))
             return day.get(sub["reel_id"])
@@ -524,7 +534,8 @@ def choose(day, bank, now, ctl, early_min=5):
             if ctl.can_post:                  # rehearsal does not use up the bank
                 bank.upsert(b["reel_id"], state="used", used_for=r["reel_id"], used_at=status.now().isoformat(timespec="seconds"))
             fields = {k: v for k, v in b.items() if k not in ("reel_id", "state", "updated", "reason")}
-            day.upsert(b["reel_id"], **fields, post_at=r["post_at"], slot=r.get("slot"), state="ready", reason=f"From the breakdown bank, for {r['reel_id']}.")
+            day.upsert(b["reel_id"], **fields, post_at=r["post_at"], slot=r.get("slot"), state="ready", from_bank=True,
+                       reason=f"From the breakdown bank, for {r['reel_id']}.")
             day.upsert(r["reel_id"], state="skipped", reason=(r.get("reason") or "") + " A bank breakdown took its slot.")
             return day.get(b["reel_id"])
     return fill_empty_slot(day, bank, now, ctl, early_min)
@@ -605,13 +616,14 @@ def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
     fresh.sort(key=lambda x: (x.get("series") != series, x.get("post_at") or ""))
     if fresh:
         return "fresh", fresh[0]
-    reserves = [x for x in ready if x.get("reserve")]
+    from .own_mix import can_fix                       # Harish, 10 Dec: a stand-in reel posts only with our own ElevenLabs music
+    reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True))]
     mine = next((x for x in reserves if x.get("for_slot") in (t, for_id)), None) or \
         next((x for x in reserves if x.get("series") == series or not series), None)     # slot's series unknown: any reserve (made today)
     if mine:
         return "reserve", mine
     b = next((x for x in bank.reels("ready") if x.get("drive_reel") and x["reel_id"] not in skip and long_enough(x) and not repeat(x)
-              and not stale_bank(x, day.date)), None)
+              and not stale_bank(x, day.date) and can_fix(dict(x, from_bank=True))), None)
     if b:
         return "bank", b
     return ("reserve", reserves[0]) if reserves else (None, None)
@@ -648,14 +660,15 @@ def fill_empty_slot(day, bank, now, ctl, early_min=5, late_min=60, times=None):
         why = f"The {t} slot had no plan, so this reel filled it."
         kind, x = pick_filler(day, bank, t, series=ser.get(t), now=now)
         if kind in ("fresh", "reserve"):
-            day.upsert(x["reel_id"], post_at=at.isoformat(), slot=t, reserve=False, reason=why)
+            day.upsert(x["reel_id"], post_at=at.isoformat(), slot=t, reserve=False, reason=why,
+                       **({"was_reserve": True} if kind == "reserve" else {}))
             return day.get(x["reel_id"])
         b = x if kind == "bank" else None
         if b:
             if ctl.can_post:                  # rehearsal does not use up the bank
                 bank.upsert(b["reel_id"], state="used", used_for=f"empty {t} slot", used_at=status.now().isoformat(timespec="seconds"))
             fields = {k: v for k, v in b.items() if k not in ("reel_id", "state", "updated", "reason")}
-            day.upsert(b["reel_id"], **fields, post_at=at.isoformat(), slot=t, state="ready", reason=why + " From the bank.")
+            day.upsert(b["reel_id"], **fields, post_at=at.isoformat(), slot=t, state="ready", from_bank=True, reason=why + " From the bank.")
             return day.get(b["reel_id"])
         print(f"The {t} slot has no plan, no reserve and no bank reel: nothing to post.", file=sys.stderr)
     return None

@@ -34,6 +34,69 @@ def own_tracks():
     return [t for t in _tracks(str(own_cfg().get("list") or "own.json")) if t.get("key") and not t.get("retired")]
 
 
+# Bank and reserve reels (Harish, 10 Dec: "if we need to use the bank reels or reserved reels, we do not post a song from
+# Instagram, we post one from ElevenLabs at the background"). A reel that stands in for a slot plays one of our own
+# ElevenLabs scores in its file: at Make (use_own) and, for a reel made before this rule, at Post (engine/own_mix.py).
+def bank_reserve_own():
+    return bool(own_cfg().get("bank_reserve", True)) and bool(own_tracks())
+
+
+def own_keys():
+    return {t["key"] for t in own_tracks()}
+
+
+def music_keys(music):
+    """The track keys of a made reel's "music" line ("a → b"), or of a plan."""
+    if isinstance(music, dict):
+        return [s.get("track") for s in (music.get("music") or {}).get("sections") or [] if s.get("track")]
+    return [k.strip() for k in str(music or "").split("→") if k.strip() and k.strip() != "none"]
+
+
+def all_own(music):
+    keys = music_keys(music)
+    return bool(keys) and all(k in own_keys() for k in keys)
+
+
+def own_pick(old_key, rid, avoid=()):
+    """One of our own scores for a reel that played `old_key` (same mood first), chosen by the reel id (CLAUDE.md rule 2)."""
+    tracks = own_tracks()
+    pool = [t for t in tracks if t["key"] not in avoid] or tracks
+    old = next((t for n in ("library.json", "trending.json", "covers.json") for t in _tracks(n) if t.get("key") == old_key), None) \
+        or next((t for t in tracks if t["key"] == old_key), {})
+    moods = set(old.get("best") or [])
+    same = [t for t in pool if moods & set(t.get("best") or [])]
+    for p in (same, pool):
+        if p:
+            return sorted(p, key=lambda t: hashlib.sha1(f"{rid}|{old_key}|{t['key']}".encode()).hexdigest())[0]
+    return None
+
+
+def use_own(plan):
+    """A bank or reserve plan: every track that is not one of our own scores becomes one (in place). Returns [(old, new)]."""
+    if not bank_reserve_own():
+        return []
+    rid = str(plan.get("reel_id") or plan.get("id") or "")
+    m = plan.setdefault("music", {})
+    secs = m.get("sections") or []
+    if not secs:
+        t = own_pick("", rid)
+        m["sections"] = [{"screen": 0, "track": t["key"], "from": float(t.get("hook_at") or 0), "why": "our own score (bank/reserve)"}]
+        out = [("none", t["key"])]
+    else:
+        out, used = [], {s.get("track") for s in secs}
+        for sec in secs:
+            old = sec.get("track")
+            if old in own_keys():
+                continue
+            t = own_pick(old, rid, used)
+            sec["track"], sec["from"], sec["why"] = t["key"], float(t.get("hook_at") or 0), "our own score (bank/reserve)"
+            used.add(t["key"])
+            out.append((old or "none", t["key"]))
+    if plan.get("ig_audio"):
+        plan["ig_audio"] = {"none": "our own ElevenLabs score in the file (Harish, 10 Dec: bank and reserve reels)"}
+    return out
+
+
 def own_series(plan_or_series):
     """True when this reel's series plays only our own scores and the library has some."""
     sid = plan_or_series.get("series") if isinstance(plan_or_series, dict) else plan_or_series
@@ -65,9 +128,12 @@ def stand_in(key, rid, avoid=()):
     return (keys[0], 0.0) if keys else (None, 0.0)
 
 
-def swap(plan):
+def swap(plan, bank=False):
     """Replace every trending song in the plan's music with our own track (in place). Returns [(old, new)].
-    From music.covers.from (Harish, 7 Dec) the reel plays one approved instrumental cover instead (use_cover)."""
+    From music.covers.from (Harish, 7 Dec) the reel plays one approved instrumental cover instead (use_cover).
+    A bank or reserve plan (bank=True, or "reserve" in the plan) plays only our own scores (Harish, 10 Dec; use_own)."""
+    if (bank or plan.get("reserve")) and bank_reserve_own():
+        return use_own(plan)
     done = use_cover(plan)
     if done:
         return done
@@ -186,7 +252,7 @@ def day_of(plan_or_id):
 
 def covers_on(plan_or_id=None):
     c = covers_cfg()
-    if isinstance(plan_or_id, dict) and own_series(plan_or_id):   # breakdowns: our own scores only, no covers (9 Dec)
+    if isinstance(plan_or_id, dict) and (own_series(plan_or_id) or (plan_or_id.get("reserve") and bank_reserve_own())):   # breakdowns: our own scores only, no covers (9 Dec)
         return False
     return bool(c.get("enabled")) and day_of(plan_or_id) >= str(c.get("from") or "0000")
 

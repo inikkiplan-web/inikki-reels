@@ -399,6 +399,8 @@ music:
     list: own.json            # data/music/own.json: what was made (key, file, moods, section times)
     folder: own               # Drive music/own/
     series: [film-breakdown, trailer-breakdown]   # these play only our own tracks once the library has some (no covers, no songs)
+    bank_reserve: true        # Harish, 10 Dec: a bank or reserve reel plays only our own scores in its file, never an Instagram song
+                              # (at Make: own_music.use_own; a reel made before: laid under its voice copy at Post, engine/own_mix.py)
     prefer: true              # every series picks our own tracks first when the mood fits
     model: music_v1
     output_format: mp3_44100_192
