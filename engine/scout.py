@@ -21,7 +21,7 @@ from pathlib import Path
 
 import yaml
 
-from .settings import niche_dir
+from .settings import ENGINE, niche_dir
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "out" / "scout.json"
@@ -29,6 +29,7 @@ ROUND = (5, 10, 15, 20, 25, 30, 35, 40, 50)
 # The rank of each topic type: the rarer and the more dated the reason, the higher (a birthday beats a weekly release).
 WEIGHT = {"birthday": 90, "anniversary": 85, "new_trailer": 80, "ott_drop": 75, "new_release": 70,
           "trending_again": 65, "round_year": 55}
+RISK = ENGINE.get("originality_risk") or {}
 UA = "inikki-reels-scout/1.0 (breakdown topics; no personal data)"
 
 
@@ -46,6 +47,14 @@ def _json(p, default):
 def _key(name):
     from .history import film_key
     return film_key(name)
+
+
+def _risk(t, day):
+    try:
+        from . import origrisk
+        return origrisk.topic_risk(t.get("topic", ""), t.get("film", ""), day.isoformat())
+    except Exception:   # noqa: BLE001  fail soft
+        return 0, []
 
 
 def taken(today):
@@ -175,7 +184,7 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
     if not offline:
         found += trending(day, titles, fetch)
     block = taken(day.isoformat())
-    out, seen = [], set()
+    out, seen, skipped = [], set(), []
     for t in found:
         k = _key(t.get("film") or t["topic"])
         if t.get("film") and k in block:
@@ -184,10 +193,17 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
             continue
         seen.add((t["type"], k))
         rank = WEIGHT.get(t["type"], 50) - 4 * max(0, t.get("in_days", 0) or 0) - (15 if t.get("confirmed") is False else 0)
+        risk, why = _risk(t, day)              # Harish, 10 Dec: mainstream topics get flagged as unoriginal (AGENT.md 5.10 #21)
+        if risk >= int(RISK.get("scout_skip_at", 45)):
+            skipped.append(f"{t['topic']} (risk {risk}: {'; '.join(why)})")
+            continue
+        if risk >= int(RISK.get("scout_warn_at", 15)):
+            t = {**t, "risk": risk, "why": t["why"] + f"; flag risk {risk}: rare frames only, never the star's iconic moment"}
+            rank -= risk // 2
         out.append({**t, "rank": rank})
     out.sort(key=lambda t: -t["rank"])
     res = {"date": day.isoformat(), "topics": out[:12], "trailers_seen": sorted(set(prev.get("trailers_seen") or []) | set(films_now)),
-           "wiki_titles": titles, "made": dt.datetime.now().strftime("%Y-%m-%d %H:%M")}
+           "skipped_risk": skipped, "wiki_titles": titles, "made": dt.datetime.now().strftime("%Y-%m-%d %H:%M")}
     if save:
         OUT.parent.mkdir(parents=True, exist_ok=True)
         OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -202,6 +218,8 @@ def brief_lines(date=None, n=8):
     L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, each topic type at most twice a day)"]
     for t in res["topics"][:n]:
         L.append(f"- [{t['type']}] {t['topic']}: {t['why']}")
+    if res.get("skipped_risk"):
+        L.append("- Skipped, too mainstream to stay original (AGENT.md 5.10 #21): " + "; ".join(res["skipped_risk"][:4]))
     return L
 
 

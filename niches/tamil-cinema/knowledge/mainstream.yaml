@@ -1,0 +1,37 @@
+# The most reposted names and films (Harish, 10 Dec: the Padayappa reel was flagged as unoriginal; AGENT.md 5.10 #21).
+# Their trailer frames, stills and stories are on thousands of pages, so a reel about them starts with a high flag risk.
+# engine/origrisk.py reads this file. Edit freely: add a star or film that keeps getting flagged, remove one that never does.
+stars:                        # name: the words that mean this star in a plan (regex, case ignored)
+  Rajinikanth: '\brajini(kanth)?\b|\bthalaivar\b|\bsuperstar\b'
+  Vijay: '(?<!star )\bvijay\b(?!\s*(sethupathi|antony|tv|television|deverakonda|yesudas|varma|milton|chander))|\bthalapathy\b'
+  Ajith Kumar: '\bajith\b|\bthala\b'
+  Kamal Haasan: '\bkamal\b|\bulaganayagan\b'
+  Suriya: '\bsuriya\b'
+  Dhanush: '\bdhanush\b'
+films:                        # the films whose frames and stories every fan page has posted: film: its star ("" for none on the list)
+  Baashha: "Rajinikanth"
+  Padayappa: "Rajinikanth"
+  Muthu: "Rajinikanth"
+  Annamalai: "Rajinikanth"
+  Sivaji: "Rajinikanth"
+  Enthiran: "Rajinikanth"
+  Thalapathi: "Rajinikanth"
+  Jailer: "Rajinikanth"
+  Vettaiyan: "Rajinikanth"
+  Coolie: "Rajinikanth"
+  Nayakan: "Kamal Haasan"
+  Vikram: "Kamal Haasan"
+  Ghilli: "Vijay"
+  Thuppakki: "Vijay"
+  Mersal: "Vijay"
+  Master: "Vijay"
+  Leo: "Vijay"
+  Jana Nayagan: "Vijay"
+  Billa: "Ajith Kumar"
+  Mankatha: "Ajith Kumar"
+  Vaali: "Ajith Kumar"
+  Vada Chennai: "Dhanush"
+  Asuran: "Dhanush"
+  Kaithi: ""
+  Soorarai Pottru: "Suriya"
+  Ghajini: "Suriya"

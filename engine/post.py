@@ -593,7 +593,10 @@ def stale_bank(x, date=None):
         from . import plancheck
         p = json.loads(f.read_text(encoding="utf-8"))
         rid = (date or today()) + str(p.get("id") or x["reel_id"])[10:]
-        return bool(plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid))
+        if plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid):
+            return True
+        from . import origrisk                # Harish, 10 Dec: a mainstream bank reel in its star's hot week waits (AGENT.md 5.10 #21)
+        return bool(origrisk.check({**p, "id": rid}, rid))
     except Exception:
         return True
 

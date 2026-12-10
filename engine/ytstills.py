@@ -59,7 +59,8 @@ def find(film, year=""):
             if off and not any(o in ch or o.replace(" ", "") in ch.replace(" ", "") for o in off):
                 continue
             seen.add(vid)
-            out.append({"id": vid, "title": e.get("title", ""), "channel": e.get("channel") or e.get("uploader") or ""})
+            out.append({"id": vid, "title": e.get("title", ""), "channel": e.get("channel") or e.get("uploader") or "",
+                        "views": int(e.get("view_count") or 0)})   # the plan copies it to the asset (originality risk, AGENT.md 5.10 #21)
         if len(out) >= int(CFG["max_videos"]):
             break
     return out[:int(CFG["max_videos"])]
@@ -81,14 +82,16 @@ def stills(drive, film, year=""):
             except Exception:
                 continue                                  # older videos have no maxres frames
             items.append({"n": len(items) + 1, "file": name, "account": v["channel"], "post": f"https://www.youtube.com/watch?v={v['id']}",
-                          "date": "", "kind": "youtube frame", "caption": v["title"][:90], "youtube": v["id"], "frame": fr})
+                          "date": "", "kind": "youtube frame", "caption": v["title"][:90], "youtube": v["id"], "frame": fr,
+                          "views": v.get("views", 0)})
     if not items:
         raise RuntimeError(f"no frames for {film}")
     sheet = f"{_safe(film)} - youtube.jpg"
     stills_grid(items, str(folder), str(WORK / "sheets" / sheet))
     entry = {"film": film, "kind": "stills", "source": "youtube", "folder": f"clip-library/stills/{_safe(film)} - youtube", "sheet": sheet,
              "stills": items, "fetched": status.stamp(),
-             "use": 'a frame as {"src": "engine/.cache/stills/<film>/<youtube>_<frame>.jpg", "fetch": {"youtube": <youtube>, "frame": <frame>}}'}
+             "use": 'a frame as {"src": "engine/.cache/stills/<film>/<youtube>_<frame>.jpg", "fetch": {"youtube": <youtube>, "frame": <frame>}, '
+                    '"views": <views>, "shows": "<what is in it>"}'}
     if drive is not None:
         for it in items:
             drive.upload(str(folder / it["file"]), entry["folder"], name=it["file"])
