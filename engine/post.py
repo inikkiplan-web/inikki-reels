@@ -630,7 +630,10 @@ def stale_bank(x, date=None):
         rid = (date or today()) + str(p.get("id") or x["reel_id"])[10:]
         if plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid):
             return True
-        return closeup_cover(x, date or today())  # Boss, 11 Dec: a bank breakdown whose cover is a film close-up never posts
+        if closeup_cover(x, date or today()):     # Boss, 11 Dec: a bank breakdown whose cover is a film close-up never posts
+            return True
+        from . import origrisk                # Harish, 10 Dec: a mainstream bank reel in its star's hot week waits (AGENT.md 5.10 #22)
+        return bool(origrisk.check({**p, "id": rid}, rid))
     except Exception:
         return True
 

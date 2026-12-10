@@ -69,6 +69,14 @@ was the cause: a label went to a fixed spot that did not know where the heading 
 label steps aside (templates/_shared/runtime.js textBox, clearSpot, pill keep), the web ring sits lower under a heading,
 a detail heading shares its row with its count, and a chain card is wide enough for its words. Scanned 76 breakdown plans
 frame by frame: 9 had words on words before, none after. AGENT.md 6 (No words on words).
+## 10 Dec — Originality risk: mainstream topics with reposted frames are skipped before the script
+Harish: the Padayappa breakdown was flagged "may not be original"; the other four of the day were not. Same voice, music
+and look on all five. The difference: Rajinikanth in his birthday week, his most reposted film, and five YouTube auto
+frames of his iconic moments; Muthu and Thalapathi that week, with 1-2 frames, were not flagged. New engine/origrisk.py
+scores every topic out of 100 (star, film, hot week, frames, story; config `originality_risk`, knowledge/mainstream.yaml).
+The scout skips or marks risky topics; the plan check (planning, Make, render) refuses 60+, and rare frames only from 40;
+Post skips a risky bank reel. YouTube frames now record their views. Of 57 past breakdowns only Padayappa is refused.
+AGENT.md 5.10 #21; tests/test_origrisk.py.
 
 ## 10 Dec — Bank and reserve reels: our own ElevenLabs music, never an Instagram song
 Harish: bank and reserve reels still went out with Instagram songs. Cause: Instagram songs stopped only for reels dated 8 Dec
