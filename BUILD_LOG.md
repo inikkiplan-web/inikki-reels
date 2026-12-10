@@ -76,6 +76,8 @@ frames of his iconic moments; Muthu and Thalapathi that week, with 1-2 frames, w
 scores every topic out of 100 (star, film, hot week, frames, story; config `originality_risk`, knowledge/mainstream.yaml).
 The scout skips or marks risky topics; the plan check (planning, Make, render) refuses 60+, and rare frames only from 40;
 Post skips a risky bank reel. YouTube frames now record their views. Of 57 past breakdowns only Padayappa is refused.
+Harish, later: bank and reserve reels too. Post scores every reel again on its posting day (planned, reserve, late or
+bank); a risky one, or one without a plan file, never posts. 9 of 22 bank breakdowns are kept back.
 AGENT.md 5.10 #21; tests/test_origrisk.py.
 
 ## 10 Dec — Bank and reserve reels: our own ElevenLabs music, never an Instagram song

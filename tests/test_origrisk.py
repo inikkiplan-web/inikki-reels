@@ -49,4 +49,11 @@ for a in m["assets"].values():
 t("the same topic with the star's iconic frames is refused", O.check(m))
 p = copy.deepcopy(pad11); p["reference"] = True
 t("reference plans are not checked", not O.check(p))
+# posting (Harish, 10 Dec: bank and reserve reels too, aim for zero flags)
+from engine import post
+t("a mainstream bank reel is not posted from 11 Dec", post.stale_bank({"reel_id": "2026-12-09-breakdown-enthiran-first-cast-kamal"}, "2026-12-11"))
+t("a small-film bank reel still posts", not post.stale_bank({"reel_id": "2026-11-14-breakdown-maharaja"}, "2026-12-11"))
+t("a reel with no plan file is not posted from 11 Dec", post.unoriginal({"reel_id": "2026-12-11-breakdown-nowhere"}, "2026-12-11"))
+t("before 11 Dec the old rule stands", not post.unoriginal({"reel_id": "2026-12-11-breakdown-nowhere"}, "2026-12-10"))
+t("a planned reel is checked on its posting day", post.unoriginal({"reel_id": "2026-12-10-breakdown-padayappa-two-intervals"}, "2026-12-11"))
 sys.exit(0 if ok else 1)

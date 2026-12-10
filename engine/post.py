@@ -539,6 +539,9 @@ def choose(day, bank, now, ctl, early_min=5):
         if r.get("state") == "ready" and closeup_cover(r, day.date):     # Boss, 12 Dec: no close-up cover ever posts
             day.upsert(r["reel_id"], state="held", reason=CLOSEUP_HELD)
             r = day.get(r["reel_id"])
+        if r.get("state") == "ready" and unoriginal(r, day.date):     # the last check before posting (AGENT.md 5.10 #22)
+            day.upsert(r["reel_id"], state="held", reason="Originality risk too high for today (AGENT.md 5.10 #22): a stand-in posts.")
+            r = day.get(r["reel_id"])
         if r.get("state") == "ready":
             return r
         kind, sub = pick_filler(day, bank, r.get("slot"), skip=(r["reel_id"],), series=r.get("series"), now=now, for_id=r["reel_id"])
@@ -615,13 +618,33 @@ def closeup_cover(x, date=None):
         return False
 
 
+def unoriginal(x, date=None):
+    """Harish, 10 Dec ("aim for 0 unoriginal content flags"; AGENT.md 5.10 #22): every reel, planned, reserve or bank, is
+    scored for originality risk on the day it would post (its star's birthday week counts then). A reel whose plan file
+    cannot be found is not posted from `originality_risk.since`: unseen is not safe."""
+    from . import origrisk
+    day = str(date or today())
+    if day < str(origrisk.CFG.get("since", "9999")):
+        return False
+    rid = str(x.get("reel_id") or "")
+    f = next((g for g in (ROOT / "plans" / "bank" / f"{rid}.json", ROOT / "plans" / rid[:10] / f"{rid}.json") if g.exists()), None)
+    if f is None:
+        return True
+    try:
+        p = json.loads(f.read_text(encoding="utf-8"))
+        rid2 = day + str(p.get("id") or rid)[10:]
+        return bool(origrisk.check({**p, "id": rid2}, rid2))
+    except Exception:
+        return True
+
+
 def stale_bank(x, date=None):
     """A bank reel made before the stay-green rules (Harish, 3 Dec: YouTube thumbnails, "send this", "comment 1, 2 or 3")
     never posts: its plan is checked as if planned today (plancheck.check_stay_green). Fail soft: a reel with no plan
     file here (an older bank entry) is judged by its made reel's own checks, as before."""
     f = ROOT / "plans" / "bank" / f"{x['reel_id']}.json"
     if not f.exists():
-        return False
+        return unoriginal(x, date)            # no plan to check: held from the originality rule's start (Harish, 10 Dec)
     if x.get("hash") and x["hash"] != hashlib.md5(f.read_bytes()).hexdigest()[:12]:
         return True                           # made from an older plan (make.plan_hash): wait for the remake
     try:
@@ -651,13 +674,14 @@ def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
                 late = not x.get("reserve") and x.get("post_at") and dt.datetime.fromisoformat(x["post_at"]) < now - dt.timedelta(hours=3)
             except ValueError:
                 late = False
-            if late and not closeup_cover(x, day.date):
+            if late and not closeup_cover(x, day.date) and not unoriginal(x, day.date):
                 fresh.append(x)
     fresh.sort(key=lambda x: (x.get("series") != series, x.get("post_at") or ""))
     if fresh:
         return "fresh", fresh[0]
     from .own_mix import can_fix                       # Harish, 10 Dec: a stand-in reel posts only with our own ElevenLabs music
-    reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True)) and not closeup_cover(x, day.date)]
+    reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True)) and not closeup_cover(x, day.date)
+                and not unoriginal(x, day.date)]
     mine = next((x for x in reserves if x.get("for_slot") in (t, for_id)), None) or \
         next((x for x in reserves if x.get("series") == series or not series), None)     # slot's series unknown: any reserve (made today)
     if mine:
