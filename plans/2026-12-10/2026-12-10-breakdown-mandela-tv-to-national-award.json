@@ -1,0 +1,529 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-10-breakdown-mandela-tv-to-national-award",
+ "design": "forest",
+ "lead": {
+  "topic": "Mandela at 5: the film that never ran in a theatre won two National Awards",
+  "angle": "hidden_details",
+  "point": "Yogi Babu's Mandela never ran in a theatre: it premiered on Star Vijay TV in April 2021, and still won two National Awards.",
+  "insight": "Mandela (2021), Madonne Ashwin's debut, stars Yogi Babu as a barber named Smile whose single vote decides a split village's election; at the post office he is given the name Nelson Mandela for his ID. YNOT Studios released it straight on Star Vijay on 4 April 2021, then on Netflix. At the 68th National Film Awards (22 July 2022) it won Best Debut Film of a Director and Best Screenplay (Dialogue).",
+  "why_now": "Mandela turns 5 this year; the scout lists it as a round-year film, and Yogi Babu marked its five years.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mandela_(2021_film) (plot: the barber Smile, the post office name, the two factions; direct release on Star Vijay 4 April 2021, then Netflix; 68th National Film Awards: Best Debut Film of a Director, Best Screenplay (Dialogue))",
+   "https://www.dtnext.in/entertainment/cinema/yogi-babu-thanks-makers-of-national-award-winning-film-mandela-as-film-completes-five-years-828893 (National Award winning film, five years; released on OTT, not in theatres)",
+   "https://www.sacnilk.com/news/Tamil_Film_Industry_Rocks_68th_National_Film_Awards_2020 (68th National Film Awards: Mandela, Madonne Ashwin, Best Debut Director and Best Dialogue)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, DT Next, Sacnilk)"
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/mandela/ES1Oz7cW11M_maxres3.jpg",
+   "fetch": {
+    "youtube": "ES1Oz7cW11M",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "Yogi Babu as the barber under his banyan tree, with Kirudha"
+  },
+  "s2": {
+   "src": "engine/.cache/stills/mandela/8lyWKvsy5Us_maxres1.jpg",
+   "fetch": {
+    "youtube": "8lyWKvsy5Us",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    0.82,
+    0.74
+   ],
+   "shows": "one faction's leader arguing in the village crowd (crop cuts the streaming logo and title tag)"
+  },
+  "s3": {
+   "src": "engine/.cache/stills/mandela/ES1Oz7cW11M_maxres1.jpg",
+   "fetch": {
+    "youtube": "ES1Oz7cW11M",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "the village men marching, the election crowd"
+  },
+  "s4": {
+   "src": "engine/.cache/stills/mandela/ES1Oz7cW11M_maxres2.jpg",
+   "fetch": {
+    "youtube": "ES1Oz7cW11M",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "the village crowd around a leader"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "MANDELA",
+   "type": "NEVER RAN IN A THEATRE",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "மண்டேலா, தியேட்டர்ல ஓடவே இல்ல.",
+   "voice_tg": "Mandela, theatre-la odave illa.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "ONE VILLAGE, ONE BALLOT",
+   "ground": "map",
+   "props": [
+    {
+     "id": "north",
+     "icon": "crowd",
+     "x": 0.18,
+     "y": 0.6,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "கிராமம்,"
+     },
+     "enter": "slide",
+     "label": "NORTH SIDE",
+     "label_at": "below"
+    },
+    {
+     "id": "south",
+     "icon": "crowd",
+     "x": 0.82,
+     "y": 0.6,
+     "size": 0.9,
+     "color": "second",
+     "flip": true,
+     "cue": {
+      "word": "கூட்டம்."
+     },
+     "enter": "slide",
+     "label": "SOUTH SIDE",
+     "label_at": "below"
+    },
+    {
+     "id": "vote",
+     "icon": "check",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 0.7,
+     "color": "accent",
+     "cue": {
+      "word": "ஓட்டு"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "வேணும்,"
+       }
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "icon": "person",
+     "x": 0.5,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "பார்பர்"
+     },
+     "enter": "pop",
+     "label": "THE BARBER",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "பார்பர்"
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "north",
+     "to": "barber",
+     "cue": {
+      "word": "பார்பர்"
+     },
+     "style": "string"
+    },
+    {
+     "from": "south",
+     "to": "barber",
+     "cue": {
+      "word": "பார்பர்"
+     },
+     "style": "string"
+    }
+   ],
+   "voice": "ஒரு கிராமம், ரெண்டு கூட்டம். ஜெயிக்க ஒரே ஒரு ஓட்டு வேணும், ஒரு பார்பர் ஓட்டு.",
+   "voice_tg": "Oru gramam, rendu kootam. Jeikka ore oru ottu venum, oru barber ottu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஓட்டு"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "பார்பர்"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05,
+   "backdrop": "s2"
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "image": "s1",
+   "spot": {
+    "x": 0.25,
+    "y": 0.35
+   },
+   "zoom": 1.5,
+   "cue": {
+    "word": "ஸ்மைல்."
+   },
+   "label": "NELSON MANDELA",
+   "label_cue": {
+    "word": "புது"
+   },
+   "heading": "HIS NEW NAME",
+   "voice": "பேரு ஸ்மைல். போஸ்ட் ஆபீஸ்ல புது பேரு: நெல்சன் மண்டேலா.",
+   "voice_tg": "Peru Smile. Post office-la pudhu peru: Nelson Mandela.",
+   "sfx": [
+    {
+     "at": {
+      "word": "புது"
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "STRAIGHT TO TV",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "ticket",
+     "icon": "ticket",
+     "x": 0.25,
+     "y": 0.5,
+     "size": 1.0,
+     "color": "white",
+     "cue": {
+      "word": "தியேட்டருக்கு"
+     },
+     "enter": "pop",
+     "label": "THEATRE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "cross",
+       "cue": {
+        "word": "பதிலா,"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tv",
+     "icon": "screen",
+     "x": 0.68,
+     "y": 0.48,
+     "size": 1.3,
+     "color": "accent",
+     "cue": {
+      "word": "டிவில"
+     },
+     "enter": "drop",
+     "label": "STAR VIJAY",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "விஜய்"
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "ticket",
+     "to": "tv",
+     "cue": {
+      "word": "நேரா"
+     },
+     "style": "arrow"
+    }
+   ],
+   "slam_text": "4 APRIL 2021",
+   "slam_cue": {
+    "word": "ஏப்ரல்"
+   },
+   "voice": "2021-ல, தியேட்டருக்கு பதிலா, நேரா டிவில வந்துச்சு: விஜய் டிவி, ஏப்ரல் 4.",
+   "voice_tg": "2021-la, theatre-ku badhila, nera TV-la vandhuchu: Vijay TV, April 4.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பதிலா,"
+     },
+     "type": "glitch"
+    },
+    {
+     "at": {
+      "word": "ஏப்ரல்"
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05,
+   "backdrop": "s3"
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "2 NATIONAL AWARDS",
+   "center": {
+    "label": "MANDELA",
+    "sub": "TV PREMIERE",
+    "image": "s1"
+   },
+   "clues": [
+    {
+     "label": "68TH AWARDS",
+     "sub": "JULY 2022",
+     "cue": {
+      "word": "வருஷம்,"
+     }
+    },
+    {
+     "label": "DEBUT DIRECTOR",
+     "sub": "MADONNE ASHWIN",
+     "cue": {
+      "word": "டெபுட்"
+     }
+    },
+    {
+     "label": "BEST DIALOGUE",
+     "sub": "MADONNE ASHWIN",
+     "cue": {
+      "word": "டயலாக்."
+     }
+    }
+   ],
+   "slam_text": "TV FILM, NATIONAL WINNER",
+   "slam_cue": {
+    "word": "நேஷனல்"
+   },
+   "voice": "அடுத்த வருஷம், ரெண்டு நேஷனல் அவார்டு: பெஸ்ட் டெபுட் டைரக்டர், பெஸ்ட் டயலாக்.",
+   "voice_tg": "Adutha varusham, rendu National Award: best debut director, best dialogue.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நேஷனல்"
+     },
+     "type": "riser"
+    },
+    {
+     "at": {
+      "word": "டயலாக்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s4",
+   "voice": "பார்பர் கதை, இப்போ வரலாறு.",
+   "voice_tg": "Barber kadhai, ippo varalaaru.",
+   "echo": "MANDELA · NEVER RAN IN A THEATRE",
+   "question": [
+    {
+     "text": "NO THEATRE",
+     "size": 120
+    },
+    {
+     "text": "2 NATIONAL AWARDS",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE HERO WHO WASN'T IN THE SCRIPT · 11 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_folk_village",
+    "from": 0,
+    "mood": "confident village folk · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_folk_village",
+    "from": 28,
+    "mood": "turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_folk_village",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); a village folk bed for a village election story; hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Mandela skipped theatres for a TV premiere and still won two National Awards; Yogi Babu's barber gets his name at a post office.",
+  "stop": "A Tamil film that never ran a single day in a theatre.",
+  "why_now": "Mandela turns 5 this year.",
+  "send_to": "The friend who says TV premieres are only for small films.",
+  "best_angle": "Yes: many saw it on TV or Netflix; few know it went on to win two National Awards."
+ },
+ "package": {
+  "caption": [
+   "Yogi Babu's Mandela never ran a single day in a theatre. It premiered straight on Star Vijay on 4 April 2021, then streamed on Netflix.",
+   "A barber called Smile gets a new name at the post office, Nelson Mandela, and his single ballot decides a split village. The next year it won two National Awards: Best Debut Film of a Director for Madonne Ashwin, and Best Dialogue.",
+   "The detail you missed, in every Tamil film.",
+   "Did you first watch Mandela on TV or on Netflix?",
+   "Sources: Wikipedia, DT Next, Sacnilk."
+  ],
+  "hashtags": [
+   "#Mandela",
+   "#YogiBabu",
+   "#MadonneAshwin",
+   "#NationalAward",
+   "#TamilCinema"
+  ],
+  "cover": "MANDELA: NO THEATRE",
+  "slot": "08:30",
+  "first_comment": "Madonne Ashwin's next film was Maaveeran (2023) with Sivakarthikeyan."
+ },
+ "slot_reason": "Breakdowns v3: five daylight slots, all evergreen today; the lightest, most shareable story opens the morning (TODAY / THIS WEEK hour).",
+ "ig_audio": {
+  "none": "cover"
+ },
+ "v3": {
+  "signature": "A barber caught between two village crowds on a map, then an evidence board that pins two National Awards on a TV film.",
+  "question": {
+   "screen": 1,
+   "text": "How did a film that never ran in a theatre end up winning?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "THE HERO WHO WASN'T IN THE SCRIPT · 11 AM",
+  "comment_q": "Did you first watch Mandela on TV or on Netflix?",
+  "loop": true,
+  "labels": {
+   "topic_type": "anniversary",
+   "hook_style": "contrast",
+   "story_shape": "reveal_at_end",
+   "ending_type": "reveal_line",
+   "visual_idea": "barber_between_two_crowds"
+  }
+ },
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 8,
+  "loop": 7,
+  "timely": 7,
+  "original": 8,
+  "total_100": 73
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-10-breakdown-padayappa-two-intervals",
+ "design": "royal",
+ "lead": {
+  "topic": "Padayappa almost had two intervals, until Kamal Haasan watched the uncut film",
+  "angle": "editing",
+  "point": "Padayappa's first cut was so long that Rajinikanth wanted two intervals; Kamal Haasan watched it and said no: trim it without hurting the story.",
+  "insight": "Padayappa (1999), produced by Rajinikanth's own Arunachala Cine Creations, first ran far too long. Rather than cut it, Rajinikanth suggested two intervals (Kalki magazine, March 1999). He screened the uncut film for Kamal Haasan, who told him not to go for two intervals and to edit it without disturbing the story; K. S. Ravikumar and editor Thanigachalam trimmed it to a single-interval film, which became Tamil cinema's highest-grossing film at the time. Reported reel counts differ (19 or 22 at first; 14 or 16 at the end), so the reel shows no reel numbers.",
+  "why_now": "Rajinikanth's birthday is on Saturday 12 Dec; Padayappa was re-released on his birthday last year (12 Dec 2025).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Padayappa (first cut too long; Rajinikanth suggested two intervals; Kamal Haasan watched the uncut film and said no; edited without disturbing the story; highest-grossing Tamil film at that point; re-released 12 Dec 2025)",
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/movie-milestone-20-years-of-rajinikanths-padayappa/articleshow/68795621.cms (Times of India, 10 Apr 2019: Kamal Haasan's advice, the trim)",
+   "https://archive.org/details/kalki1999-03-21/page/n97/mode/2up (Kalki, 21 Mar 1999, p. 96: 'Padayappa gets trimmed', the two-interval idea)",
+   "https://www.asianetnews.com/entertainment-news/the-original-cut-of-tamil-movie-padayappa-had-22-reels-then-rajinikanth-seeks-the-help-of-kamal-haasan-nsn-s5fnft (Asianet News: the long original cut; Rajinikanth asked Kamal Haasan to watch it and give his opinion)",
+   "https://www.moviecrow.com/News/26201/21-years-of-padayappa---the-interesting-facts-behind-the-biggest-blockbuster (MovieCrow, 2020: the film came down to one interval; the story idea was Rajinikanth's)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, The Times of India, Kalki, Asianet News, MovieCrow)"
+ },
+ "assets": {
+  "s1": {
+   "src": "engine/.cache/stills/padayappa/8U9t5xMElN0_maxres1.jpg",
+   "fetch": {
+    "youtube": "8U9t5xMElN0",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "Rajinikanth as Padayappa, close-up"
+  },
+  "s2": {
+   "src": "engine/.cache/stills/padayappa/eztSH-C478I_maxres3.jpg",
+   "fetch": {
+    "youtube": "eztSH-C478I",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "the grand dance hall scene: the scale of the film"
+  },
+  "s3": {
+   "src": "engine/.cache/stills/padayappa/8U9t5xMElN0_maxres3.jpg",
+   "fetch": {
+    "youtube": "8U9t5xMElN0",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "the older, bearded Padayappa"
+  },
+  "s4": {
+   "src": "engine/.cache/stills/padayappa/l8XECifgUjc_maxres1.jpg",
+   "fetch": {
+    "youtube": "l8XECifgUjc",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.1,
+    0.12,
+    0.8,
+    0.76
+   ],
+   "shows": "Padayappa's pointing pose (crop cuts the channel logo)"
+  },
+  "s5": {
+   "src": "engine/.cache/stills/padayappa/eztSH-C478I_maxres2.jpg",
+   "fetch": {
+    "youtube": "eztSH-C478I",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    0.75,
+    0.76
+   ],
+   "shows": "young Padayappa in the white jacket (crop cuts the channel logo and watermark)"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "s1",
+   "film": "PADAYAPPA",
+   "type": "IT ALMOST HAD 2 INTERVALS",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "படையப்பாவுக்கு ரெண்டு இன்டர்வல் இருந்திருக்கும்.",
+   "voice_tg": "Padayappa-vukku rendu interval irundhirukkum.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "heading": "THE FIRST CUT, 1999",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "reels",
+     "icon": "film",
+     "x": 0.12,
+     "y": 0.32,
+     "size": 0.6,
+     "count": 5,
+     "gap": 0.18,
+     "color": "accent",
+     "cue": {
+      "word": "கட்"
+     },
+     "enter": "slide",
+     "label": "FIRST CUT",
+     "label_at": "above",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "நீளம்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "knife",
+     "icon": "knife",
+     "x": 0.45,
+     "y": 0.62,
+     "size": 0.7,
+     "color": "white",
+     "cue": {
+      "word": "வெட்ட"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "fade",
+       "cue": {
+        "word": "மனசில்ல."
+       }
+      }
+     ]
+    },
+    {
+     "id": "rajini",
+     "icon": "person",
+     "x": 0.78,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "புரொடியூசர்"
+     },
+     "enter": "pop",
+     "label": "PRODUCER: RAJINI",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "மனசில்ல."
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "TOO LONG",
+   "slam_cue": {
+    "word": "நீளம்."
+   },
+   "voice": "1999. முதல் கட் ரொம்ப நீளம். புரொடியூசர் ரஜினிக்கு, வெட்ட மனசில்ல.",
+   "voice_tg": "1999. Mudhal cut romba neelam. Producer Rajini-kku, vetta manasilla.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நீளம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05,
+   "backdrop": "s2"
+  },
+  {
+   "kind": "layers",
+   "in": "push",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "HIS IDEA",
+   "layers": [
+    {
+     "label": "PART 1",
+     "sub": "INTERVAL",
+     "cue": {
+      "word": "ஐடியா:"
+     }
+    },
+    {
+     "label": "PART 2",
+     "sub": "INTERVAL",
+     "cue": {
+      "word": "ரெண்டு"
+     }
+    },
+    {
+     "label": "PART 3",
+     "sub": "THE END",
+     "cue": {
+      "word": "மூணு"
+     }
+    }
+   ],
+   "split_cue": {
+    "word": "ஓடும்."
+   },
+   "slam_text": "2 INTERVALS",
+   "slam_cue": {
+    "word": "இன்டர்வல்."
+   },
+   "voice": "அவர் ஐடியா: ரெண்டு இன்டர்வல். படம் மூணு பார்ட்டா ஓடும்.",
+   "voice_tg": "Avar idea: rendu interval. Padam moonu part-aa odum.",
+   "sfx": [
+    {
+     "at": {
+      "word": "இன்டர்வல்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "wipe",
+   "src": [
+    0,
+    1,
+    3
+   ],
+   "heading": "A PRIVATE SCREENING",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "proj",
+     "icon": "film",
+     "x": 0.14,
+     "y": 0.55,
+     "size": 0.8,
+     "color": "white",
+     "cue": {
+      "word": "அன்கட்"
+     },
+     "enter": "pop",
+     "label": "UNCUT FILM",
+     "label_at": "below"
+    },
+    {
+     "id": "screen",
+     "icon": "screen",
+     "x": 0.52,
+     "y": 0.38,
+     "size": 1.2,
+     "color": "accent",
+     "cue": {
+      "word": "படத்த"
+     },
+     "enter": "rise",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "போட்டு"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kamal",
+     "icon": "person",
+     "x": 0.84,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "second",
+     "flip": true,
+     "cue": {
+      "word": "கமல்"
+     },
+     "enter": "pop",
+     "label": "KAMAL HAASAN",
+     "label_at": "below"
+    }
+   ],
+   "links": [
+    {
+     "from": "proj",
+     "to": "screen",
+     "cue": {
+      "word": "போட்டு"
+     },
+     "style": "beam"
+    }
+   ],
+   "focus": {
+    "on": "kamal",
+    "to": 1.3,
+    "cue": {
+     "word": "காட்டினார்."
+    },
+    "d": 0.8
+   },
+   "voice": "ரஜினி, அன்கட் படத்த கமல் ஹாசனுக்கு போட்டு காட்டினார்.",
+   "voice_tg": "Rajini, uncut padatha Kamal Haasan-kku pottu kaattinaar.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கமல்"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05,
+   "backdrop": "s3"
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    0,
+    1
+   ],
+   "image": "s4",
+   "spot": {
+    "x": 0.54,
+    "y": 0.3
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "கமல்"
+   },
+   "label": "CUT, DON'T SPLIT",
+   "label_cue": {
+    "word": "வேண்டாம்."
+   },
+   "heading": "KAMAL'S ADVICE",
+   "recap": "CUT, DON'T SPLIT",
+   "voice": "கமல் சொன்னார்: ரெண்டு இன்டர்வல் வேண்டாம். கதை கெடாம வெட்டுங்க.",
+   "voice_tg": "Kamal sonnaar: rendu interval vendaam. Kadhai kedaama vettunga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "வேண்டாம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.1,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "s5",
+   "voice": "அந்த கட், ரெக்கார்டு ஹிட்.",
+   "voice_tg": "Andha cut, record hit.",
+   "echo": "PADAYAPPA · IT ALMOST HAD 2 INTERVALS",
+   "question": [
+    {
+     "text": "ONE INTERVAL",
+     "size": 120
+    },
+    {
+     "text": "RECORD HIT",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE TRAIN THAT WAS NEVER A TRAIN · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_king",
+    "from": 0,
+    "mood": "confident, regal · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_epic_king",
+    "from": 34,
+    "mood": "turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_king",
+    "from": 65,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); a regal bed for Rajini's birthday week; hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Padayappa nearly ran with two intervals; Kamal Haasan watched the uncut film and told Rajinikanth to trim it instead.",
+  "stop": "Padayappa almost had two intervals.",
+  "why_now": "Rajinikanth's birthday is on Saturday; Padayappa returned to theatres on his birthday last year.",
+  "send_to": "The Rajini fan who has watched Padayappa ten times.",
+  "best_angle": "Yes: everyone knows the film; few know Kamal Haasan shaped its final cut."
+ },
+ "package": {
+  "caption": [
+   "Padayappa's first cut was so long that Rajinikanth, its producer, did not want to cut it. His idea: two intervals.",
+   "He screened the uncut film for Kamal Haasan, who said no to two intervals: trim it without hurting the story. K. S. Ravikumar and editor Thanigachalam cut it down to one interval, and Padayappa became the biggest Tamil hit of its time.",
+   "The detail you missed, in every Tamil film.",
+   "Would you have sat through Padayappa with two intervals?",
+   "Sources: Wikipedia, The Times of India, Kalki (March 1999), Asianet News, MovieCrow."
+  ],
+  "hashtags": [
+   "#Padayappa",
+   "#Rajinikanth",
+   "#KamalHaasan",
+   "#KSRavikumar",
+   "#Neelambari"
+  ],
+  "cover": "PADAYAPPA: 2 INTERVALS?",
+  "slot": "15:30",
+  "first_comment": "Padayappa was re-released in theatres on Rajinikanth's birthday last year, 12 Dec 2025."
+ },
+ "slot_reason": "Breakdowns v3: five daylight slots, all evergreen today; the Rajini birthday-week story takes the afternoon slot (TONIGHT / AFTER WORK hour), before the 6 PM Train reel it points to.",
+ "ig_audio": {
+  "none": "cover"
+ },
+ "v3": {
+  "signature": "The film splits into three stacked parts with two intervals between them, then a projector beam carries the uncut film to Kamal Haasan.",
+  "question": {
+   "screen": 1,
+   "text": "Why did Padayappa end up with only one interval?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "THE TRAIN THAT WAS NEVER A TRAIN · 6 PM",
+  "comment_q": "Would you have sat through Padayappa with two intervals?",
+  "loop": true,
+  "labels": {
+   "topic_type": "birthday",
+   "hook_style": "number",
+   "story_shape": "reveal_at_end",
+   "ending_type": "reveal_line",
+   "visual_idea": "film_split_in_three"
+  }
+ },
+ "virality": {
+  "value": 8,
+  "hook": 9,
+  "send_trigger": 8,
+  "comment_trigger": 8,
+  "save_value": 6,
+  "pacing": 8,
+  "loop": 7,
+  "timely": 8,
+  "original": 8,
+  "total_100": 78
+ }
+}
