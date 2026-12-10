@@ -98,3 +98,30 @@ covers:
     status: to_hear
     added: "2026-12-09"
     note: Instrumental by Raj Bharath (1.4M views, 2:20); no singing in the title, please check. Dance and fun have no cover yet.
+  - key: cover_rakkamma_rock
+    song: Rakkamma Kaiya Thattu
+    film: Thalapathi
+    star: Rajinikanth
+    moods: [nostalgia, celebration, pride]
+    link: "https://www.youtube.com/watch?v=HNdrnH5KFzg"
+    status: to_hear
+    added: "2026-12-10"
+    note: Symphonic rock instrumental by Win Record; no singing in the title, please check. For Rajinikanth's birthday reels (12 Dec).
+  - key: cover_aaluma_doluma_bgm
+    song: Aaluma Doluma
+    film: Vedalam
+    star: Ajith Kumar
+    moods: [mass, dance, hype]
+    link: "https://www.youtube.com/watch?v=ZVWJiATjlvA"
+    status: to_hear
+    added: "2026-12-10"
+    note: Instrumental by Sumit Prabhas; no singing in the title, please check. No Ajith cover yet.
+  - key: cover_vaa_vaathi_flute
+    song: Vaa Vaathi
+    film: Vaathi
+    star: Dhanush
+    moods: [soft, feel_good, emotional]
+    link: "https://www.youtube.com/watch?v=7c6Ubl9gPsk"
+    status: to_hear
+    added: "2026-12-10"
+    note: Flute cover by Flute Siva (Tamil and Telugu versions of the same tune). Soft and feel-good have few covers.

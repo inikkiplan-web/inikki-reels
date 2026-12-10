@@ -11,3 +11,4 @@ Hello Kadhal = https://www.youtube.com/watch?v=w_xelqOAdRk (trailer, Think Music
 Train = https://www.youtube.com/watch?v=RpjvbsqyUUQ (official trailer, Saregama Tamil; out 27 Nov, found 28 Nov)
 Moonwalk = https://www.youtube.com/watch?v=c1YVm3jHwGI (Tamil trailer, Behindwoods TV, the producer's channel; out 27 Nov, found 28 Nov)
 Vrushakarma = https://www.youtube.com/watch?v=_dUC3lv08As (official Tamil trailer, Sri Venkateswara Cine Chitra, the producers; found 2 Dec)
+Hirayasumi = https://www.youtube.com/watch?v=asnBHC6MX7U (official trailer, VIZ Media, the licensor; premieres 9 Jan 2027; found 10 Dec)

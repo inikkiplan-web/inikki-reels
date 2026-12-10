@@ -71,3 +71,8 @@
 - 08 Dec 16:50 IST · Trusted Reviews: a new search still found no Baradwaj Rangan review of Train; all 5 films end their window today without 3 trusted reviews.
 - 08 Dec 16:50 IST · Covers: 3 new to hear (Hukum piano, Vikram title piano, Rolex violin): mass, action and villain moods had none.
 - 08 Dec 16:50 IST · Every free music track played in a breakdown this week; the new bank breakdown names a library track the Engine will swap at Make.
+- 10 Dec 16:55 IST · Refresh: the refresh brief was late; this run started it by hand and it arrived at 16:40.
+- 10 Dec 16:55 IST · No 'releases tomorrow' reel today: movie updates are paused and every slot is a breakdown. Arivu and Mr. Bhaarath still open tomorrow (2 sources).
+- 10 Dec 16:55 IST · Breaking check: actress P.S. Saroja died at 101 (36 sources); no breaking slot today, so no reel.
+- 10 Dec 16:55 IST · Lead for tomorrow: Mandela breakdown kept skip at 32%, our best this week; try another true story in the 08:30 slot.
+- 10 Dec 16:55 IST · Shares are 0.0% on every reel in the early numbers; please check the share count is being read.

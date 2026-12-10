@@ -1,0 +1,304 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-10-breakdown-pudhupettai-sethupathi-in-the-gang",
+ "design": "noir",
+ "length_reason": "One point (Vijay Sethupathi had a small role in Kokki Kumar's gang in Pudhupettai, 2006, years before he was a star), told as the title, the gang, his climb, the National Award and the end: about 30 s.",
+ "lead": {
+  "topic": "Pudhupettai at 20: Vijay Sethupathi was in Kokki Kumar's gang",
+  "angle": "casting",
+  "point": "Twenty years ago Vijay Sethupathi had a small role as a gang member in Pudhupettai; his first lead came in 2010, his National Award later.",
+  "insight": "Before Pudhupettai (2006) Vijay Sethupathi worked as a junior artist in crowd scenes; Selvaraghavan's film gave him a small gang role (Wikipedia: his first major appearance). His first lead was Thenmerku Paruvakaatru (2010), 2012 (Pizza, Naduvula Konjam Pakkatha Kaanom) made him a star, and Super Deluxe won him the National Award for Best Supporting Actor.",
+  "why_now": "Pudhupettai turns 20 this year (breakdown scout: round year); evergreen bank reel.",
+  "technique": "",
+  "sources": [
+   "https://www.deccanherald.com/entertainment/vijay-sethupathi-bit-actor-to-a-mega-star-953247.html (junior artist in crowds, small role in Pudhupettai, first lead 2010)",
+   "https://en.wikipedia.org/wiki/Vijay_Sethupathi_filmography (Pudhupettai 2006, henchman role; Thenmerku Paruvakaatru 2010; Pizza 2012)",
+   "https://en.wikipedia.org/wiki/Pudhupettai (2006, Selvaraghavan, Dhanush as Kokki Kumar; Vijay Sethupathi's first major appearance, per Times of India)",
+   "https://en.wikipedia.org/wiki/Vijay_Sethupathi (National Film Award for Best Supporting Actor, Super Deluxe)"
+  ],
+  "inspired_by": "own idea from the breakdown scout (facts checked 10 Dec by web search)",
+  "spoilers": "None: only the casting story; no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "Vijay Sethupathi stood in Kokki Kumar's gang six years before Pizza.",
+  "stop": "A star hiding in a cult film everyone has seen is a plain surprise.",
+  "why_now": "Pudhupettai is 20 years old this year.",
+  "send_to": "The friend who rewatches Pudhupettai every year.",
+  "best_angle": "Yes: one film, one face in the gang, one climb."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "own_noir_hidden",
+    "from": 0,
+    "screen": 0,
+    "mood": "suspense (a face hiding in the gang)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Fresh suspense track from the brief (our own score); the Engine swaps in an approved cover at Make when one fits. Music under the voice, never over it."
+ },
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/pudhupettai/KwU1yCeHrkQ_maxres2.jpg",
+   "fetch": {
+    "youtube": "KwU1yCeHrkQ",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.19,
+    0.88,
+    0.64
+   ]
+  },
+  "gang": {
+   "src": "engine/.cache/stills/pudhupettai/KwU1yCeHrkQ_maxres3.jpg",
+   "fetch": {
+    "youtube": "KwU1yCeHrkQ",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.19,
+    0.88,
+    0.64
+   ],
+   "shows": "scene"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "PUDHUPETTAI",
+   "type": "SETHUPATHI WAS IN IT",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "புதுப்பேட்டை படத்துல விஜய் சேதுபதி இருக்காரு. கவனிச்சீங்களா?",
+   "voice_tg": "Pudhupettai padathula Vijay Sethupathi irukkaaru. Gavanichingalaa?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    1,
+    2
+   ],
+   "cue": {
+    "word": "விஜய்"
+   }
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "src": [
+    0,
+    2
+   ],
+   "image": "gang",
+   "heading": "2006 · PUDHUPETTAI",
+   "spot": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "கொக்கி"
+   },
+   "label": "KOKKI'S GANG",
+   "label_cue": {
+    "word": "கேங்ல"
+   },
+   "voice": "இருபது வருஷம் முன்னாடி, கொக்கி குமாரோட கேங்ல ஒரு சின்ன ரோல்.",
+   "voice_tg": "Irubadhu varusham munnaadi, Kokki Kumaroda gang-la oru chinna role.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கேங்ல"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "BEFORE AND AFTER",
+   "steps": [
+    {
+     "label": "JUNIOR ARTIST",
+     "cue": {
+      "word": "ஜூனியர்"
+     }
+    },
+    {
+     "label": "2010 · FIRST LEAD",
+     "cue": {
+      "word": "2010ல"
+     }
+    },
+    {
+     "label": "2012 · PIZZA",
+     "cue": {
+      "word": "பீட்சா."
+     }
+    }
+   ],
+   "voice": "அதுக்கு முன்னாடி கூட்டத்துல நின்ன ஜூனியர் ஆர்டிஸ்ட். 2010ல முதல் ஹீரோ ரோல். 2012ல பீட்சா.",
+   "voice_tg": "Adhukku munnaadi koottathula ninna junior artist. 2010la mudhal hero role. 2012la Pizza.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பீட்சா."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "climb",
+   "in": "whip",
+   "src": [
+    3
+   ],
+   "heading": "THE TOP STEP",
+   "rain": false,
+   "steps": 11,
+   "phases": [
+    {
+     "dir": "up",
+     "label": "VIJAY SETHUPATHI",
+     "sub": "NATIONAL AWARD",
+     "cue": {
+      "word": "நேஷனல்"
+     }
+    }
+   ],
+   "slam_text": "SUPER DELUXE",
+   "voice": "சூப்பர் டீலக்ஸ் படத்துக்கு நேஷனல் அவார்ட் வாங்கினாரு.",
+   "voice_tg": "Super Deluxe padathukku National award vaanginaaru.",
+   "sfx": [
+    {
+     "at": {
+      "word": "வாங்கினாரு."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05,
+   "backdrop": "key"
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "gang",
+   "voice": "இன்னைக்கு மக்கள் செல்வன்.",
+   "voice_tg": "Innaikku Makkal Selvan.",
+   "echo": "PUDHUPETTAI · 2006 → MAKKAL SELVAN",
+   "question": [
+    {
+     "text": "FROM KOKKI'S GANG",
+     "size": 100
+    },
+    {
+     "text": "TO MAKKAL SELVAN",
+     "size": 110,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Pudhupettai is 20. Look at Kokki Kumar's gang again.",
+   "Before he was a star, Vijay Sethupathi worked as a junior artist in crowd scenes. Selvaraghavan's Pudhupettai (2006) gave him a small role in the gang. His first lead came in 2010, Pizza made him a star in 2012, and Super Deluxe won him the National Award for Best Supporting Actor.",
+   "Twenty years of a cult classic.",
+   "Sources: Deccan Herald, Wikipedia."
+  ],
+  "hashtags": [
+   "#Pudhupettai",
+   "#VijaySethupathi",
+   "#Dhanush",
+   "#Selvaraghavan",
+   "#TamilCinema"
+  ],
+  "cover": "PUDHUPETTAI · SETHUPATHI WAS IN IT",
+  "slot": "15:30",
+  "first_comment": "Pudhupettai's music is by Yuvan Shankar Raja; the film released on 26 May 2006."
+ },
+ "slot_reason": "Bank breakdown (evergreen): Pudhupettai turns 20 this year; a star's first steps in a cult film.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 6,
+  "original": 7,
+  "total_100": 68
+ },
+ "v3": {
+  "signature": "A lens finds Kokki Kumar's gang, then a chain and a staircase carry one face from the crowd to the National Award.",
+  "question": {
+   "screen": 1,
+   "text": "Where is Vijay Sethupathi in Pudhupettai?"
+  },
+  "payoff": {
+   "screen": 4
+  },
+  "next": "ANOTHER TRUE STORY · TOMORROW 8:30 AM",
+  "comment_q": "Which small role of a future star do you remember best?",
+  "loop": true,
+  "labels": {
+   "topic_type": "anniversary",
+   "hook_style": "real_person",
+   "story_shape": "then_vs_now",
+   "ending_type": "reveal_line",
+   "visual_idea": "crowd_to_award_climb"
+  }
+ }
+}
