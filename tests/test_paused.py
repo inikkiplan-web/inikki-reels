@@ -51,6 +51,12 @@ def main():
             return bool(((self.overrides["series"].get(sid)) or {}).get("paused"))
     check(not dayplan.live(Ctl(), "movie-review") and dayplan.live(Ctl(), "film-breakdown"),
           "dayplan.live: a paused series makes nothing, a live one does")
+    from engine import releases
+    keep, releases.save = releases.save, (lambda seen: None)
+    off = releases.brief_lines("2026-12-11", "refresh", [], None, live=lambda sid: False)
+    releases.save = keep
+    check(off[1].startswith("## Releases") and not any(("REVIEW" in x or "Releasing" in x) for x in off),
+          "with updates and reviews paused, the brief keeps the calendar and drops review and release-day asks")
     print("\nALL PASSED" if not check.failed else "\nFAILED")
     return 1 if check.failed else 0
 
