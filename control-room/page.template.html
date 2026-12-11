@@ -387,6 +387,44 @@ a.back svg{width:20px;height:20px}
 .do:first-child{border-top:0}
 .do .w{flex:1 1 240px;min-width:0}
 .do select,.do input[type=file]{flex:1 1 200px;width:auto;min-width:0}
+/* notices: one list, sorted by what it asks of you; one line, a short second line, one button */
+.inbox{display:flex;flex-direction:column;gap:14px}
+.nsum{display:flex;flex-direction:column;gap:10px;padding:0 4px}
+.nsum>b{font-size:19px;line-height:1.3;letter-spacing:-.01em}
+.nsum .chips{display:flex;gap:8px;flex-wrap:wrap}
+.nchip{min-height:36px;padding:6px 13px 6px 11px;font-size:14.5px;font-weight:700;border-radius:99px;box-shadow:none;gap:7px}
+.nchip i{width:9px;height:9px;border-radius:50%}
+.nchip.red{background:var(--red-bg);color:var(--red)} .nchip.red i{background:var(--c-red)}
+.nchip.orange{background:var(--orange-bg);color:var(--orange)} .nchip.orange i{background:var(--c-orange)}
+.nchip.blue{background:var(--blue-bg);color:var(--blue)} .nchip.blue i{background:var(--c-blue)}
+.ngroup{display:flex;flex-direction:column;gap:8px;scroll-margin-top:calc(var(--hdr) + 80px)}
+.nlabel{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:780;text-transform:uppercase;letter-spacing:.06em;padding:0 6px}
+.nlabel svg{width:16px;height:16px;flex:0 0 auto} .nlabel.red{color:var(--red)} .nlabel.orange{color:var(--orange)} .nlabel.blue{color:var(--blue)}
+details.nfyi>summary{list-style:none;cursor:pointer;min-height:40px}
+details.nfyi>summary::-webkit-details-marker{display:none}
+details.nfyi>summary .peek{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:none;letter-spacing:0;font-weight:600;color:var(--muted);font-size:14px;text-align:right}
+details.nfyi>summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 4px 4px;transition:transform .2s;flex:0 0 auto}
+details.nfyi[open]>summary::after{transform:rotate(-135deg);margin-bottom:-2px}
+.nrow{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 14px;position:relative}
+.nrow+.nrow{border-top:.5px solid var(--line)}
+.nrow::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0}
+.nrow.red::before{background:var(--c-red)} .nrow.orange::before{background:var(--c-orange)} .nrow.blue::before{background:var(--c-blue)} .nrow.green::before{background:var(--c-green)} .nrow.purple::before{background:var(--c-purple)}
+.nrow .nmain,.nrow .nd{flex:1;min-width:0}
+.nrow .nmain,.nrow .nd>summary{display:flex;align-items:center;gap:12px;text-align:left;background:none;box-shadow:none;padding:0;min-height:44px;color:var(--fg);font:inherit;border-radius:12px;width:100%}
+.nrow .nd>summary{list-style:none;cursor:pointer} .nrow .nd>summary::-webkit-details-marker{display:none}
+.nrow .tile{width:34px;height:34px;border-radius:10px} .nrow .tile svg{width:19px;height:19px}
+.nrow .nt{display:flex;flex-direction:column;min-width:0;flex:1;gap:1px}
+.nrow .nt b{font-size:16px;font-weight:680;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.nrow .nt span{font-size:14px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.nrow .nd[open] .nt span{-webkit-line-clamp:unset}
+.nrow .nd>summary .nt::after{content:"More";font-size:13px;font-weight:700;color:var(--tint);margin-top:2px}
+.nrow .nd[open]>summary .nt::after{content:"Less"}
+.nrow .nmore{padding:8px 0 4px 46px;font-size:15px;line-height:1.45}
+.nrow .na{flex:0 0 auto;align-self:center}
+.nrow .na .btn,.nrow .na button{min-height:38px;padding:7px 13px;font-size:14.5px}
+.nrow .na button.x{width:38px;padding:0;justify-content:center;color:var(--green)}
+@media (max-width:420px){ .nrow{flex-wrap:wrap} .nrow .na{margin-left:46px} }
+.ny.calm{box-shadow:var(--lift),inset 3px 0 0 var(--c-green)}
 /* sheet: every question and form */
 .scrim{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.32);display:flex;align-items:flex-end;justify-content:center;animation:fade .2s ease-out}
 .sheet{width:100%;max-width:560px;max-height:min(90vh,780px);overflow:auto;border-radius:32px 32px 0 0;box-shadow:var(--float);padding:8px 20px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:16px;animation:up .32s cubic-bezier(.2,.9,.25,1)}
@@ -625,7 +663,52 @@ function findPanel() {
       const f = fs[0]; if (f && f.id) { SRC = f.id; save("panel", SRC); } },
       () => {});                                           // search failed: the file found last time, if any
 }
-const inbox = () => (live && P.inbox) || CFG.inbox;
+/* Notices: everything the page wants to tell you, in one list, sorted by what it asks of you.
+   Needs you now (red) · Your call today (orange) · For your info (blue, folded; nothing is lost).
+   Each notice is one line, a short second line, and at most one button. Tap a notice to read the rest. */
+let gone = store("gone", []);
+function openAlerts() { const ids = (P.alerts || []).map(a => a.id); gone = gone.filter(g => ids.includes(g)); save("gone", gone); return (P.alerts || []).filter(a => !gone.includes(a.id)); }
+const nothingToDo = t => !t || /^nothing/i.test(t);
+function inbox() {
+  const now = [], call = [], fyi = [], add = (L, o) => L.push(o);
+  const fr24 = (P.failed_runs || []).filter(f => f.iso && Date.now() - Date.parse(f.iso) < 24 * 3600e3);
+  if (live && fr24.length) add(now, { icon: "alert", tone: "red", title: `${fr24.length} run${fr24.length > 1 ? "s" : ""} failed today`,
+    line: fr24.slice(0, 3).map(f => `${f.job} ${String(f.at || "").replace(/^\d{4}-\d{2}-\d{2} /, "").replace(" IST", "")}`).join(" · "),
+    more: "Each failure affects one step; the next run starts fresh. It matters when the same job fails again.", btn: `<a class="btn b-red" href="#health">${I.pulse}See runs</a>` });
+  MW().forEach(j => { const hot = j.level === "overdue" || j.level === "urgent";
+    add(hot ? now : call, { icon: "laptop", tone: hot ? "red" : "orange", title: j.title, line: `Due ${j.due_text}`, more: [j.what, j.why].filter(Boolean).join(" "),
+      btn: `<a class="btn ${hot ? "b-solid-red" : "b-orange"}" href="#manual">${I.laptop}Open</a>` }); });
+  ((P.today || {}).reels || []).filter(r => r.state === "failed" || r.state === "held" || (r.manual && r.state === "ready")).forEach(r => {
+    const st = r.state === "failed" ? "failed" : r.state === "held" ? "held" : "waits", u = ST[st], first = reelActs(r).find(a => !a.href);
+    add(r.state === "failed" ? now : call, { icon: u[1], tone: u[2], jump: "r-" + r.id, title: `${r.slot ? r.slot + " · " : ""}${r.hook || r.id}`,
+      line: `${u[0]}${r.why ? " · " + r.why : ""}`, btn: first ? actHtml(first, r.id) : "" }); });
+  openAlerts().forEach(a => { const todo = !nothingToDo(a.what_you_do), more = [a.what_happened, a.what_was_done].filter(Boolean).join(" ");
+    add(todo && a.level === "warn" ? call : fyi, { icon: a.level === "warn" ? "alert" : "info", tone: todo && a.level === "warn" ? "orange" : a.level === "warn" ? "orange" : "blue", title: a.title,
+      line: a.what_you_do || "Handled. Nothing to do.", more, id: a.id }); });
+  if (P.respect) add(fyi, { icon: "heart", tone: "blue", title: "Respect mode is on today", line: `${P.respect}. Only fitting reels post.` });
+  if (asked.length) add(fyi, { icon: "send", tone: "blue", title: `${asked.length} request${asked.length > 1 ? "s" : ""} sent`, line: `${asked.map(a => a.label).join(" · ")} · applied at ${pickup()}` });
+  return { now, call, fyi };
+}
+function nrow(n) {
+  const head = `${tile(n.icon, "c-" + n.tone)}<span class="nt"><b>${esc(n.title)}</b><span>${esc(n.line || "")}</span></span>`;
+  const main = n.more ? `<details class="nd"><summary aria-label="${esc(n.title)}: show more">${head}</summary><div class="sub nmore">${esc(n.more)}</div></details>`
+    : n.jump ? `<button type="button" class="nmain" data-jump="${esc(n.jump)}" aria-label="${esc(n.title)}: show the reel">${head}</button>` : `<div class="nmain">${head}</div>`;
+  const side = n.btn || (n.id ? `<button type="button" class="x" data-act="ack1" data-id="${esc(n.id)}" aria-label="Done: ${esc(n.title)}" title="Done, hide it">${I.check}</button>` : "");
+  return `<div class="nrow ${n.tone}">${main}${side ? `<div class="na">${side}</div>` : ""}</div>`;
+}
+function needsYou() {
+  const { now, call, fyi } = inbox(), act = now.length + call.length;
+  const chip = (n, tone, label, id) => n ? `<button type="button" class="nchip ${tone}" data-jump="${id}"><i></i>${n} ${label}</button>` : "";
+  if (!act && !fyi.length) return `<div class="ny calm">${tile("check", "c-green", "lg")}<div class="w"><b>Nothing needs you right now.</b><div class="sub">The agent is handling today on its own.</div></div></div>`;
+  const lead = now.length ? `${now.length} thing${now.length > 1 ? "s" : ""} need${now.length > 1 ? "" : "s"} you now.` : call.length ? `${call.length} decision${call.length > 1 ? "s" : ""} for today, nothing urgent.` : "Nothing needs you right now.";
+  const fyiIds = fyi.filter(n => n.id).map(n => n.id);
+  let h = `<div class="nsum"><b>${lead}</b><div class="chips">${chip(now.length, "red", "now", "n-now")}${chip(call.length, "orange", "today", "n-call")}${chip(fyi.length, "blue", "for your info", "n-fyi")}</div></div>`;
+  if (now.length) h += `<div class="ngroup" id="n-now"><div class="nlabel red">${I.alert}Needs you now</div><div class="group">${now.map(nrow).join("")}</div></div>`;
+  if (call.length) h += `<div class="ngroup" id="n-call"><div class="nlabel orange">${I.hand}Your call today</div><div class="group">${call.map(nrow).join("")}</div></div>`;
+  if (fyi.length) h += `<details class="ngroup nfyi" id="n-fyi" ${act ? "" : "open"}><summary class="nlabel blue">${I.info}For your info · ${fyi.length}<span class="peek">${esc(fyi.slice(0, 2).map(n => n.title).join(" · "))}</span></summary>
+    <div class="group">${fyi.map(nrow).join("")}</div>${fyiIds.length > 1 ? `<div class="acts" style="justify-content:flex-end;margin-top:8px"><button type="button" class="b-gray" data-act="ack-fyi" data-ids="${esc(fyiIds.join(","))}">${I.check}Mark all read</button></div>` : ""}</details>`;
+  return sec(`${act ? "Needs you" : "Notices"} <span class="cnt ${now.length ? "" : "calm"}">${act || fyi.length}</span>`, `<div class="inbox">${h}</div>`, null, [now.length ? "alert" : act ? "hand" : "info", now.length ? "c-red" : act ? "c-orange" : "c-blue"]);
+}
 function refresh() {
   if (!mcp) return toast("Showing example data. Open this page in Claude with Google Drive connected.");
   if (!SRC) { problem = "The status file was not found in your Google Drive yet. Press Refresh in a minute."; return render(); }
@@ -678,6 +761,8 @@ function head() {
   const t = tab();
   document.querySelectorAll("nav.tabbar a").forEach(a => a.dataset.tab === t ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   const sa = document.querySelector('nav.tabbar a[data-tab="setup"]'); if (sa) { const old = sa.querySelector(".badge"); if (old) old.remove(); sa.insertAdjacentHTML("beforeend", manualBadge()); }
+  const ta = document.querySelector('nav.tabbar a[data-tab="today"]'); if (ta) { const old = ta.querySelector(".badge"); if (old) old.remove(); const { now, call } = inbox(), n = now.length + call.length;
+    if (n) ta.insertAdjacentHTML("beforeend", `<span class="badge ${now.length ? "" : "calm"}" aria-label="${n} notice${n > 1 ? "s" : ""} for you">${n}</span>`); }
   tick();
 }
 function tick() {
@@ -694,7 +779,7 @@ function notes() {
   if (problem) g += notice(live ? "red" : "blue", live ? "!" : "i", live ? "Could not read the status" : "Example data", esc(problem));
   if (live && P.updated_iso && Date.now() - Date.parse(P.updated_iso) > 4 * 3600e3) g += notice("red", "!", `This is a copy from ${span(Date.now() - Date.parse(P.updated_iso))} ago`,
     "If the Engine's jobs are running (GitHub → Actions), this page cannot see its new files. In Claude: Settings → Connectors → Google Drive, sign in with the Google account that owns the iNiKKi Reels folder, then press Refresh.");
-  if (asked.length) g += notice("blue", "↗", `Sent, applied at ${esc(pickup())}`, asked.map(a => esc(a.label)).join(" · "));
+  if (asked.length && page() !== "today") g += notice("blue", "↗", `Sent, applied at ${esc(pickup())}`, asked.map(a => esc(a.label)).join(" · "));
   return h + (g ? `<div class="group">${g}</div>` : "");
 }
 const MARK = { "!": ["alert", "c-red"], "i": ["info", "c-blue"], "↗": ["send", "c-blue"], "✓": ["check", "c-green"], "⌁": ["laptop", "c-orange"], "‖": ["pause", "c-orange"] };
@@ -715,30 +800,6 @@ function hero() {
   </section>`;
 }
 /* Alerts: one line each; ✕ hides it at once and tells the Engine (it stays hidden until the Engine agrees). */
-let gone = store("gone", []);
-function openAlerts() { const ids = (P.alerts || []).map(a => a.id); gone = gone.filter(g => ids.includes(g)); save("gone", gone); return (P.alerts || []).filter(a => !gone.includes(a.id)); }
-const ny = (tone, icon, title, text, extra, x) => `<div class="ny ${tone}">${tile(icon, "c-" + tone, "lg")}<div class="w"><b>${title}</b>${text ? `<div class="sub">${text}</div>` : ""}${extra || ""}</div>${x || ""}</div>`;
-function needsYou() {
-  const items = [], nothing = t => !t || /^nothing/i.test(t);
-  const fr24 = (P.failed_runs || []).filter(f => f.iso && Date.now() - Date.parse(f.iso) < 24 * 3600e3);
-  if (live && fr24.length) items.push(ny("red", "alert", `${fr24.length} run${fr24.length > 1 ? "s" : ""} failed in the last 24 hours`,
-    fr24.slice(0, 4).map(f => `${esc(f.job)} at ${esc(String(f.at || "").replace(/^\d{4}-\d{2}-\d{2} /, ""))}`).join(" · ") + ". Each failure affects one step; the next run starts fresh.",
-    `<div class="acts"><a class="btn b-red" href="#health">${I.pulse}See failed runs</a></div>`));
-  const js = MW(); if (js.length) { const j = js[0], hot = j.level === "overdue" || j.level === "urgent";
-    items.push(ny(hot ? "red" : "orange", "laptop", `${js.length} job${js.length > 1 ? "s need" : " needs"} your laptop`, `${esc(j.title)}. Due ${esc(j.due_text)}.`, `<div class="acts"><a class="btn ${hot ? "b-solid-red" : "b-orange"}" href="#manual">${I.laptop}Open manual work</a></div>`)); }
-  const held = ((P.today || {}).reels || []).filter(r => r.state === "held" || r.state === "failed" || (r.manual && r.state === "ready"));
-  if (held.length) items.push(ny("orange", "pause", `${held.length} reel${held.length > 1 ? "s" : ""} waiting on a decision`, held.map(r => `${esc(r.slot || "")} ${esc(r.hook || r.id)}`).join(" · "),
-    `<div class="acts"><button type="button" class="b-orange" data-jump="r-${esc(held[0].id)}">${I.down}Show ${held.length > 1 ? "the first one" : "it"}</button></div>`));
-  if (P.respect) items.push(ny("blue", "info", "Respect mode is on today", `${esc(P.respect)}. Only fitting reels post.`));
-  const al = openAlerts();
-  al.forEach(a => items.push(ny(a.level === "warn" ? "orange" : "blue", a.level === "warn" ? "alert" : "info", esc(a.title),
-    nothing(a.what_you_do) ? "Nothing to do: it is handled." : esc(a.what_you_do),
-    a.what_happened || a.what_was_done ? `<details><summary>What happened</summary><div class="sub">${esc(a.what_happened || "")} ${esc(a.what_was_done || "")}</div></details>` : "",
-    `<button type="button" class="x" data-act="ack1" data-id="${esc(a.id)}" aria-label="Dismiss: ${esc(a.title)}" title="Dismiss">${I.x}</button>`)));
-  const side = al.length > 1 ? `<button type="button" class="link" data-act="ack">Clear notices</button>` : "";
-  if (!items.length) return `<div class="ny">${tile("check", "c-green", "lg")}<div class="w"><b>Nothing needs you right now.</b><div class="sub">The agent is handling today on its own.</div></div></div>`;
-  return sec(`Needs you <span class="cnt ${items.length > 2 ? "" : "calm"}">${items.length}</span>`, `<div class="stack">${items.join("")}</div>`, side);
-}
 /* a reel's buttons: each action has its own icon and colour, the same on every page */
 const AUI = { post_now: ["send", "b-green", "b-solid-green"], hold: ["pause", "b-orange"], unhold: ["play", "b-green", "b-solid-green"], retry: ["retry", "b-blue", "b-solid-blue"],
   words: ["pencil", "b-indigo"], love: ["heart", "b-pink"], notgood: ["thumbdown", "b-gray"], remake: ["sparkle", "b-purple"], skip: ["skip", "b-red"] };
@@ -1434,6 +1495,8 @@ document.addEventListener("click", e => {
     if (op === "create") { const card = wizCard(); return void send({ do: "series_add", card }, "new series " + card.name, "").then(ok => { if (ok) { wiz = null; location.hash = "#series"; } }); } }
   if (act === "sw") { const x = (FW().switches || []).find(q => q.key === key) || {}, val = x.type === "bool" ? id === "true" : (x.options || []).find(o => String(o) === id) ?? id;
     if (String(val) === String(x.value)) return; return void send({ do: "set", settings: { [key]: val } }, `${x.label || key}: ${x.type === "bool" ? (val ? "on" : "off") : val}`, "sw:" + key); }
+  if (act === "ack-fyi") { const ids = (b.dataset.ids || "").split(",").filter(Boolean); gone.push(...ids); save("gone", gone); const left = openAlerts().length; render();
+    return left ? toast("Marked as read on this device.") : void send({ do: "ack", alert: "all" }, "notices read"); }
   if (act === "ack1") { gone.push(id); save("gone", gone); render(); return void send({ do: "ack", alert: id }, "notice cleared"); }
   if (act === "do-apply") { const d = ((P.insights || {}).do_next || [])[Number(id)], D = P.day_plan || {}, rows = (D.rows || []).filter(r => r.role === "regular" && !r.paused);
     if (!d || !rows.length) return toast("The day plan is not loaded yet. Press Refresh.");

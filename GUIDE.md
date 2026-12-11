@@ -32,7 +32,7 @@ The page has five tabs at the bottom (at the top on a computer) and the **master
 
 | Tab | What you find there |
 | --- | --- |
-| **Today** | The master switch, the next run with a countdown, **Needs you** (only what needs a decision), today's reels with their buttons, back-up reels, the briefing (digest, calendar, news), and a box to suggest a topic |
+| **Today** | The master switch, the next run with a countdown, **Needs you** (every notice, sorted: needs you now, your call today, for your info), today's reels with their buttons, back-up reels, the briefing (digest, calendar, news), and a box to suggest a topic |
 | **Schedule** | What runs next and when, tomorrow's slots, reviews, the release calendar |
 | **Results** | **Insights** (what works and a short "do next" list), **Breakdowns** (scores, forecast, where people leave, upload a retention graph), **Numbers** (followers and each reel's numbers) |
 | **Series** | Every series, its 7 blocks, rules for every series, and Add a series |
@@ -210,7 +210,7 @@ The sign-in lasts weeks to months. When it stops, a notice says so: do the steps
 
 ## 11. When something goes wrong
 
-Every notice says what happened, what the system already did, and what you do (usually nothing). Notices sit under **Needs you** on Today; ✕ clears one.
+Every notice says what happened, what the system already did, and what you do (usually nothing). All notices sit in one list under **Needs you** on Today, in three groups: **Needs you now** (red), **Your call today** (orange) and **For your info** (blue, folded until you open it). The line at the top counts each group; tap a count to jump to it. Each notice is one line with one button; tap it to read the rest. ✓ marks one as read; **Mark all read** clears the info group. The red or orange number on the Today tab is how many need you.
 
 | You see | It means | You do |
 | --- | --- | --- |

@@ -63,6 +63,7 @@ for (const mode of ["example", "live"]) {
 const today = draw("", "today");
 check(today.includes('data-act="mode"') && today.includes("js-count"), "Today has the master switch and the countdown");
 check(today.includes("Needs you") || today.includes("Nothing needs you"), "Today says what needs you, or that nothing does");
+check(today.includes("Your call today") && today.includes("For your info") && today.includes('class="nrow'), "Today sorts notices into groups, one line each");
 const reels = (ctx.__P().today || {}).reels || [];
 const ready = reels.find(r => r.state === "ready");
 check(!!ready, "the example has a ready reel");

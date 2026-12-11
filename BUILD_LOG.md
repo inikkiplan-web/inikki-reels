@@ -6,7 +6,8 @@ colour background; one icon and one colour per action and per reel state, the sa
 each series. Today: a big status card with a ring of posted reels, the countdown and a three-way Run, Hold posts, Sleep
 switch; a day timeline with a dot per reel; Needs you as coloured cards. Results as charts (bars against the page's
 middle value, followers ring with the target, score rings, a hook, retention, payoff bar, predicted against watched).
-Usage and Health as rings. Every sheet opens with a large picture of what it does. Still no tokens: one small read and a
+Usage and Health as rings. Notices as one sorted list: Needs you now, Your call today, For your info (folded), one line
+and one button each, a count on the Today tab. Every sheet opens with a large picture of what it does. Still no tokens: one small read and a
 note per button. AGENT.md 13.3 (Look).
 
 ## 11 Dec — The Control Room, redesigned, and a shorter guide
