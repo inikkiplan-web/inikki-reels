@@ -251,8 +251,12 @@ voice:
   backup: microsoft
   # Microsoft (free, the backup), through tools/voice_tool.py
   tool: tools/voice_tool.py
+  # Harish, 11 Dec: every reel, in every series, is spoken between 1x and 1.25x its voice's natural pace, from now on.
+  # Counts everything that speeds a voice up (its own speed or rate times the fit-to-length speed-up); engine/speed.py
+  # moves a setting outside it to the nearest edge, and the inspection holds a made reel that is still outside it.
+  speed_range: [1.0, 1.25]
   voice: ta-IN-ValluvarNeural
-  rate: "+35%"
+  rate: "+25%"                 # 1.25x, the fastest allowed (was +35%, 1.35x, before the 11 Dec speed rule)
   pitch: "-2Hz"
   microsoft_prefixes: ["ta-", "en-", "hi-"]          # a voice name that starts like this is a Microsoft voice
   smoke_text: "வணக்கம். இது iNiKKi Reels குரல் சோதனை."

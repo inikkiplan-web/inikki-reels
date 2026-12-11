@@ -3,7 +3,7 @@
 Usage: python3 engine/render/check_reel.py reel.mp4 timeline.json plan.json
 Checks: sound in the first half-second, no unplanned silence over 1 s, no frozen picture over 1 s
 (a planned hold inside one screen passes),
-no black frames, length within the series range, loudness. Prints a JSON report; "pass" is true or false."""
+no black frames, length within the series range, loudness, the voice spoken between 1x and 1.25x (Harish, 11 Dec). Prints a JSON report; "pass" is true or false."""
 import sys, json, re, subprocess, os
 import numpy as np
 
@@ -82,5 +82,10 @@ ov_path = os.path.join(os.path.dirname(tl_path), "overlaps.json")
 if os.path.exists(ov_path):
     ov = json.load(open(ov_path, encoding="utf-8"))
     checks["no_text_overlap"] = {"ok": len(ov) == 0, "pairs": ov[:6]}
+# the voice's speed, everything that made it faster counted (Harish, 11 Dec: every reel between 1x and 1.25x; engine/speed.py)
+if tl.get("voice_speed") is not None:
+    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
+    from engine import speed as SPEED
+    checks["voice_speed"] = {"ok": SPEED.in_range(tl["voice_speed"]), "speed": tl["voice_speed"], "range": list(SPEED.bounds())}
 ok = all(c["ok"] for c in checks.values())
 print(json.dumps({"pass": ok, "checks": checks}, ensure_ascii=False))

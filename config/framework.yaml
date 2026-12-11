@@ -43,7 +43,7 @@ blocks:
       - { key: voice, label: "Voice", type: choice, options: ["true", "false", "case_by_case"], ask: "Does it have a voice? (true, false, case_by_case)" }
       - { key: voice_cfg.provider, label: "Voice provider", type: choice, options_from: voice_providers, help: "Empty = the page's main voice (Setup)." }
       - { key: voice_cfg.elevenlabs_voice, label: "ElevenLabs voice", type: choice, options_from: elevenlabs_voices }
-      - { key: voice_cfg.speed, label: "Speed (0.7 to 1.2)", type: number }
+      - { key: voice_cfg.speed, label: "Speed (1.0 to 1.2; every reel stays between 1x and 1.25x)", type: number }
       - { key: captions, label: "Subtitles", type: choice, options: [none, none_when_music_only, tamil_tanglish_subtitles] }
   - id: music
     name: Music
@@ -69,10 +69,10 @@ blocks:
 # Global switches shown under Setup. Each is one key of config/agent.yaml (dots go into it).
 switches:
   - { key: voice.provider, label: "Main voice", type: choice, options_from: voice_providers, help: "Our own voice is the main voice (9 Dec); the others are the backups: ElevenLabs, then Microsoft." }
-  - { key: voice.clone_tone, label: "Our own voice: tone", type: choice, options: [auto, deeper, higher], help: "Auto: deeper for important topics, higher for updates and lighter moods. Always 1.25x speed." }
+  - { key: voice.clone_tone, label: "Our own voice: tone", type: choice, options: [auto, deeper, higher], help: "Auto: deeper for important topics, higher for updates and lighter moods. Speaks at your natural pace (1.0x); every reel stays between 1x and 1.25x." }
   - { key: voice.elevenlabs_voice, label: "ElevenLabs voice", type: choice, options_from: elevenlabs_voices }
   - { key: voice.quality, label: "Voice quality", type: choice, options: [best, economy], help: "Economy uses about half the credits per reel." }
-  - { key: voice.speed, label: "Voice speed", type: choice, options: [1.0, 1.05, 1.1, 1.15, 1.2] }
+  - { key: voice.speed, label: "Voice speed", type: choice, options: [1.0, 1.05, 1.1, 1.15, 1.2], help: "ElevenLabs. Every reel stays between 1x and 1.25x." }
   - { key: breaking.enabled, label: "Breaking news", type: bool, help: "Off: news still shows on the radar, but nothing wakes the Breaking run." }
   - { key: budgets.breaking_per_day, label: "Breaking reels a day, at most", type: choice, options: [0, 1, 2, 3] }
   - { key: calendar.enabled, label: "Calendar awareness", type: bool, help: "Day, hour, season and festivals in hooks and titles." }

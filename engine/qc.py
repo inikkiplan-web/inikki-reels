@@ -74,6 +74,12 @@ def check(final_mp4, res, series, template_flags, cover_path):
         problems.append(f"{len(late)} voice line(s) run past their screen")
     if res.get("voice_failed"):
         warnings.append("voice was not recorded; this is the silent version")
+    if res.get("voice_speed") is not None:         # every reel between 1x and 1.25x (Harish, 11 Dec; engine/speed.py)
+        from . import speed as SPEED
+        checks["voice_speed"] = res["voice_speed"]
+        if not SPEED.in_range(res["voice_speed"]):
+            lo, hi = SPEED.bounds()
+            problems.append(f"the voice is spoken at {float(res['voice_speed']):.2f}x, outside {lo:g}x to {hi:g}x")
 
     # what the template itself noticed: text that would not fit, anything outside the safe zones
     fit = [f for f in template_flags if "does not fit" in f.get("flag", "")]

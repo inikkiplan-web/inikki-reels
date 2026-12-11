@@ -18,6 +18,7 @@ import sys
 import requests
 
 from .settings import AGENT, ENGINE, ROOT, secret
+from . import speed as SPEED
 from . import status
 
 TOOL = str(ROOT / ENGINE["voice"]["tool"])
@@ -115,10 +116,14 @@ def microsoft_batch(plan, outdir, fresh=False):
     full = {**defaults(), **{k: v for k, v in plan.items() if k in ("rate", "pitch", "lines")}}
     if str(plan.get("voice", "")).startswith(tuple(cfg().get("microsoft_prefixes") or ["ta-", "en-"])):
         full["voice"] = plan["voice"]
+    full["rate"] = SPEED.clamp_rate(full.get("rate"))          # 1x to 1.25x (Harish, 11 Dec; engine/speed.py)
+    full["lines"] = [dict(ln, rate=SPEED.clamp_rate(ln["rate"])) if isinstance(ln, dict) and ln.get("rate") else ln
+                     for ln in full.get("lines") or []]
     with open(p, "w", encoding="utf-8") as f:
         json.dump(full, f, ensure_ascii=False)
     r = _run(["batch", "--plan", p, "--outdir", outdir] + (["--fresh"] if fresh else []))
     r["provider"] = "microsoft"
+    r["speed"] = max([SPEED.from_rate(full["rate"])] + [SPEED.from_rate(ln["rate"]) for ln in full["lines"] if isinstance(ln, dict) and ln.get("rate")])
     return r
 
 
@@ -323,7 +328,8 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
     vid = voice_id(plan.get("voice"))
     vs = {**(e.get("settings") or {}), **{k: v for k, v in (plan.get("settings") or {}).items() if k in ("stability", "similarity_boost", "style", "speed", "use_speaker_boost")}}
     if plan.get("speed"):
-        vs["speed"] = min(1.2, max(0.7, float(plan["speed"])))
+        vs["speed"] = plan["speed"]
+    vs["speed"] = SPEED.clamp(vs.get("speed", 1.0), 0.7, 1.2)     # 1x to 1.25x (Harish, 11 Dec), inside ElevenLabs' own 0.7 to 1.2
     texts = [str(l["text"]).strip() for l in plan["lines"]]
     seed = int(hashlib.md5(str(reel_id or "reel").encode()).hexdigest()[:7], 16)          # same plan, same reel (CLAUDE.md rule 2)
     last = None
@@ -352,7 +358,7 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
                 for c in clips:
                     with open(c["file"] + ".json", encoding="utf-8") as f:
                         out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": seconds(c["file"]), "words": json.load(f)})
-                return {"ok": True, "provider": "elevenlabs", "model": model, "voice_id": vid, "credits": spent, "reused": 0 if spent else len(texts),
+                return {"ok": True, "provider": "elevenlabs", "speed": vs["speed"], "model": model, "voice_id": vid, "credits": spent, "reused": 0 if spent else len(texts),
                         "one_take": True, "clips": out}
             except Exception as ex:                     # fail soft: line by line, as before
                 print("voice: one take did not work, recording line by line:", str(ex)[:200], file=sys.stderr)
@@ -365,7 +371,7 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
             for c in clips:
                 with open(c["file"] + ".json", encoding="utf-8") as f:
                     out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": seconds(c["file"]), "words": json.load(f)})
-            return {"ok": True, "provider": "elevenlabs", "model": model, "voice_id": vid, "credits": spent, "reused": len(texts) - len(todo), "clips": out}
+            return {"ok": True, "provider": "elevenlabs", "speed": vs["speed"], "model": model, "voice_id": vid, "credits": spent, "reused": len(texts) - len(todo), "clips": out}
         except Exception as ex:                         # try the next model once; lines already recorded stay kept
             last = str(ex)[:240]
             print("voice:", last, file=sys.stderr)
