@@ -459,6 +459,12 @@ def build(drive, run, date):
     feedback = [f for f in load_json_lines((OUT / "control" / "feedback.jsonl").read_text(encoding="utf-8"))
                 if str(f.get("at", ""))[:10] >= (dt.date.fromisoformat(date) - dt.timedelta(days=2)).isoformat()] if (OUT / "control" / "feedback.jsonl").exists() else []
     breaking_today = sum(1 for r in day.reels() if r.get("series") == "breaking-news")
+
+    def live(sid):          # a paused series gets no section in the brief (11 Dec audit: the runs read only what is live)
+        try:
+            return dayplan.live(ctl, sid)
+        except Exception:
+            return True
     nothing = None
     todo = []
     if ctl.mode == "sleep":
@@ -473,7 +479,8 @@ def build(drive, run, date):
             todo.append(f"Plan {base - len(main_plans)} reel(s) for {date} at the slots below{extra}. "
                         f"Save each to plans/{date}/<reel_id>.json and check it with: python -m engine.plancheck <file>.")
     elif run == "refresh":
-        todo.append("Breaking check: the top stories are below.")
+        if live("breaking-news"):
+            todo.append("Breaking check: the top stories are below.")
         ev = sorted(r[0] for r in slots if r[1] == "movie-updates" and str(r[0]) >= str((ctl.settings.get("fresh_updates") or {}).get("evening_from", "17:00")))
         if ev and ctl.on("fresh_updates"):
             todo.append(f"Fresh evening updates (Harish, 19 Nov): rewrite the movie-updates plans for {', '.join(ev)} in plans/{date}/ with news from "
@@ -523,8 +530,16 @@ def build(drive, run, date):
          f"Control Room settings copied to data/control/: {', '.join(got) or 'none yet'}", ""]
     L += ["## To do", nothing] if nothing else ["## To do"] + [f"{i}. {t}" for i, t in enumerate(todo, 1)]
     rules = [f"- every series: {n['text']} ({n.get('at', '')})" for n in ctl.notes()]
+    kept = []
     for p in sorted((niche_dir() / "series").glob("*/series.yaml")):
-        rules += [f"- {p.parent.name}: {n['text']} ({n.get('at', '')})" for n in ctl.notes(p.parent.name)]
+        sid = p.parent.name
+        mine = [f"- {sid}: {n['text']} ({n.get('at', '')})" for n in ctl.notes(sid)]
+        if live(sid):
+            rules += mine
+        elif mine:
+            kept.append(f"{sid} {len(mine)}")
+    if kept:
+        rules.append(f"- Kept for paused series, back when the series is (not for today): {', '.join(kept)}.")
     if rules:
         L += ["", "## Harish's standing rules (set in the Control Room; follow them in every plan, AGENT.md 8.4)"] + rules
     if ctl.on("calendar"):
@@ -548,7 +563,7 @@ def build(drive, run, date):
     if run in ("plan", "refresh", "weekly"):
         try:                                              # the release calendar and the two reviews (Harish, 22 Nov)
             from . import releases
-            L += releases.brief_lines(date, run, radar.get("stories"), drive)
+            L += releases.brief_lines(date, run, radar.get("stories"), drive, live=live)
         except Exception as e:
             print("releases left out:", str(e)[:120])
             L += release_lines(date, run)
@@ -556,7 +571,7 @@ def build(drive, run, date):
         L += study_lines(drive, run)
         try:                                              # variety in movie updates (Harish, 19 Nov)
             from .plancheck import films_lately
-            seen = films_lately(date, 3)
+            seen = films_lately(date, 3) if live("movie-updates") else []
             if seen:
                 L += ["", "## Films the updates covered in the last 3 days (pick other films unless there is real new news; lead.film, lead.new_event)"]
                 L += ["- " + " · ".join(sorted(seen))]
@@ -572,7 +587,7 @@ def build(drive, run, date):
                     for p in ups]
             last = [k for d, k in seen if d < date][-int(F.get("not_in_last", 3)):]
             today_k = [k for d, k in seen if d == date]
-            if F:
+            if F and any(live(x) for x in F.get("series") or []):
                 L += ["", "## Playful scenes (every update and reserve: ONE of its own; skill plan-reel, templates/README.md)",
                       f"- Last {len(last)} updates: {', '.join(last) or 'none'} · today so far: {', '.join(today_k) or 'none'}",
                       f"- Free to use: {', '.join(k for k in kinds if k not in last and k not in today_k) or ', '.join(kinds)}"]
@@ -627,15 +642,22 @@ def build(drive, run, date):
         try:                                             # Harish, 7 Dec: instrumental covers only, from music.covers.from
             from .own_music import covers_cfg, covers_here, cover_list
             cc = covers_cfg()
-            if cc.get("enabled"):
+            own = (ENGINE.get("music") or {}).get("own_library") or {}
+            own_series = set(own.get("series") or []) if own.get("enabled") else set()
+            cover_series = sorted({r[1] for r in slots if r[0] != "-"} - own_series)   # breakdowns play only our own scores (9 Dec)
+            if cc.get("enabled") and not cover_series:
+                L += ["", "## Covers: none today. Every series posting today plays only our own scores (music.own_library, 9 Dec); "
+                      "covers come back with the other series."]
+            if cc.get("enabled") and cover_series:
                 here = covers_here()
-                L += ["", f"## Covers (Harish, 7 Dec; reels dated {cc.get('from')} on): every reel plays ONE approved Tamil instrumental cover "
+                L += ["", f"## Covers (Harish, 7 Dec; reels dated {cc.get('from')} on; series {', '.join(cover_series)}): every reel plays ONE approved Tamil instrumental cover "
                       "in its file, never an Instagram song (its singing fights the voice). Name the one that fits the reel's film, star or mood: "
                       "music.sections = [{\"screen\": 0, \"track\": \"<key>\", \"from\": <hook_at>}], not one another reel has today; "
                       "\"ig_audio\": {\"none\": \"cover\"}. No pick: the Engine picks by fit at Make."]
                 L += [f"- {c['key']}: {c.get('song')} ({c.get('film') or '-'}; {c.get('star') or '-'}) fits {', '.join(c.get('moods') or []) or '-'}; "
                       f"hook_at {c.get('hook_at', 0)}, {c.get('seconds') or '?'} s" for c in here[:30]] or \
                      ["- None in Drive yet: the free tracks play until Harish's approved covers are fetched."]
+            if cc.get("enabled"):
                 wait = [c for c in cover_list() if c.get("status") == "to_hear"]
                 if run == "refresh":
                     L += [f"- Cover scout: {len(wait)} wait for Harish. Add up to 3 new to_hear covers to niches/<niche>/knowledge/covers.yaml "

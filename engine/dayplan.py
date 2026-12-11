@@ -65,6 +65,12 @@ def off(ctl, sid):
     return None
 
 
+def live(ctl, sid):
+    """True when a series makes reels today: not paused (Pause button, or its card's stage) and not turned off by the
+    day plan. The one test the brief, Make and Post share, so a paused series is left out everywhere at once."""
+    return not ctl.series_paused(sid) and not off(ctl, sid)
+
+
 def default_count(role, entry, card):
     if role == "regular":
         return int(entry.get("per_day", 1))

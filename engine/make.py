@@ -196,7 +196,7 @@ def still_waiting(rec, plan, is_bank, h, tight, cap_day, ctl):
         return True
     if reserve and str(rec.get("reason", "")).startswith("Reserves are set to"):
         return True                                  # reserves turned down in the Control Room: no heavy tools just to skip it
-    return ctl.series_paused(plan.get("series", "")) or bool(dayplan.off(ctl, plan.get("series", "")))
+    return not dayplan.live(ctl, plan.get("series", ""))
 
 
 DRAFT_NOTE = "Draft series: made for you to watch; it is never posted. Move the series to trial in the Control Room to post it."

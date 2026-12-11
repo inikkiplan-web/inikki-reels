@@ -145,8 +145,13 @@ def hints(cal, stories, today):
     return list(dict.fromkeys(out))[:6]
 
 
-def brief_lines(date, run, stories=None, drive=None):
-    """The brief's release section: the calendar at a glance, date changes, news to check, reviews due and missed."""
+def brief_lines(date, run, stories=None, drive=None, live=None):
+    """The brief's release section: the calendar at a glance, date changes, news to check, reviews due and missed.
+    live(series id) says whether a series makes reels today: the lines for a paused series are left out (11 Dec audit),
+    and no missed-review alert is raised while the review series are paused. The calendar itself always shows (topics)."""
+    live = live or (lambda sid: True)
+    updates, flash = live("movie-updates"), live("movie-updates") or live("breaking-news")
+    quick_on, trusted_on = live("movie-review"), live("trusted-review")
     cal = calendar()
     seen = track(cal, date)
     save(seen)
@@ -164,10 +169,10 @@ def brief_lines(date, run, stories=None, drive=None):
         L += [f"- {h}" for h in hs]
     today_f = [r["film"] for r in cal if r["date"] == date]
     tomorrow_f = [r["film"] for r in cal if r["date"] == (d0 + dt.timedelta(days=1)).isoformat()]
-    if today_f:
+    if today_f and updates:
         L.append(f"Releasing TODAY: {', '.join(today_f)}. Its 'out now' update takes the first morning slot (08:30, else the next open one). "
                  "A release on its day is never breaking news.")
-    if tomorrow_f:
+    if tomorrow_f and flash:
         L.append(f"Releasing TOMORROW: {', '.join(tomorrow_f)}. One 'releases tomorrow' news reel today (breaking-news Flash look: title, date, team, fact) "
                  "in an evening slot, unless the Plan run already made one.")
     st = status_of(cal, date)
@@ -175,12 +180,12 @@ def brief_lines(date, run, stories=None, drive=None):
     names = ", ".join(c["name"] for c in cr.get("trusted") or [])
     due = []
     for r in st:
-        if r.get("quick_state") == "due today":
+        if r.get("quick_state") == "due today" and quick_on:
             due.append(f"- QUICK REVIEW (movie-review) for {r['film']}: "
                        + ("Refresh run writes it for 17:00 from the earliest credible reviews (at least "
                           f"{cr.get('min_quick', 2)} named critics or outlets; first {', '.join(c['name'] for c in cr.get('early') or []) or 'the big outlets'}). It must post today. " if run == "refresh" else "Plan run: keep 17:00 free; the Refresh run writes it. ")
                        + "A 'rating' block, the 'stars' screen and the answer GO / WAIT / SKIP (templates/README.md, Verdict).")
-        if r.get("trusted_state") == "due":
+        if r.get("trusted_state") == "due" and trusted_on:
             due.append(f"- TRUSTED REVIEW (trusted-review) for {r['film']} (out {r['age']} day(s) ago, window ends on day {window()[1]})")
     if due:
         L += ["REVIEWS DUE (they stay on even when extras are off):"] + due
@@ -188,14 +193,15 @@ def brief_lines(date, run, stories=None, drive=None):
             L.append(f"Trusted Review: only when at least {cr.get('min_trusted', 3)} of these have reviewed the film: {names}. Slots 17:00, then 18:00; "
                      "at most 2 a day (the oldest release first, the rest the next day). Too few in: wait, and say so in the digest.")
     missed = [f"{r['film']} ({'Quick' if r.get('quick_state') == 'missed' else ''}{' and ' if r.get('quick_state') == 'missed' and r.get('trusted_state') == 'missed' else ''}"
-              f"{'Trusted' if r.get('trusted_state') == 'missed' else ''})" for r in st if "missed" in (r.get("quick_state"), r.get("trusted_state"))]
+              f"{'Trusted' if r.get('trusted_state') == 'missed' else ''})" for r in st if "missed" in (r.get("quick_state"), r.get("trusted_state"))] \
+        if (quick_on or trusted_on) else []
     if missed:
         L.append("Too late, skipped (do not plan them): " + ", ".join(missed) + ". A Quick Review posts on release day only; a Trusted "
                  "Review only inside its window.")
-    if drive is not None:
+    if drive is not None and (quick_on or trusted_on):
         alert_missed(drive, st, seen, date)
         save(seen)
-    if not (today_f or tomorrow_f or due):
+    if not (today_f or tomorrow_f or due) and (updates or quick_on or trusted_on):
         L.append("No release today or tomorrow and no review due. Keep the calendar complete: add any confirmed date you find (2 sources).")
     return L
 
