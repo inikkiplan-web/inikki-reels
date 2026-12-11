@@ -642,15 +642,22 @@ def build(drive, run, date):
         try:                                             # Harish, 7 Dec: instrumental covers only, from music.covers.from
             from .own_music import covers_cfg, covers_here, cover_list
             cc = covers_cfg()
-            if cc.get("enabled"):
+            own = (ENGINE.get("music") or {}).get("own_library") or {}
+            own_series = set(own.get("series") or []) if own.get("enabled") else set()
+            cover_series = sorted({r[1] for r in slots if r[0] != "-"} - own_series)   # breakdowns play only our own scores (9 Dec)
+            if cc.get("enabled") and not cover_series:
+                L += ["", "## Covers: none today. Every series posting today plays only our own scores (music.own_library, 9 Dec); "
+                      "covers come back with the other series."]
+            if cc.get("enabled") and cover_series:
                 here = covers_here()
-                L += ["", f"## Covers (Harish, 7 Dec; reels dated {cc.get('from')} on): every reel plays ONE approved Tamil instrumental cover "
+                L += ["", f"## Covers (Harish, 7 Dec; reels dated {cc.get('from')} on; series {', '.join(cover_series)}): every reel plays ONE approved Tamil instrumental cover "
                       "in its file, never an Instagram song (its singing fights the voice). Name the one that fits the reel's film, star or mood: "
                       "music.sections = [{\"screen\": 0, \"track\": \"<key>\", \"from\": <hook_at>}], not one another reel has today; "
                       "\"ig_audio\": {\"none\": \"cover\"}. No pick: the Engine picks by fit at Make."]
                 L += [f"- {c['key']}: {c.get('song')} ({c.get('film') or '-'}; {c.get('star') or '-'}) fits {', '.join(c.get('moods') or []) or '-'}; "
                       f"hook_at {c.get('hook_at', 0)}, {c.get('seconds') or '?'} s" for c in here[:30]] or \
                      ["- None in Drive yet: the free tracks play until Harish's approved covers are fetched."]
+            if cc.get("enabled"):
                 wait = [c for c in cover_list() if c.get("status") == "to_hear"]
                 if run == "refresh":
                     L += [f"- Cover scout: {len(wait)} wait for Harish. Add up to 3 new to_hear covers to niches/<niche>/knowledge/covers.yaml "

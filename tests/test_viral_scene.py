@@ -87,7 +87,7 @@ tpl = (ROOT / "templates/bulletin/template.js").read_text(encoding="utf-8")
 check(all(f"  {k}(env, s, i, T)" in tpl for k in pc.FUN_SCENES) and "function burst(" in tpl, "the bulletin template draws every scene and the burst")
 rt = (ROOT / "templates/_shared/runtime.js").read_text(encoding="utf-8")
 check("export function safeRoom" in rt and "fitIn(ctx" in rt, "the runtime shrinks every line to the safe area")
-for doc in (".claude/skills/plan-reel/SKILL.md", "runs/plan.md", "runs/refresh.md", "niches/tamil-cinema/series/movie-updates/series.yaml"):
+for doc in (".claude/skills/plan-reel/SKILL.md", "niches/tamil-cinema/other-series.md", "niches/tamil-cinema/series/movie-updates/series.yaml"):
     t = (ROOT / doc).read_text(encoding="utf-8")
     check("Same build as the reference" not in t and ("scene" in t.lower()), f"{doc}: the viral-scene build, not the old reference build")
 ref = ROOT / "plans/reference/update-viral-scene.json"
