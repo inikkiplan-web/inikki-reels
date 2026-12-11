@@ -45,7 +45,7 @@ The page has five tabs at the bottom (at the top on a computer) and the **master
 
 Run and Hold posts ask you first. Sleep counts at once.
 
-**Every question opens from the bottom of the screen** (change words, rate a reel, skip, post now). Cancel, tap outside or press Esc to close it. Buttons that cannot be undone are red and always ask first. A reel shows at most three buttons; **More…** opens the rest.
+**Every question opens from the bottom of the screen** (change words, rate a reel, skip, post now). Cancel, tap outside or press Esc to close it. Buttons that cannot be undone are red and always ask first. A reel shows at most three buttons; **More…** opens the rest. Each button keeps the same picture and colour on every page: green **Post now**, orange **Hold**, red **Skip**, pink **Love it**, blue **Watch**. A reel's state is a coloured word too: green Posted, blue Ready, orange Held or Waits for you, red Failed.
 
 ## 3. Your day (India time)
 

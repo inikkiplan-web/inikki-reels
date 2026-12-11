@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — The Control Room, second round: glass, pictures and charts
+Asked for more detail, an Apple-like feel and less to remember. Same data and the same buttons. Glass cards over a soft
+colour background; one icon and one colour per action and per reel state, the same on every page; coloured initials for
+each series. Today: a big status card with a ring of posted reels, the countdown and a three-way Run, Hold posts, Sleep
+switch; a day timeline with a dot per reel; Needs you as coloured cards. Results as charts (bars against the page's
+middle value, followers ring with the target, score rings, a hook, retention, payoff bar, predicted against watched).
+Usage and Health as rings. Every sheet opens with a large picture of what it does. Still no tokens: one small read and a
+note per button. AGENT.md 13.3 (Look).
+
 ## 11 Dec — The Control Room, redesigned, and a shorter guide
 Harish: the page felt basic, with no strong flow. Rebuilt from the same data and the same buttons (nothing removed): five
 tabs (Today, Schedule, Results, Series, Setup) in a tab bar at the bottom on a phone, the master switch as a pill in the
