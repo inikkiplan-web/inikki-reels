@@ -250,12 +250,21 @@ def reference(drive, workdir):
     return _REF["ref"], _REF["text"]
 
 
+def speed():
+    """Our own voice's speed, kept between 1x and 1.25x (Harish, 11 Dec; engine/speed.py)."""
+    try:
+        from .speed import clamp
+    except ImportError:
+        from engine.speed import clamp
+    return clamp(CFG.get("speed", 1.0))
+
+
 def finish(raw, out, semitones):
     """One change, once: the clone's line trimmed at its edges, its pitch moved by resampling, its speed set to `speed`."""
     sr = int(CFG.get("sample_rate", 24000))
     p = 2 ** (float(semitones) / 12)
     trim = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
-    tempo = float(CFG.get("speed", 1.0)) / p
+    tempo = speed() / p
     for rs in (":resampler=soxr:precision=28", ""):              # the clean resampler when this ffmpeg has it
         af = f"{trim},asetrate={sr}*{p:.6f},aresample={sr}{rs},atempo={tempo:.6f}"
         r = subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), "-c:a", "pcm_s16le", out])
@@ -363,4 +372,4 @@ def batch(plan, outdir, drive=None, reel_id=None):
     for c in clips:
         with open(c["file"] + ".json", encoding="utf-8") as f:
             out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": _seconds(c["file"]), "words": json.load(f)})
-    return {"ok": True, "provider": "clone", "tone": tn, "reused": len(texts) - len(todo), "clips": out}
+    return {"ok": True, "provider": "clone", "speed": speed(), "tone": tn, "reused": len(texts) - len(todo), "clips": out}

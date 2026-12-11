@@ -1,5 +1,17 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — Every reel spoken between 1x and 1.25x
+Harish: all reels between 1 and 1.25 times the speed, from now on. Speed is the voice's: the picture is drawn in real time
+and never sped up. Before, our own voice was 1.0x (fine), ElevenLabs 1.1x but the fit-to-length speed-up could take it to
+about 1.27x, and the Microsoft backup spoke at +35% (1.35x) and could reach about 1.55x. Now config/engine.yaml
+voice.speed_range [1.0, 1.25] holds for every voice, counting the voice's own speed and the fit speed-up together
+(engine/speed.py): Microsoft +25% at most, ElevenLabs 1.0 to 1.2, our own voice 1.0 to 1.25, the fit speed-up only up to
+1.25x in all. The inspection holds a made reel whose voice is still outside the range (voice_speed). Kept takes are reused
+as before. Test: tests/test_speed.py. AGENT.md 4.4 (Speed).
+Then Harish: "fast enough to be like a reel", bits of information, not storytelling; 1.0x felt slightly slow. Our own
+voice goes from 1.0x to 1.15x (config/voice-clone.yaml), and ElevenLabs from 1.1x to 1.15x (config/agent.yaml), so
+both voices match. The Microsoft backup stays at +25%.
+
 ## 11 Dec — The Control Room, second round: glass, pictures and charts
 Asked for more detail, an Apple-like feel and less to remember. Same data and the same buttons. Glass cards over a soft
 colour background; one icon and one colour per action and per reel state, the same on every page; coloured initials for

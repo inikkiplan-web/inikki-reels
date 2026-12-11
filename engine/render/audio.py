@@ -296,7 +296,9 @@ def main(plan_path, work):
     screens = plan["screens"]
 
     # 1. voice lines: the main voice (ElevenLabs) for the whole reel, else the backup (Microsoft) for the whole reel
-    voice_clips, provider, voice_note = {}, None, None
+    voice_clips, provider, voice_note, voice_speed = {}, None, None, None
+    sys.path.insert(0, ROOT)
+    from engine import speed as SPEED             # every reel between 1x and 1.25x (Harish, 11 Dec; engine/speed.py)
     spoken = [(i, s["voice"]) for i, s in enumerate(screens) if s.get("voice")] if voice_on else []
     if spoken:
         V = drive = why = None
@@ -335,19 +337,23 @@ def main(plan_path, work):
             if r:
                 provider = r.get("provider") or "elevenlabs"
                 voice_note = r.get("note")
+                voice_speed = float(r.get("speed") or 1.0)
                 for (i, _), c, (_, jp) in zip(spoken, r["clips"], prepared):
                     voice_clips[i] = (c["file"], joined(c["words"], jp))
         except Exception as e:                       # fail soft: the backup voice speaks
             why = str(e)[:160]
             print("voice: main voice skipped:", why, file=sys.stderr)
         if not voice_clips:
+            rates = {i: SPEED.clamp_rate(screens[i].get("rate", vcfg.get("rate", "+25%"))) for i, _ in spoken}
+
             async def all_lines():
                 for (i, _), (text, jp) in zip(spoken, prepared):
                     mp3, words = await speak(text, vcfg.get("voice", "ta-IN-ValluvarNeural") if str(vcfg.get("voice", "ta-")).startswith(("ta-", "en-", "hi-")) else "ta-IN-ValluvarNeural",
-                                             screens[i].get("rate", vcfg.get("rate", "+25%")), vcfg.get("pitch", "-2Hz"))
+                                             rates[i], vcfg.get("pitch", "-2Hz"))
                     voice_clips[i] = (mp3, joined(words, jp))
             asyncio.run(all_lines())
             provider = "microsoft"
+            voice_speed = max(SPEED.from_rate(r) for r in rates.values())
             if V is not None:
                 voice_note = V.backup_note(drive, plan.get("reel_id") or plan.get("id"), why)
         # Harish, 3 Dec: an ask said in an older take is cut out (voice_drop), never re-recorded (no credits). A cut that
@@ -357,14 +363,16 @@ def main(plan_path, work):
                 mp3, words = voice_clips[i]
                 voice_clips[i] = drop_words(mp3, words, s["voice"], [d["ta"] for d in s["voice_drop"]],
                                             os.path.join(work, f"voice_{i}_cut.wav"))
-        # A reel that would run past its series' longest length is spoken a little faster (never above 1.15x), not held.
+        # A reel that would run past its series' longest length is spoken a little faster (never above 1.15x, and never past
+        # the 1.25x speed rule counting the voice's own speed: Harish, 11 Dec), not held.
         longest = (plan.get("length_s") or [0, 0])[-1]
         said = sum(len(decode(mp3, ch=1)) / SR for mp3, _ in voice_clips.values())
         planned = sum((s.get("lead", 0.45 if i == 0 else 0.12) + s.get("tail", 0.3)) if i in voice_clips else float(s.get("dur", 3.0)) for i, s in enumerate(screens)) + said
-        if longest and said and planned > float(longest) - 0.3 and provider != "clone":   # our own voice stays at 1.25x always (Harish, 9 Dec)
-            tempo = min(1.15, said / max(1.0, said - (planned - float(longest) + 0.5)))
+        if longest and said and planned > float(longest) - 0.3 and provider != "clone":   # our own voice keeps its own speed, never sped up (Harish, 9 Dec)
+            tempo = min(1.15, SPEED.fit_room(voice_speed), said / max(1.0, said - (planned - float(longest) + 0.5)))
             if tempo > 1.01:
                 voice_clips = {i: (faster(mp3, tempo), [{"w": w["w"], "t": w["t"] / tempo, "d": w["d"] / tempo} for w in words]) for i, (mp3, words) in voice_clips.items()}
+                voice_speed = round((voice_speed or 1.0) * tempo, 3)
                 print(f"voice: spoken {tempo:.2f}x faster to fit {longest} s", file=sys.stderr)
 
     # 2. timeline
@@ -564,6 +572,8 @@ def main(plan_path, work):
                 "beats": sorted(set(beats)), "music": sec_out, "sfx": fx_events}
     if voice_on:
         timeline["voice_provider"], timeline["voice_note"] = provider, voice_note
+        if voice_speed:
+            timeline["voice_speed"] = round(voice_speed, 3)      # checked by engine/render/check_reel.py (1x to 1.25x)
     json.dump(timeline, open(os.path.join(work, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     first = rms(mix[: int(0.5 * SR)])
     print(json.dumps({"ok": True, "duration": total, "screens": len(tl), "beats": len(beats),
