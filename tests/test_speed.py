@@ -72,7 +72,7 @@ for asked, want in ((1.2, 1.2), (0.7, 1.0)):
 V.key, V._cache_get = real_key, real_cache
 
 # our own voice
-check(VC.speed() == 1.0, "our own voice: 1.0x, inside the range")
+check(VC.speed() == 1.15, "our own voice: 1.15x, inside the range")
 
 # the inspection holds a reel spoken outside the range
 for spd, ok in ((1.1, True), (1.25, True), (1.32, False), (0.9, False)):

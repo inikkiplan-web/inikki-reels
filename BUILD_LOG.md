@@ -8,6 +8,9 @@ voice.speed_range [1.0, 1.25] holds for every voice, counting the voice's own sp
 (engine/speed.py): Microsoft +25% at most, ElevenLabs 1.0 to 1.2, our own voice 1.0 to 1.25, the fit speed-up only up to
 1.25x in all. The inspection holds a made reel whose voice is still outside the range (voice_speed). Kept takes are reused
 as before. Test: tests/test_speed.py. AGENT.md 4.4 (Speed).
+Then Harish: "fast enough to be like a reel", bits of information, not storytelling; 1.0x felt slightly slow. Our own
+voice goes from 1.0x to 1.15x (config/voice-clone.yaml), and ElevenLabs from 1.1x to 1.15x (config/agent.yaml), so
+both voices match. The Microsoft backup stays at +25%.
 
 ## 11 Dec — The Control Room, second round: glass, pictures and charts
 Asked for more detail, an Apple-like feel and less to remember. Same data and the same buttons. Glass cards over a soft
