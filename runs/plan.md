@@ -70,6 +70,9 @@ Branding Expert → Virality Advisor. Plan the lineup the brief asks for, with s
   never a bank plan re-used and never a film posted in the last 21 days. The bank and reserves are back-ups only.
 - Pictures are the film's own official stills and trailer frames (5.11): official YouTube frames maxres1-3 for the
   approved looks, never a poster or a YouTube thumbnail (maxresdefault), breakdown pictures inside our frame (Harish, 3 Dec); for the older looks, trailer moments from the shot list in `data/trailers.json`.
+- Breakdown title picture (it is the cover): a wide or group frame, never one face filling the picture (Boss, 11 Dec:
+  Padayappa and Pudhupettai were flagged for opening on the lead star's famous close-up). A close-up may show on one
+  later screen at most. The Engine measures this at Make and swaps or holds (AGENT.md 5.10 #21).
 - "Ideas from Harish" in the brief are leads: use one if it passes the worth-it test (5.7).
 - Check every plan: `for f in plans/$TODAY/*.json; do python -m engine.plancheck "$f" | tail -n 3; done`. Fix what it reports.
 - **Every update is a viral scene (Harish, 2 Dec), reserves too.** A crazy hook with an emoji burst, ONE playful scene that
