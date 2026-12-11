@@ -1,5 +1,13 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — Breakdowns held for words on words: labels now give way
+Vettuvam and Chandramukhi (11 Dec) and Mouna Ragam (10 Dec) were held by the overlap check. The check was right; the layout
+was the cause: a label went to a fixed spot that did not know where the heading or a counter was ("ARYA" on the heading,
+"RAJINI" on the counter "50", a long heading under "2/2"). Now each screen reserves the words that own their place and a
+label steps aside (templates/_shared/runtime.js textBox, clearSpot, pill keep), the web ring sits lower under a heading,
+a detail heading shares its row with its count, and a chain card is wide enough for its words. Scanned 76 breakdown plans
+frame by frame: 9 had words on words before, none after. AGENT.md 6 (No words on words).
+
 ## 10 Dec — Bank and reserve reels: our own ElevenLabs music, never an Instagram song
 Harish: bank and reserve reels still went out with Instagram songs. Cause: Instagram songs stopped only for reels dated 8 Dec
 or later, and the bank reels were made in November. Now the posting day counts, so no reel gets one. A bank or reserve reel

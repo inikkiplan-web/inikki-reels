@@ -323,7 +323,41 @@ export function wordsIn(ctx, words, x, y, lt, o = {}) {
   });
   return total;
 }
-// pill label with pop
+// ---------------------------------------------------------------- labels step aside (11 Dec)
+// Three breakdowns were held in two days because a label was put at a fixed spot that did not know where the heading or a
+// counter was ("ARYA" on the heading, "RAJINI" on the counter "50"). A screen now names the words that own their place
+// (keep: boxes in frame pixels, worked out from where those words settle, so a label never jumps while they animate in),
+// and a label that would sit on one moves the shortest way to a clear spot inside the safe zone.
+// The box a line of text takes once it has settled, in the frame's pixels (no transform). Rows that arrive word by word
+// (wordsIn) are measured as one line; a little padding covers the gaps between words.
+export function textBox(ctx, str, x, y, o = {}) {
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  setFont(ctx, o.size || 60, o.family || 'Inter', o.weight ?? 800, o.ls || 0, o.italic);
+  const m = ctx.measureText(String(str)), w = m.width, al = o.align || 'center', pad = o.pad ?? 6;
+  ctx.restore();
+  const x0 = al === 'left' || al === 'start' ? x : al === 'right' || al === 'end' ? x - w : x - w / 2;
+  const asc = m.actualBoundingBoxAscent || (o.size || 60) * .8, desc = m.actualBoundingBoxDescent || 0;
+  return { x0: x0 - pad, y0: y - asc - pad, x1: x0 + w + pad, y1: y + desc + pad };
+}
+const hits = (a, b, gap) => a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap;
+// Where a box of w x h (frame pixels) centred at (cx, cy) can go so it touches none of the keep boxes: the nearest clear
+// spot, moving up, down, left or right, at most `reach` pixels and inside the safe zone. No clear spot: where it was.
+export function clearSpot(cx, cy, w, h, keep, o = {}) {
+  const gap = o.gap ?? 12, reach = o.reach ?? 320, step = 4;
+  const at = (x, y) => ({ x0: x - w / 2, y0: y - h / 2, x1: x + w / 2, y1: y + h / 2 });
+  const inside = b => b.x0 >= SAFE.left - 1 && b.x1 <= (b.y1 < 1050 ? W - SAFE.left : SAFE.right) + 1 && b.y0 >= SAFE.top - 1 && b.y1 <= SAFE.bottom + 1;
+  const clear = b => !keep.some(k => k && hits(b, k, gap));
+  if (clear(at(cx, cy))) return [cx, cy];
+  const first = o.prefer === 'down' ? 1 : -1;
+  for (let d = step; d <= reach; d += step)
+    for (const [dx, dy] of [[0, first * d], [0, -first * d], [-d, 0], [d, 0]]) {
+      const b = at(cx + dx, cy + dy);
+      if (inside(b) && clear(b)) return [cx + dx, cy + dy];
+    }
+  return [cx, cy];
+}
+// pill label with pop. o.keep: boxes (frame pixels) it must not sit on: it steps aside. The box it settles in is added to
+// o.keep, so the next label on the screen stays clear of it too.
 export function pill(ctx, str, x, y, lt, o = {}) {
   if (lt < 0) return;
   const p = ep(lt, 0, o.d || .35, E.outBack);
@@ -332,6 +366,12 @@ export function pill(ctx, str, x, y, lt, o = {}) {
   const room = o.free ? Infinity : safeRoom(ctx, x, 'center', y);             // the pill stays inside the safe zone
   while (isFinite(room) && room > 0 && ctx.measureText(str).width + size * 1.4 > room && size > 16) { size -= 2; setFont(ctx, size, o.family || 'Inter', o.weight ?? 800, o.ls ?? .06); }
   const w = ctx.measureText(str).width + size * 1.4, h = size * 1.75;
+  if (o.keep) {                                    // worked out at the pill's full size, never its pop, so it does not wander
+    const m = ctx.getTransform(), sc = Math.hypot(m.a, m.b) || 1, dx = m.a * x + m.c * y + m.e, dy = m.b * x + m.d * y + m.f;
+    const [nx, ny] = clearSpot(dx, dy, w * sc, h * sc, o.keep, { prefer: o.prefer });
+    if (nx !== dx || ny !== dy) { const q = m.inverse().transformPoint(new DOMPoint(nx, ny)); x = q.x; y = q.y; }
+    o.keep.push({ x0: nx - w * sc / 2, y0: ny - h * sc / 2, x1: nx + w * sc / 2, y1: ny + h * sc / 2 });
+  }
   ctx.save(); ctx.translate(x, y); ctx.scale(p, p); ctx.globalAlpha = clamp(p * 2) * (o.alpha ?? 1);
   if (o.glow) { ctx.shadowColor = o.glow; ctx.shadowBlur = 30; }
   rrect(ctx, -w / 2, -h / 2, w, h, h / 2); ctx.fillStyle = o.bg || '#F8C028'; ctx.fill();
