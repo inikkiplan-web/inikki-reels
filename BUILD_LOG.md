@@ -1,5 +1,17 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — Tidy-up after an audit: paused things really stop, the runs read less
+Boss asked for an audit of bloat and token waste. Found: the Refresh run was marked paused but the catch-up started it
+daily (run_due never read paused_jobs); the catch-up ran 16 times a day for a paused Breaking run; the brief, the run
+cards and skill plan-reel carried every paused series' rules (and song rules that ended on 8 Dec, one telling breakdowns
+to play covers, which the Engine never does); AGENT.md held stale copies of CLAUDE.md, the settings, role cards and skills.
+Now: run_due honours paused_jobs (refresh, news_watch) and the Breaking switch; one liveness test (dayplan.live) for the
+brief, Make and Post; the Refresh run is on but light (bank, feedback, covers, digest); the catch-up runs 5 times a day
+while Breaking news is off; the brief drops paused series (about 13% shorter); the cards drop them too (about 40%
+shorter), into niches/tamil-cinema/other-series.md; AGENT.md 18 points to the real files; 5.10 #5c matches the 23 Nov
+rule; README has a one-page map. Tests: tests/test_paused.py, tests/test_run_cards.py. The schedule change reaches the
+scheduled tasks at the chat manager's next renewal.
+
 ## 11 Dec — No film close-up on a breakdown's cover (Pudhupettai flagged)
 Boss: Pudhupettai was flagged "may not be original" (Padayappa was on 10 Dec). Both reels opened on, and used as their
 cover, one lead star's face filling a film frame from a well-known film; the other recent breakdowns opened on two-shots,
