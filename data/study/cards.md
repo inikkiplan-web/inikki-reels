@@ -2,6 +2,14 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Napoleon on Panju Mittai Dance😂🔥 | They Forced me to Do | #napoleon #shorts
+- Channel: World Filmology · views 1,894,148 · 40 s · 0.8 words a second
+- Link: https://www.youtube.com/shorts/1UJNYvK96Vo
+- Creator's description: Napoleon reveals how dance master John Babu selected him for the Panju Mittai song despite his limited dancing skills. However, his height and body flexibility worked in his favour, and the song went on to become a huge
+- Hook: மல்வமிங்கள் ஞாபாடை அமைகம் எப்படி மேற்றினானோ ?
+- Beats: 0s மல்வமிங்கள் ஞாபாடை அமைகம் எப்படி மேற்றினானோ ?… | 2s மதிகம் செழுத்து பலவேண்டும், praise.… | 4s மாதிரி Music.… | 5s இந்தத் தாப்பிரண்ணின்adım பாடல் நிகழ்வாம் he said.… | 6s மஒன்மட்டைய தேவைகளைத் தெரியாது.… | 9s வருகின்றார் posts atleast tech with your… | 11s now.… | 13s சிந்திரமான புத்து அமைத்தையமே thing up…
+- Studied: 2026-12-11 (full text: Drive study/world-filmology/1UJNYvK96Vo.txt)
+
 ## Sathish on Vijay's Rolls-Royce Story😂💥 | #sathish #shorts
 - Channel: World Filmology · views 2,325,394 · 56 s · 2.3 words a second
 - Link: https://www.youtube.com/shorts/11VTx2_cKTc
