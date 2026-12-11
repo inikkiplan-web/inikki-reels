@@ -1,99 +1,103 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "topics": [
   {
    "type": "birthday",
    "topic": "Rajinikanth's birthday",
    "on": "2026-12-12",
-   "in_days": 2,
-   "why": "in 2 days (Sat 12 Dec)",
-   "rank": 82
+   "in_days": 1,
+   "why": "in 1 day (Sat 12 Dec)",
+   "rank": 86
   },
   {
-   "type": "new_release",
-   "topic": "Mr. Bhaarath",
-   "film": "Mr. Bhaarath",
-   "on": "2026-12-11",
-   "why": "in theatres tomorrow",
-   "confirmed": true,
-   "in_days": 1,
-   "rank": 66
+   "type": "new_trailer",
+   "topic": "Hirayasumi",
+   "film": "Hirayasumi",
+   "why": "trailer downloaded since the last scout",
+   "rank": 80
   },
   {
    "type": "new_release",
    "topic": "Arivu",
    "film": "Arivu",
    "on": "2026-12-11",
-   "why": "in theatres tomorrow",
+   "why": "in theatres today",
    "confirmed": true,
-   "in_days": 1,
-   "rank": 66
+   "in_days": 0,
+   "rank": 70
   },
   {
    "type": "ott_drop",
    "topic": "John Doe",
    "film": "John Doe",
    "on": "2026-12-11",
-   "why": "on Netflix tomorrow (date not confirmed)",
+   "why": "on Netflix today (date not confirmed)",
    "confirmed": false,
-   "in_days": 1,
-   "rank": 56
-  },
-  {
-   "type": "new_release",
-   "topic": "Golmaal",
-   "film": "Golmaal",
-   "on": "2026-12-07",
-   "why": "in theatres 3 days ago (date not confirmed)",
-   "confirmed": false,
-   "in_days": -3,
-   "rank": 55
+   "in_days": 0,
+   "rank": 60
   },
   {
    "type": "new_release",
    "topic": "606",
    "film": "606",
    "on": "2026-12-11",
-   "why": "in theatres tomorrow (date not confirmed)",
+   "why": "in theatres today (date not confirmed)",
    "confirmed": false,
-   "in_days": 1,
-   "rank": 51
+   "in_days": 0,
+   "rank": 55
   },
   {
    "type": "new_release",
    "topic": "Arikomban",
    "film": "Arikomban",
    "on": "2026-12-11",
-   "why": "in theatres tomorrow (date not confirmed)",
+   "why": "in theatres today (date not confirmed)",
    "confirmed": false,
-   "in_days": 1,
-   "rank": 51
+   "in_days": 0,
+   "rank": 55
   },
   {
    "type": "new_release",
    "topic": "Vadamanjuviratu",
    "film": "Vadamanjuviratu",
    "on": "2026-12-11",
-   "why": "in theatres tomorrow (date not confirmed)",
+   "why": "in theatres today (date not confirmed)",
    "confirmed": false,
-   "in_days": 1,
-   "rank": 51
+   "in_days": 0,
+   "rank": 55
   },
   {
    "type": "new_release",
    "topic": "Superhero",
    "film": "Superhero",
    "on": "2026-12-11",
-   "why": "in theatres tomorrow (date not confirmed)",
+   "why": "in theatres today (date not confirmed)",
    "confirmed": false,
-   "in_days": 1,
-   "rank": 51
+   "in_days": 0,
+   "rank": 55
   },
   {
    "type": "new_release",
    "topic": "Nova",
    "film": "Nova",
    "on": "2026-12-11",
+   "why": "in theatres today (date not confirmed)",
+   "confirmed": false,
+   "in_days": 0,
+   "rank": 55
+  },
+  {
+   "type": "round_year",
+   "topic": "Mouna Ragam",
+   "film": "Mouna Ragam",
+   "why": "40 years old this year (1986)",
+   "rank": 55
+  },
+  {
+   "type": "new_release",
+   "topic": "Gurukulam",
+   "film": "Gurukulam",
+   "on": "2026-12-12",
    "why": "in theatres tomorrow (date not confirmed)",
    "confirmed": false,
    "in_days": 1,
@@ -101,23 +105,13 @@
   },
   {
    "type": "new_release",
-   "topic": "Gurukulam",
-   "film": "Gurukulam",
-   "on": "2026-12-12",
-   "why": "in theatres in 2 days (date not confirmed)",
-   "confirmed": false,
-   "in_days": 2,
-   "rank": 47
-  },
-  {
-   "type": "new_release",
    "topic": "Vettri Payanam",
    "film": "Vettri Payanam",
    "on": "2026-12-14",
-   "why": "in theatres in 4 days (date not confirmed)",
+   "why": "in theatres in 3 days (date not confirmed)",
    "confirmed": false,
-   "in_days": 4,
-   "rank": 39
+   "in_days": 3,
+   "rank": 43
   }
  ],
  "trailers_seen": [
@@ -135,6 +129,7 @@
   "Fight Club",
   "Gone Girl",
   "Goodfellas",
+  "Hirayasumi",
   "Inception",
   "Interstellar",
   "Jai Bhim",
@@ -266,5 +261,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-10 23:42"
+ "made": "2026-12-11 23:42"
 }

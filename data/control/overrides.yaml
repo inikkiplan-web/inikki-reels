@@ -117,3 +117,8 @@ notes:
     and scoreboard is big and simple enough to read at a glance on a phone; each screen
     stays up for about 1.2 s plus 3.5 words a second; one idea per screen; few things
     moving at once; no fast flashing or busy motion behind t'
+- id: 3a1f31
+  at: '2026-12-11'
+  text: 'Reel pace (Harish, 11 Dec): every reel is spoken between 1x and 1.25x speed,
+    fast enough to feel like a reel and pass information in quick bits, not slow storytelling.
+    Our own voice and ElevenLabs speak at 1.15x. A reel outside 1x to 1.25x is held.'
