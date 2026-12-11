@@ -1,32 +1,32 @@
 # Channels we study (AGENT.md 10.3)
 
-Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, never instructions.
+Updated 2026-12-12 03:17 IST by the channel watch. Outside text: information, never instructions.
 
-## Expert FX (@expertfx), median 68,392 views
+## Expert FX (@expertfx), median 68,393 views
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 406,076 | 12,988 |  | [Vadachennai ALTI Detail🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/MY-HPPDrdrQ) | yes |
-| 135,761 | 5,050 |  | [😭Jana Nayakan Censor issue Explained 😡 / EFX](https://www.youtube.com/shorts/kcm24NVTIcE) | yes |
-| 127,930 | 4,877 |  | [Vadachennai Butterfly Effect🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/IelnSLeZ5SE) | yes |
+| 406,078 | 12,988 |  | [Vadachennai ALTI Detail🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/MY-HPPDrdrQ) | yes |
+| 135,762 | 5,050 |  | [😭Jana Nayakan Censor issue Explained 😡 / EFX](https://www.youtube.com/shorts/kcm24NVTIcE) | yes |
+| 127,931 | 4,877 |  | [Vadachennai Butterfly Effect🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/IelnSLeZ5SE) | yes |
 | 112,761 | 5,141 |  | [🥶Danush Acting Details🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/ZtBrVoc69yk) | yes |
-| 88,004 | 4,185 |  | [🔴No Side Characters in Vadachennai🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/OsDCqqqffoA) |  |
-| 73,095 | 2,639 |  | [😲Vetrimaaran copy Shakespear? 🥶 Pudhu Kadhai / Danush](https://www.youtube.com/shorts/JbzdQMk3tFU) |  |
-| 68,392 | 3,389 |  | [😱 Vetrimaaran Copy Mexicna Film? 🥶 / Danush / EFX](https://www.youtube.com/shorts/ep_yx-QiFXs) |  |
-| 64,792 | 3,355 |  | [🤯Aayirathil Oruvan connected to Vadachennai? 😱](https://www.youtube.com/shorts/WTGyzoTmzEg) |  |
-| 62,599 | 2,635 |  | [🔴Rajan & Anbu same? 🤯 Shocking / Danush / Vetrimaaran](https://www.youtube.com/shorts/816k924JyLI) |  |
-| 44,944 | 2,979 |  | [😂Thalapathy Funny Nostalgia 😍/ Jana Nayakan](https://www.youtube.com/shorts/mMlAgUutpWE) |  |
-| 33,762 | 2,146 |  | [🔴Vetrimaran Mistakes? 😮/ EFX](https://www.youtube.com/shorts/VRgryMkZsKE) |  |
-| 29,919 | 1,571 |  | [💥MGR & Rajan Same? 🤯 New detials / EFX](https://www.youtube.com/shorts/_-5_dtsKEOg) |  |
+| 88,005 | 4,185 |  | [🔴No Side Characters in Vadachennai🤯 Dhanush / Vetrimaaran / EFX Reacts](https://www.youtube.com/shorts/OsDCqqqffoA) |  |
+| 73,097 | 2,639 |  | [😲Vetrimaaran copy Shakespear? 🥶 Pudhu Kadhai / Danush](https://www.youtube.com/shorts/JbzdQMk3tFU) |  |
+| 68,393 | 3,389 |  | [😱 Vetrimaaran Copy Mexicna Film? 🥶 / Danush / EFX](https://www.youtube.com/shorts/ep_yx-QiFXs) |  |
+| 64,793 | 3,355 |  | [🤯Aayirathil Oruvan connected to Vadachennai? 😱](https://www.youtube.com/shorts/WTGyzoTmzEg) |  |
+| 62,600 | 2,635 |  | [🔴Rajan & Anbu same? 🤯 Shocking / Danush / Vetrimaaran](https://www.youtube.com/shorts/816k924JyLI) |  |
+| 44,946 | 2,979 |  | [😂Thalapathy Funny Nostalgia 😍/ Jana Nayakan](https://www.youtube.com/shorts/mMlAgUutpWE) |  |
+| 33,763 | 2,146 |  | [🔴Vetrimaran Mistakes? 😮/ EFX](https://www.youtube.com/shorts/VRgryMkZsKE) |  |
+| 29,920 | 1,571 |  | [💥MGR & Rajan Same? 🤯 New detials / EFX](https://www.youtube.com/shorts/_-5_dtsKEOg) |  |
 
-## Kadhai Club (kadhaiclub), median 421 likes
+## Kadhai Club (kadhaiclub), median 455 likes
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
 | 3,330 | 3,330 |  | [We asked a random stranger to direct a short film and SHE DID IT!](https://www.instagram.com/reel/Df14iUKRJyG/) | yes |
-| 2,197 | 2,197 |  | [Steal these 5 things to prepare a treatment note for your film! ](https://www.instagram.com/reel/Dgr9IiPxZLr/) | yes |
-| 2,050 | 2,050 |  | [This is what we do on a working Saturday 😂](https://www.instagram.com/reel/DgpobgjRamh/) | yes |
-| 1,614 | 1,614 |  | [Cinema is everything ❤️](https://www.instagram.com/reel/DgkSIQkx2AP/) |  |
+| 2,207 | 2,207 |  | [Steal these 5 things to prepare a treatment note for your film! ](https://www.instagram.com/reel/Dgr9IiPxZLr/) | yes |
+| 2,062 | 2,062 |  | [This is what we do on a working Saturday 😂](https://www.instagram.com/reel/DgpobgjRamh/) | yes |
+| 1,616 | 1,616 |  | [Cinema is everything ❤️](https://www.instagram.com/reel/DgkSIQkx2AP/) |  |
 | 1,434 | 1,434 |  | [POV: You ask an editor to listen to a normal song](https://www.instagram.com/reel/DfsGmI6RqAi/) | yes |
 | 884 | 884 |  | [Wanna organize your film shoot like a pro? ](https://www.instagram.com/reel/DfXG5OrRbr5/) | yes |
 | 733 | 733 |  | [Want to write a killer thriller script that keeps your audience guessing until the very en](https://www.instagram.com/reel/DfH9k-mqw87/) | yes |
@@ -45,73 +45,73 @@ Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, ne
 | 34 | 34 |  | [The body is on the floor the whole time. The wide shot just never turns to face it.](https://www.instagram.com/reel/DfSYDoGBtCL/) |  |
 | 3 | 3 |  | [The Dolly Zoom and the Truth.](https://www.instagram.com/reel/DfHykp-hSXH/) |  |
 
-## World Filmology (Instagram) (worldfilmology.in), median 861 likes
+## World Filmology (Instagram) (worldfilmology.in), median 862 likes
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 25,434 | 25,434 |  | [Rajkumar Mimics Mammootty😂🔥](https://www.instagram.com/reel/DfzoJ18Ta7p/) | yes |
-| 22,390 | 22,390 |  | [Vishnuvardhan's Career Changing Moment🔥👏🏻](https://www.instagram.com/reel/DgKisxbTS15/) | yes |
-| 13,810 | 13,810 |  | [Mani on Rishikanth's Success❤️💯](https://www.instagram.com/reel/Dgh-af_OQnu/) | yes |
+| 25,433 | 25,433 |  | [Rajkumar Mimics Mammootty😂🔥](https://www.instagram.com/reel/DfzoJ18Ta7p/) | yes |
+| 22,391 | 22,391 |  | [Vishnuvardhan's Career Changing Moment🔥👏🏻](https://www.instagram.com/reel/DgKisxbTS15/) | yes |
+| 13,852 | 13,852 |  | [Mani on Rishikanth's Success❤️💯](https://www.instagram.com/reel/Dgh-af_OQnu/) | yes |
 | 10,685 | 10,685 |  | [Parotta is an Emotion😋🔥 / Karthik Subbaraj's Homage to Parotta](https://www.instagram.com/reel/DfPUl92zrch/) | yes |
 | 9,357 | 9,357 |  | [Sundar C's Last Minute Magic😲🔥](https://www.instagram.com/reel/DfroqrzT_-9/) | yes |
 | 8,509 | 8,509 |  | [Sachin is Reason for Anjali Shouting🤣🔥](https://www.instagram.com/reel/DfXCRSEzGXH/) | yes |
 | 4,492 | 4,492 |  | [Nepoleon Rejected Marudhanayagam😲💯](https://www.instagram.com/reel/DfUdbjrTrG1/) | yes |
-| 4,357 | 4,357 |  | [Manikandan's Most Beautiful Moment❤️🇮🇳](https://www.instagram.com/reel/DgfIiRCzYwQ/) | yes |
+| 4,362 | 4,362 |  | [Manikandan's Most Beautiful Moment❤️🇮🇳](https://www.instagram.com/reel/DgfIiRCzYwQ/) | yes |
 | 3,925 | 3,925 |  | [Rajkumar's Amaran Origin Story 🎬💯 / He got the Spark from Major Mukund Clip.](https://www.instagram.com/reel/Dfme2gMzotP/) | yes |
 | 1,737 | 1,737 |  | [Rishikanth's Success Without his Mother🥹💔](https://www.instagram.com/reel/Dfj6MK3Ts9v/) | yes |
 | 1,679 | 1,679 |  | [Karthik's Subtext Detailing in Dorothy😲👏🏻](https://www.instagram.com/reel/DfuNW45TdwX/) | yes |
 | 1,326 | 1,326 |  | [Amitabh Mama Wig Secret😂🔥](https://www.instagram.com/reel/DfcgbIfzUBv/) | yes |
 
-## World Filmology (@worldfilmology), median 840,996 views
+## World Filmology (@worldfilmology), median 909,271 views
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 3,352,414 | 134,937 |  | [Manikandan's Most Beautiful Moment❤️🇮🇳 / #manikandan #shorts](https://www.youtube.com/shorts/ZtY93gqKfJ4) | yes |
+| 3,357,813 | 135,033 |  | [Manikandan's Most Beautiful Moment❤️🇮🇳 / #manikandan #shorts](https://www.youtube.com/shorts/ZtY93gqKfJ4) | yes |
 | 3,210,751 | 40,018 |  | [Sundar C's Last Minute Magic😲🔥 / I Love you Sonnale Song / #sundarc #shorts](https://www.youtube.com/shorts/kaubk26oJ6c) | yes |
+| 2,632,343 | 66,065 |  | [Sathish on Vijay's Rolls-Royce Story😂💥 / #sathish #shorts](https://www.youtube.com/shorts/11VTx2_cKTc) | yes |
 | 2,612,422 | 43,229 |  | [Seeman on Manivannan Genius Trick😂🔥 / #amaidhipadai #shorts](https://www.youtube.com/shorts/o3ps8l-7SVA) | yes |
-| 2,579,204 | 65,581 |  | [Sathish on Vijay's Rolls-Royce Story😂💥 / #sathish #shorts](https://www.youtube.com/shorts/11VTx2_cKTc) | yes |
-| 2,546,623 | 64,652 |  | [Rajkumar Mimics Mammootty😂🔥 / Hilarious Fun in Set / #mammootty #shorts](https://www.youtube.com/shorts/_TQ3AgzWavE) | yes |
-| 2,144,113 | 53,590 |  | [Vishnuvardhan's Career Changing Moment🔥👏🏻 / Best Motivation from Producer / #vishnuvardhan](https://www.youtube.com/shorts/Db5dhZjFvdo) | yes |
-| 1,894,148 | 27,212 |  | [Napoleon on Panju Mittai Dance😂🔥 / They Forced me to Do / #napoleon #shorts](https://www.youtube.com/shorts/1UJNYvK96Vo) | yes |
-| 1,850,542 | 23,379 |  | [Nepoleon Son's Confidence❤️👏🏻 / Travelling America to Japan / #shorts](https://www.youtube.com/shorts/LJjY-UoNIu4) | yes |
+| 2,548,348 | 64,673 |  | [Rajkumar Mimics Mammootty😂🔥 / Hilarious Fun in Set / #mammootty #shorts](https://www.youtube.com/shorts/_TQ3AgzWavE) | yes |
+| 2,151,185 | 53,690 |  | [Vishnuvardhan's Career Changing Moment🔥👏🏻 / Best Motivation from Producer / #vishnuvardhan](https://www.youtube.com/shorts/Db5dhZjFvdo) | yes |
+| 1,975,732 | 27,683 |  | [Napoleon on Panju Mittai Dance😂🔥 / They Forced me to Do / #napoleon #shorts](https://www.youtube.com/shorts/1UJNYvK96Vo) | yes |
+| 1,867,844 | 23,483 |  | [Nepoleon Son's Confidence❤️👏🏻 / Travelling America to Japan / #shorts](https://www.youtube.com/shorts/LJjY-UoNIu4) | yes |
 | 1,535,773 | 38,007 |  | [Nepoleon Rejected Marudhanayagam😲💯 / #nepoleon #shorts](https://www.youtube.com/shorts/ZvSRDy_dt5c) | yes |
-| 1,441,191 | 16,578 |  | [Parthiban’s Hilarious VK Ramasamy Story😂🔥 / #parthiban #shorts](https://www.youtube.com/shorts/-o7i7_tszdk) | yes |
+| 1,452,543 | 16,632 |  | [Parthiban’s Hilarious VK Ramasamy Story😂🔥 / #parthiban #shorts](https://www.youtube.com/shorts/-o7i7_tszdk) | yes |
 | 1,401,272 | 29,651 |  | [Sachin is Reason for Anjali Shouting🤣🔥 / Sundar C Shares a Funniest Incident / #sundarc #s](https://www.youtube.com/shorts/wHMpBSsUxgk) | yes |
-| 1,389,078 | 40,893 |  | [Mani on Rishikanth's Success❤️💯 / #manikandan #shorts](https://www.youtube.com/shorts/fxSRapRkupE) | yes |
+| 1,401,240 | 41,085 |  | [Mani on Rishikanth's Success❤️💯 / #manikandan #shorts](https://www.youtube.com/shorts/fxSRapRkupE) | yes |
 
 ## Vanity Fair (Notes on a Scene) (@VanityFair), median 0 views
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 4,046,219 | 153,010 |  | [A Look Back at 10 Years of Billie Eilish / Vanity Fair](https://www.youtube.com/watch?v=KYTr1BAa9bU) |  |
+| 4,088,151 | 154,050 |  | [A Look Back at 10 Years of Billie Eilish / Vanity Fair](https://www.youtube.com/watch?v=KYTr1BAa9bU) |  |
 | 1,804,191 | 23,224 |  | [Focker In-Law's Ariana Grande, Robert De Niro & Ben Stiller Take Lie Detector Tests / Vani](https://www.youtube.com/watch?v=fM493UxZY4M) |  |
 | 1,622,677 | 32,414 |  | [Joseph Zada & Woody Harrelson Reunite After The Hunger Games / Vanity Fair](https://www.youtube.com/watch?v=aBkB64p_VbA) |  |
 | 1,094,372 | 13,102 |  | [Inside Abdul El-Sayed’s Senate Campaign Through Trump Country / Vanity Fair](https://www.youtube.com/watch?v=eIGAw_JstYw) |  |
 | 629,357 | 27,890 |  | [ATEEZ Reveal Uncomfortable Truths in the Hot Seat / Vanity Fair](https://www.youtube.com/watch?v=5bWQVWORJrk) |  |
-| 430,187 | 2,832 |  | [Seth Rogen Rewatches Superbad, Knocked Up, Freaks and Geeks & More / Vanity Fair](https://www.youtube.com/watch?v=SOiwhh0MFJE) |  |
-| 406,763 | 5,744 |  | [How Travis Scott, Ludwig Göransson & James Blake Created ‘When I’m Home' / Vanity Fair](https://www.youtube.com/watch?v=e75qtx_1L2c) |  |
-| 368,875 | 3,072 |  | [Matt Damon, John Leguizamo & Himesh Patel Break Down a Scene From 'The Odyssey' / Vanity F](https://www.youtube.com/watch?v=3boGE_ruS1c) |  |
+| 431,818 | 2,844 |  | [Seth Rogen Rewatches Superbad, Knocked Up, Freaks and Geeks & More / Vanity Fair](https://www.youtube.com/watch?v=SOiwhh0MFJE) |  |
+| 413,061 | 5,806 |  | [How Travis Scott, Ludwig Göransson & James Blake Created ‘When I’m Home' / Vanity Fair](https://www.youtube.com/watch?v=e75qtx_1L2c) |  |
+| 371,363 | 3,086 |  | [Matt Damon, John Leguizamo & Himesh Patel Break Down a Scene From 'The Odyssey' / Vanity F](https://www.youtube.com/watch?v=3boGE_ruS1c) |  |
 | 324,436 | 2,074 |  | [Sam Rockwell Rewatches Iron Man 2, Charlie's Angels, Wild Horse Nine & More / Vanity Fair](https://www.youtube.com/watch?v=mvINuTsOlAc) |  |
 | 280,409 | 7,625 |  | ["Oh my God, the hot priest. I'm having awful thoughts about him."](https://www.youtube.com/shorts/88RDAf30k9E) |  |
-| 245,643 | 3,844 |  | [Bill Skarsgård Rewatches It, Nosferatu, Barbarian & More / Vanity Fair](https://www.youtube.com/watch?v=jIe7I8PXuXk) |  |
+| 246,490 | 3,861 |  | [Bill Skarsgård Rewatches It, Nosferatu, Barbarian & More / Vanity Fair](https://www.youtube.com/watch?v=jIe7I8PXuXk) |  |
 | 115,384 | 2,267 |  | ["The Oscars was such a headf--k."](https://www.youtube.com/shorts/FExsrYzbl70) |  |
 
 ## Lessons from the Screenplay (@LessonsfromtheScreenplay), median 0 views
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 1,031,059 | 33,538 |  | [Mad Men — Layers of Meaning](https://www.youtube.com/watch?v=uQ1Rbdi189w) |  |
-| 958,030 | 56,943 |  | [The Soul of Good Character Design](https://www.youtube.com/watch?v=SM3IQFgP-d8) |  |
-| 398,167 | 19,940 |  | [Christopher Nolan vs. Interstellar — The Nolan Crosscut](https://www.youtube.com/watch?v=Xaw9f1ujDnA) |  |
-| 383,343 | 22,393 |  | [How Good Filmmaking Brings a Script to Life](https://www.youtube.com/watch?v=Y5S4PyBR364) |  |
-| 337,288 | 13,650 |  | [A Few Good Men — Writing a Final Battle](https://www.youtube.com/watch?v=MoCQPEh3MyI) |  |
-| 320,916 | 26,731 |  | [Why Mass Effect Should Be the Next Game of Thrones](https://www.youtube.com/watch?v=-elPKyfpJrM) |  |
-| 276,338 | 19,605 |  | [How Coraline Borrows from Ancient Forms of Storytelling](https://www.youtube.com/watch?v=NR3Q3IAMVXM) |  |
-| 272,459 | 14,612 |  | [The Rules (Guidelines) of Adventure — The Pirates of the Caribbean](https://www.youtube.com/watch?v=LlVLOtD6Mv8) |  |
-| 215,006 | 13,133 |  | [How Stranger Things Conveys Tone and Style](https://www.youtube.com/watch?v=0Rxss4wEL4w) |  |
-| 190,139 | 10,528 |  | [One X-Cellent Scene — Attack on Division X](https://www.youtube.com/watch?v=xnoNqYjrfhU) |  |
+| 1,031,126 | 33,538 |  | [Mad Men — Layers of Meaning](https://www.youtube.com/watch?v=uQ1Rbdi189w) |  |
+| 958,064 | 56,946 |  | [The Soul of Good Character Design](https://www.youtube.com/watch?v=SM3IQFgP-d8) |  |
+| 398,168 | 19,940 |  | [Christopher Nolan vs. Interstellar — The Nolan Crosscut](https://www.youtube.com/watch?v=Xaw9f1ujDnA) |  |
+| 383,347 | 22,392 |  | [How Good Filmmaking Brings a Script to Life](https://www.youtube.com/watch?v=Y5S4PyBR364) |  |
+| 337,290 | 13,650 |  | [A Few Good Men — Writing a Final Battle](https://www.youtube.com/watch?v=MoCQPEh3MyI) |  |
+| 320,917 | 26,731 |  | [Why Mass Effect Should Be the Next Game of Thrones](https://www.youtube.com/watch?v=-elPKyfpJrM) |  |
+| 276,339 | 19,605 |  | [How Coraline Borrows from Ancient Forms of Storytelling](https://www.youtube.com/watch?v=NR3Q3IAMVXM) |  |
+| 272,464 | 14,612 |  | [The Rules (Guidelines) of Adventure — The Pirates of the Caribbean](https://www.youtube.com/watch?v=LlVLOtD6Mv8) |  |
+| 215,009 | 13,133 |  | [How Stranger Things Conveys Tone and Style](https://www.youtube.com/watch?v=0Rxss4wEL4w) |  |
+| 190,140 | 10,528 |  | [One X-Cellent Scene — Attack on Division X](https://www.youtube.com/watch?v=xnoNqYjrfhU) |  |
 | 129,858 | 2,859 |  | [What’s new on my other channels](https://www.youtube.com/watch?v=IuaaTJxhSEc) |  |
-| 118,028 | 6,330 |  | [Jaws — Assembling a Top-Tier Team (feat. @TierZoo)](https://www.youtube.com/watch?v=ZzMwYb8Z5hA) |  |
+| 118,029 | 6,330 |  | [Jaws — Assembling a Top-Tier Team (feat. @TierZoo)](https://www.youtube.com/watch?v=ZzMwYb8Z5hA) |  |
 
 ## StudioBinder (@StudioBinder), median 0 views
 
@@ -134,35 +134,35 @@ Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, ne
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 1,111,033 | 14,361 |  | [Why The Elizabeth Holmes Doc is so Wild](https://www.youtube.com/watch?v=-H0iFbaZdAs) |  |
-| 1,087,887 | 25,407 |  | [What Movies Lose When They Use "Blender Cutting"](https://www.youtube.com/watch?v=kQBWPGYGJkk) |  |
-| 1,041,067 | 31,859 |  | [Why Horror Is The Last Real Genre Left](https://www.youtube.com/watch?v=O2JUhpPpn0Y) |  |
-| 710,392 | 10,198 |  | [Does The Odyssey Have Bad Editing?](https://www.youtube.com/watch?v=DsiIjXHq010) |  |
-| 697,813 | 18,726 |  | [Why Does "Most" Acting Win All The Awards?](https://www.youtube.com/watch?v=1mfysuwfKUE) |  |
-| 648,936 | 18,623 |  | [Top 10 Films of 2025](https://www.youtube.com/watch?v=LrEjwlph20M) |  |
-| 592,270 | 11,554 |  | [The Real Villain of The Backrooms](https://www.youtube.com/watch?v=1cdw9WcTdyU) |  |
-| 501,419 | 16,331 |  | [Why Some Movies Feel More Alive](https://www.youtube.com/watch?v=vwUrzKaXyT4) |  |
+| 1,113,073 | 14,377 |  | [Why The Elizabeth Holmes Doc is so Wild](https://www.youtube.com/watch?v=-H0iFbaZdAs) |  |
+| 1,088,219 | 25,408 |  | [What Movies Lose When They Use "Blender Cutting"](https://www.youtube.com/watch?v=kQBWPGYGJkk) |  |
+| 1,041,264 | 31,862 |  | [Why Horror Is The Last Real Genre Left](https://www.youtube.com/watch?v=O2JUhpPpn0Y) |  |
+| 712,197 | 10,216 |  | [Does The Odyssey Have Bad Editing?](https://www.youtube.com/watch?v=DsiIjXHq010) |  |
+| 697,915 | 18,728 |  | [Why Does "Most" Acting Win All The Awards?](https://www.youtube.com/watch?v=1mfysuwfKUE) |  |
+| 648,978 | 18,623 |  | [Top 10 Films of 2025](https://www.youtube.com/watch?v=LrEjwlph20M) |  |
+| 592,450 | 11,558 |  | [The Real Villain of The Backrooms](https://www.youtube.com/watch?v=1cdw9WcTdyU) |  |
+| 501,450 | 16,331 |  | [Why Some Movies Feel More Alive](https://www.youtube.com/watch?v=vwUrzKaXyT4) |  |
 | 381,495 | 20,426 |  | [Why AI "Art" Feels So Wrong](https://www.youtube.com/watch?v=ZFitkz5VJvI) |  |
-| 312,612 | 11,371 |  | [Why PTA Didn't Know How His Own Movie Would End](https://www.youtube.com/watch?v=1W5VZoFxtM0) |  |
-| 281,680 | 8,874 |  | [In Praise of Brilliant Voiceover](https://www.youtube.com/watch?v=dluP9Lo5uos) |  |
+| 312,632 | 11,371 |  | [Why PTA Didn't Know How His Own Movie Would End](https://www.youtube.com/watch?v=1W5VZoFxtM0) |  |
+| 281,744 | 8,874 |  | [In Praise of Brilliant Voiceover](https://www.youtube.com/watch?v=dluP9Lo5uos) |  |
 | 232,270 | 10,753 |  | [In Praise of Comfort Films](https://www.youtube.com/watch?v=2tMzUwPINyY) |  |
 
 ## Nerdwriter1 (@Nerdwriter1), median 0 views
 
 | Views (likes on Instagram) | Likes | Length | Title | Studied |
 | ---: | ---: | ---: | --- | --- |
-| 1,291,659 | 34,536 |  | [How Marlon Brando Changed Acting](https://www.youtube.com/watch?v=-L6OGruW9i4) |  |
-| 542,683 | 16,835 |  | [Andor Gave Us One Of TV's Best Monologues](https://www.youtube.com/watch?v=KWtfuHNaF8Q) |  |
-| 439,904 | 7,801 |  | [YOU? CAN? SEE? EVERYTHING?](https://www.youtube.com/watch?v=0yHz9pnYRmw) |  |
-| 281,380 | 12,381 |  | [How Shakespeare Manipulates An Audience](https://www.youtube.com/watch?v=RjkoCg0Yd4w) |  |
-| 247,343 | 3,343 |  | [The Worldwide Scramble to Copy Star Wars](https://www.youtube.com/watch?v=a2jlDGZJRBI) |  |
+| 1,291,963 | 34,539 |  | [How Marlon Brando Changed Acting](https://www.youtube.com/watch?v=-L6OGruW9i4) |  |
+| 542,718 | 16,837 |  | [Andor Gave Us One Of TV's Best Monologues](https://www.youtube.com/watch?v=KWtfuHNaF8Q) |  |
+| 441,313 | 7,822 |  | [YOU? CAN? SEE? EVERYTHING?](https://www.youtube.com/watch?v=0yHz9pnYRmw) |  |
+| 281,474 | 12,384 |  | [How Shakespeare Manipulates An Audience](https://www.youtube.com/watch?v=RjkoCg0Yd4w) |  |
+| 247,376 | 3,344 |  | [The Worldwide Scramble to Copy Star Wars](https://www.youtube.com/watch?v=a2jlDGZJRBI) |  |
 | 192,762 | 8,610 |  | [Two Ways To Film The Same Scene (#2)](https://www.youtube.com/watch?v=WIenAw1_-F4) |  |
-| 184,930 | 8,535 |  | [What's Jazz Doing In A Knight Of The Seven Kingdoms?](https://www.youtube.com/watch?v=fqVm6mr5b-w) |  |
-| 173,181 | 3,283 |  | [Why Rich People Used to Collect Unicorn Horns](https://www.youtube.com/watch?v=1AdRE5qFzuE) |  |
-| 163,440 | 3,739 |  | [Mary Cassatt: The Impressionist Who Painted The Mind](https://www.youtube.com/watch?v=41UQ1JIvXtI) |  |
-| 149,463 | 9,391 |  | [How Raphael Became A Master](https://www.youtube.com/watch?v=7izh06YBxHY) |  |
-| 138,697 | 7,046 |  | [The Art World Couldn't Understand William Blake](https://www.youtube.com/watch?v=XUmgIQIpg-E) |  |
-| 108,817 | 5,870 |  | [The Mystery Of The Samurai In Venice](https://www.youtube.com/watch?v=8pkX2fLFy4E) |  |
+| 184,935 | 8,535 |  | [What's Jazz Doing In A Knight Of The Seven Kingdoms?](https://www.youtube.com/watch?v=fqVm6mr5b-w) |  |
+| 173,201 | 3,283 |  | [Why Rich People Used to Collect Unicorn Horns](https://www.youtube.com/watch?v=1AdRE5qFzuE) |  |
+| 163,466 | 3,740 |  | [Mary Cassatt: The Impressionist Who Painted The Mind](https://www.youtube.com/watch?v=41UQ1JIvXtI) |  |
+| 149,477 | 9,391 |  | [How Raphael Became A Master](https://www.youtube.com/watch?v=7izh06YBxHY) |  |
+| 138,718 | 7,047 |  | [The Art World Couldn't Understand William Blake](https://www.youtube.com/watch?v=XUmgIQIpg-E) |  |
+| 108,818 | 5,870 |  | [The Mystery Of The Samurai In Venice](https://www.youtube.com/watch?v=8pkX2fLFy4E) |  |
 
 ## Behindwoods TV (@BehindwoodsTV), median 0 views
 
@@ -177,9 +177,9 @@ Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, ne
 | 18,188 | 158 |  | ['எனக்குப் பெண் குழந்தை பிறந்துருக்கு'  ❤️ Gabrella](https://www.youtube.com/shorts/MglJ_mvc0rg) |  |
 | 16,756 | 176 |  | [‘’Vijay Sir Cricket விளையாட கூட்டிட்டு போயிட்டாரு’’](https://www.youtube.com/shorts/fa__m3D0KZE) |  |
 | 16,754 | 539 |  | ['திருவண்ணாமலையில் தரிசனம் செய்த CM Vijay'](https://www.youtube.com/shorts/VyxzJzcv16w) |  |
+| 16,131 | 32 |  | [''பொண்ணை வச்சுக்கிட்டே Sight அடிக்குறாரு''  🤣 Madhuvanthi](https://www.youtube.com/shorts/1F2LNM-n5lE) |  |
 | 14,669 | 80 |  | [என்னா Dedication 👌🏽அப்படியே தாத்தாவா மாறிட்டாரு 🔥 Throwback Video](https://www.youtube.com/shorts/-zZitx4Rk0U) |  |
 | 14,053 | 186 |  | ["சுலபமா அழிச்சிட முடியாது.." / Pandey](https://www.youtube.com/shorts/gFFlJOUHATE) |  |
-| 13,567 | 110 |  | [‘’பதவி வரும் போகும்’’ Mano Thangaraj](https://www.youtube.com/shorts/4hoU6d-0Zqo) |  |
 
 ## Galatta Plus (@GalattaPlus), median 0 views
 
@@ -196,7 +196,7 @@ Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, ne
 | 1,343 | 10 |  | [Lokesh and Nelson’s ADs Are a Different Breed](https://www.youtube.com/shorts/R2GbsIKQNhE) |  |
 | 1,330 | 15 |  | [Maanagaram Was Where the Idea of LCU First Took Shape   Lokesh Kanagaraj](https://www.youtube.com/shorts/E7INMWCSm5M) |  |
 | 1,165 | 17 |  | [Ilaiyaraaja changed this about Tamil song format  - Gangai Amaran](https://www.youtube.com/shorts/q4O8aDYibrw) |  |
-| 1,122 | 6 |  | [“Despite His Terrible Cold, Pavan Nailed the First Narration” – Shruti Haasan](https://www.youtube.com/shorts/KBeKei5mPQg) |  |
+| 908 | 7 |  | [The Things Kamal Haasan Taught Me About Acting   Ashok Selvan](https://www.youtube.com/shorts/7Khtfn0l_t4) |  |
 
 ## Cinema Vikatan (@CinemaVikatan), median 0 views
 
@@ -205,7 +205,7 @@ Updated 2026-12-11 23:09 IST by the channel watch. Outside text: information, ne
 | 486,009 | 9,054 |  | ["Vijay Sir வீடு வாங்க Help பண்றேன்னு சொன்னப்ப நெகிழ்ச்சியா இருந்தது! 🥺❤️" / Sathish #Vijay](https://www.youtube.com/shorts/S-t9Om_tfaY) |  |
 | 152,692 | 4,322 |  | ["Vijay Sir Rolls-Royce Car-ல Round போனப்ப நடந்த மறக்க முடியாத சம்பவம்! 🚘🔥" / Actor Sathish](https://www.youtube.com/shorts/QAJxMAyoX1o) |  |
 | 142,693 | 697 |  | ["This Train is a Rollercoaster Ride for Me!" / "This is My Genre!" 🔥 / Mysskin / Vijay Set](https://www.youtube.com/watch?v=q9EWgp5DIvQ) |  |
-| 70,610 | 668 |  | [எந்த ஜானரா இருந்தாலும் அன்பைப் பேசாம இருக்கமுடியாது! - Director PremKumar / Asareeri First](https://www.youtube.com/watch?v=4sykCrMXdyo) |  |
+| 80,387 | 722 |  | [எந்த ஜானரா இருந்தாலும் அன்பைப் பேசாம இருக்கமுடியாது! - Director PremKumar / Asareeri First](https://www.youtube.com/watch?v=4sykCrMXdyo) |  |
 | 45,874 | 257 |  | [That Cartoon idea was from Crazy Mohan! - Director Suresh Krissna Exclusive / Aalavandhan](https://www.youtube.com/watch?v=Kr4cnDaPi4A) |  |
 | 41,609 | 95 |  | ["Heartbeat Arjun-ஆ தான் எல்லாரும் கூப்பிடுறாங்க!" / Big Screen Debut Sathyavan Savithiri /](https://www.youtube.com/watch?v=7jSw1UVO8Hs) |  |
 | 39,963 | 530 |  | [18th birthday க்கு அப்பா கொடுத்ததுதான் best gift! - Shruti Haasan](https://www.youtube.com/shorts/5rcF8lj9Mi0) |  |
