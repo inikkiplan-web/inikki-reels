@@ -6,4 +6,4 @@ This repository is public so its automation can run for free. It holds no keys: 
 
 How the agent protects itself is in `AGENT.md` section 21 (the Guard): masking of keys and emails in everything printed or saved, a key check on every push and commit, commands accepted only from the owner's own Drive account, jobs that give nothing to pull requests from outside, and a daily look-around that holds posting on a clear sign of a break-in.
 
-What the owner does when something leaks is in `GUIDE.md` section 12.
+What the owner does when something leaks is in `GUIDE.md` section 11 (When something goes wrong).

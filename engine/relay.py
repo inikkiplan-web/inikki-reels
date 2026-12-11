@@ -527,7 +527,7 @@ def run(drive):
             status.alert(drive, "Security: a command came from an account that is not yours",
                          f"A file named {str(f.get('name', ''))[:60]} was put in the Control Room inbox by {', '.join(o.get('emailAddress', '?') for o in f.get('owners') or [])}.",
                          "It was not applied." + (" Posting is on hold until you press Resume." if held else ""),
-                         "Open Drive → iNiKKi Reels → Share and remove anyone you do not know (GUIDE.md 12, 'If someone gets in').", level="warn")
+                         "Open Drive → iNiKKi Reels → Share and remove anyone you do not know (GUIDE.md 11, 'If someone gets in').", level="warn")
             continue
         try:
             actions = parse(_read(drive, f))

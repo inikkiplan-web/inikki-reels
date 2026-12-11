@@ -210,8 +210,8 @@ def w_repo():
         return True, "no key-shaped text in the repository's files", None
     exact = any(x["exact"] for x in f)
     return False, plain(f), {"level": "high", "title": "A key may be visible in the repository",
-                             "you_do": "Replace that key now (GUIDE.md 12, 'If a key leaks'), then tell the Workshop to remove the line." if exact
-                             else "Open the file and look: if it is a real key, replace the key (GUIDE.md 12, 'If a key leaks')."}
+                             "you_do": "Replace that key now (GUIDE.md 11, 'If a key leaks'), then tell the Workshop to remove the line." if exact
+                             else "Open the file and look: if it is a real key, replace the key (GUIDE.md 11, 'If a key leaks')."}
 
 
 def w_drive(drive):
@@ -267,7 +267,7 @@ def w_jobs(prev):
     if bad:
         return False, "; ".join(f"{b['job']} started by {b['who']} ({b['event']})" for b in bad[:5]), {
             "level": "high", "lock": True, "title": "A job was started by someone who is not you",
-            "you_do": "If it was a helper you added, put their GitHub name in guard.trusted_actors. If not: GUIDE.md 12, 'If someone gets in'."}
+            "you_do": "If it was a helper you added, put their GitHub name in guard.trusted_actors. If not: GUIDE.md 11, 'If someone gets in'."}
     return True, "every job was started by you or by GitHub's clock", None
 
 
@@ -288,7 +288,7 @@ def w_jobfiles(prev):
     if new:
         return False, "; ".join(n["what"] for n in new[:4]), {
             "level": "info", "title": "A job file changed on main",
-            "you_do": "If a Workshop session told you it changed a job, nothing. If not, ask a Workshop session to look at it (GUIDE.md 12)."}
+            "you_do": "If a Workshop session told you it changed a job, nothing. If not, ask a Workshop session to look at it (GUIDE.md 11)."}
     return True, "no job file changed on main", None
 
 
@@ -309,7 +309,7 @@ def w_posts(drive, prev):
     if new and not first:
         return False, f"{len(new)} post(s) on the page were not made by the Engine: " + ", ".join(m.get("permalink", m["id"]) for m in new[:3]), {
             "level": "warn", "title": "A post appeared that the Engine did not make",
-            "you_do": "If you posted it yourself, nothing. If not: change your Instagram password and replace IG_ACCESS_TOKEN (GUIDE.md 12, 'If a key leaks')."}
+            "you_do": "If you posted it yourself, nothing. If not: change your Instagram password and replace IG_ACCESS_TOKEN (GUIDE.md 11, 'If a key leaks')."}
     return True, "every new post on the page came from the Engine" if not first else "starting point noted; checked from tomorrow", None
 
 
