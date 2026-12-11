@@ -125,3 +125,30 @@ covers:
     status: to_hear
     added: "2026-12-10"
     note: Flute cover by Flute Siva (Tamil and Telugu versions of the same tune). Soft and feel-good have few covers.
+  - key: cover_mankatha_bgm
+    song: Mankatha Theme (BGM)
+    film: Mankatha
+    star: Ajith Kumar
+    moods: [rivalry, mass, villain]
+    link: "https://www.youtube.com/watch?v=ix2IRG5kutk"
+    status: to_hear
+    added: "2026-12-11"
+    note: Keyboard cover by Raj Bharath Music School; a BGM, so no singing. Rivalry has no cover yet; an Ajith piece.
+  - key: cover_yennai_arindhaal_piano
+    song: Yennai Arindhaal Theme
+    film: Yennai Arindhaal
+    star: Ajith Kumar
+    moods: [tense, action, pride]
+    link: "https://www.youtube.com/watch?v=4gbDTMw-LPc"
+    status: to_hear
+    added: "2026-12-11"
+    note: Piano cover by Abdul Musiq; no singing in the title. A Gautham Menon cop theme for tense or action reels.
+  - key: cover_ratsasan_piano
+    song: Ratsasan Theme
+    film: Ratsasan
+    star: Vishnu Vishal
+    moods: [suspense, tense, villain]
+    link: "https://www.youtube.com/watch?v=GVdSHVOsDZs"
+    status: to_hear
+    added: "2026-12-11"
+    note: Piano cover by Stunning Music - NAG; no singing. It is a YouTube short, so please check its length. For suspense and thriller reels.

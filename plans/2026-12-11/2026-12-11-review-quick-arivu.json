@@ -1,0 +1,305 @@
+{
+ "id": "2026-12-11-review-quick-arivu",
+ "series": "movie-review",
+ "template": "verdict",
+ "fps": 30,
+ "length_s": [
+  20,
+  45
+ ],
+ "lead": {
+  "topic": "Arivu (Uriyadi Vijay Kumar, Kayal Anandhi, dir. Sathyasiva): what critics say",
+  "film": "Arivu",
+  "critics": [
+   {
+    "outlet": "The Hollywood Reporter India",
+    "critic": "The Hollywood Reporter India",
+    "rating": "MIXED",
+    "quote": "PSA feels in this well-meaning drama"
+   },
+   {
+    "outlet": "Only Kollywood",
+    "critic": "Only Kollywood",
+    "rating": "POSITIVE",
+    "quote": "a thought-provoking film"
+   },
+   {
+    "outlet": "Sulekha",
+    "critic": "Sulekha",
+    "rating": "MOSTLY_POSITIVE",
+    "quote": "a heartfelt case for girls' education"
+   }
+  ],
+  "sources": [
+   "https://www.hollywoodreporterindia.com/reviews/theatrical/arivu-movie-review-psa-feels-in-this-well-meaning-drama",
+   "https://www.onlykollywood.com/arivu-movie-review/",
+   "https://indiapulse.sulekha.com/entertainment/arivu-review-uriyadi-vijay-kumar-makes-a-heartfelt-case-for-girls-education_post_28251"
+  ]
+ },
+ "worth_it": {
+  "deciding_this_week": "Yes: out today, Friday night choice.",
+  "quotes": "Release day, Friday: people choose tonight. Quotes are each review's own headline, read from the search results (the review pages could not be opened from here).",
+  "spoilers": "None. Only 'a drama about girls' education'."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "own_classic_amma",
+    "from": 0,
+    "screen": 0,
+    "mood": "emotional drama"
+   }
+  ],
+  "fade_out": 1.0
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/anandhi.jpg",
+   "fetch": {
+    "commons": "person:Anandhi (actress)"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "glimpse"
+  },
+  "glimpse": {
+   "src": "engine/.cache/stills/arivu/v9Tg2zkl8co_maxres2.jpg",
+   "shows": "scene"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "face",
+   "fx": 0.45,
+   "fy": 0.35,
+   "dur": 2.9,
+   "film": "ARIVU",
+   "type": "QUICK REVIEW",
+   "sfx": [
+    {
+     "at": 0.12,
+     "type": "impact"
+    },
+    {
+     "at": 0.6,
+     "type": "stamp"
+    }
+   ],
+   "voice": "அறிவு படத்துக்கு முதல் விமர்சனங்கள் வந்தாச்சு.",
+   "voice_tg": "Arivu padathukku mudhal vimarsanangal vandhaachu."
+  },
+  {
+   "kind": "stars",
+   "in": "flash",
+   "image": "glimpse",
+   "dur": 4.6,
+   "heading": "EARLY RATING",
+   "score": 3.5,
+   "out_of": 5,
+   "verdict": "GO",
+   "line": "WATCH IT IN THEATRES",
+   "basis": "3 EARLY REVIEWS",
+   "sfx": [
+    {
+     "at": 1.9,
+     "type": "stamp"
+    }
+   ],
+   "voice": "மூணு விமர்சனங்கள் சேர்த்து பார்த்தா 3.5 ஸ்டார். தியேட்டர்ல பார்க்கலாம்.",
+   "voice_tg": "Moonu vimarsanangal serthu paarthaa 3.5 star. Theatrela paarkkalaam."
+  },
+  {
+   "kind": "scale",
+   "in": "whip",
+   "image": "glimpse",
+   "dur": 5.4,
+   "works_label": "WORKS",
+   "not_label": "DOESN'T",
+   "works": [
+    "GIRLS' EDUCATION",
+    "SINCERE MESSAGE",
+    "THRILLER TOUCH"
+   ],
+   "not": [
+    "SLOW FIRST HALF",
+    "FEELS LIKE A PSA"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    },
+    {
+     "at": 0.95,
+     "type": "pop"
+    },
+    {
+     "at": 1.4,
+     "type": "pop"
+    },
+    {
+     "at": 1.85,
+     "type": "tick"
+    }
+   ],
+   "voice": "பெண் கல்வி பற்றிய நேர்மையான கதை. முதல் பாதி மட்டும் மெதுவா போகுது.",
+   "voice_tg": "Pen kalvi patriya nermaiyaana kadhai. Mudhal paadhi mattum medhuvaa pogudhu."
+  },
+  {
+   "kind": "critics",
+   "in": "push",
+   "image": "face",
+   "dur": 6.4,
+   "heading": "WHAT CRITICS SAY",
+   "cards": [
+    {
+     "outlet": "THE HOLLYWOOD REPORTER INDIA",
+     "critic": "The Hollywood Reporter India",
+     "quote": "PSA feels in this well-meaning drama",
+     "rating": "MIXED"
+    },
+    {
+     "outlet": "ONLY KOLLYWOOD",
+     "critic": "Only Kollywood",
+     "quote": "a thought-provoking film",
+     "rating": "POSITIVE"
+    },
+    {
+     "outlet": "SULEKHA",
+     "critic": "Sulekha",
+     "quote": "a heartfelt case for girls' education",
+     "rating": "MOSTLY POSITIVE"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.25,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.7,
+     "type": "whoosh"
+    },
+    {
+     "at": 3.15,
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ரெண்டு பேர் பாராட்டுறாங்க. ஹாலிவுட் ரிப்போர்ட்டர் மட்டும் பாடம் எடுக்குற மாதிரி இருக்குன்னு சொல்லுது.",
+   "voice_tg": "Rendu per paaraatturaanga. Hollywood Reporter mattum paadam edukkura maadhiri irukkunnu solludhu."
+  },
+  {
+   "kind": "who",
+   "in": "whip",
+   "image": "glimpse",
+   "fx": 0.4,
+   "fy": 0.35,
+   "dur": 3.6,
+   "heading": "WATCH IT IF YOU LOVE",
+   "chips": [
+    [
+     "SOCIAL DRAMA",
+     "MESSAGE FILMS"
+    ],
+    [
+     "URIYADI VIJAY KUMAR",
+     "KAYAL ANANDHI"
+    ]
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    },
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ],
+   "voice": "மெசேஜ் உள்ள சோஷியல் டிராமா பிடிச்சா, இது உங்க படம்.",
+   "voice_tg": "Message ulla social drama pidichaa, idhu unga padam."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "face",
+   "dur": 3.8,
+   "echo": "ARIVU · QUICK REVIEW",
+   "question": [
+    {
+     "text": "SEEN IT?",
+     "size": 130
+    },
+    {
+     "text": "YOUR VERDICT?",
+     "size": 120,
+     "color": "#F8C028"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.15,
+     "type": "pop"
+    }
+   ],
+   "voice": "நீங்க பார்த்தாச்சா? உங்க தீர்ப்பு என்ன?",
+   "voice_tg": "Neenga paarthaachaa? Unga theerppu enna?",
+   "note": "IN CINEMAS NOW"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Arivu: worth the ticket tonight? Here is what the first reviews say.",
+   "Uriyadi Vijay Kumar and Kayal Anandhi in Sathyasiva's drama on girls' education. Only Kollywood and Sulekha liked it; The Hollywood Reporter India found it too much like a public message.",
+   "Out in theatres today.",
+   "Reviews: The Hollywood Reporter India, Only Kollywood, Sulekha.",
+   "Photo: Wikimedia Commons"
+  ],
+  "hashtags": [
+   "#Arivu",
+   "#UriyadiVijayKumar",
+   "#KayalAnandhi",
+   "#TamilMovieReview",
+   "#iNiKKiVerdict"
+  ],
+  "cover": "ARIVU · QUICK REVIEW",
+  "slot": "17:00",
+  "first_comment": "A message film, or a film first? The critics split on that."
+ },
+ "rating": {
+  "kind": "quick",
+  "critics": [
+   {
+    "name": "The Hollywood Reporter India",
+    "outlet": "The Hollywood Reporter India",
+    "verbal": "mixed",
+    "quote": "PSA feels in this well-meaning drama",
+    "src": 0
+   },
+   {
+    "name": "Only Kollywood",
+    "outlet": "Only Kollywood",
+    "verbal": "positive",
+    "quote": "a thought-provoking film",
+    "src": 1
+   },
+   {
+    "name": "Sulekha",
+    "outlet": "Sulekha",
+    "verbal": "mostly_positive",
+    "quote": "a heartfelt case for girls' education",
+    "src": 2
+   }
+  ],
+  "score": 3.5,
+  "verdict": "GO"
+ },
+ "ig_audio": {
+  "none": "cover"
+ }
+}

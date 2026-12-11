@@ -77,3 +77,7 @@
 - 10 Dec 16:55 IST · Lead for tomorrow: Mandela breakdown kept skip at 32%, our best this week; try another true story in the 08:30 slot.
 - 10 Dec 16:55 IST · Shares are 0.0% on every reel in the early numbers; please check the share count is being read.
 - 11 Dec 05:50 IST · Plan run: 3 breakdowns planned, all pass the plan check (08:30 Mr. Bhaarath's title from Rajini's 1986 Mr. Bharath, 11:00 Chandramukhi's 890 days, 15:30 Vettuvam's three eras); 12:30 and 18:00 were already booked. No 'releases tomorrow' reel (updates paused). The brief asks for Quick Reviews of Arivu and Mr. Bhaarath at 17:00 from the Refresh run, but the Refresh run is paused under Breakdowns v3: 17:00 is left free; please say if you want them.
+- 11 Dec 17:05 IST · Refresh run: the refresh brief was missing at start (the plan brief was there); the run started the brief job itself and carried on with the right brief.
+- 11 Dec 17:05 IST · Quick Reviews written for 17:00 (they stay on with extras off): Arivu 3.5 GO from 3 reviews, Mr. Bhaarath 3.1 WAIT from 4. The Hindu, Times of India and Cinema Express had not reviewed yet, so smaller outlets were used; each quote is the review's own headline, as the review pages could not be opened from here.
+- 11 Dec 17:05 IST · No 'releases tomorrow' reel for Gurukulam: its 12 Dec date is still on Filmibeat only, no news source.
+- 11 Dec 17:05 IST · Lead for tomorrow: Rajini's birthday (12 Dec); the new bank breakdown 'Petta: why Kaali' fits a morning slot.

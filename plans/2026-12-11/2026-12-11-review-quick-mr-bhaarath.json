@@ -1,0 +1,329 @@
+{
+ "id": "2026-12-11-review-quick-mr-bhaarath",
+ "series": "movie-review",
+ "template": "verdict",
+ "fps": 30,
+ "length_s": [
+  20,
+  45
+ ],
+ "lead": {
+  "topic": "Mr. Bhaarath (Bhaarath, dir. Niranjan, presented by Lokesh Kanagaraj): what critics say",
+  "film": "Mr. Bhaarath",
+  "critics": [
+   {
+    "outlet": "Only Kollywood",
+    "critic": "Only Kollywood",
+    "rating": "MOSTLY_POSITIVE",
+    "quote": "a light-hearted entertainer with its moments"
+   },
+   {
+    "outlet": "indian.community",
+    "critic": "Indian Community",
+    "rating": "7.5/10",
+    "quote": "a delightfully quirky winner"
+   },
+   {
+    "outlet": "InfiniteBrief",
+    "critic": "InfiniteBrief",
+    "rating": "5.5/10",
+    "quote": "sibling zodiac comedy romance"
+   },
+   {
+    "outlet": "Flickonclick",
+    "critic": "Flickonclick",
+    "rating": "2.5/5",
+    "quote": "a Tamil comedy that feels hollow inside"
+   }
+  ],
+  "sources": [
+   "https://www.onlykollywood.com/mr-bhaarath-movie-review/",
+   "https://indian.community/mr-bhaarath-movie-review/",
+   "https://infinitebrief.com/movies/mr-bhaarath-2026",
+   "https://www.flickonclick.com/mr-bhaarath-review/"
+  ]
+ },
+ "worth_it": {
+  "deciding_this_week": "Yes: out today, Lokesh Kanagaraj's name pulls a Friday crowd.",
+  "quotes": "Release day, Friday: people choose tonight. Quotes are each review's own headline, read from the search results (the review pages could not be opened from here). Ratings out of 10 are halved to stars out of 5.",
+  "spoilers": "None. Only 'a rom-com with a zodiac twist'."
+ },
+ "voice": {
+  "on": true,
+  "provider": "microsoft",
+  "voice": "ta-IN-ValluvarNeural"
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "own_classic_friends",
+    "from": 0,
+    "screen": 0,
+    "mood": "light rom-com"
+   }
+  ],
+  "fade_out": 1.0
+ },
+ "assets": {
+  "face": {
+   "src": "engine/.cache/stills/commons/bala-saravanan.jpg",
+   "fetch": {
+    "commons": "person:Bala Saravanan"
+   },
+   "credit": "Photo: Wikimedia Commons",
+   "fallback": "glimpse"
+  },
+  "glimpse": {
+   "src": "engine/.cache/stills/mr-bhaarath/FYC3FA3v11E_maxres1.jpg",
+   "shows": "scene"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "face",
+   "fx": 0.45,
+   "fy": 0.35,
+   "dur": 2.9,
+   "film": "MR. BHAARATH",
+   "type": "QUICK REVIEW",
+   "sfx": [
+    {
+     "at": 0.12,
+     "type": "impact"
+    },
+    {
+     "at": 0.6,
+     "type": "stamp"
+    }
+   ],
+   "voice": "மிஸ்டர் பாரத் படத்துக்கு முதல் விமர்சனங்கள் வந்தாச்சு.",
+   "voice_tg": "Mister Bhaarath padathukku mudhal vimarsanangal vandhaachu."
+  },
+  {
+   "kind": "stars",
+   "in": "flash",
+   "image": "glimpse",
+   "dur": 4.6,
+   "heading": "EARLY RATING",
+   "score": 3.1,
+   "out_of": 5,
+   "verdict": "WAIT",
+   "line": "WAIT FOR OTT",
+   "basis": "4 EARLY REVIEWS",
+   "sfx": [
+    {
+     "at": 1.9,
+     "type": "stamp"
+    }
+   ],
+   "voice": "நாலு விமர்சனங்கள் சேர்த்து பார்த்தா 3.1 ஸ்டார். OTT வரை காத்திருக்கலாம்.",
+   "voice_tg": "Naalu vimarsanangal serthu paarthaa 3.1 star. OTT varai kaathirukkalaam."
+  },
+  {
+   "kind": "scale",
+   "in": "whip",
+   "image": "glimpse",
+   "dur": 5.4,
+   "works_label": "WORKS",
+   "not_label": "DOESN'T",
+   "works": [
+    "BHAARATH'S TIMING",
+    "BALA SARAVANAN",
+    "WITTY LINES"
+   ],
+   "not": [
+    "UNEVEN PACE",
+    "FEELS LIKE SKETCHES"
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    },
+    {
+     "at": 0.95,
+     "type": "pop"
+    },
+    {
+     "at": 1.4,
+     "type": "pop"
+    },
+    {
+     "at": 1.85,
+     "type": "tick"
+    }
+   ],
+   "voice": "பாரத் காமெடி டைமிங் நல்லா இருக்கு. கதை மட்டும் துண்டு துண்டா போகுது.",
+   "voice_tg": "Bhaarath comedy timing nallaa irukku. Kadhai mattum thundu thundaa pogudhu."
+  },
+  {
+   "kind": "critics",
+   "in": "push",
+   "image": "face",
+   "dur": 6.4,
+   "heading": "WHAT CRITICS SAY",
+   "cards": [
+    {
+     "outlet": "ONLY KOLLYWOOD",
+     "critic": "Only Kollywood",
+     "quote": "a light-hearted entertainer with its moments",
+     "rating": "MOSTLY POSITIVE"
+    },
+    {
+     "outlet": "INDIAN.COMMUNITY",
+     "critic": "Indian Community",
+     "quote": "a delightfully quirky winner",
+     "rating": "7.5/10"
+    },
+    {
+     "outlet": "INFINITEBRIEF",
+     "critic": "InfiniteBrief",
+     "quote": "sibling zodiac comedy romance",
+     "rating": "5.5/10"
+    },
+    {
+     "outlet": "FLICKONCLICK",
+     "critic": "Flickonclick",
+     "quote": "a Tamil comedy that feels hollow inside",
+     "rating": "2.5/5"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.25,
+     "type": "whoosh"
+    },
+    {
+     "at": 1.7,
+     "type": "whoosh"
+    },
+    {
+     "at": 3.15,
+     "type": "whoosh"
+    },
+    {
+     "at": 4.6,
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ரெண்டு பேர் பாராட்டுறாங்க. ரெண்டு பேர் உள்ள ஒண்ணும் இல்லைன்னு சொல்றாங்க.",
+   "voice_tg": "Rendu per paaraatturaanga. Rendu per ulla onnum illainnu solraanga."
+  },
+  {
+   "kind": "who",
+   "in": "whip",
+   "image": "glimpse",
+   "fx": 0.4,
+   "fy": 0.35,
+   "dur": 3.6,
+   "heading": "WATCH IT IF YOU LOVE",
+   "chips": [
+    [
+     "ROM-COM",
+     "LIGHT COMEDY"
+    ],
+    [
+     "FINALLY TEAM",
+     "LOKESH KANAGARAJ"
+    ]
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "pop"
+    },
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ],
+   "voice": "லைட்டான ரொம்-காம் பிடிச்சா, ஒரு தடவை பார்க்கலாம்.",
+   "voice_tg": "Lightaana rom-com pidichaa, oru thadavai paarkkalaam."
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "face",
+   "dur": 3.8,
+   "echo": "MR. BHAARATH · QUICK REVIEW",
+   "question": [
+    {
+     "text": "SEEN IT?",
+     "size": 130
+    },
+    {
+     "text": "YOUR VERDICT?",
+     "size": 120,
+     "color": "#F8C028"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.15,
+     "type": "pop"
+    }
+   ],
+   "voice": "நீங்க பார்த்தாச்சா? உங்க தீர்ப்பு என்ன?",
+   "voice_tg": "Neenga paarthaachaa? Unga theerppu enna?",
+   "note": "IN CINEMAS NOW"
+  }
+ ],
+ "package": {
+  "caption": [
+   "Mr. Bhaarath: worth the ticket tonight? Here is what the first reviews say.",
+   "Bhaarath's comedy timing wins praise in Niranjan's rom-com, presented by Lokesh Kanagaraj. The critics split on the story: some call it quirky fun, others say it plays like a string of sketches.",
+   "Out in theatres today.",
+   "Reviews: Only Kollywood, indian.community, InfiniteBrief, Flickonclick.",
+   "Photo: Wikimedia Commons"
+  ],
+  "hashtags": [
+   "#MrBhaarath",
+   "#Bhaarath",
+   "#LokeshKanagaraj",
+   "#TamilMovieReview",
+   "#iNiKKiVerdict"
+  ],
+  "cover": "MR. BHAARATH · QUICK REVIEW",
+  "slot": "17:00",
+  "first_comment": "The critics split right down the middle on this one."
+ },
+ "rating": {
+  "kind": "quick",
+  "critics": [
+   {
+    "name": "Only Kollywood",
+    "outlet": "Only Kollywood",
+    "verbal": "mostly_positive",
+    "quote": "a light-hearted entertainer with its moments",
+    "src": 0
+   },
+   {
+    "name": "Indian Community",
+    "outlet": "indian.community",
+    "stars": 3.75,
+    "quote": "a delightfully quirky winner",
+    "src": 1
+   },
+   {
+    "name": "InfiniteBrief",
+    "outlet": "InfiniteBrief",
+    "stars": 2.75,
+    "quote": "sibling zodiac comedy romance",
+    "src": 2
+   },
+   {
+    "name": "Flickonclick",
+    "outlet": "Flickonclick",
+    "stars": 2.5,
+    "quote": "a Tamil comedy that feels hollow inside",
+    "src": 3
+   }
+  ],
+  "score": 3.1,
+  "verdict": "WAIT"
+ },
+ "ig_audio": {
+  "none": "cover"
+ }
+}

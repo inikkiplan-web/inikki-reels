@@ -1,0 +1,323 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true,
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+40%",
+  "pitch": "-2Hz"
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-11-breakdown-petta-why-kaali",
+ "design": "paper",
+ "length_reason": "One point (Rajini's name Kaali in Petta comes from Mullum Malarum, whose director J. Mahendran also acts in Petta), told as title, tribute, the name, the board, the end: about 30 s.",
+ "lead": {
+  "topic": "Petta: why Rajini's character is called Kaali",
+  "angle": "screenplay",
+  "point": "Rajini's name in Petta, Kaali, is borrowed from Mullum Malarum (1978), whose director Mahendran plays a small role in Petta.",
+  "insight": "Karthik Subbaraj made Petta (2019) as a tribute to Rajinikanth. The name Kaali is a nod to Rajini's Kaali in J. Mahendran's Mullum Malarum (1978), and Mahendran himself plays Rajapandi in Petta, a small but important role.",
+  "why_now": "Rajinikanth's birthday week (12 Dec); evergreen bank reel.",
+  "technique": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Petta_(film) (2019, Karthik Subbaraj, Sun Pictures, released 10 Jan 2019; cast)",
+   "https://www.thenewsminute.com/article/mullum-malarum-kabali-all-rajini-film-references-we-spotted-petta-95065 (Kaali a nod to Mullum Malarum)",
+   "https://www.thenewsminute.com/article/petta-review-tribute-rajinikanth-comes-alive-second-half-94805 (a tribute to Rajinikanth; J. Mahendran appears)",
+   "https://www.thequint.com/entertainment/indian-cinema/j-mahendran-tamil-filmmaker-dead-rajinikanth-mullum-malarum (Mahendran: small but important role in Petta; died April 2019)",
+   "https://www.behindwoods.com/tamil-movies-cinema-news-16/director-john-mahendran-joins-the-cast-of-petta.html (Mahendran joins Petta's cast)"
+  ],
+  "inspired_by": "own idea for Rajinikanth's birthday week (facts checked 11 Dec by web search)",
+  "spoilers": "None: only a name and a cameo; no plot turn, no ending."
+ },
+ "worth_it": {
+  "learn": "Petta's Kaali is a callback to Mullum Malarum's Kaali, and its director is in Petta.",
+  "stop": "A name everyone heard, with a 41-year-old story behind it.",
+  "why_now": "Rajinikanth's birthday is 12 Dec.",
+  "send_to": "The Rajini fan who has seen Petta five times.",
+  "best_angle": "Yes: one name, two films, one guru."
+ },
+ "music": {
+  "sections": [
+   {
+    "track": "own_grand_legend",
+    "from": 0,
+    "screen": 0,
+    "mood": "emotional (a fan's tribute to his hero)"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.8,
+  "fade_out": 1.2,
+  "note": "Fresh emotional track from the brief (our own score); the Engine swaps in an approved cover at Make when one fits. Music under the voice, never over it."
+ },
+ "ig_audio": {
+  "none": "cover"
+ },
+ "assets": {
+  "key": {
+   "src": "engine/.cache/stills/petta/FCB0ZfQ9Rzs_maxres2.jpg",
+   "fetch": {
+    "youtube": "FCB0ZfQ9Rzs",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "hood": {
+   "src": "engine/.cache/stills/petta/FCB0ZfQ9Rzs_maxres3.jpg",
+   "fetch": {
+    "youtube": "FCB0ZfQ9Rzs",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ],
+   "shows": "scene"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "key",
+   "film": "PETTA",
+   "type": "WHY KAALI?",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "பேட்ட படத்துல ரஜினி பேரு ஏன் காளி தெரியுமா?",
+   "voice_tg": "Petta padathula Rajini peru yen Kaali theriyumaa?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ],
+   "cue": {
+    "word": "காளி"
+   }
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "src": [
+    2
+   ],
+   "image": "hood",
+   "heading": "2019 · PETTA",
+   "spot": {
+    "x": 0.86,
+    "y": 0.45
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "ரஜினி"
+   },
+   "label": "A FAN'S TRIBUTE",
+   "label_cue": {
+    "word": "ட்ரிப்யூட்."
+   },
+   "voice": "இயக்குநர் கார்த்திக் சுப்பராஜ் ஒரு பெரிய ரஜினி ரசிகர். பேட்ட அவரோட ட்ரிப்யூட்.",
+   "voice_tg": "Iyakkunar Karthik Subbaraj oru periya Rajini rasigar. Petta avaroda tribute.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ட்ரிப்யூட்."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "src": [
+    1
+   ],
+   "heading": "ONE NAME, TWO FILMS",
+   "steps": [
+    {
+     "label": "1978 · MULLUM MALARUM",
+     "cue": {
+      "word": "1978ல"
+     }
+    },
+    {
+     "label": "KAALI",
+     "cue": {
+      "word": "காளி."
+     }
+    },
+    {
+     "label": "2019 · PETTA",
+     "cue": {
+      "word": "பேட்டல."
+     }
+    }
+   ],
+   "voice": "1978ல முள்ளும் மலரும் படத்துல ரஜினி பேரு காளி. அதே பேரு பேட்டல.",
+   "voice_tg": "1978la Mullum Malarum padathula Rajini peru Kaali. Adhe peru Pettala.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பேட்டல."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    2,
+    3,
+    4
+   ],
+   "heading": "THE GURU IS IN IT",
+   "center": {
+    "label": "J. MAHENDRAN",
+    "sub": "DIRECTOR · MULLUM MALARUM",
+    "image": "key"
+   },
+   "clues": [
+    {
+     "label": "MULLUM MALARUM",
+     "sub": "1978 · HIS FILM",
+     "cue": {
+      "word": "முள்ளும்"
+     }
+    },
+    {
+     "label": "RAJAPANDI",
+     "sub": "HIS ROLE IN PETTA",
+     "cue": {
+      "word": "ராஜபாண்டியா"
+     }
+    },
+    {
+     "label": "SMALL ROLE",
+     "sub": "BIG MEANING",
+     "cue": {
+      "word": "நடிச்சாரு."
+     }
+    }
+   ],
+   "slam_text": "KAALI'S GURU",
+   "slam_cue": {
+    "word": "நடிச்சாரு."
+   },
+   "voice": "முள்ளும் மலரும் இயக்குநர் மகேந்திரன், பேட்டல ராஜபாண்டியா ஒரு சின்ன ரோல்ல நடிச்சாரு.",
+   "voice_tg": "Mullum Malarum iyakkunar Mahendran, Pettala Rajapandiyaa oru chinna rolela nadichaaru.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நடிச்சாரு."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "key",
+   "voice": "ஒரு ரசிகன் தன் குருவுக்கு வச்ச மரியாதை.",
+   "voice_tg": "Oru rasigan than guruvukku vacha mariyaadhai.",
+   "echo": "KAALI · 1978 → KAALI · 2019",
+   "question": [
+    {
+     "text": "KAALI 1978",
+     "size": 110
+    },
+    {
+     "text": "KAALI 2019",
+     "size": 110,
+     "color": "#F8C028"
+    }
+   ],
+   "sub": "",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "package": {
+  "caption": [
+   "Why is Rajini called Kaali in Petta?",
+   "Karthik Subbaraj made Petta (2019) as a tribute to Rajinikanth. The name Kaali comes from Rajini's Kaali in Mullum Malarum (1978), and that film's director, J. Mahendran, plays Rajapandi in Petta. Mahendran passed away in April 2019, three months after Petta released.",
+   "Happy birthday week, Superstar.",
+   "Sources: The News Minute, The Quint, Behindwoods, Wikipedia."
+  ],
+  "hashtags": [
+   "#Petta",
+   "#Rajinikanth",
+   "#MullumMalarum",
+   "#KarthikSubbaraj",
+   "#TamilCinema"
+  ],
+  "cover": "PETTA · WHY KAALI",
+  "slot": "18:00",
+  "first_comment": "Petta's music is by Anirudh, his first film with Karthik Subbaraj."
+ },
+ "slot_reason": "Bank breakdown (evergreen): fits Rajinikanth's birthday week and any day after.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 68
+ },
+ "v3": {
+  "signature": "A lens finds Rajini in Petta, a chain ties two Kaalis 41 years apart, and an evidence board pins the guru inside the film.",
+  "question": {
+   "screen": 1,
+   "text": "Why is Rajini called Kaali in Petta?"
+  },
+  "payoff": {
+   "screen": 3
+  },
+  "next": "ANOTHER HIDDEN DETAIL · TOMORROW",
+  "comment_q": "Which other Rajini callback in Petta did you catch?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "hidden_detail",
+   "story_shape": "reveal_at_end",
+   "ending_type": "reveal_line",
+   "visual_idea": "two_kaalis_board"
+  }
+ }
+}
