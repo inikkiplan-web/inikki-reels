@@ -76,3 +76,4 @@
 - 10 Dec 16:55 IST · Breaking check: actress P.S. Saroja died at 101 (36 sources); no breaking slot today, so no reel.
 - 10 Dec 16:55 IST · Lead for tomorrow: Mandela breakdown kept skip at 32%, our best this week; try another true story in the 08:30 slot.
 - 10 Dec 16:55 IST · Shares are 0.0% on every reel in the early numbers; please check the share count is being read.
+- 11 Dec 05:50 IST · Plan run: 3 breakdowns planned, all pass the plan check (08:30 Mr. Bhaarath's title from Rajini's 1986 Mr. Bharath, 11:00 Chandramukhi's 890 days, 15:30 Vettuvam's three eras); 12:30 and 18:00 were already booked. No 'releases tomorrow' reel (updates paused). The brief asks for Quick Reviews of Arivu and Mr. Bhaarath at 17:00 from the Refresh run, but the Refresh run is paused under Breakdowns v3: 17:00 is left free; please say if you want them.

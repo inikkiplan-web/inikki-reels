@@ -1,0 +1,549 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-11-breakdown-vettuvam-three-eras",
+ "design": "forest",
+ "lead": {
+  "topic": "Vettuvam teaser: one fight over who leads, told across three eras",
+  "angle": "hidden_details",
+  "point": "Pa Ranjith's Vettuvam teaser hides its big idea: one fight over who leads, told across past, present and future.",
+  "insight": "The Vettuvam teaser (7 Dec, 1 min 52 s) shows rival clans fighting over who will lead. Ranjith calls the film a blend of action and science fiction, set across three periods: past, present and future. It brings back actors from his earlier films: Arya (Sarpatta Parambarai, 2021) and Dinesh (Attakathi, 2012, Ranjith's first film), with Sobhita Dhulipala. Music by G. V. Prakash Kumar; set for Pongal 2027.",
+  "why_now": "The teaser is the most-watched trailer of the week (the Kannada cut alone passed 3.4 million views).",
+  "sources": [
+   "https://www.youtube.com/watch?v=ibXQvW6R0XE (official teaser, Sony Music South, 7 Dec)",
+   "https://www.dtnext.in/entertainment/cinema/pa-ranjiths-vettuvam-unfolds-leadership-tussle-set-across-3-eras (leadership fight across 3 eras; action and science fiction)",
+   "https://www.hollywoodreporterindia.com/features/insight/vettuvam-teaser-pa-ranjiths-action-drama-is-a-dystopian-saga-of-power-survival-and-combat (dystopian saga; clans; who will lead)",
+   "https://www.theweek.in/news/entertainment/2026/12/08/pa-ranjith-vettuvam-release-date-cast-plot-details-2027.html (Pongal 2027; Arya, Sobhita Dhulipala, Dinesh)",
+   "https://en.wikipedia.org/wiki/Attakathi · https://en.wikipedia.org/wiki/Sarpatta_Parambarai (Dinesh in Ranjith's first film; Arya in Sarpatta Parambarai)"
+  ],
+  "inspired_by": "own idea (facts from the official teaser, DT Next, The Hollywood Reporter India, The Week, Wikipedia)"
+ },
+ "assets": {
+  "v1": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres1.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres1"
+   }
+  },
+  "v2": {
+   "src": "engine/.cache/stills/vettuvam/1YGtfs7SaxY_maxres2.jpg",
+   "fetch": {
+    "youtube": "1YGtfs7SaxY",
+    "frame": "maxres2"
+   }
+  },
+  "v3": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres2.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres2"
+   }
+  },
+  "v4": {
+   "src": "engine/.cache/stills/vettuvam/ibXQvW6R0XE_maxres3.jpg",
+   "fetch": {
+    "youtube": "ibXQvW6R0XE",
+    "frame": "maxres3"
+   }
+  },
+  "v5": {
+   "src": "engine/.cache/stills/vettuvam/oZnAxf_5qYw_maxres3.jpg",
+   "fetch": {
+    "youtube": "oZnAxf_5qYw",
+    "frame": "maxres3"
+   }
+  },
+  "v6": {
+   "src": "engine/.cache/stills/vettuvam/1YGtfs7SaxY_maxres1.jpg",
+   "fetch": {
+    "youtube": "1YGtfs7SaxY",
+    "frame": "maxres1"
+   }
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "v1",
+   "film": "VETTUVAM",
+   "type": "ONE FIGHT, 3 ERAS",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "வேட்டுவம் டீசர்ல, மூணு காலம் ஒளிஞ்சிருக்கு.",
+   "voice_tg": "Vettuvam teaser-la, moonu kaalam olinjirukku.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    1,
+    2
+   ],
+   "heading": "WHO WILL LEAD?",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "th",
+     "icon": "throne",
+     "x": 0.5,
+     "y": 0.55,
+     "size": 1.2,
+     "color": "accent",
+     "cue": {
+      "word": "கேள்வி:"
+     },
+     "enter": "rise",
+     "label": "THE LEADER",
+     "label_at": "below"
+    },
+    {
+     "id": "cw",
+     "icon": "crown",
+     "x": 0.5,
+     "y": 0.22,
+     "size": 0.7,
+     "color": "accent",
+     "cue": {
+      "word": "தலைவன்?"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "மோதுது."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a",
+     "icon": "crowd",
+     "x": 0.18,
+     "y": 0.66,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "கூட்டங்கள்"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "b",
+     "icon": "crowd",
+     "x": 0.82,
+     "y": 0.66,
+     "size": 0.9,
+     "color": "red",
+     "flip": true,
+     "cue": {
+      "word": "கூட்டங்கள்"
+     },
+     "enter": "slide",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "மோதுது."
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "CLAN AGAINST CLAN",
+   "slam_cue": {
+    "word": "மோதுது."
+   },
+   "voice": "கதை ஒரே கேள்வி: யாரு தலைவன்? கூட்டங்கள் மோதுது.",
+   "voice_tg": "Kadhai ore kelvi: yaaru thalaivan? Koottangal modhudhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "தலைவன்?"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "மோதுது."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05,
+   "backdrop": "v2"
+  },
+  {
+   "kind": "web",
+   "in": "push",
+   "src": [
+    3,
+    4
+   ],
+   "heading": "RANJITH'S OWN PEOPLE",
+   "center": {
+    "label": "VETTUVAM",
+    "image": "v4"
+   },
+   "nodes": [
+    {
+     "label": "ARYA",
+     "link": "SARPATTA",
+     "cue": {
+      "word": "ஆர்யா,"
+     }
+    },
+    {
+     "label": "DINESH",
+     "link": "ATTAKATHI",
+     "cue": {
+      "word": "தினேஷ்,"
+     }
+    },
+    {
+     "label": "SOBHITA",
+     "link": "NEW TO RANJITH",
+     "cue": {
+      "word": "ஷோபிதா"
+     }
+    }
+   ],
+   "footer": "PA RANJITH'S FAMILY",
+   "voice": "சார்பட்டா ஆர்யா, அட்டகத்தி தினேஷ், கூட ஷோபிதா துலிபாலா.",
+   "voice_tg": "Sarpatta Arya, Attakathi Dinesh, kooda Sobhita Dhulipala.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஆர்யா,"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "தினேஷ்,"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "ஷோபிதா"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    1
+   ],
+   "image": "v3",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "ஆக்ஷனும்,"
+   },
+   "label": "ACTION + SCI-FI",
+   "label_cue": {
+    "word": "சயின்ஸ்"
+   },
+   "heading": "RANJITH'S NEW GROUND",
+   "voice": "ரஞ்சித் சொல்றார்: இது ஆக்ஷனும், சயின்ஸ் ஃபிக்ஷனும்.",
+   "voice_tg": "Ranjith solraar: idhu action-um, science fiction-um.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஆக்ஷனும்,"
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "சயின்ஸ்"
+     },
+     "type": "glitch"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    1
+   ],
+   "heading": "THE SAME FIGHT",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "p",
+     "icon": "throne",
+     "x": 0.2,
+     "y": 0.58,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "கடந்த"
+     },
+     "enter": "pop",
+     "label": "PAST",
+     "label_at": "below"
+    },
+    {
+     "id": "n",
+     "icon": "building",
+     "x": 0.5,
+     "y": 0.58,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "நிகழ்காலம்,"
+     },
+     "enter": "rise",
+     "label": "PRESENT",
+     "label_at": "below"
+    },
+    {
+     "id": "f",
+     "icon": "fire",
+     "x": 0.8,
+     "y": 0.58,
+     "size": 0.9,
+     "color": "red",
+     "cue": {
+      "word": "எதிர்காலம்."
+     },
+     "enter": "pop",
+     "label": "FUTURE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "சண்டை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "icon": "crown",
+     "x": 0.2,
+     "y": 0.25,
+     "size": 0.6,
+     "color": "accent",
+     "cue": {
+      "word": "மூணு"
+     },
+     "enter": "drop",
+     "path": [
+      [
+       0.2,
+       0.25
+      ],
+      [
+       0.5,
+       0.2
+      ],
+      [
+       0.8,
+       0.25
+      ]
+     ],
+     "move": 1.2,
+     "move_cue": {
+      "word": "காலத்துலயும்"
+     },
+     "trail": true
+    }
+   ],
+   "slam_text": "ONE FIGHT, 3 ERAS",
+   "slam_cue": {
+    "word": "சண்டை."
+   },
+   "voice": "கடந்த காலம், நிகழ்காலம், எதிர்காலம். மூணு காலத்துலயும் அதே சண்டை.",
+   "voice_tg": "Kadandha kaalam, nigazhkaalam, edhirkaalam. Moonu kaalathulayum adhe sandai.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கடந்த"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "நிகழ்காலம்,"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "எதிர்காலம்."
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "சண்டை."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05,
+   "backdrop": "v5"
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "v6",
+   "voice": "மூணு காலம், ஒரே சண்டை.",
+   "voice_tg": "Moonu kaalam, ore sandai.",
+   "echo": "VETTUVAM · ONE FIGHT, 3 ERAS",
+   "question": [
+    {
+     "text": "PAST · PRESENT ·",
+     "size": 100
+    },
+    {
+     "text": "FUTURE",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "recap": "IN CINEMAS PONGAL 2027",
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE FILM WAITING SINCE 2017 · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_war",
+    "from": 0,
+    "mood": "tension · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_epic_war",
+    "from": 28,
+    "mood": "turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_war",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Vettuvam tells one fight over who leads across past, present and future, Ranjith's mix of action and science fiction.",
+  "stop": "The teaser everyone watched hides three eras.",
+  "why_now": "The Vettuvam teaser is the most-watched of the week.",
+  "send_to": "The friend who has watched the teaser three times already.",
+  "best_angle": "Yes: millions saw the teaser; few caught that it spans three eras."
+ },
+ "package": {
+  "caption": [
+   "Pa Ranjith's Vettuvam asks one question: who will lead? Rival clans fight over it, and the story runs across the past, the present and the future.",
+   "Ranjith calls it action and science fiction. Arya (Sarpatta Parambarai) and Dinesh (Attakathi) are back with him, with Sobhita Dhulipala. In cinemas for Pongal 2027.",
+   "The detail you missed, in every Tamil film.",
+   "Which Pa Ranjith film is your favourite so far?",
+   "Sources: official teaser (Sony Music South), DT Next, The Hollywood Reporter India, The Week, Wikipedia."
+  ],
+  "hashtags": [
+   "#Vettuvam",
+   "#PaRanjith",
+   "#Arya",
+   "#SobhitaDhulipala",
+   "#AttakathiDinesh"
+  ],
+  "cover": "VETTUVAM: 3 ERAS",
+  "slot": "15:30",
+  "first_comment": "G. V. Prakash Kumar scores Vettuvam; it is set for Pongal 2027."
+ },
+ "slot_reason": "The week's hottest teaser in the 15:30 daylight slot; the morning slots went to today's release and Rajini's birthday eve.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A throne between two clashing crowds, then a crown that travels from PAST to PRESENT to FUTURE.",
+  "question": {
+   "screen": 1,
+   "text": "Which three eras hide in the Vettuvam teaser?"
+  },
+  "payoff": {
+   "screen": 4
+  },
+  "next": "THE FILM WAITING SINCE 2017 · 6 PM",
+  "comment_q": "Which Pa Ranjith film is your favourite so far?",
+  "loop": true,
+  "labels": {
+   "topic_type": "new_trailer",
+   "hook_style": "hidden_detail",
+   "story_shape": "reveal_at_end",
+   "ending_type": "next_tease",
+   "visual_idea": "crown_through_time"
+  }
+ },
+ "virality": {
+  "value": 6,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 8,
+  "loop": 6,
+  "timely_original": 9,
+  "total_100": 66,
+  "weakest": [
+   "value: the point is a decode, not a hidden true story; name one era scene from the teaser if a frame shows it",
+   "save value: the end card could carry the release window and cast in one line"
+  ]
+ }
+}
