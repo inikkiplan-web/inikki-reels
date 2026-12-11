@@ -1,5 +1,5 @@
 {
- "_note": "The scheduled tasks the daily renewal (runs/renew.md) re-creates on the fresh dispatcher. \"clock\" is read by the GitHub metronome (tools/metronome.py), not by a chat. Times are IST. \"paused\" lists ticks and runs Harish paused (9 Dec, Breakdowns v3): nothing reads it; move an entry back to restart it.",
+ "_note": "The scheduled tasks the daily renewal (runs/renew.md) re-creates on the fresh dispatcher. \"clock\" is read by the GitHub metronome (tools/metronome.py), not by a chat. Times are IST. \"paused\" lists ticks and runs switched off; nothing reads it; move an entry back to restart it, and set its flag in config/agent.yaml paused_jobs to match (tests/test_paused.py checks both).",
  "clock": [
   {
    "name": "iNiKKi Clock · Post (08:30, 12:30, 15:30, 21:30)",
@@ -15,6 +15,11 @@
    "name": "iNiKKi Clock · Brief for the Plan run (05:12)",
    "cron": "CRON_TZ=Asia/Kolkata 12 5 * * *",
    "prompt": "TICK daily brief-plan"
+  },
+  {
+   "name": "iNiKKi Clock · Brief for the Refresh run (16:12)",
+   "cron": "CRON_TZ=Asia/Kolkata 12 16 * * *",
+   "prompt": "TICK daily brief-refresh"
   },
   {
    "name": "iNiKKi Clock · Brief for the Weekly run (Sun 22:12)",
@@ -69,6 +74,11 @@
    "prompt": "RUN plan"
   },
   {
+   "name": "iNiKKi Brain · Refresh (daily 16:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 16 * * *",
+   "prompt": "RUN refresh"
+  },
+  {
    "name": "iNiKKi Brain · Weekly learning (Sun 22:37 IST)",
    "cron": "CRON_TZ=Asia/Kolkata 37 22 * * 0",
    "prompt": "RUN weekly"
@@ -79,9 +89,10 @@
    "prompt": "RUN monthly"
   },
   {
-   "name": "iNiKKi Brain · Catch-up and breaking check (hourly 07:37-22:37 IST)",
-   "cron": "CRON_TZ=Asia/Kolkata 37 7-22 * * *",
-   "prompt": "RUN catchup"
+   "name": "iNiKKi Brain · Catch-up (07:37, 09:37, 12:37, 17:37, 21:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 7,9,12,17,21 * * *",
+   "prompt": "RUN catchup",
+   "_note": "11 Dec audit: hourly (16 a day) while Breaking news is paused only re-read the dispatcher chat. Five checks still catch a missed Plan (07:37), Refresh (17:37), Weekly or Monthly run. The metronome has its own hourly watchdog (metronome-watch.yml)."
   },
   {
    "name": "iNiKKi Brain · Self-test (on demand)",
@@ -97,16 +108,10 @@
    "why": "Breakdowns v3 (9 Dec): paused; move back to restart"
   },
   {
-   "name": "iNiKKi Clock · Brief for the Refresh run (16:12)",
-   "cron": "CRON_TZ=Asia/Kolkata 12 16 * * *",
-   "prompt": "TICK daily brief-refresh",
-   "why": "Breakdowns v3 (9 Dec): paused; move back to restart"
-  },
-  {
-   "name": "iNiKKi Brain · Refresh (daily 16:37 IST)",
-   "cron": "CRON_TZ=Asia/Kolkata 37 16 * * *",
-   "prompt": "RUN refresh",
-   "why": "Breakdowns v3 (9 Dec): the evening Refresh run is paused"
+   "name": "iNiKKi Brain · Catch-up and breaking check (hourly 07:37-22:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 7-22 * * *",
+   "prompt": "RUN catchup",
+   "why": "Hourly checks are only needed for Breaking news (a lead is stale in 3 hours). Comes back with the news watch: move this entry to \"dispatcher\" and delete the 5-a-day catch-up there."
   }
  ]
 }

@@ -77,7 +77,8 @@ def settings():
                 return re.findall(r'"([^"]*)"', body)
             return {k: v.strip().strip('"') for k, v in re.findall(r'(\w+):\s*("[^"]*"|[^,}]+)', body[1:-1])}
         s = {"thinking_runs": flow("thinking_runs"), "slots": flow("slots"), "flex_slots": flow("flex_slots"),
-             "catch_up": flow("catch_up"), "thinking_models": flow("thinking_models")}
+             "catch_up": flow("catch_up"), "thinking_models": flow("thinking_models"),
+             "paused_jobs": flow("paused_jobs"), "breaking": flow("breaking")}
     c = s.get("catch_up") or {}
     over = (ROOT / "data" / "control" / "overrides.yaml")          # the Control Room's copy wins (brief mirrors it)
     try:
@@ -86,9 +87,27 @@ def settings():
     except Exception:
         ov = {}
     models = {**(s.get("thinking_models") or {}), **(ov.get("thinking_models") or {})}
-    return {"models": models, "runs": s.get("thinking_runs") or {}, "slots": s.get("slots") or [], "flex": s.get("flex_slots") or [],
+    return {"models": models, "paused": paused_runs(s, ov), "runs": s.get("thinking_runs") or {}, "slots": s.get("slots") or [], "flex": s.get("flex_slots") or [],
             "make_minutes": int(c.get("make_minutes", 75)), "refresh_until": c.get("refresh_until", "22:45"),
             "weekly_days": int(c.get("weekly_days", 2)), "monthly_days": int(c.get("monthly_days", 2))}
+
+
+def on(v):
+    return str(v).strip().lower() in ("true", "yes", "1", "on")
+
+
+def paused_runs(s, ov=None):
+    """Runs switched off in the settings, so the catch-up check never starts them (11 Dec audit: the Refresh run was
+    paused on 9 Dec but still started every afternoon, because this check did not read the pause).
+    refresh: config/agent.yaml paused_jobs.refresh_run · breaking: breaking.enabled false (the Control Room's copy wins)."""
+    jobs = s.get("paused_jobs") or {}
+    brk = {**(s.get("breaking") or {}), **((ov or {}).get("breaking") or {})}
+    out = set()
+    if on(jobs.get("refresh_run")):
+        out.add("refresh")
+    if on(jobs.get("news_watch")) or ("enabled" in brk and not on(brk["enabled"])):
+        out.add("breaking")
+    return out
 
 
 def hm(text):
@@ -169,6 +188,8 @@ def breaking_state(leads, done_at, now, waiting, fresh_minutes=180):
 
 def check(run, now, s):
     today = now.date()
+    if run in s.get("paused", ()):
+        return "paused", "switched off in the settings; nothing to start"
     if run == "breaking":
         return breaking_state(breaking_leads(), last_breaking_done(), now, branch_waiting("breaking", today))
     if run == "plan":
