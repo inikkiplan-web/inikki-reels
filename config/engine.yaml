@@ -455,3 +455,9 @@ music:
 images:
   # Where a picture is looked for, cheapest first (AGENT.md 5.11). An AI image is made only when these find nothing.
   ladder: [library, trailer, pexels, pixabay, openverse]
+
+picture_originality:            # Boss, 11 Dec: Pudhupettai (and Padayappa on 10 Dec) flagged "may not be original"; engine/framecheck.py
+  since: "2026-12-11"           # reels for this day on; a bank reel made earlier is checked at post time (engine/post.py stale_bank)
+  series: [film-breakdown, trailer-breakdown]
+  closeup_h: 0.6                # one main face at least this part of the picture's height is a close-up
+  closeup_screens_max: 1        # a close-up shows sharp on at most this many screens, and never on the title screen (the cover)

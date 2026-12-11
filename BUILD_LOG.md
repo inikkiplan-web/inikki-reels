@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — No film close-up on a breakdown's cover (Pudhupettai flagged)
+Boss: Pudhupettai was flagged "may not be original" (Padayappa was on 10 Dec). Both reels opened on, and used as their
+cover, one lead star's face filling a film frame from a well-known film; the other recent breakdowns opened on two-shots,
+groups or frames from new films, and were not flagged. No rule looked at faces on breakdowns (stay_green.faces covers
+updates and reviews; originality's still caps cover the bulletin look), and the waiting originality-risk change (PR 109)
+scores Pudhupettai 16 of 100, green. Now engine/framecheck.py (config picture_originality): at Make the title screen
+never shows a close-up (one face at least 60% of the picture high) and a close-up shows on one screen at most; the fix-it
+loop swaps in another picture of the plan, else the reel is held. At post time a bank breakdown whose title picture is a
+close-up never posts (the post job now installs OpenCV for the face finder). Test: tests/test_framecheck.py.
+AGENT.md 5.10 #21, runs/plan.md.
+
 ## 11 Dec — Every reel spoken between 1x and 1.25x
 Harish: all reels between 1 and 1.25 times the speed, from now on. Speed is the voice's: the picture is drawn in real time
 and never sped up. Before, our own voice was 1.0x (fine), ElevenLabs 1.1x but the fit-to-length speed-up could take it to

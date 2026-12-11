@@ -95,7 +95,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
         tl = json.load(f)
     # the fix-it loop (Harish, 29 Nov; engine/visual.py): a face that went out of frame gets its crop centred on it and the
     # reel is made once more, with the same voice and timing (--skip-audio: no new voice credits)
-    from . import visual
+    from . import visual, framecheck
     fixed, faces_by = [], {}
     try:
         faces_by = json.loads((work / "faces.json").read_text(encoding="utf-8"))
@@ -107,6 +107,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
             lost = visual.faces_report(plan, tl, final, work, faces_by) if faces_by else []
             notes_f = visual.fix_faces(plan, lost) if lost else []
             notes_f += visual.fix_overlaps(plan, work)
+            notes_f += framecheck.fix(plan, faces_by)       # Boss, 11 Dec: no film close-up on the title or cover
         except Exception as e:
             print("faces check skipped:", str(e)[:120])
             lost, notes_f = [], []
@@ -133,6 +134,16 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     problems = [plain.get(k, k) + (f" (at {', '.join(str(t) + ' s' for t in c['at'])})" if c.get("at") else "")
                 for k, c in checks["checks"].items() if not c.get("ok")]
     report = {"pass": bool(checks.get("pass")), "problems": problems, "warnings": [], "checks": checks["checks"]}
+    try:                                      # the close-up guard (engine/framecheck.py): what the fix-it loop could not fix holds it
+        closeup = framecheck.problems(plan, faces_by)
+    except Exception as e:
+        closeup = []
+        print("close-up guard skipped:", str(e)[:120])
+    if closeup:
+        report["problems"] += closeup
+        report["pass"] = False
+    elif framecheck.applies(plan) and not faces_by and plan.get("assets"):
+        report["warnings"].append("close-up guard: no faces were read, so the pictures were not checked for close-ups")
     if lost:
         report["warnings"].append("a face may be out of frame on screen " + ", ".join(str(i + 1) for i, _ in lost))
     if tl.get("voice_note"):

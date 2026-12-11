@@ -593,7 +593,10 @@ def stale_bank(x, date=None):
         from . import plancheck
         p = json.loads(f.read_text(encoding="utf-8"))
         rid = (date or today()) + str(p.get("id") or x["reel_id"])[10:]
-        return bool(plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid))
+        if plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid):
+            return True
+        from . import framecheck                  # Boss, 11 Dec: a bank breakdown whose cover is a film close-up never posts
+        return framecheck.title_closeup(p, rid)
     except Exception:
         return True
 
