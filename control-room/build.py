@@ -1,15 +1,24 @@
 """Builds the Control Room page: the template plus the guidebook (GUIDE.md), so the guide is written once, plus example
 data taken from the real series files and the series framework (shown only until the live status loads).
-    python control-room/build.py [page link]      writes control-room/page.html, the file that is published as the artifact"""
+    python control-room/build.py [page link]      writes control-room/page.html, the file that is published as the artifact
+    python control-room/build.py --preview --out FILE [page link]
+                                                  a preview copy: it reads the live status but its buttons send nothing"""
 import json
 import pathlib
 import sys
 
 here = pathlib.Path(__file__).parent
 sys.path.insert(0, str(here.parent))
+args = sys.argv[1:]
+preview = "--preview" in args
+out = here / "page.html"
+if "--out" in args:
+    out = pathlib.Path(args[args.index("--out") + 1])
+    del args[args.index("--out"):args.index("--out") + 2]
+args = [a for a in args if a != "--preview"]
 guide = (here.parent / "GUIDE.md").read_text(encoding="utf-8")
-if len(sys.argv) > 1:
-    guide = guide.replace("PAGE_URL", sys.argv[1])
+if args:
+    guide = guide.replace("PAGE_URL", args[0])
 
 
 def example():
@@ -56,7 +65,8 @@ def example():
 
 
 page = (here / "page.template.html").read_text(encoding="utf-8")
+page = page.replace("__PREVIEW__", "true" if preview else "false")
 page = page.replace("__GUIDE_JSON__", json.dumps(guide, ensure_ascii=False).replace("</", "<\\/"))
 page = page.replace("__EXAMPLE_JSON__", json.dumps(example(), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
-(here / "page.html").write_text(page, encoding="utf-8")
-print("built", here / "page.html", len(page), "bytes")
+out.write_text(page, encoding="utf-8")
+print("built", out, len(page), "bytes", "(preview: buttons send nothing)" if preview else "")

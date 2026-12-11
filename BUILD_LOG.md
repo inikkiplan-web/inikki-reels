@@ -1,5 +1,25 @@
 # Build log (plain words, newest first)
 
+## 11 Dec — The Control Room, second round: glass, pictures and charts
+Asked for more detail, an Apple-like feel and less to remember. Same data and the same buttons. Glass cards over a soft
+colour background; one icon and one colour per action and per reel state, the same on every page; coloured initials for
+each series. Today: a big status card with a ring of posted reels, the countdown and a three-way Run, Hold posts, Sleep
+switch; a day timeline with a dot per reel; Needs you as coloured cards. Results as charts (bars against the page's
+middle value, followers ring with the target, score rings, a hook, retention, payoff bar, predicted against watched).
+Usage and Health as rings. Notices as one sorted list: Needs you now, Your call today, For your info (folded), one line
+and one button each, a count on the Today tab. Every sheet opens with a large picture of what it does. Still no tokens: one small read and a
+note per button. AGENT.md 13.3 (Look).
+
+## 11 Dec — The Control Room, redesigned, and a shorter guide
+Harish: the page felt basic, with no strong flow. Rebuilt from the same data and the same buttons (nothing removed): five
+tabs (Today, Schedule, Results, Series, Setup) in a tab bar at the bottom on a phone, the master switch as a pill in the
+header, "Needs you" on Today with only what waits on a decision, three buttons per reel (More… opens the rest), every
+question as a sheet from the bottom, red for what cannot be undone, light and dark. Results groups Insights, Breakdowns
+and Numbers; Setup holds Reels per day, the switches and links to Manual work, Usage, Your last actions, Health and
+sources. The guide is rewritten task first (13 sections, I want to… table with the new tab names) and searchable on the
+page; the old one is archive/GUIDE-2026-12-10.md. build.py --preview --out FILE makes a copy that reads the live status
+and sends nothing. New test draws every page and sheet: tests/test_control_room_page.py. AGENT.md 13.3 (Layout).
+
 ## 11 Dec — Breakdowns held for words on words: labels now give way
 Vettuvam and Chandramukhi (11 Dec) and Mouna Ragam (10 Dec) were held by the overlap check. The check was right; the layout
 was the cause: a label went to a fixed spot that did not know where the heading or a counter was ("ARYA" on the heading,

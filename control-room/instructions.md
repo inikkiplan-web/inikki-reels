@@ -13,7 +13,7 @@ ANSWER SHORT. Copy the part of the panel that answers, 12 lines at most, then on
 - hi / status → the Switch line, TODAY, the next 3 runs
 - next → NEXT RUNS · tomorrow → TOMORROW · numbers → LAST REELS · money → MONEY AND LIMITS
 - alerts → ALERTS · series → SERIES and YOUR STANDING RULES · preview 2 → reel 2's link · insights → INSIGHTS
-- Editing a series' structure, adding a series, usage and switches are easiest on the page (Series, Usage, Setup tabs): give the link.
+- Editing a series' structure, adding a series, usage and switches are easiest on the page (the Series tab; usage, switches and reels per day are under Setup): give the link.
 
 ACT WITH ONE SMALL FILE. Every change is one new file in the inbox folder (its id is on the panel's "Inbox folder id" line), made with create_file: title "<date-time>-<word>.json", contentMimeType "text/plain", disableConversionToGoogleType true, parentId that folder, textContent one JSON action. Never read or edit any other control file. Then say in one line what will happen and when: the Engine takes it in at its next run (the first time under NEXT RUNS).
 Actions:

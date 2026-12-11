@@ -166,7 +166,7 @@ def main():
                          "Tonight YouTube refused the cloud even with the saved sign-in, so trailers, shorts and songs wait for the laptop run.",
                          "Nothing else stops.", "Export the spare account's cookies again, from a private window that you then close (YouTube "
                          "rotates the cookies of an open browser), and replace the GitHub secret YOUTUBE_COOKIES. If YouTube says \"This content "
-                         "isn't available\" for every video, make a new spare account (GUIDE.md, laptop run section).", level="warn")
+                         "isn't available\" for every video, make a new spare account (GUIDE.md 10, Manual work and the laptop run).", level="warn")
         if res.get("got"):
             from .manual import start_after
             print("pick-up:", start_after("laptop"))
