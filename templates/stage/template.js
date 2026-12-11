@@ -1,7 +1,7 @@
 // STAGE — Film Breakdown look (AGENT.md 6.6): deep black stage, spotlight, haze and dust;
 // motion graphics lead and can take the whole screen. Gold accents, Anton titles, Tamil voice.
 import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, framed, rrect,
-  txt, setFont, fitSize, slam, wordsIn, pill, dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
+  txt, setFont, fitSize, slam, wordsIn, pill, textBox, dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
 import { endCard, labelPin, shapePoints, assemble, subtitles, soundOn, handle } from '../_shared/motion.js';
 
 // DESIGN KITS: every breakdown gets its own design, so no two reels in a row look alike (AGENT.md 5.8). A plan names
@@ -26,6 +26,8 @@ function useKit(plan) {
 // Instagram-safe layout for breakdowns: the action buttons sit on the right and the profile, caption and
 // message bar at the bottom. Words and key visuals stay in the safe column; subtitles get their own band.
 const CX = 490, MAXW = 840, SUB_Y = 1415;
+// the subtitle panel's band (two lines round SUB_Y): a label that steps aside never steps into it
+const subBand = env => env.plan.subtitles === false ? null : { x0: 0, y0: SUB_Y - 84, x1: W, y1: H };
 
 function stage(env, ctx, t) {
   fill(ctx, INK);
@@ -352,11 +354,17 @@ const KINDS = {
   // ------------------------------------------------------------ WEB: who is tied to whom. Lines run out from the centre and
   // light a face on each word (center: {label, image}, nodes: [{label, image, link, cue}], 3 to 6)
   web(env, s, i, T) {
-    const nd = s.nodes, n = nd.length, cues = nd.map(x => cue(env, i, x.cue) - T.start), cx = CX, cy = 810, RX = 335, RY = 365;
+    // an odd number of names puts one at the very top, and its label went on the heading (Vettuvam, 11 Dec): under a
+    // heading the ring sits a little lower and flatter, so that label has its own room
+    const nd = s.nodes, n = nd.length, cues = nd.map(x => cue(env, i, x.cue) - T.start), low = s.heading && n % 2 ? 1 : 0;
+    const cx = CX, cy = 810 + 50 * low, RX = 335, RY = 365 - 35 * low;
     const pos = nd.map((x, k) => { const a = -Math.PI / 2 + (k + (n % 2 ? 0 : .5)) * Math.PI * 2 / n; return [cx + Math.cos(a) * RX, cy + Math.sin(a) * RY]; });
     return (ctx, lt, t) => {
       stage(env, ctx, t);
-      if (s.heading) wordsIn(ctx, s.heading, CX, 330, lt - .05, { size: fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 76, 44), family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
+      const hs = s.heading && fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 76, 44), fs = s.footer && fitSize(env, ctx, s.footer, 'Anton', 400, MAXW, 60, 38);
+      const keep = [s.heading && textBox(ctx, s.heading, CX, 330, { size: hs, family: 'Anton', weight: 400 }),     // the words that own their place
+        s.footer && textBox(ctx, s.footer, CX, 1296, { size: fs, family: 'Anton', weight: 400 }), subBand(env)];
+      if (s.heading) wordsIn(ctx, s.heading, CX, 330, lt - .05, { size: hs, family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
       const circle = (key, x, y, r, on, label) => {
         ctx.save(); ctx.translate(x, y);
         if (on) { ctx.shadowColor = GOLD; ctx.shadowBlur = 34 + 24 * beatPulse(env, t); }
@@ -375,20 +383,22 @@ const KINDS = {
         const d = lt - cues[k], on = d >= .45, [px, py] = pos[k], pop = on ? 1 + .3 * Math.exp(-(d - .45) * 6) * Math.cos((d - .45) * 18) : ep(lt, .1 + k * .06, .5 + k * .06, E.outBack) * .85;
         ctx.save(); ctx.translate(px, py); ctx.scale(pop, pop); ctx.translate(-px, -py); circle(x.image, px, py, 96, on, x.label); ctx.restore();
         ring(ctx, px, py, d - .45, { color: GOLD, r0: 96, r1: 260, w: 8, d: .6 });
-        if (on) pill(ctx, x.label, clamp(px, 170, 810), py + (py < cy - 40 ? -132 : 132), d - .5, { size: 34, bg: GOLD, color: INK, ls: .08 });
+        if (on) pill(ctx, x.label, clamp(px, 170, 810), py + (py < cy - 40 ? -132 : 132), d - .5, { size: 34, bg: GOLD, color: INK, ls: .08, keep, prefer: py < cy - 40 ? 'up' : 'down' });
       });
       const cr = 128 + 6 * beatPulse(env, t);
       circle(s.center.image, cx, cy, cr, true, s.center.label);
       if (s.center.image && env.img[s.center.image]) {              // the name sits inside the centre, so the threads stay clear
         ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, cr - 6, 0, 7); ctx.clip();
         grad(ctx, 0, cy, 0, cy + cr, [[0, 'rgba(5,6,8,0)'], [1, 'rgba(5,6,8,.95)']], [cx - cr, cy, cr * 2, cr]); ctx.restore();
-        txt(ctx, s.center.label, cx, cy + 84, { size: fitSize(env, ctx, s.center.label, 'Anton', 400, 190, 52, 28), family: 'Anton', weight: 400, color: '#fff', alpha: ep(lt, .2, .6) });
+        const cs = fitSize(env, ctx, s.center.label, 'Anton', 400, 190, 52, 28);
+        txt(ctx, s.center.label, cx, cy + 84, { size: cs, family: 'Anton', weight: 400, color: '#fff', alpha: ep(lt, .2, .6) });
+        keep.push(textBox(ctx, s.center.label, cx, cy + 84, { size: cs, family: 'Anton', weight: 400 }));   // the links keep off the name
       }
       nd.forEach((x, k) => {                                     // what ties them, written on the thread, on top of everything
         const d = lt - cues[k], [px, py] = pos[k];
-        if (x.link) pill(ctx, x.link, lerp(cx, px, .54), lerp(cy, py, .54), d - .55, { size: 26, bg: 'rgba(12,14,18,.96)', color: TEAL, border: rgba(TEAL, .7), ls: .08 });
+        if (x.link) pill(ctx, x.link, lerp(cx, px, .54), lerp(cy, py, .54), d - .55, { size: 26, bg: 'rgba(12,14,18,.96)', color: TEAL, border: rgba(TEAL, .7), ls: .08, keep });
       });
-      if (s.footer) wordsIn(ctx, s.footer, CX, 1296, lt - (cue(env, i, s.footer_cue) - T.start), { size: fitSize(env, ctx, s.footer, 'Anton', 400, MAXW, 60, 38), family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
+      if (s.footer) wordsIn(ctx, s.footer, CX, 1296, lt - (cue(env, i, s.footer_cue) - T.start), { size: fs, family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
     };
   },
 
@@ -502,8 +512,21 @@ const KINDS = {
     const img = env.img[s.image], cl = cue(env, i, s.cue, .9) - T.start, cb = s.label_cue ? cue(env, i, s.label_cue) - T.start : cl + .6;
     const fx0 = 70, fy0 = 360, fw = 840, fh = 820, sp = s.spot || { x: .5, y: .5 }, Z = s.zoom || 2.6;
     const tx = fx0 + sp.x * fw, ty = fy0 + sp.y * fh, cnt = s.count;
+    // the heading and the count share one row, the heading sized to the room the count leaves (Mouna Ragam, 10 Dec: a long
+    // heading ran under "2/2" and held the reel)
+    const countRow = ctx => {
+      const head = s.heading || 'DETAIL', tag = `${cnt[0]}/${cnt[1]}`, words = head.split(' '), sp = 36;
+      setFont(ctx, 64, 'Anton', 400); const cw = ctx.measureText(tag).width;
+      let size = 44, hw = 0;
+      for (; size >= 26; size -= 2) { setFont(ctx, size, 'Inter', 900, .2); hw = words.reduce((a, w) => a + ctx.measureText(w).width, 0) + size * .28 * (words.length - 1); if (hw + sp + cw <= MAXW) break; }
+      size = Math.max(size, 26);
+      const x = CX - (hw + sp + cw) / 2;
+      return { head, tag, size, x, cx: x + hw + sp + cw / 2, box: { x0: x - 8, y0: 300 - 64, x1: x + hw + sp + cw + 8, y1: 344 } };
+    };
     return (ctx, lt, t) => {
       stage(env, ctx, t);
+      const row = cnt ? countRow(ctx) : null, hs = !cnt && s.heading ? fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 76, 44) : 0;
+      const head = row ? row.box : s.heading ? textBox(ctx, s.heading, CX, 300, { size: hs, family: 'Anton', weight: 400 }) : null;
       const [sx, sy] = shake(lt, [cl + .55], 9);
       ctx.save(); ctx.translate(sx, sy);
       const ent = ep(lt, 0, .6, E.outBack), push = 1.04 + .05 * ep(lt, 0, 8, E.linear);
@@ -529,22 +552,23 @@ const KINDS = {
         ring(ctx, lx, ly, lt - cl - .55, { color: GOLD, r0: R, r1: R + 260, w: 10 });
       }
       if (s.label) {                                          // the label hangs off the lens, on the side with room
-        const below = ty < fy0 + fh * .55, py = below ? ly + R + 95 : ly - R - 70, px = clamp(lx, 250, 730);
+        const below = ty < fy0 + fh * .55, px = clamp(lx, 250, 730);
+        let py = below ? ly + R + 95 : ly - R - 70;
         if (lt > cb) { ctx.save(); ctx.globalAlpha = ep(lt, cb, cb + .3); ctx.strokeStyle = TEAL; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(lx, ly + (below ? R : -R)); ctx.lineTo(px, py + (below ? -32 : 32)); ctx.stroke(); ctx.restore(); ctx.globalAlpha = 1; }
-        pill(ctx, s.label, px, py, lt - cb, { size: 44, bg: TEAL, color: INK, ls: .08, glow: rgba(TEAL, .6) });
+        pill(ctx, s.label, px, py, lt - cb, { size: 44, bg: TEAL, color: INK, ls: .08, glow: rgba(TEAL, .6), keep: [head, subBand(env)] });
       }
       ctx.restore();
       // the counter: DETAIL 1/3, one bar per detail, this one fills on entry
       if (cnt) {
         const [n, of] = cnt, bw = 70, gap = 18, x0 = CX - ((of * bw + (of - 1) * gap) / 2);
-        wordsIn(ctx, s.heading || 'DETAIL', CX - 70, 300, lt - .05, { size: 44, weight: 900, ls: .2, color: '#fff', stagger: .08 });
-        slam(ctx, `${n}/${of}`, CX + 130, 304, lt - .2, { size: 64, family: 'Anton', weight: 400, color: GOLD, glow: rgba(GOLD, .6), glowBlur: 30 });
+        wordsIn(ctx, row.head, row.x, 300, lt - .05, { size: row.size, weight: 900, ls: .2, color: '#fff', stagger: .08, align: 'left' });
+        slam(ctx, row.tag, row.cx, 304, lt - .2, { size: 64, family: 'Anton', weight: 400, color: GOLD, glow: rgba(GOLD, .6), glowBlur: 30 });
         for (let k = 0; k < of; k++) {
           const on = k < n - 1 ? 1 : k === n - 1 ? ep(lt, .35, .75, E.outBack) : 0;
           ctx.fillStyle = 'rgba(255,255,255,.18)'; rrect(ctx, x0 + k * (bw + gap), 326, bw, 10, 5); ctx.fill();
           if (on > 0) { ctx.save(); ctx.shadowColor = GOLD; ctx.shadowBlur = 18; ctx.fillStyle = GOLD; rrect(ctx, x0 + k * (bw + gap), 326, bw * on, 10, 5); ctx.fill(); ctx.restore(); }
         }
-      } else if (s.heading) wordsIn(ctx, s.heading, CX, 300, lt - .05, { size: fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 76, 44), family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
+      } else if (s.heading) wordsIn(ctx, s.heading, CX, 300, lt - .05, { size: hs, family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
     };
   },
 
@@ -553,7 +577,12 @@ const KINDS = {
   chain(env, s, i, T) {
     const st = s.steps, n = st.length, cues = st.map((x, k) => cue(env, i, x.cue, .4 + k * 1.1) - T.start);
     const y0 = 470, y1 = 1230, gap = n > 1 ? (y1 - y0) / (n - 1) : 0;
-    const pos = st.map((x, k) => { const f = n > 1 ? k / (n - 1) : 1; return { x: CX + (k % 2 ? 60 : -60) * (1 - f), y: y0 + k * gap, w: lerp(360, 800, f), h: lerp(96, 132, f) }; });
+    // a card is wide enough for its words at a size a phone can read (Soorarai Pottru: a long first step was squeezed onto
+    // the card's number); the cards still grow towards the ending
+    const need = x => { setFont(env.ctx, 50, 'Anton', 400); return env.ctx.measureText(x.label).width + 160; };
+    const pos = st.map((x, k) => { const f = n > 1 ? k / (n - 1) : 1, base = lerp(360, 800, f), w = Math.min(800, Math.max(base, need(x)));
+      const side = base < 800 ? (800 - w) / (800 - base) : 0;          // a widened card steps less to the side, so it stays in frame
+      return { x: CX + (k % 2 ? 60 : -60) * (1 - f) * side, y: y0 + k * gap, w, h: lerp(96, 132, f) }; });
     return (ctx, lt, t) => {
       stage(env, ctx, t);
       const hits = cues.map(c => c + .38), [sx, sy] = shake(lt, hits, 7);
@@ -1108,7 +1137,17 @@ const KINDS = {
         ctx.restore();
         ctx.save(); ctx.globalAlpha = .5 * ep(lt, 0, .5); rrect(ctx, bx - 20, by - 20, bw + 40, bh + 40, 30); ctx.lineWidth = 3; ctx.strokeStyle = rgba(GOLD, .45); ctx.stroke(); ctx.restore();
       }
-      if (s.heading) wordsIn(ctx, s.heading, CX, 330, lt - .05, { size: fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 74, 40), family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
+      const hs = s.heading && fitSize(env, ctx, s.heading, 'Anton', 400, MAXW, 74, 40), ss = s.slam_text && fitSize(env, ctx, s.slam_text, 'Anton', 400, MAXW, 100, 50);
+      if (s.heading) wordsIn(ctx, s.heading, CX, 330, lt - .05, { size: hs, family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
+      // the words that own their place for the whole screen, where they settle (Chandramukhi, 11 Dec: "RAJINI" sat on the
+      // counter "50", which is drawn after the labels): a label steps aside from them, and from the labels before it
+      const keep = [s.heading && textBox(ctx, s.heading, CX, 330, { size: hs, family: 'Anton', weight: 400 }),
+        s.slam_text && textBox(ctx, s.slam_text, CX, 1300, { size: ss, family: 'Anton', weight: 400, pad: 10 }), subBand(env)];
+      if (s.counter) {
+        const c = s.counter, x = X(c.x ?? .5), y = Y(c.y ?? .95), wide = [String(c.from || 0), String(c.to)].sort((a, b) => b.length - a.length)[0];
+        const nb = textBox(ctx, wide, x - 12, y, { size: 140, family: 'Anton', weight: 400, align: 'right' }), ub = c.unit ? textBox(ctx, c.unit, x, y, { size: 50, family: 'Anton', weight: 400, align: 'left' }) : nb;
+        keep.push({ x0: Math.min(nb.x0, ub.x0), y0: Math.min(nb.y0, ub.y0), x1: Math.max(nb.x1, ub.x1), y1: Math.max(nb.y1, ub.y1) });
+      }
       const [sx, sy] = shake(lt, hits, 10);
       ctx.save(); ctx.translate(sx, sy);
       if (fo) {                                               // the camera pushes in on one prop (or a point) and keeps it in frame
@@ -1139,7 +1178,7 @@ const KINDS = {
           if (st2 === 'arrow' && p > .95) { const ang = Math.atan2(b.y - a.y, b.x - a.x); ctx.fillStyle = TEAL; ctx.beginPath(); ctx.moveTo(mx, my);
             ctx.lineTo(mx - Math.cos(ang - .45) * 30, my - Math.sin(ang - .45) * 30); ctx.lineTo(mx - Math.cos(ang + .45) * 30, my - Math.sin(ang + .45) * 30); ctx.closePath(); ctx.fill(); } }
         ctx.restore();
-        if (l.label && p >= 1) pill(ctx, l.label, clamp((a.x + b.x) / 2, 210, 770), (a.y + b.y) / 2 - 46, lt - l.c - .6, { size: 30, bg: st2 === 'string' ? RED : TEAL, color: INK, ls: .08 });
+        if (l.label && p >= 1) pill(ctx, l.label, clamp((a.x + b.x) / 2, 210, 770), (a.y + b.y) / 2 - 46, lt - l.c - .6, { size: 30, bg: st2 === 'string' ? RED : TEAL, color: INK, ls: .08, keep });
       });
       props.forEach(p => {
         const n = Math.max(1, Math.min(8, p.count || 1));
@@ -1160,7 +1199,7 @@ const KINDS = {
         const up = p.label_at === 'above', ly = v.y + (up ? -1 : 1) * (52 * (p.size || 1) * U + 30), lx = clamp(v.x, 210, 770), lyc = clamp(ly, 420, 1260);
         // the slam word owns its band at the bottom (5 Dec: "4 MEN" sat under "13 DAYS" and held the reel): a label there steps aside once it lands
         if (s.slam_text && lt > cs - .05 && ctx.getTransform().transformPoint(new DOMPoint(lx, lyc)).y > 1300 - 100 - 60) return;
-        pill(ctx, p.label, lx, lyc, lt - p.lc, { size: 32, bg: p.col, color: INK, ls: .08 });
+        pill(ctx, p.label, lx, lyc, lt - p.lc, { size: 32, bg: p.col, color: INK, ls: .08, keep, prefer: up ? 'up' : 'down' });
       });
       ctx.restore();
       props.forEach(p => p.acts.forEach(ac => { if (ac.do === 'blast') flash(ctx, lt, ac.c, { alpha: .35, d: .3 }); }));
@@ -1170,7 +1209,7 @@ const KINDS = {
         if (pa > 0) { const w = txt(ctx, String(v), x - 12, y, { size: 140, family: 'Anton', weight: 400, color: '#fff', glow: rgba(GOLD, .6), glowBlur: 30, alpha: pa, align: 'right' });
           if (c.unit) txt(ctx, c.unit, x, y, { size: 50, family: 'Anton', weight: 400, color: GOLD, alpha: pa, align: 'left' }); }
       }
-      if (s.slam_text) slam(ctx, s.slam_text, CX, 1300, lt - cs, { size: fitSize(env, ctx, s.slam_text, 'Anton', 400, MAXW, 100, 50), family: 'Anton', weight: 400, color: GOLD, glow: rgba(GOLD, .6), glowBlur: 40, stroke: INK, strokeW: 10 });
+      if (s.slam_text) slam(ctx, s.slam_text, CX, 1300, lt - cs, { size: ss, family: 'Anton', weight: 400, color: GOLD, glow: rgba(GOLD, .6), glowBlur: 40, stroke: INK, strokeW: 10 });
     };
   },
 

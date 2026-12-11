@@ -272,7 +272,7 @@ A lead with Value under 15 is dropped, whatever its total. A strong idea is neve
 - **Visuals serve the script.** If no clip or still fits a beat, the motion graphic takes the whole screen for that beat. The script is never changed to match the footage.
 - No text inside AI images. Templates add all text, so Tamil spelling is exact.
 - The last screen echoes screen 1: a question that asks nothing back, and a fact pill (`note`, for example "IN CINEMAS TOMORROW · 4 DEC"). Never "send", "tag", "comment", "follow" (Harish, 3 Dec).
-- **No words on words (Harish, 3 Dec).** Every frame is checked by the render (`no_text_overlap`): two text boxes sitting on each other for more than a quarter second hold the reel. Text in a box is fitted to the box.
+- **No words on words (Harish, 3 Dec).** Every frame is checked by the render (`no_text_overlap`): two text boxes sitting on each other for more than a quarter second hold the reel. Text in a box is fitted to the box. Labels give way (11 Dec): a screen reserves the places of the words that own them (heading, counter, slam word, the centre name, the subtitle band), and a label that would land on one moves the shortest way to a clear spot in the safe zone. A heading shares its row with a count, and a card is wide enough for its words.
 - **Exact numbers with their source (Harish, 3 Dec).** 6.8 stays 6.8 (never rounded up), every number says its unit, and data screens carry one small source line (`source_line`, for example "SOURCE: KOIMOI · 3 DEC").
 - Every screen has a motion graphic that shows what is being said (5.8).
 - Pictures change with a moving transition, never a plain fade (5.8).
