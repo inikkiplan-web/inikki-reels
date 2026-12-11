@@ -83,9 +83,9 @@ if os.path.exists(ov_path):
     ov = json.load(open(ov_path, encoding="utf-8"))
     checks["no_text_overlap"] = {"ok": len(ov) == 0, "pairs": ov[:6]}
 # the voice's speed, everything that made it faster counted (Harish, 11 Dec: every reel between 1x and 1.25x; engine/speed.py)
-if tl.get("voice_speed") is not None:
-    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
-    from engine import speed as SPEED
-    checks["voice_speed"] = {"ok": SPEED.in_range(tl["voice_speed"]), "speed": tl["voice_speed"], "range": list(SPEED.bounds())}
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
+from engine import speed as SPEED
+if SPEED.inspection(tl) is not None:
+    checks["voice_speed"] = SPEED.inspection(tl)
 ok = all(c["ok"] for c in checks.values())
 print(json.dumps({"pass": ok, "checks": checks}, ensure_ascii=False))

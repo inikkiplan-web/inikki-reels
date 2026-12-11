@@ -3,6 +3,7 @@ voice up are kept inside the range, and the inspection holds a made reel that is
 Run: python -m tests.test_speed (no keys, no Drive, no network)"""
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -64,7 +65,7 @@ for asked, want in ((1.2, 1.2), (0.7, 1.0)):
         model = (e.get("models") or ["eleven_multilingual_v2"])[0]
         for t in ("ஒன்று", "இரண்டு"):
             f = os.path.join(d, V._line_key(t, V.voice_id(None), model, vs) + ".mp3")
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=200:duration=1", f], check=True)
+            subprocess.run([V._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=200:duration=1", f], check=True)
             json.dump([{"w": t, "t": 0.0, "d": 0.9}], open(f + ".json", "w", encoding="utf-8"))
         r = V.elevenlabs_batch({"speed": asked, "one_take": False, "lines": [{"text": "ஒன்று"}, {"text": "இரண்டு"}]}, d)
     check(r.get("ok") and r.get("speed") == want and r.get("credits") == 0, f"ElevenLabs: asked {asked}x, spoken at {want}x")
@@ -74,18 +75,30 @@ V.key, V._cache_get = real_key, real_cache
 check(VC.speed() == 1.0, "our own voice: 1.0x, inside the range")
 
 # the inspection holds a reel spoken outside the range
-with tempfile.TemporaryDirectory() as d:
-    mp4 = os.path.join(d, "reel.mp4")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=size=320x568:rate=30:duration=2",
-                    "-f", "lavfi", "-i", "sine=frequency=300:duration=2", "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", mp4], check=True)
-    json.dump({"id": "t", "screens": []}, open(os.path.join(d, "plan.json"), "w"))
-    for spd, ok in ((1.1, True), (1.25, True), (1.32, False), (0.9, False)):
-        json.dump({"duration": 2, "screens": [], "voice_speed": spd}, open(os.path.join(d, "timeline.json"), "w"))
-        out = subprocess.run([sys.executable, os.path.join("engine", "render", "check_reel.py"), mp4,
-                              os.path.join(d, "timeline.json"), os.path.join(d, "plan.json")], capture_output=True, text=True)
-        rep = json.loads(out.stdout or "{}")
-        check((rep.get("checks", {}).get("voice_speed") or {}).get("ok") is ok,
-              f"inspection: a voice at {spd}x {'passes' if ok else 'holds the reel'}")
+for spd, ok in ((1.1, True), (1.25, True), (1.32, False), (0.9, False)):
+    check(S.inspection({"voice_speed": spd})["ok"] is ok, f"inspection check: a voice at {spd}x {'passes' if ok else 'holds the reel'}")
+check(S.inspection({"duration": 3}) is None, "inspection check: a reel with no voice has no speed to check")
+
+# the same through the whole inspection, where ffmpeg and ffprobe are (as tests/test_still_holds.py)
+def whole_inspection():
+    with tempfile.TemporaryDirectory() as d:
+        mp4 = os.path.join(d, "reel.mp4")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=size=320x568:rate=30:duration=2",
+                        "-f", "lavfi", "-i", "sine=frequency=300:duration=2", "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", mp4], check=True)
+        json.dump({"id": "t", "screens": []}, open(os.path.join(d, "plan.json"), "w"))
+        for spd, ok in ((1.1, True), (1.25, True), (1.32, False), (0.9, False)):
+            json.dump({"duration": 2, "screens": [], "voice_speed": spd}, open(os.path.join(d, "timeline.json"), "w"))
+            out = subprocess.run([sys.executable, os.path.join("engine", "render", "check_reel.py"), mp4,
+                                  os.path.join(d, "timeline.json"), os.path.join(d, "plan.json")], capture_output=True, text=True)
+            rep = json.loads(out.stdout or "{}")
+            check((rep.get("checks", {}).get("voice_speed") or {}).get("ok") is ok,
+                  f"inspection: a voice at {spd}x {'passes' if ok else 'holds the reel'}")
+
+
+if shutil.which("ffmpeg") and shutil.which("ffprobe"):
+    whole_inspection()
+else:
+    print("skip: the whole inspection needs ffmpeg and ffprobe on this machine (its speed check is tested above)")
 
 print("all passed" if not failed else f"{failed} failed")
 sys.exit(1 if failed else 0)

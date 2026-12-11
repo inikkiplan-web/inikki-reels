@@ -64,3 +64,11 @@ def fit_room(base):
 def in_range(speed, slack=0.01):
     a, b = bounds()
     return a - slack <= float(speed) <= b + slack
+
+
+def inspection(timeline):
+    """The inspection's check of a made reel's voice speed (engine/render/check_reel.py), or None for a reel with no voice."""
+    sp = (timeline or {}).get("voice_speed")
+    if sp is None:
+        return None
+    return {"ok": in_range(sp), "speed": sp, "range": list(bounds())}
