@@ -1,0 +1,820 @@
+{
+ "about": "The motion library of the Stage look (templates/stage/library.js). Settings, not code: names, story purposes, fields and limits. engine/mograph.py and engine/plancheck.py read this file; the selftest keeps it equal to library.js. Word limits read [words, letters]: the most words a field may hold and the most letters, spaces included, that still draw cleanly in all four finishes (checked by engine/tools/library_layout.mjs).",
+ "finishes": {
+  "glass": "Frosted panels, soft light and Inter numerals: calm and premium.",
+  "bold": "Solid colour blocks with black Anton type: a poster.",
+  "line": "Thin glowing strokes that draw themselves: technical.",
+  "print": "Cream paper cards with a hard coloured shadow: cut paper."
+ },
+ "purposes": {
+  "hook": "the first seconds",
+  "numbers": "facts and figures",
+  "comparison": "this against that, rankings",
+  "cast": "who is who",
+  "time": "years, before and after",
+  "quotes": "lines and dialogue",
+  "reveal": "twists and hidden things",
+  "place": "where it happened",
+  "chapter": "a new part",
+  "ending": "the payoff",
+  "process": "steps and conditions",
+  "tension": "suspense building"
+ },
+ "signals": {
+  "hook": [
+   "hook",
+   "one word",
+   "first"
+  ],
+  "numbers": [
+   "crore",
+   "lakh",
+   "takes",
+   "days",
+   "minutes",
+   "hours",
+   "times",
+   "number",
+   "count",
+   "கோடி",
+   "நாள்",
+   "நிமிஷ",
+   "தடவை"
+  ],
+  "comparison": [
+   "vs",
+   "versus",
+   "than",
+   "better",
+   "best",
+   "rank",
+   "top",
+   "compared",
+   "vida",
+   "விட"
+  ],
+  "cast": [
+   "plays",
+   "cast",
+   "role",
+   "character",
+   "actor",
+   "who is",
+   "நடிச்ச",
+   "கேரக்டர்"
+  ],
+  "time": [
+   "years",
+   "year",
+   "then",
+   "now",
+   "before",
+   "after",
+   "remake",
+   "varusham",
+   "வருஷ",
+   "அப்போ",
+   "இப்போ"
+  ],
+  "quotes": [
+   "said",
+   "says",
+   "line",
+   "dialogue",
+   "told",
+   "asked",
+   "sonnaru",
+   "சொன்ன",
+   "டயலாக்"
+  ],
+  "reveal": [
+   "twist",
+   "truth",
+   "secret",
+   "hidden",
+   "actually",
+   "but",
+   "aana",
+   "unmai",
+   "ஆனா",
+   "உண்மை",
+   "ரகசிய"
+  ],
+  "place": [
+   "shot in",
+   "location",
+   "set in",
+   "city",
+   "village",
+   "route",
+   "chase",
+   "ஊர்",
+   "லொகேஷன்"
+  ],
+  "chapter": [
+   "part",
+   "chapter",
+   "next",
+   "section"
+  ],
+  "ending": [
+   "so",
+   "payoff",
+   "in the end",
+   "finally",
+   "kadaisila",
+   "கடைசியில"
+  ],
+  "process": [
+   "steps",
+   "plan",
+   "alibi",
+   "heist",
+   "had to",
+   "first",
+   "then"
+  ],
+  "tension": [
+   "tension",
+   "scare",
+   "countdown",
+   "climax",
+   "heart",
+   "பதட்ட"
+  ]
+ },
+ "graphics": {
+  "keyword": {
+   "purpose": "hook",
+   "does": "One word framed like a film: the letterbox closes and the word rises out of a mask.",
+   "use_when": "The hook turns on one word (SILENCE, BETRAYAL, 1 SHOT).",
+   "needs": [
+    "word"
+   ],
+   "words": {
+    "word": [
+     2,
+     12
+    ],
+    "kicker": [
+     4,
+     38
+    ],
+    "sub": [
+     6,
+     44
+    ]
+   }
+  },
+  "big_number": {
+   "purpose": "numbers",
+   "does": "One big number counts up inside a ring that fills.",
+   "use_when": "One figure carries the point: a runtime, a count of takes, days of shooting.",
+   "needs": [
+    "value"
+   ],
+   "numbers": [
+    "value"
+   ],
+   "words": {
+    "heading": [
+     5,
+     28
+    ],
+    "label": [
+     5,
+     32
+    ],
+    "sub": [
+     6,
+     60
+    ]
+   }
+  },
+  "stat_grid": {
+   "purpose": "numbers",
+   "does": "Two to four numbers as tiles, each counting up as the voice names it.",
+   "use_when": "Several figures about one thing, said one after another.",
+   "needs": [
+    "stats"
+   ],
+   "lists": {
+    "stats": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "stats": [
+     "value",
+     "label"
+    ]
+   },
+   "item_words": {
+    "stats": {
+     "label": [
+      3,
+      28
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "percent_ring": {
+   "purpose": "numbers",
+   "does": "A share out of 100: a ring (or a cut-paper pie) fills to it.",
+   "use_when": "How much of something: of the film shot at night, of the songs cut.",
+   "needs": [
+    "value"
+   ],
+   "numbers": [
+    "value"
+   ],
+   "range": {
+    "value": [
+     0,
+     100
+    ]
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ],
+    "label": [
+     5,
+     32
+    ],
+    "sub": [
+     6,
+     70
+    ]
+   }
+  },
+  "bar_compare": {
+   "purpose": "comparison",
+   "does": "Two to four bars grow to their values; the one that matters glows.",
+   "use_when": "Sizes side by side: screen time, takes per scene, days per schedule.",
+   "needs": [
+    "bars"
+   ],
+   "lists": {
+    "bars": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "bars": [
+     "label",
+     "value"
+    ]
+   },
+   "item_words": {
+    "bars": {
+     "label": [
+      3,
+      38
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "cast_lineup": {
+   "purpose": "cast",
+   "does": "Two to four people as cards: face (or initials), name and role, each on its word.",
+   "use_when": "The voice introduces who is who.",
+   "needs": [
+    "people"
+   ],
+   "lists": {
+    "people": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "people": [
+     "name"
+    ]
+   },
+   "item_words": {
+    "people": {
+     "name": [
+      3,
+      32
+     ],
+     "role": [
+      4,
+      38
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "character_card": {
+   "purpose": "cast",
+   "does": "One character in focus: portrait, name, role and two or three traits that fill like meters.",
+   "use_when": "The story turns on one person's nature.",
+   "needs": [
+    "name"
+   ],
+   "lists": {
+    "traits": [
+     0,
+     3
+    ]
+   },
+   "item_needs": {
+    "traits": [
+     "label",
+     "value"
+    ]
+   },
+   "item_words": {
+    "traits": {
+     "label": [
+      2,
+      16
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ],
+    "name": [
+     3,
+     28
+    ],
+    "role": [
+     5,
+     44
+    ]
+   }
+  },
+  "then_now": {
+   "purpose": "time",
+   "does": "The earlier picture in grey, the later one wipes in beside it in colour; the gap is named.",
+   "use_when": "Before and after: the original and the remake, a place then and now.",
+   "needs": [
+    "left",
+    "right"
+   ],
+   "item_words_obj": {
+    "left": {
+     "label": [
+      3,
+      20
+     ]
+    },
+    "right": {
+     "label": [
+      3,
+      20
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ],
+    "gap_label": [
+     3,
+     60
+    ]
+   }
+  },
+  "year_scrub": {
+   "purpose": "time",
+   "does": "A ruler of years slides under a fixed marker and stops on each year the voice names.",
+   "use_when": "Years apart matter: how long it took, when each step happened.",
+   "needs": [
+    "stops"
+   ],
+   "lists": {
+    "stops": [
+     1,
+     3
+    ]
+   },
+   "item_needs": {
+    "stops": [
+     "year"
+    ]
+   },
+   "item_words": {
+    "stops": {
+     "label": [
+      3,
+      32
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "dialogue": {
+   "purpose": "quotes",
+   "does": "A short exchange as message bubbles, each typed in after a moment of dots.",
+   "use_when": "Who said what to whom matters more than the words alone.",
+   "needs": [
+    "lines"
+   ],
+   "lists": {
+    "lines": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "lines": [
+     "text"
+    ]
+   },
+   "item_words": {
+    "lines": {
+     "text": [
+      6,
+      32
+     ],
+     "who": [
+      2,
+      52
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "line_highlight": {
+   "purpose": "quotes",
+   "does": "The line that matters, big, with a highlighter sweeping over its key word.",
+   "use_when": "One line of dialogue, with one word that carries it.",
+   "needs": [
+    "text"
+   ],
+   "words": {
+    "text": [
+     6,
+     52
+    ],
+    "by": [
+     5,
+     38
+    ],
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "spec_compare": {
+   "purpose": "comparison",
+   "does": "Two columns, a few rows of ticks, crosses or short values; the winner gets a crown.",
+   "use_when": "Point by point: the book against the film, two versions, two characters.",
+   "needs": [
+    "left",
+    "right",
+    "rows"
+   ],
+   "lists": {
+    "rows": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "rows": [
+     "label"
+    ]
+   },
+   "item_words": {
+    "rows": {
+     "label": [
+      4,
+      44
+     ]
+    }
+   },
+   "words": {
+    "left": [
+     3,
+     20
+    ],
+    "right": [
+     3,
+     20
+    ],
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "rank_list": {
+   "purpose": "comparison",
+   "does": "A ranked list counted down to number one, which wears a crown.",
+   "use_when": "An order: best scenes, biggest moments, the top three.",
+   "needs": [
+    "items"
+   ],
+   "lists": {
+    "items": [
+     3,
+     5
+    ]
+   },
+   "item_needs": {
+    "items": [
+     "label"
+    ]
+   },
+   "item_words": {
+    "items": {
+     "label": [
+      4,
+      32
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "twist_flip": {
+   "purpose": "reveal",
+   "does": "A card shows what everyone thinks, then flips to show what is true.",
+   "use_when": "The twist: what you saw against what it was.",
+   "needs": [
+    "front",
+    "back"
+   ],
+   "item_words_obj": {
+    "front": {
+     "label": [
+      4,
+      44
+     ],
+     "kicker": [
+      4,
+      32
+     ]
+    },
+    "back": {
+     "label": [
+      4,
+      44
+     ],
+     "kicker": [
+      4,
+      32
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "spotlight_reveal": {
+   "purpose": "reveal",
+   "does": "Darkness; a spotlight searches and locks onto the thing that matters.",
+   "use_when": "One thing hidden in plain sight, in a still or as a word.",
+   "needs": [
+    "label"
+   ],
+   "words": {
+    "label": [
+     3,
+     70
+    ],
+    "kicker": [
+     5,
+     38
+    ]
+   }
+  },
+  "redacted": {
+   "purpose": "reveal",
+   "does": "A line with one word blacked out; the bar is pulled away and the word shows.",
+   "use_when": "A secret, a name kept back, a word the film hides.",
+   "needs": [
+    "text",
+    "hide"
+   ],
+   "words": {
+    "text": [
+     7,
+     52
+    ],
+    "kicker": [
+     4,
+     44
+    ],
+    "stamp": [
+     2,
+     16
+    ],
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "map_route": {
+   "purpose": "place",
+   "does": "A drawn map: a route travels between places and a pin drops at each with its name.",
+   "use_when": "A journey, a chase, the places a story moves through.",
+   "needs": [
+    "stops"
+   ],
+   "lists": {
+    "stops": [
+     2,
+     4
+    ]
+   },
+   "item_needs": {
+    "stops": [
+     "label",
+     "x",
+     "y"
+    ]
+   },
+   "item_words": {
+    "stops": {
+     "label": [
+      3,
+      70
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "location_pin": {
+   "purpose": "place",
+   "does": "A pin drops onto a dotted, turning globe with a radar sweep; the place and its coordinates appear.",
+   "use_when": "One place matters: where it was shot, where it is set.",
+   "needs": [
+    "place"
+   ],
+   "words": {
+    "place": [
+     3,
+     28
+    ],
+    "sub": [
+     6,
+     60
+    ],
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "chapter_card": {
+   "purpose": "chapter",
+   "does": "A section break: a big number rises, the chapter's name slides in over progress marks.",
+   "use_when": "The reel moves into a new part (2 of 3).",
+   "needs": [
+    "number",
+    "title"
+   ],
+   "words": {
+    "title": [
+     4,
+     28
+    ],
+    "kicker": [
+     3,
+     38
+    ]
+   }
+  },
+  "payoff_stamp": {
+   "purpose": "ending",
+   "does": "The payoff in two to four words, sealed: a stamp, a badge, a seal or a drawn ring.",
+   "use_when": "The last beat before the end card: the answer in a few words.",
+   "needs": [
+    "text"
+   ],
+   "words": {
+    "text": [
+     4,
+     32
+    ],
+    "kicker": [
+     5,
+     38
+    ]
+   }
+  },
+  "checklist": {
+   "purpose": "process",
+   "does": "Steps or conditions ticked off one by one: done, not done or still waiting.",
+   "use_when": "A plan, an alibi, the steps of a heist, what had to go right.",
+   "needs": [
+    "items"
+   ],
+   "lists": {
+    "items": [
+     2,
+     5
+    ]
+   },
+   "item_needs": {
+    "items": [
+     "label"
+    ]
+   },
+   "item_words": {
+    "items": {
+     "label": [
+      4,
+      38
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
+  },
+  "heartbeat": {
+   "purpose": "tension",
+   "does": "A heart monitor: the trace runs, the rate climbs and spikes on the moments the voice names.",
+   "use_when": "Tension building: the last ten minutes, a countdown, a scare.",
+   "needs": [
+    "peaks"
+   ],
+   "lists": {
+    "peaks": [
+     1,
+     3
+    ]
+   },
+   "item_needs": {
+    "peaks": [
+     "label"
+    ]
+   },
+   "item_words": {
+    "peaks": {
+     "label": [
+      3,
+      28
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ],
+    "label": [
+     3,
+     28
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,591 @@
+{
+ "id": "2026-12-12-breakdown-library-demo",
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "design": "royal",
+ "finish": "glass",
+ "length_reason": "A test reel for the motion library added on 12 Dec: every new graphic once, music only, on drawn stand-in pictures (engine/tools/library_preview.py makes them). Not for posting.",
+ "part": [
+  1,
+  1
+ ],
+ "length_s": [
+  60,
+  120
+ ],
+ "music": {
+  "sections": [
+   {
+    "track": "own_grand_short",
+    "from": 0.0,
+    "screen": 0,
+    "mood": "intrigue"
+   }
+  ],
+  "duck": 0.3,
+  "xfade": 0.8,
+  "fade_out": 1.2
+ },
+ "assets": {
+  "night": {
+   "src": "engine/.cache/stills/library_demo/night.jpg"
+  },
+  "city": {
+   "src": "engine/.cache/stills/library_demo/city.jpg"
+  },
+  "face_a": {
+   "src": "engine/.cache/stills/library_demo/face_a.jpg"
+  },
+  "face_b": {
+   "src": "engine/.cache/stills/library_demo/face_b.jpg"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "bg": "night",
+   "image": "night",
+   "film": "NIZHAL",
+   "type": "MOTION LIBRARY",
+   "slam_at": 0.12,
+   "dur": 3.0
+  },
+  {
+   "kind": "keyword",
+   "word": "SILENCE",
+   "kicker": "ONE WORD HOOK",
+   "sub": "the scene nobody noticed",
+   "cue": {
+    "at": 0.3
+   },
+   "dur": 3.4
+  },
+  {
+   "kind": "big_number",
+   "heading": "THE LONGEST TAKE",
+   "value": 7,
+   "suffix": " MIN",
+   "ring": 0.7,
+   "label": "ONE SHOT, NO CUT",
+   "sub": "a demo figure",
+   "cue": {
+    "at": 0.3
+   },
+   "dur": 3.8
+  },
+  {
+   "kind": "stat_grid",
+   "heading": "ONE NIGHT OF SHOOTING",
+   "stats": [
+    {
+     "value": 42,
+     "label": "TAKES",
+     "cue": {
+      "at": 0.4
+     }
+    },
+    {
+     "value": 9,
+     "unit": " HRS",
+     "label": "AWAKE",
+     "cue": {
+      "at": 1.0
+     }
+    },
+    {
+     "value": 3,
+     "label": "CAMERAS",
+     "cue": {
+      "at": 1.6
+     }
+    },
+    {
+     "value": 1,
+     "label": "SHOT KEPT",
+     "cue": {
+      "at": 2.2
+     }
+    }
+   ],
+   "dur": 4.2
+  },
+  {
+   "kind": "percent_ring",
+   "heading": "SHOT AFTER DARK",
+   "value": 80,
+   "label": "OF THE FILM",
+   "sub": "a demo share",
+   "cue": {
+    "at": 0.3
+   },
+   "dur": 3.6
+  },
+  {
+   "kind": "bar_compare",
+   "heading": "SCREEN TIME",
+   "unit": " MIN",
+   "bars": [
+    {
+     "label": "HERO",
+     "value": 64,
+     "cue": {
+      "at": 0.4
+     }
+    },
+    {
+     "label": "VILLAIN",
+     "value": 41,
+     "cue": {
+      "at": 0.9
+     }
+    },
+    {
+     "label": "THE CITY",
+     "value": 88,
+     "cue": {
+      "at": 1.4
+     },
+     "hi": true
+    }
+   ],
+   "dur": 3.8
+  },
+  {
+   "kind": "cast_lineup",
+   "heading": "WHO IS WHO",
+   "people": [
+    {
+     "name": "Kathir",
+     "role": "the cop",
+     "image": "face_a",
+     "cue": {
+      "at": 0.4
+     }
+    },
+    {
+     "name": "Selvi",
+     "role": "the witness",
+     "cue": {
+      "at": 1.1
+     }
+    },
+    {
+     "name": "Raghu",
+     "role": "the fixer",
+     "image": "face_b",
+     "cue": {
+      "at": 1.8
+     }
+    }
+   ],
+   "dur": 4.0
+  },
+  {
+   "kind": "character_card",
+   "heading": "MEET THE FIXER",
+   "name": "Raghu",
+   "role": "knows every lane",
+   "image": "face_b",
+   "cue": {
+    "at": 0.2
+   },
+   "traits": [
+    {
+     "label": "Patience",
+     "value": 90,
+     "cue": {
+      "at": 1.0
+     }
+    },
+    {
+     "label": "Mercy",
+     "value": 20,
+     "cue": {
+      "at": 1.5
+     }
+    },
+    {
+     "label": "Luck",
+     "value": 60,
+     "cue": {
+      "at": 2.0
+     }
+    }
+   ],
+   "dur": 4.0
+  },
+  {
+   "kind": "then_now",
+   "heading": "SAME STREET",
+   "left": {
+    "year": 1996,
+    "label": "the first film",
+    "image": "city"
+   },
+   "right": {
+    "year": 2026,
+    "label": "the remake",
+    "image": "night"
+   },
+   "gap_label": "30 YEARS",
+   "cue": {
+    "at": 0.2
+   },
+   "now_cue": {
+    "at": 1.3
+   },
+   "dur": 4.0
+  },
+  {
+   "kind": "year_scrub",
+   "heading": "HOW LONG IT TOOK",
+   "from": 2010,
+   "to": 2028,
+   "stops": [
+    {
+     "year": 2014,
+     "label": "the idea",
+     "cue": {
+      "at": 0.9
+     }
+    },
+    {
+     "year": 2019,
+     "label": "first shoot",
+     "cue": {
+      "at": 2.2
+     }
+    },
+    {
+     "year": 2026,
+     "label": "release",
+     "cue": {
+      "at": 3.5
+     }
+    }
+   ],
+   "dur": 4.6
+  },
+  {
+   "kind": "dialogue",
+   "heading": "THE INTERVAL LINE",
+   "lines": [
+    {
+     "who": "Kathir",
+     "text": "Where were you?",
+     "cue": {
+      "at": 0.6
+     }
+    },
+    {
+     "who": "Raghu",
+     "text": "Right behind you.",
+     "side": "right",
+     "cue": {
+      "at": 1.6
+     }
+    },
+    {
+     "who": "Kathir",
+     "text": "All night?",
+     "cue": {
+      "at": 2.6
+     }
+    }
+   ],
+   "dur": 4.2
+  },
+  {
+   "kind": "line_highlight",
+   "text": "Fear is a rumour",
+   "mark": "rumour",
+   "by": "Raghu, scene 12",
+   "cue": {
+    "at": 0.2
+   },
+   "mark_cue": {
+    "at": 1.2
+   },
+   "dur": 3.6
+  },
+  {
+   "kind": "spec_compare",
+   "heading": "BOOK VS FILM",
+   "left": "THE BOOK",
+   "right": "THE FILM",
+   "rows": [
+    {
+     "label": "Happy ending",
+     "left": "no",
+     "right": "yes",
+     "cue": {
+      "at": 0.6
+     }
+    },
+    {
+     "label": "Main setting",
+     "left": "Madurai",
+     "right": "Chennai",
+     "cue": {
+      "at": 1.3
+     }
+    },
+    {
+     "label": "The twist",
+     "left": "yes",
+     "right": "yes",
+     "cue": {
+      "at": 2.0
+     }
+    }
+   ],
+   "winner": "right",
+   "winner_cue": {
+    "at": 2.8
+   },
+   "dur": 4.2
+  },
+  {
+   "kind": "rank_list",
+   "heading": "BEST SCENES",
+   "items": [
+    {
+     "label": "The rain chase",
+     "value": 9.4,
+     "cue": {
+      "at": 2.2
+     }
+    },
+    {
+     "label": "The interval",
+     "value": 9.1,
+     "cue": {
+      "at": 1.6
+     }
+    },
+    {
+     "label": "The bus stop",
+     "value": 8.7,
+     "cue": {
+      "at": 1.0
+     }
+    },
+    {
+     "label": "The last call",
+     "value": 8.2,
+     "cue": {
+      "at": 0.4
+     }
+    }
+   ],
+   "dur": 4.0
+  },
+  {
+   "kind": "twist_flip",
+   "heading": "THE TWIST",
+   "front": {
+    "label": "He is the witness"
+   },
+   "back": {
+    "label": "He is the killer"
+   },
+   "cue": {
+    "at": 0.2
+   },
+   "flip_cue": {
+    "at": 1.5
+   },
+   "dur": 3.8
+  },
+  {
+   "kind": "spotlight_reveal",
+   "kicker": "LOOK AT THE WINDOW",
+   "image": "city",
+   "spot": {
+    "x": 0.7,
+    "y": 0.32
+   },
+   "label": "THE SHADOW",
+   "cue": {
+    "at": 1.4
+   },
+   "dur": 3.8
+  },
+  {
+   "kind": "redacted",
+   "heading": "THE LETTER",
+   "kicker": "case file 12",
+   "text": "The money went to the inspector",
+   "hide": "inspector",
+   "stamp": "CLOSED",
+   "cue": {
+    "at": 0.2
+   },
+   "reveal_cue": {
+    "at": 1.4
+   },
+   "dur": 4.0
+  },
+  {
+   "kind": "map_route",
+   "heading": "THE CHASE",
+   "stops": [
+    {
+     "label": "Harbour",
+     "x": 0.15,
+     "y": 0.78,
+     "cue": {
+      "at": 0.5
+     }
+    },
+    {
+     "label": "Old bridge",
+     "x": 0.55,
+     "y": 0.55,
+     "cue": {
+      "at": 1.5
+     }
+    },
+    {
+     "label": "Station",
+     "x": 0.8,
+     "y": 0.18,
+     "cue": {
+      "at": 2.5
+     }
+    }
+   ],
+   "distance": {
+    "to": 14,
+    "unit": "KM",
+    "cue": {
+     "at": 2.9
+    }
+   },
+   "dur": 4.4
+  },
+  {
+   "kind": "location_pin",
+   "heading": "WHERE IT WAS SHOT",
+   "place": "Rameswaram",
+   "sub": "9.28° N  79.31° E",
+   "cue": {
+    "at": 0.5
+   },
+   "dur": 3.8
+  },
+  {
+   "kind": "chapter_card",
+   "number": 2,
+   "of": 3,
+   "title": "The night shift",
+   "kicker": "chapter",
+   "cue": {
+    "at": 0.1
+   },
+   "dur": 3.2
+  },
+  {
+   "kind": "checklist",
+   "heading": "THE PERFECT ALIBI",
+   "items": [
+    {
+     "label": "Seen at the party",
+     "state": "yes",
+     "cue": {
+      "at": 0.5
+     }
+    },
+    {
+     "label": "Phone switched off",
+     "state": "yes",
+     "cue": {
+      "at": 1.2
+     }
+    },
+    {
+     "label": "Car in the garage",
+     "state": "no",
+     "cue": {
+      "at": 1.9
+     }
+    },
+    {
+     "label": "A second witness",
+     "state": "wait",
+     "cue": {
+      "at": 2.6
+     }
+    }
+   ],
+   "dur": 4.0
+  },
+  {
+   "kind": "heartbeat",
+   "heading": "THE LAST TEN MINUTES",
+   "label": "audience pulse",
+   "bpm": [
+    72,
+    150
+   ],
+   "peaks": [
+    {
+     "label": "THE CALL",
+     "cue": {
+      "at": 1.2
+     }
+    },
+    {
+     "label": "THE DOOR",
+     "cue": {
+      "at": 2.6
+     }
+    }
+   ],
+   "dur": 4.0
+  },
+  {
+   "kind": "payoff_stamp",
+   "kicker": "so what was it?",
+   "text": "Pure craft",
+   "cue": {
+    "at": 0.4
+   },
+   "dur": 3.2
+  },
+  {
+   "kind": "end",
+   "echo": "NIZHAL · MOTION LIBRARY",
+   "question": [
+    {
+     "text": "WHICH ONE",
+     "size": 130
+    },
+    {
+     "text": "WAS BEST?",
+     "size": 120
+    }
+   ],
+   "tail": 1.0,
+   "bg": "night",
+   "recap": "22 NEW GRAPHICS",
+   "dur": 3.4
+  }
+ ],
+ "voice": {
+  "on": false
+ },
+ "subtitles": false,
+ "drive_folder": "reference-reels",
+ "package": {
+  "caption": [
+   "Test reel for the motion library (not posted)."
+  ],
+  "hashtags": [
+   "#iNiKKiBreakdown"
+  ],
+  "cover": "NIZHAL · MOTION LIBRARY",
+  "slot": "20:00"
+ }
+}

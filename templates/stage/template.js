@@ -3,6 +3,7 @@
 import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, framed, rrect,
   txt, setFont, fitSize, slam, wordsIn, pill, textBox, dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
 import { endCard, labelPin, shapePoints, assemble, subtitles, soundOn, handle } from '../_shared/motion.js';
+import { makeLibrary } from './library.js';
 
 // DESIGN KITS: every breakdown gets its own design, so no two reels in a row look alike (AGENT.md 5.8). A plan names
 // one in "design"; without a name the reel id picks one. GOLD is the kit's main accent, TEAL its second colour.
@@ -1233,6 +1234,9 @@ const KINDS = {
     };
   },
 };
+
+// the motion library (library.js): 22 more graphics in four finishes, drawn on this stage in this reel's colours
+Object.assign(KINDS, makeLibrary({ stage: (env, ctx, t) => stage(env, ctx, t), colors: () => ({ A: GOLD, B: TEAL }), CX, MAXW, INK }));
 
 export async function build(env, plan, tl) {
   useKit(plan);

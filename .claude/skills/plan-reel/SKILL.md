@@ -20,6 +20,10 @@ graphics from niches/tamil-cinema/motion_library.md → pictures last → music 
   film's idea: one hero visual made for THIS film, best a "scene" (the scene builder: drawn props that move and act on
   the voice's words; copy plans/reference/breakdown-scene-viduthalai.json and templates/README.md), else board, climb,
   track, layers or detail when it shows the thing itself. Stock graphics the brief lists as cooling are refused.
+- Breakdowns, the motion library (templates/stage/library.json): give each beat the graphic for its job in the story
+  (hook, numbers, comparison, cast, time, quotes, reveal, place, chapter, ending, process, tension); `python -m engine.mograph
+  "<line>"` names it. Set "finish" to the one the brief's "Motion library" line names; skip the graphics it lists as resting.
+  Short words only (each field's [words, letters] limit), and a cue on the word each piece shows.
 - Music (Harish, 9 Dec; config music.own_library): a breakdown plays only our own scores. One track from the brief's
   "Fresh music for breakdowns" for the whole reel, from 0: the title lands on its hook, the turn screen on its 'turn' time,
   the payoff line on its 'payoff' time, and the reel ends in its 'loop'. "music": {"sections": [{"screen": 0, "track":

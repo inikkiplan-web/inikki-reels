@@ -1,5 +1,20 @@
 # Build log (plain words, newest first)
 
+## 12 Dec — A motion library: 22 storytelling graphics, each in four finishes
+Boss: "a much bigger motion graphics library ... a huge set of libraries to use from, and each of it looks different",
+something that helps tell the story. Breakdowns had 21 stage screens, most of them for one kind of beat. Now there are 22
+more, grouped by the job a beat does: hook, numbers, comparison, cast, time, quotes, reveal, place, chapter, ending,
+process and tension (a count-up ring, a ranked countdown with a crown, a then-and-now wipe, a year ruler, message
+bubbles, a card that flips to the truth, a spotlight that finds the detail, a blacked-out word, a drawn route, a dotted
+globe, a heart monitor and more). Each draws in four finishes on top of the colour kit: glass, bold, line and print, so
+the same graphic looks different reel to reel. Every piece lands on its spoken word. The plan check knows every field
+and refuses text too long to stay big, measured per field in letters; a graphic rests for 2 breakdowns and the finish
+changes from the last breakdown (series card `library`, from 13 Dec); the brief names the finish and a fresh graphic for
+each job. This workspace has no browser, so a new no-browser checker draws every frame and found no crash, no words on
+words and nothing outside the frame in all four finishes; the Make render's overlap check stays the judge.
+templates/stage/library.js, library.json, engine/mograph.py, engine/tools/library_layout.mjs, library_preview.py,
+plans/reference/breakdown-library-demo.json; tests/test_mograph.py. AGENT.md 5.8.
+
 ## 12 Dec — Bank reels that could never stand in are made again with our own music
 Boss: after the two guards went live, the 11:00 and 12:30 slots stayed empty. The 11:00 Arivu reel was held by the
 originality risk score and the 12:30 Rajini reel by Boss's own hold, and no bank reel took either slot. Kadaisi
