@@ -1,39 +1,23 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "topics": [
   {
    "type": "birthday",
    "topic": "Rajinikanth's birthday",
    "on": "2026-12-12",
-   "in_days": 1,
-   "why": "in 1 day (Sat 12 Dec)",
-   "rank": 86
-  },
-  {
-   "type": "new_trailer",
-   "topic": "Hirayasumi",
-   "film": "Hirayasumi",
-   "why": "trailer downloaded since the last scout",
-   "rank": 80
-  },
-  {
-   "type": "new_release",
-   "topic": "Arivu",
-   "film": "Arivu",
-   "on": "2026-12-11",
-   "why": "in theatres today",
-   "confirmed": true,
    "in_days": 0,
-   "rank": 70
+   "why": "today; flag risk 30: rare frames only, never the star's iconic moment",
+   "risk": 30,
+   "rank": 75
   },
   {
    "type": "ott_drop",
    "topic": "John Doe",
    "film": "John Doe",
    "on": "2026-12-11",
-   "why": "on Netflix today (date not confirmed)",
+   "why": "on Netflix yesterday (date not confirmed)",
    "confirmed": false,
-   "in_days": 0,
+   "in_days": -1,
    "rank": 60
   },
   {
@@ -41,6 +25,16 @@
    "topic": "606",
    "film": "606",
    "on": "2026-12-11",
+   "why": "in theatres yesterday (date not confirmed)",
+   "confirmed": false,
+   "in_days": -1,
+   "rank": 55
+  },
+  {
+   "type": "new_release",
+   "topic": "Gurukulam",
+   "film": "Gurukulam",
+   "on": "2026-12-12",
    "why": "in theatres today (date not confirmed)",
    "confirmed": false,
    "in_days": 0,
@@ -51,9 +45,9 @@
    "topic": "Arikomban",
    "film": "Arikomban",
    "on": "2026-12-11",
-   "why": "in theatres today (date not confirmed)",
+   "why": "in theatres yesterday (date not confirmed)",
    "confirmed": false,
-   "in_days": 0,
+   "in_days": -1,
    "rank": 55
   },
   {
@@ -61,9 +55,9 @@
    "topic": "Vadamanjuviratu",
    "film": "Vadamanjuviratu",
    "on": "2026-12-11",
-   "why": "in theatres today (date not confirmed)",
+   "why": "in theatres yesterday (date not confirmed)",
    "confirmed": false,
-   "in_days": 0,
+   "in_days": -1,
    "rank": 55
   },
   {
@@ -71,9 +65,9 @@
    "topic": "Superhero",
    "film": "Superhero",
    "on": "2026-12-11",
-   "why": "in theatres today (date not confirmed)",
+   "why": "in theatres yesterday (date not confirmed)",
    "confirmed": false,
-   "in_days": 0,
+   "in_days": -1,
    "rank": 55
   },
   {
@@ -81,9 +75,9 @@
    "topic": "Nova",
    "film": "Nova",
    "on": "2026-12-11",
-   "why": "in theatres today (date not confirmed)",
+   "why": "in theatres yesterday (date not confirmed)",
    "confirmed": false,
-   "in_days": 0,
+   "in_days": -1,
    "rank": 55
   },
   {
@@ -95,19 +89,29 @@
   },
   {
    "type": "new_release",
-   "topic": "Gurukulam",
-   "film": "Gurukulam",
-   "on": "2026-12-12",
-   "why": "in theatres tomorrow (date not confirmed)",
-   "confirmed": false,
-   "in_days": 1,
-   "rank": 51
-  },
-  {
-   "type": "new_release",
    "topic": "Vettri Payanam",
    "film": "Vettri Payanam",
    "on": "2026-12-14",
+   "why": "in theatres in 2 days (date not confirmed)",
+   "confirmed": false,
+   "in_days": 2,
+   "rank": 47
+  },
+  {
+   "type": "new_release",
+   "topic": "Rakkayie",
+   "film": "Rakkayie",
+   "on": "2026-12-14",
+   "why": "in theatres in 2 days (date not confirmed)",
+   "confirmed": false,
+   "in_days": 2,
+   "rank": 47
+  },
+  {
+   "type": "new_release",
+   "topic": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+   "film": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+   "on": "2026-12-15",
    "why": "in theatres in 3 days (date not confirmed)",
    "confirmed": false,
    "in_days": 3,
@@ -194,6 +198,7 @@
   "Vrushakarma",
   "Whiplash"
  ],
+ "skipped_risk": [],
  "wiki_titles": {
   "Kaithi": "Kaithi (2019 film)",
   "Jigarthanda": "Jigarthanda (2014 film)",
@@ -261,5 +266,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-11 23:42"
+ "made": "2026-12-12 23:42"
 }

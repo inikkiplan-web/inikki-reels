@@ -1,12 +1,10 @@
-# Brief · refresh run · 2026-12-12 (written 2026-12-12 16:12 IST)
+# Brief · plan run · 2026-12-13 (written 2026-12-13 05:12 IST)
 
 Switch: **run** · Phase: **live** · Respect mode: **off** · Approval: autopilot
 Control Room settings copied to data/control/: switch.json, overrides.yaml, feedback.jsonl, commands.jsonl
 
 ## To do
-1. Breakdown bank: 0 of 4 ready that pass the stay-green rules (AGENT.md 5.10 #13). Add 1 breakdown plan to plans/bank/ (frames from inside the video, never maxresdefault; no asks).
-2. Feedback: nothing new.
-3. Write the daily digest (6 lines, each one fact in 12 words at most, AGENT.md 16.4) to data/out/digest.md.
+1. Plan 5 reel(s) for 2026-12-13 at the slots below, and NO reserves (Harish turned reserves off in the Control Room). Save each to plans/2026-12-13/<reel_id>.json and check it with: python -m engine.plancheck <file>.
 
 ## Harish's standing rules (set in the Control Room; follow them in every plan, AGENT.md 8.4)
 - every series: Every reel names a catchy, trending Tamil song from Instagram's list in the brief ("ig_audio"), so it posts with a credited song. Never film music inside the file: only our own free tracks. On updates the song is the hook: pick the catchiest one that fits. (2026-12-01)
@@ -21,9 +19,9 @@ Control Room settings copied to data/control/: switch.json, overrides.yaml, feed
 - Kept for paused series, back when the series is (not for today): breaking-news 1, movie-recommendations 1, movie-review 1.
 
 ## Today (use it in hooks and titles; AGENT.md 10.5)
-Saturday 12 Dec 2026 · weekend binge, friends over · Rajinikanth's birthday · season: Chennai rains (north-east monsoon)
+Sunday 13 Dec 2026 · lazy Sunday, family at home · season: Chennai rains (north-east monsoon)
 Words that fit each slot's hour: 08:30 morning: TODAY / THIS WEEK · 11:00 morning: TODAY / THIS WEEK · 12:30 afternoon: TONIGHT / AFTER WORK · 15:30 afternoon: TONIGHT / AFTER WORK · 18:00 evening: TONIGHT
-Title angles for today (fill {N} and {FILM}; a film in today's news makes the strongest tie-in): RAINY NIGHT: {N} FILMS | MAZHAI + MOVIE: {N} PICKS | SATURDAY NIGHT: {N} FILMS | WEEKEND BINGE: {N} FILMS | LOVED {FILM}? WATCH THESE {N}
+Title angles for today (fill {N} and {FILM}; a film in today's news makes the strongest tie-in): RAINY NIGHT: {N} FILMS | MAZHAI + MOVIE: {N} PICKS | LAZY SUNDAY: {N} FEEL-GOOD FILMS | SUNDAY FAMILY WATCH: {N} FILMS
 
 ## Series settings changed in the Control Room (these win over the series file; AGENT.md 6.5)
 - artwork-quote: per_day = 0
@@ -32,31 +30,32 @@ Title angles for today (fill {N} and {FILM}; a film in today's news makes the st
 - trailer-breakdown: status = "live"
 
 ## Releases and reviews (knowledge/releases.yaml: every Tamil release in the next 8 weeks; AGENT.md 10.5)
-Calendar: 18 film(s) in the next 21 days: Gurukulam 12-12 (tentative), Rakkayie 12-14 (tentative), Vettri Payanam 12-14 (tentative), Dhruva Natchathiram: Chapter One - Yuddha Kaandam 12-15 (tentative), Love Bite 12-18, Navoria 12-18 (tentative), Kannamoochi 12-21 (tentative), Coimbatore Mappillaii 12-24, Moonwalk 12-24, Raawadi 12-24, Thagappan 12-24, Avira 12-25 (tentative).
+Calendar: 17 film(s) in the next 21 days: Rakkayie 12-14 (tentative), Vettri Payanam 12-14 (tentative), Dhruva Natchathiram: Chapter One - Yuddha Kaandam 12-15 (tentative), Love Bite 12-18, Navoria 12-18 (tentative), Kannamoochi 12-21 (tentative), Coimbatore Mappillaii 12-24, Moonwalk 12-24, Raawadi 12-24, Thagappan 12-24, Avira 12-25 (tentative), Genie 12-25 (tentative).
 
 ## What the channels we study teach (AGENT.md 10.3)
 Breakdowns lead with one specific detail or a true story (AGENT.md 5.7). Patterns, in our words: lab/study/patterns.md. Their best recent shorts: data/study/channels.md. Never copy their wording or order; check any story in 2 trusted sources and credit the original interview.
 
 ## Breakdown designs used lately (the next breakdown names another kit in "design" and a different build; AGENT.md 5.8)
+- 2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket: kit blueprint · detail → scene → scene → source
 - 2026-12-12-breakdown-rajini-first-entry-gate: kit royal · scene → detail → scene → detail
 - 2026-12-12-breakdown-om-seven-months-for-mammootty: kit noir · board → detail → scene → detail
 - 2026-12-12-breakdown-love-bite-zombies-return: kit spotlight · detail → scene → versus → scene
-- 2026-12-12-breakdown-kabali-airasia-plane: kit neon · detail → scene → scene → detail
+- Cooling now (refused in the next breakdown): source (used in 2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket)
 - Hero visual drawn for the film: scene (the scene builder, templates/README.md), or board, climb, track, layers, detail.
-- Music played by breakdowns in the last 7 days (refused): own_grand_legend, own_epic_chase, own_noir_twist, own_grand_destiny, own_folk_soil, own_epic_war, own_mass_boxoffice, own_mass_entry, own_noir_heist, own_classic_legacy, own_noir_night, own_mass_swagger, own_noir_hidden, own_epic_king, own_classic_nostalgia, own_folk_village, lib_arasiyal, lib_kabali_s_reunion, lib_rolling_action, lib_doctor_theme, lib_bhavani_theme, lib_oor_makkal, lib_keerthana_s_dream, lib_maya_nadhi_piano, lib_thiruchitrambalam_title_theme, lib_prabanjan_theme_background_score, lib_a_passage, lib_10_revenge_of_petta, lib_the_tragedy, lib_powerhouse_x_disco
-- Fresh music for breakdowns (track · from): suspense: own_noir_case (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_noir_mind (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_grand_desert (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s) | tension: own_folk_streets (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_folk_gang (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_grand_pulse (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s) | emotional: own_classic_amma (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_grand_sacrifice (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_epic_underdog (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s) | stinger: own_grand_short (from 0 · hook 0s build 4s payoff 14s loop 26s), own_folk_raw_short (from 0 · hook 0s build 4s payoff 14s loop 26s), own_epic_short (from 0 · hook 0s build 4s payoff 14s loop 26s) | upbeat: own_mass_kuthu_twist (from 0 · hook 0s build 4s payoff 14s loop 26s) | soft: own_classic_romance (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_classic_short (from 0 · hook 0s build 4s payoff 14s loop 26s), own_classic_friends (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s)
+- Motion library (templates/stage/library.json): use "finish": "print". Fresh graphics by story job: hook → keyword, numbers → big_number, comparison → rank_list, cast → cast_lineup, time → year_scrub, quotes → dialogue, reveal → redacted, place → location_pin, chapter → chapter_card, ending → payoff_stamp, process → checklist, tension → heartbeat.
+- Music played by breakdowns in the last 7 days (refused): own_epic_underdog, own_grand_legend, own_epic_chase, own_noir_twist, own_grand_destiny, own_folk_soil, own_epic_war, own_mass_boxoffice, own_mass_entry, own_noir_heist, own_classic_legacy, own_noir_night, own_mass_swagger, own_noir_hidden, own_epic_king, own_classic_nostalgia, own_folk_village, lib_arasiyal, lib_kabali_s_reunion, lib_rolling_action, lib_doctor_theme, lib_bhavani_theme, lib_oor_makkal, lib_keerthana_s_dream, lib_maya_nadhi_piano, lib_thiruchitrambalam_title_theme, lib_prabanjan_theme_background_score, lib_a_passage, lib_10_revenge_of_petta
+- Fresh music for breakdowns (track · from): suspense: own_grand_desert (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_noir_mind (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_epic_space (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s) | tension: own_mass_villain (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_folk_streets (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_folk_revenge (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s) | emotional: own_classic_amma (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s), own_grand_sacrifice (from 0 · hook 0s build 4s turn 34s payoff 40s loop 65s) | stinger: own_grand_short (from 0 · hook 0s build 4s payoff 14s loop 26s), own_epic_reveal (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_folk_raw_short (from 0 · hook 0s build 4s payoff 14s loop 26s) | upbeat: own_mass_kuthu_twist (from 0 · hook 0s build 4s payoff 14s loop 26s) | soft: own_classic_friends (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_grand_rain (from 0 · hook 0s build 5s turn 28s payoff 34s loop 63s), own_classic_short (from 0 · hook 0s build 4s payoff 14s loop 26s)
 - Our own scores (AGENT.md 5.4): one track for the whole reel, from 0; the title lands on its hook, the turn screen on its 'turn' time, the payoff line on its 'payoff' time, and the reel ends in its 'loop'.
-- Angles taken today: behind_the_scenes, performance, screenplay, hidden_details, set_production_design (a second breakdown today takes another angle)
+- Angles taken today: behind_the_scenes (a second breakdown today takes another angle)
 
 ## Breakdown films already done (engine/history.py; the plan check refuses a repeat)
-- Breakdown films already done (67; the plan check refuses them again, except a declared part 2/3 within a week): 96, Aadukalam, Aaranya Kaandam, Amaran, Anbe Sivam, Aramm, Arivu, Asuran, Avengers: Endgame, Baashha, Chandramukhi, Demonte Colony, Dhruva Natchathiram, Enthiran, F1, Jai Bhim, Jailer, Jigarthanda, Joker, Kaaka Muttai, Kabali, Kadaisi Vivasayi, Kaithi, Karnan, Leo, Love Bite, Lubber Pandhu, Maaveeran, Madras, Maharaja, Mandela, Master, Memento, Mission: Impossible – Fallout, Moonwalk, Mr. Bhaarath, Muthu, Naduvula Konjam Pakkatha Kaanom, Nayakan, O.m, Parasite, Pariyerum Perumal, Peranbu, Petta, Pizza, Pudhupettai, Rajinikanth, Ratsasan, Sarpatta Parambarai, Scene, Se7en, Soodhu Kavvum, Super Deluxe, Taxi Driver, Thalapathi, Thani Oruvan, The Prestige, The Shawshank Redemption, Thupparivaalan, Train, Vada Chennai, Viduthalai, Vikram, Vikram Vedha, Virumaandi, Visaranai, Whiplash
+- Breakdown films already done (65; the plan check refuses them again, except a declared part 2/3 within a week): 96, Aadukalam, Aaranya Kaandam, Amaran, Anbe Sivam, Aramm, Asuran, Avengers: Endgame, Baashha, Chandramukhi, Demonte Colony, Dhruva Natchathiram, Enthiran, F1, Jai Bhim, Jailer, Jigarthanda, Joker, Kaaka Muttai, Kadaisi Vivasayi, Kaithi, Karnan, Leo, Love Bite, Lubber Pandhu, Maaveeran, Madras, Maharaja, Mandela, Master, Memento, Mission: Impossible – Fallout, Moonwalk, Mr. Bhaarath, Muthu, Naduvula Konjam Pakkatha Kaanom, Nayakan, Nizhal, Parasite, Pariyerum Perumal, Peranbu, Petta, Pizza, Pudhupettai, Ratsasan, Sarpatta Parambarai, Scene, Se7en, Soodhu Kavvum, Soorarai Pottru, Super Deluxe, Taxi Driver, Thalapathi, Thani Oruvan, The Prestige, The Shawshank Redemption, Thupparivaalan, Train, Vada Chennai, Viduthalai, Vikram, Vikram Vedha, Virumaandi, Visaranai, Whiplash
 
 ## Music (1 Dec): film music, songs AND background scores, got the page flagged as not original. Only tracks marked free to use go in the file: inikki_night_pulse, inikki_rise, lib_inikki_original_night_pulse, lib_inikki_original_rise, own_classic_amma, own_classic_friends, own_classic_legacy, own_classic_nostalgia, own_classic_romance, own_classic_short, own_epic_chase, own_epic_king, own_epic_reveal, own_epic_short, own_epic_space, own_epic_underdog, own_epic_war, own_folk_gang, own_folk_raw_short, own_folk_revenge, own_folk_soil, own_folk_streets, own_folk_village, own_grand_desert, own_grand_destiny, own_grand_legend, own_grand_pulse, own_grand_rain, own_grand_sacrifice, own_grand_short, own_mass_boxoffice, own_mass_countdown, own_mass_entry, own_mass_kuthu_twist, own_mass_rise, own_mass_swagger, own_mass_villain, own_noir_case, own_noir_heist, own_noir_hidden, own_noir_mind, own_noir_night, own_noir_short, own_noir_twist. No Instagram songs from 8 Dec (Harish, 7 Dec): see Covers below.
 
 ## Covers: none today. Every series posting today plays only our own scores (music.own_library, 9 Dec); covers come back with the other series.
-- Cover scout: 16 wait for Harish. Add up to 3 new to_hear covers to niches/<niche>/knowledge/covers.yaml (a YouTube link of an instrumental cover, no singing, of a hit the approved covers do not cover; moods no cover fits first). Never mark one approved: only Harish does.
 
-## Today's slots (2026-12-12)
+## Today's slots (2026-12-13)
 | time | series | template | notes |
 | --- | --- | --- | --- |
 | - | movie-recommendations | paused |  |
@@ -76,47 +75,49 @@ Lubber Pandhu [oP88LHBukW8], Master [1_iUFT3nWHk], Maaveeran [EcNACt-LOi0], Amar
 ## Trailers expected (announced dates)
 - Hello Kadhal: To Drop Today (Hello Kadhal Trailer Release Time: Arya, Nikhila Vimal & Vaishnavi Chaitanya's F)
 - Train: Date (Train Trailer: Vijay Sethupathi, Mysskin Cast and December 4 Release Date)
+- A Knight Of The Seven Kingdoms: date (‘A Knight Of The Seven Kingdoms’ season 2: ‘Game of Thrones’ prequel sets releas)
 
 ## New trailers in the library (last 3 days)
 - Hirayasumi (trailer, grid: clip-library/sheets/Hirayasumi - trailer [asnBHC6MX7U].jpg)
 Extras are OFF (Control Room): plan no flex reels (no trailer-breakdown, movie-review or artwork-quote) today.
 
-## Today's reels
-| slot | reel | series | state | note |
-| --- | --- | --- | --- | --- |
-| 08:30 | 2026-12-12-breakdown-kabali-airasia-plane | film-breakdown | posted |  |
-| 11:00 | 2026-12-12-breakdown-arivu-school-they-fixed | film-breakdown | held | Originality risk too high for today (AGENT.md 5.10 #22): a s |
-| 12:30 | 2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer | film-breakdown | posted |  |
-| 12:30 | 2026-12-12-breakdown-rajini-first-entry-gate | film-breakdown | skipped | Held by Harish. A bank breakdown took its slot. |
-| 15:30 | 2026-12-12-breakdown-love-bite-zombies-return | film-breakdown | posted |  |
-| 18:00 | 2026-12-12-breakdown-om-seven-months-for-mammootty | film-breakdown | ready |  |
-
 ## Yesterday's numbers (per reach; colour against the series median)
 | reel | series | views | skip | watch | share | follow |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11-breakdown-mr-bhaarath-rajini-title | film-breakdown | 1386 | 43.7% green | 44.5% green | 0.0% grey | - grey |
-| 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards | film-breakdown | 563 | 50.0% amber | 28.3% amber | 0.0% grey | - grey |
-| 2026-12-11-breakdown-moonwalk-rahman-acts | film-breakdown | 313 | 65.5% red | 28.8% amber | 0.0% grey | - grey |
-| 2026-12-11-breakdown-chandramukhi-rajini-promise | film-breakdown | 472 | 47.5% green | 34.3% green | 0.0% grey | - grey |
-| 2026-12-11-breakdown-dhruva-natchathiram-since-2017 | film-breakdown | 198 | 48.6% amber | 51.0% green | 0.0% grey | - grey |
+| 2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer | film-breakdown | 1381 | 48.4% green | 43.9% green | 0.8% grey | - grey |
+| 2026-12-12-breakdown-love-bite-zombies-return | film-breakdown | 1047 | 49.6% amber | 41.5% green | 0.0% grey | - grey |
+| 2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket | film-breakdown | 256 | 48.6% green | 23.4% red | 0.0% grey | - grey |
 
-## Early numbers (2 hours after posting)
-- 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards: 223 views, share 0.0%, skip 41.7%
-- 2026-12-11-breakdown-moonwalk-rahman-acts: 162 views, share 0.0%, skip 54.9%
-- 2026-12-10-breakdown-pudhupettai-sethupathi-in-the-gang: 153 views, share 0.0%, skip 57.4%
-- 2026-12-11-breakdown-chandramukhi-rajini-promise: 199 views, share 0.0%, skip 51.3%
-- 2026-12-11-breakdown-dhruva-natchathiram-since-2017: 193 views, share 0.0%, skip 48.9%
-- 2026-12-12-breakdown-kabali-airasia-plane: 160 views, share 1.6%, skip 62.6%
+## Breakdown scout (2026-12-12; by code: pick from here, each topic type at most twice a day)
+- [birthday] Rajinikanth's birthday: today; flag risk 30: rare frames only, never the star's iconic moment
+- [ott_drop] John Doe: on Netflix yesterday (date not confirmed)
+- [new_release] 606: in theatres yesterday (date not confirmed)
+- [new_release] Gurukulam: in theatres today (date not confirmed)
+- [new_release] Arikomban: in theatres yesterday (date not confirmed)
+- [new_release] Vadamanjuviratu: in theatres yesterday (date not confirmed)
+- [new_release] Superhero: in theatres yesterday (date not confirmed)
+- [new_release] Nova: in theatres yesterday (date not confirmed)
+
+## Breakdown scores (by code; forecast off by 8.0 points on 57 reels)
+- 2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket: 32/100 (hook 51, retention 36, payoff 0); 23% watched, predicted 29%
+- 2026-12-12-breakdown-love-bite-zombies-return: 57/100 (hook 50, retention 98, payoff 0); 42% watched, predicted 30%
+- 2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer: 59/100 (hook 52, retention 100, payoff 5); 44% watched, predicted 28%
+- Working: music family 'noir electronic': score 57 against 39 on average, 45% watched, 3 reels (e.g. 2026-12-12-breakdown-love-bite-zombies-return, 2026-12-11-breakdown-dhruva-natchathiram-since-2017)
+- Working: ending type 'relatable': score 56 against 39 on average, 47% watched, 5 reels (e.g. 2026-12-11-breakdown-dhruva-natchathiram-since-2017, 2026-12-11-breakdown-chandramukhi-rajini-promise)
+- Not working: topic type 'screenplay': score 27 against 39 on average, 18% watched, 15 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)
+- Not working: topic type 'real story': score 30 against 39 on average, 22% watched, 4 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-05-breakdown-visaranai-the-lockup-was-real)
+- Try next: Untried topic type: 'hidden detail' on 1 reel in 5 (v3.test).
+- Try next: Untried hook style: 'hidden detail' on 1 reel in 5 (v3.test).
 
 ## News now: hot and important first (no AI; rank = importance + heat; heat = how fast people like it against the page's usual; FIRST SOURCE = the official upload, its own proof). Movie updates pick from the top (AGENT.md 10.2)
 - [16.0] Vettuvam (Kannada) - Official Teaser | Pa Ranjith | Learn and Teach Productions | Neelam Productions · 8 src (4 trusted) · FIRST SOURCE Sony Music South 18:00 https://www.youtube.com/watch?v=atudEuJViuU · heat 85.88x (3402339 views) · breaking asked
-- [14.8] Love Bite - Trailer | Santhanam | Aparna Das | Selvin Raj Xavier | Foxn | AGS Entertainment · 4 src (3 trusted) · FIRST SOURCE Think Music India 18:03 https://www.youtube.com/watch?v=k1tnE89PaxA · heat 108.52x (773133 views)
+- [16.0] Love Bite - Trailer | Santhanam | Aparna Das | Selvin Raj Xavier | Foxn | AGS Entertainment · 5 src (3 trusted) · FIRST SOURCE Think Music India 18:03 https://www.youtube.com/watch?v=k1tnE89PaxA · heat 108.52x (773133 views)
 - [13.0] Unakke Nizhalaanen - Video Song | Scene | Suriya | Nazriya| Naslen | Sushin Shyam | Jithu Madhavan · 1 src (1 trusted) · FIRST SOURCE Sony Music South 18:00 https://www.youtube.com/watch?v=7C6V0Eo6DrY · heat 35.21x (431321 views)
 - [12.2] Thagappan - Trailer | Jiiva | Rajisha Vijayan | Marshall Robinson | Ra.Venkat | Lark Studios · 2 src (2 trusted) · FIRST SOURCE Think Music India 16:30 https://www.youtube.com/watch?v=KueirYhyjBU · heat 71.9x (592750 views)
 - [12.0] பழம்​பெரும் நடிகை பி.எஸ்.சரோஜா காலமானார் · 38 src (6 trusted)
 - [11.2] 'Scene' OTT release date confirmed: When and where to stream Suriya, Nazriya, and Naslen starrer · 26 src (3 trusted) · off-screen: people
-- [11.0] Love Birds - Promo | Purushan | Sundar C | Vishal | Tamannaah Bhatia | Yogi Babu | Hiphop Tamizha · 1 src (1 trusted) · FIRST SOURCE Saregama Tamil 18:30 https://www.youtube.com/watch?v=5wTJGziVqZE · heat 83.63x (1378158 views)
 - [11.0] John Doe | Official Trailer | Arjun Das, Sanchana Natarajan | Netflix India · 1 src (1 trusted) · FIRST SOURCE Netflix India 14:00 https://www.youtube.com/watch?v=xRhHTW7ceSM · heat 5.59x (567950 views)
+- [11.0] Kaatu Puli - 8K Video Song | காட்டு புலி அடிச்சு| Peranmai |Jayam Ravi | S.P.Jananathan | Vidyasagar · 1 src (1 trusted) · FIRST SOURCE Ayngaran Music 18:00 https://www.youtube.com/watch?v=AUHWyL8a5Is · heat 5.4x (16181 views)
 - What people like on @update.machi (14 days, middle heat): ott 14.2x (4), announced 6.7x (2), promo 2.6x (3), projects 0.3x (9), box office 0.1x (3), song 0.1x (3)
 
 ## Changes in force (newest first)
@@ -127,15 +128,15 @@ Extras are OFF (Control Room): plan no flex reels (no trailer-breakdown, movie-r
 - #35 · 1 Dec 2026 · rule (every series) · songs named only on updates → every reel names a catchy, trending Tamil song from Instagram's list ("ig_audio") so it posts with 
 
 ## Open alerts
+- 2026-12-12 17:28 IST: 1 reel(s) held for 2026-12-12
+- 2026-12-12 17:27 IST: A reel is not in your voice
+- 2026-12-12 16:43 IST: A note from the thinking run
 - 2026-12-12 06:58 IST: A reel is not in your voice
 - 2026-12-12 06:12 IST: A reel is not in your voice
-- 2026-12-12 05:49 IST: A note from the thinking run
-- 2026-12-11 17:36 IST: 1 reel(s) held for 2026-12-11
-- 2026-12-11 17:34 IST: A reel is not in your voice
 
 ## Money and limits
 - Images ₹0 of ₹500 this month
-- Runner minutes: 17338 used this month. No limit (the repository is public): plan the full day, reserves included, nothing held back for minutes.
-- Storage: 12.86 GB of 30 GB
+- Runner minutes: 19050 used this month. No limit (the repository is public): plan the full day, reserves included, nothing held back for minutes.
+- Storage: 13.01 GB of 30 GB
 
 Plan forms: templates/<template>/plan_form.json · motion library: rules/motion.md · check: python -m engine.plancheck <file>
