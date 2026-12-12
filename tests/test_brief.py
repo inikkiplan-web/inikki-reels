@@ -14,6 +14,8 @@ from engine.control import Control
 from engine.day import Bank, Day
 from engine.settings import ROOT
 
+post.unoriginal = lambda x, date=None: False   # these tests are about filling slots; the originality score has its own (tests/test_origrisk.py)
+
 
 def brief_runs():
     tmp = Path(tempfile.mkdtemp())

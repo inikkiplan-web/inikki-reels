@@ -153,6 +153,30 @@ originality:                    # Instagram's Original Content Guidelines (Haris
   still_screens_max: 2          # and on at most this many screens
   sources_in_caption: true      # the caption names where the facts came from ("Figures: ...")
 
+originality_risk:               # Harish, 10 Dec: the Padayappa reel was flagged as unoriginal (AGENT.md 5.10 #22; engine/origrisk.py)
+  since: "2026-12-11"           # plans for this day on
+  series: [film-breakdown, trailer-breakdown, movie-updates, movie-review, trusted-review, movie-recommendations]
+  hold_at: 60                   # risk out of 100 at or above this: the plan is refused, so Make, render and Post hold it (a spare takes the slot)
+                                # weights from 10 Dec: Muthu (8 Dec, 2 frames) and Thalapathi (9 Dec, 1 frame) in the same Rajini week were
+                                # not flagged; Padayappa (5 frames, his close-up and pointing pose) was. The frames decide.
+  amber_at: 40                  # from here the frames must be rare: frames score at most amber_frames_max, no iconic frame
+  amber_frames_max: 12
+  scout_skip_at: 45             # the scout leaves out a topic whose topic risk (star + film + hot week) is this or more
+  scout_warn_at: 15             # and marks one from here "rare frames only", lower in the list
+  hot_days: 4                   # a birthday or anniversary of the star or film within this many days = everyone posts it
+  points:                       # how the risk adds up (out of 100)
+    star: 15                    # a star in niches/<niche>/knowledge/mainstream.yaml
+    film: 15                    # a film in that list
+    hot: 15                     # that star's or film's birthday or anniversary is this week
+    frame: 2                    # each YouTube auto frame (maxres1-3): the same picture every thumbnail grabber gets
+    frame_views: 3              # more if its video has views_hot views or more (ytstills records the views)
+    frame_iconic: 5             # more if the frame shows the star, his character or an iconic moment (words below)
+    frame_reused: 2             # an asset on 2 or more screens
+    frames_max: 30
+    story: {rare: 0, known: 8, everywhere: 20}   # plan's originality.story; missing counts as known
+  views_hot: 1000000
+  iconic_words: '\b(iconic|famous|signature|pose|punch ?line|mass|entry|intro|swag|style|close-?up|meme|viral|dialogue)\b'
+
 looks:
   clean:                        # Harish, 6 Dec ("ugly, crowded, visually busy"): the calm look of templates/bulletin ("style": "clean"):
     series: [movie-updates]     # no giant words behind, no emoji confetti, rings or flashes, soft fades, one header row, the poster card
