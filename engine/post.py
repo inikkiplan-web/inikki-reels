@@ -628,8 +628,8 @@ def unoriginal(x, date=None):
         return False
     rid = str(x.get("reel_id") or "")
     f = next((g for g in (ROOT / "plans" / "bank" / f"{rid}.json", ROOT / "plans" / rid[:10] / f"{rid}.json") if g.exists()), None)
-    if f is None:
-        return True
+    if f is None:                             # a series the score covers: unseen is not safe; anything else keeps its own rules
+        return x.get("series") in (origrisk.CFG.get("series") or [])
     try:
         p = json.loads(f.read_text(encoding="utf-8"))
         rid2 = day + str(p.get("id") or rid)[10:]
