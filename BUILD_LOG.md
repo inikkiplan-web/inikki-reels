@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 12 Dec — Bank reels that could never stand in are made again with our own music
+Boss: after the two guards went live, the 11:00 and 12:30 slots stayed empty. The 11:00 Arivu reel was held by the
+originality risk score and the 12:30 Rajini reel by Boss's own hold, and no bank reel took either slot. Kadaisi
+Vivasayi and Enthiran were made before the 10 Dec rule that bank reels play our own scores: they carry an older track
+and no voice-only copy, so Post could never lay our score under them and skipped them every time. Petta, the one bank
+reel with our own score, is refused by the risk score in Rajini's birthday week. The make run now makes such a stuck
+bank reel again (once: a reel made from 10 Dec on is never remade this way), so it gets our score and its voice-only
+copy. engine/make.py stuck_in_bank; tests/test_bank_remake.py.
+
 ## 12 Dec — The close-up guard now looks at every reel just before it posts
 Boss: the 12:30 Rajini birthday reel opened on his face filling the frame, the Pudhupettai pattern, yet nothing stopped it:
 it was made on 9 Dec, and the guard of 11 Dec ran only at Make and on bank reels. Post now judges the cover of every
