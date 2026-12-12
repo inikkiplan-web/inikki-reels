@@ -1,0 +1,475 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-12-breakdown-om-seven-months-for-mammootty",
+ "design": "noir",
+ "lead": {
+  "topic": "O.M: Operation Mole: seven months to get one actor",
+  "angle": "performance",
+  "point": "For O.M, Rajkumar Periasamy spent about seven months getting his first choice, Mammootty, back to Tamil cinema seven years after Peranbu.",
+  "insight": "O.M: Operation Mole (20 Nov 2026), written and directed by Amaran's Rajkumar Periasamy, follows Dhanush as an undercover officer inside a red sandalwood smuggling syndicate, with Sai Pallavi as the IPS officer leading the operation. Mammootty plays the kingpin. The director said Mammootty was his first choice and that he spent approximately seven months trying to get him; it marks Mammootty's return to Tamil cinema seven years after Peranbu. The film opened to ₹82.80 crore worldwide in its first weekend.",
+  "why_now": "O.M is still in theatres and in today's box office news.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/O.M:_Operation_Mole (director: Mammootty his first choice, about seven months to get him; return to Tamil cinema seven years after Peranbu; roles; release 20 Nov; weekend ₹82.80 crore)",
+   "https://www.martincid.com/movies/o-m-operation-mole-dhanush-mammootty/ (Dhanush undercover in Mammootty's red sandalwood cartel)",
+   "https://www.pratidintime.com/entertainment/om-operation-mole-trailer-dhanush-sai-pallavi-and-mammootty-lead-rajkumar-periasamys-action-drama-12817424 (Rajkumar Periasamy's action drama; cast)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Martin Cid Magazine, Pratidin Time)"
+ },
+ "assets": {
+  "o1": {
+   "src": "engine/.cache/stills/om/37cDdL84xfg_maxres2.jpg",
+   "fetch": {
+    "youtube": "37cDdL84xfg",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.17,
+    1.0,
+    0.68
+   ]
+  },
+  "o2": {
+   "src": "engine/.cache/stills/om/JFNEQAzoKis_maxres2.jpg",
+   "fetch": {
+    "youtube": "JFNEQAzoKis",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "o3": {
+   "src": "engine/.cache/stills/om/aGSOpb_6kv8_maxres2.jpg",
+   "fetch": {
+    "youtube": "aGSOpb_6kv8",
+    "frame": "maxres2"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "o4": {
+   "src": "engine/.cache/stills/om/JFNEQAzoKis_maxres3.jpg",
+   "fetch": {
+    "youtube": "JFNEQAzoKis",
+    "frame": "maxres3"
+   },
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.76
+   ]
+  },
+  "o5": {
+   "src": "engine/.cache/stills/om/37cDdL84xfg_maxres1.jpg",
+   "fetch": {
+    "youtube": "37cDdL84xfg",
+    "frame": "maxres1"
+   },
+   "crop": [
+    0.5,
+    0.17,
+    0.46,
+    0.68
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "o1",
+   "film": "O.M",
+   "type": "THE 7-MONTH WAIT",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "ஓஎம் படத்துக்கு, ஒரு ஆக்டருக்காக ஏழு மாசம் வெயிட்.",
+   "voice_tg": "OM padathukku, oru actor-kaaga ezhu maasam wait.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "whip",
+   "src": [
+    0,
+    1,
+    2
+   ],
+   "heading": "OPERATION MOLE",
+   "center": {
+    "label": "O.M",
+    "sub": "RAJKUMAR PERIASAMY",
+    "image": "o2"
+   },
+   "clues": [
+    {
+     "label": "AMARAN",
+     "sub": "THE DIRECTOR'S LAST",
+     "cue": {
+      "word": "அமரன்"
+     }
+    },
+    {
+     "label": "DHANUSH",
+     "sub": "UNDERCOVER",
+     "cue": {
+      "word": "தனுஷ்,"
+     }
+    },
+    {
+     "label": "SAI PALLAVI",
+     "sub": "IPS OFFICER",
+     "image": "o2",
+     "cue": {
+      "word": "சாய்"
+     }
+    },
+    {
+     "label": "?",
+     "sub": "THE KINGPIN",
+     "cue": {
+      "word": "கிங்பின்"
+     }
+    }
+   ],
+   "voice": "அமரன் டைரக்டர் ராஜ்குமார் பெரியசாமி. தனுஷ், அண்டர்கவர் ஆஃபீசர். சாய் பல்லவி, ஐபிஎஸ். ஆனா கிங்பின் யாரு?",
+   "voice_tg": "Amaran director Rajkumar Periasamy. Dhanush, undercover officer. Sai Pallavi, IPS. Aana kingpin yaaru?",
+   "sfx": [
+    {
+     "at": {
+      "word": "தனுஷ்,"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "சாய்"
+     },
+     "type": "pop"
+    },
+    {
+     "at": {
+      "word": "கிங்பின்"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "image": "o3",
+   "spot": {
+    "x": 0.45,
+    "y": 0.4
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "செம்மர"
+   },
+   "label": "THE MOLE",
+   "label_cue": {
+    "word": "மோல்."
+   },
+   "heading": "RED SANDALWOOD",
+   "voice": "கதை, செம்மர கடத்தல். தனுஷ், அந்த கும்பலுக்குள்ள ஒரு மோல்.",
+   "voice_tg": "Kadhai, semmara kadathal. Dhanush, andha kumbalukkulla oru mole.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மோல்."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "THE FIRST CHOICE",
+   "ground": "floor",
+   "backdrop": "o4",
+   "props": [
+    {
+     "id": "dir",
+     "icon": "person",
+     "x": 0.22,
+     "y": 0.6,
+     "size": 1.0,
+     "color": "white",
+     "cue": {
+      "word": "டைரக்டரோட"
+     },
+     "enter": "slide",
+     "label": "DIRECTOR",
+     "label_at": "below"
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.72,
+     "y": 0.55,
+     "size": 1.1,
+     "color": "accent",
+     "cue": {
+      "word": "ஒருத்தர்"
+     },
+     "enter": "pop",
+     "label": "1ST CHOICE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "முயற்சி."
+       }
+      }
+     ]
+    },
+    {
+     "id": "hg",
+     "icon": "hourglass",
+     "x": 0.47,
+     "y": 0.3,
+     "size": 0.7,
+     "color": "second",
+     "cue": {
+      "word": "ஏழு"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "மாசம்"
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "dir",
+     "to": "q",
+     "cue": {
+      "word": "முதல்"
+     },
+     "style": "string"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 7,
+    "unit": "MONTHS",
+    "cue": {
+     "word": "ஏழு"
+    },
+    "d": 0.8,
+    "x": 0.5,
+    "y": 0.16
+   },
+   "voice": "கிங்பின் ரோலுக்கு, டைரக்டரோட முதல் சாய்ஸ் ஒருத்தர் தான். அவருக்காக ஏழு மாசம் முயற்சி.",
+   "voice_tg": "Kingpin role-ukku, director-oda mudhal choice oruthar thaan. Avarukkaaga ezhu maasam muyarchi.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஏழு"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "image": "o5",
+   "spot": {
+    "x": 0.5,
+    "y": 0.38
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "மம்மூட்டி."
+   },
+   "label": "MAMMOOTTY",
+   "label_cue": {
+    "word": "மம்மூட்டி."
+   },
+   "heading": "THE KINGPIN",
+   "voice": "மம்மூட்டி. பேரன்புக்கு அப்புறம், ஏழு வருஷம் கழிச்சு, தமிழ் படம்.",
+   "voice_tg": "Mammootty. Peranbu-kku appuram, ezhu varusham kazhichu, Tamil padam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மம்மூட்டி."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "o1",
+   "voice": "காத்திருந்தது, வீண் போகல.",
+   "voice_tg": "Kaathirundhadhu, veen pogala.",
+   "echo": "O.M · THE 7-MONTH WAIT",
+   "question": [
+    {
+     "text": "WORTH",
+     "size": 130
+    },
+    {
+     "text": "THE WAIT",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: ANOTHER DETAIL YOU MISSED · TOMORROW 8:30 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_chase",
+    "from": 0,
+    "mood": "tension · hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_epic_chase",
+    "from": 28,
+    "mood": "turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_chase",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff screen, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Rajkumar Periasamy spent about seven months getting Mammootty for O.M, his first Tamil film since Peranbu.",
+  "stop": "Seven months of waiting, for one actor.",
+  "why_now": "O.M is in theatres and in this week's box office news.",
+  "send_to": "The friend who has loved Mammootty since Thalapathi.",
+  "best_angle": "Yes: everyone knows the cast; few know the director chased one actor for seven months."
+ },
+ "package": {
+  "caption": [
+   "O.M: Operation Mole puts Dhanush undercover in a red sandalwood syndicate, with Sai Pallavi as the IPS officer running the operation.",
+   "For the kingpin, director Rajkumar Periasamy (Amaran) had one first choice and spent about seven months getting him: Mammootty, back in Tamil cinema seven years after Peranbu.",
+   "The detail you missed, in every Tamil film.",
+   "Which Mammootty Tamil role is your favourite?",
+   "Sources: Wikipedia, Martin Cid Magazine, Pratidin Time."
+  ],
+  "hashtags": [
+   "#OperationMole",
+   "#Mammootty",
+   "#Dhanush",
+   "#RajkumarPeriasamy",
+   "#SaiPallavi"
+  ],
+  "cover": "O.M: THE 7-MONTH WAIT",
+  "slot": "18:00",
+  "first_comment": "O.M opened to ₹82.80 crore worldwide in its first weekend."
+ },
+ "slot_reason": "Saturday 18:00: a film still in theatres, for tonight's plans.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "An evidence board with an empty '?' card for the kingpin, filled only at the end.",
+  "question": {
+   "screen": 1,
+   "text": "Which actor did O.M wait seven months for?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "ANOTHER DETAIL YOU MISSED · TOMORROW 8:30 AM",
+  "comment_q": "Which Mammootty Tamil role is your favourite?",
+  "loop": true,
+  "test": "topic type 'hidden_detail' (untried, brief: Try next)",
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "number",
+   "story_shape": "reveal_at_end",
+   "ending_type": "relatable",
+   "visual_idea": "empty_kingpin_card"
+  }
+ },
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 68
+ }
+}
