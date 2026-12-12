@@ -5,7 +5,7 @@
  "fps": 30,
  "design": "royal",
  "finish": "glass",
- "length_reason": "A test reel for the motion library added on 12 Dec: every new graphic once, music only, on drawn stand-in pictures (engine/tools/library_preview.py makes them). Not for posting.",
+ "length_reason": "A test reel for the motion library added on 12 Dec: every new graphic once, music only. Its two scene backgrounds borrow trailer frames that the other test reels already use; the people cards show initials, not photos. Not for posting.",
  "part": [
   1,
   1
@@ -29,16 +29,22 @@
  },
  "assets": {
   "night": {
-   "src": "engine/.cache/stills/library_demo/night.jpg"
+   "src": "engine/.cache/stills/vikram_vedha/1sVr-uWZPjE_maxres2.jpg",
+   "crop": [
+    0.06,
+    0.06,
+    0.94,
+    0.88
+   ]
   },
   "city": {
-   "src": "engine/.cache/stills/library_demo/city.jpg"
-  },
-  "face_a": {
-   "src": "engine/.cache/stills/library_demo/face_a.jpg"
-  },
-  "face_b": {
-   "src": "engine/.cache/stills/library_demo/face_b.jpg"
+   "src": "engine/.cache/stills/vikram_vedha/eLucCWmf6V4_maxresdefault.jpg",
+   "crop": [
+    0.1,
+    0.075,
+    0.8,
+    0.795
+   ]
   }
  },
  "screens": [
@@ -158,7 +164,6 @@
     {
      "name": "Kathir",
      "role": "the cop",
-     "image": "face_a",
      "cue": {
       "at": 0.4
      }
@@ -173,7 +178,6 @@
     {
      "name": "Raghu",
      "role": "the fixer",
-     "image": "face_b",
      "cue": {
       "at": 1.8
      }
@@ -186,7 +190,6 @@
    "heading": "MEET THE FIXER",
    "name": "Raghu",
    "role": "knows every lane",
-   "image": "face_b",
    "cue": {
     "at": 0.2
    },

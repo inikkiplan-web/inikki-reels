@@ -2,7 +2,8 @@
 """Look at the motion library (templates/stage/library.js) without keys or Drive:
     NODE_PATH=... python3 engine/tools/library_preview.py [--finish glass,bold] [--overlaps] [--at 0.85]
 
-It draws four stand-in pictures (abstract shapes, no real film or face) into engine/.cache/stills/library_demo/, renders
+It draws two stand-in pictures (abstract shapes, no real film or face) into engine/.cache/stills/library_demo/, puts them
+in place of the test reel's two trailer frames (nothing is fetched), renders
 plans/reference/breakdown-library-demo.json once per finish with stand-in timing (python -m engine.render --local), takes
 one still of every screen once its graphic has landed, and puts them on one contact sheet per finish:
 engine/.work/library_preview/<finish>.jpg. --overlaps also scans every frame for words sitting on words.
@@ -121,6 +122,8 @@ def main():
         plan = json.loads(json.dumps(base))
         plan["id"] = f"{base['id']}-{fin}"
         plan["finish"], plan["design"] = fin, KITS.get(fin, base.get("design"))
+        for key in ("night", "city"):        # offline: our drawn stand-ins, not the trailer frames
+            plan["assets"][key] = {"src": f"engine/.cache/stills/library_demo/{key}.jpg"}
         path = os.path.join(OUT, f"{fin}.json")
         json.dump(plan, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         ts = times(plan, a.at)
