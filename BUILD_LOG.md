@@ -14,6 +14,12 @@ each job. This workspace has no browser, so a new no-browser checker draws every
 words and nothing outside the frame in all four finishes; the Make render's overlap check stays the judge.
 templates/stage/library.js, library.json, engine/mograph.py, engine/tools/library_layout.mjs, library_preview.py,
 plans/reference/breakdown-library-demo.json; tests/test_mograph.py. AGENT.md 5.8.
+Then Boss: "make sure all the existing library all follow the same aesthetic so they all match". The finish now dresses
+the 21 older stage screens too: their big type, labels, panels and picture frames follow glass, bold, line or print, so a
+reel looks like one design from title to end. Their positions, timing and words did not change. Two older layout slips
+seen on the way are fixed: the story loop's middle words could touch its circles, and the detail label could reach the
+buttons. Every stage test reel is clean in all four finishes (tests/test_mograph.py). The library test reel now uses two
+trailer frames the cloud can fetch (the drawn stand-ins existed only here, so the cloud golden test could not find them).
 
 ## 12 Dec — Bank reels that could never stand in are made again with our own music
 Boss: after the two guards went live, the 11:00 and 12:30 slots stayed empty. The 11:00 Arivu reel was held by the

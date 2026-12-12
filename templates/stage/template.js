@@ -1,9 +1,34 @@
 // STAGE — Film Breakdown look (AGENT.md 6.6): deep black stage, spotlight, haze and dust;
 // motion graphics lead and can take the whole screen. Gold accents, Anton titles, Tamil voice.
-import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, framed, rrect,
-  txt, setFont, fitSize, slam, wordsIn, pill, textBox, dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
+import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, framed as framed0, rrect,
+  txt as txt0, setFont as setFont0, fitSize as fitSize0, slam as slam0, wordsIn as wordsIn0, pill as pill0, textBox as textBox0,
+  dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
 import { endCard, labelPin, shapePoints, assemble, subtitles, soundOn, handle } from '../_shared/motion.js';
-import { makeLibrary } from './library.js';
+import { makeLibrary, makeSkin, finishOf } from './library.js';
+
+// ONE LOOK (Boss, 12 Dec): every screen of a reel wears the reel's finish (glass, bold, line, print; library.js makeSkin),
+// so the older screens below match the library's. These wrappers restyle type, labels and picture frames; panels call
+// SKIN.box. Each screen's drawing sets SKIN to its own finish before it draws.
+let SKIN = null;
+const sk = o => (SKIN ? SKIN.font(o) : o);
+const txt = (ctx, str, x, y, o = {}) => txt0(ctx, str, x, y, sk(o));
+const slam = (ctx, str, x, y, lt, o = {}) => slam0(ctx, str, x, y, lt, sk(o));
+const wordsIn = (ctx, words, x, y, lt, o = {}) => wordsIn0(ctx, words, x, y, lt, sk(o));
+const textBox = (ctx, str, x, y, o = {}) => textBox0(ctx, str, x, y, sk(o));
+const setFont = (ctx, size, family, weight, ls = 0, italic = false) => { const o = sk({ family, weight, ls }); setFont0(ctx, size, o.family, o.weight, o.ls, italic); };
+// Inter runs about a third wider than Anton, so a title set in Inter may go a little smaller before it counts as squeezed
+const fitSize = (env, ctx, text, family, weight, maxW, size, min = 24, ls = 0) => {
+  const o = sk({ family, weight, ls }), wider = family === 'Anton' && o.family !== 'Anton';
+  return fitSize0(env, ctx, text, o.family, o.weight, maxW, size, wider ? Math.round(min * .7) : min, o.ls);
+};
+const pill = (ctx, str, x, y, lt, o = {}) => pill0(ctx, str, x, y, lt, SKIN ? SKIN.pill(o) : o);
+// where a pill can stand on row y with all of it inside the safe zone (the buttons from y 1050), in this finish's type
+const pillX = (ctx, str, x, y, size, ls = .06) => {
+  const o = SKIN ? SKIN.pill({ size, ls }) : { ls }; setFont0(ctx, size, o.family || 'Inter', o.weight ?? 800, o.ls ?? ls);
+  const hw = (ctx.measureText(String(str)).width + size * 1.4) / 2 + 8, right = y < 1000 ? W - 60 : 960;
+  return hw * 2 > right - 60 ? (60 + right) / 2 : clamp(x, 60 + hw, right - hw);
+};
+const framed = (ctx, img, cx, cy, w, h, o = {}) => (SKIN ? SKIN.framed(ctx, img, cx, cy, w, h, o, framed0) : framed0(ctx, img, cx, cy, w, h, o));
 
 // DESIGN KITS: every breakdown gets its own design, so no two reels in a row look alike (AGENT.md 5.8). A plan names
 // one in "design"; without a name the reel id picks one. GOLD is the kit's main accent, TEAL its second colour.
@@ -146,7 +171,7 @@ const KINDS = {
       const [sx, sy] = shake(lt, [slamT], 10);
       ctx.save(); ctx.translate(sx, sy);
       framed(ctx, img, cx, cy + (1 - ent) * 160, fw, fh, { scale: .88 + .12 * ent, rot: Math.sin(lt * .6) * .012, zoom: 1.05 + .07 * ep(lt, 0, 7, E.linear), fx: s.fx ?? .5, fy: s.fy ?? .5, edge: rgba(GOLD, .55) });
-      s.pins.forEach((p, k) => labelPin(ctx, lt - cues[k], cx - fw / 2 + p.x * fw, cy - fh / 2 + p.y * fh, p.lx, p.ly, p.text, { color: k % 2 ? TEAL : GOLD, align: p.align, size: p.size || 38 }));
+      s.pins.forEach((p, k) => labelPin(ctx, lt - cues[k], cx - fw / 2 + p.x * fw, cy - fh / 2 + p.y * fh, p.lx, p.ly, p.text, { color: k % 2 ? TEAL : GOLD, align: p.align, size: p.size || 38, bg: SKIN.pinBg }));
       if (s.extra) {
         const xt = cue(env, i, s.extra.cue) - T.start, inn = ep(lt, xt, xt + .35, E.outBack), out = ep(lt, slamT - .25, slamT + .15, E.inCubic);
         if (inn > 0 && out < 1) {
@@ -194,7 +219,7 @@ const KINDS = {
         const perim = 2 * (fw + fh), L = perim * po;
         ctx.setLineDash([L, perim]); rrect(ctx, fx, fy, fw, fh, 30); ctx.stroke(); ctx.setLineDash([]);
         ctx.restore();
-        ctx.globalAlpha = .9 * po; rrect(ctx, fx, fy, fw, fh, 30); ctx.fillStyle = 'rgba(16,14,10,.55)'; ctx.fill(); ctx.globalAlpha = 1;
+        ctx.globalAlpha = .9 * po; SKIN.box(ctx, fx, fy, fw, fh, {}); ctx.globalAlpha = 1;
         pill(ctx, s.outer_label, fx + 190, fy, lt - co - .3, { size: 32, bg: GOLD, color: INK, ls: .08 });
       }
       (s.inner || []).forEach((lab, k) => {
@@ -202,11 +227,9 @@ const KINDS = {
         const bw = 210, bh = 300, bx = CX + (k - 1) * 250, by = fy + fh / 2 + 25;
         const lit = Math.floor(((lt - ci) * 1.2)) % 3 === k && lt > ci + 1.2;
         ctx.save(); ctx.translate(bx, by + (1 - p) * 60); ctx.scale(p, p);
-        if (lit) { ctx.shadowColor = rgba(TEAL, .8); ctx.shadowBlur = 30; }
-        rrect(ctx, -bw / 2, -bh / 2, bw, bh, 20); ctx.fillStyle = 'rgba(12,16,20,.95)'; ctx.fill();
-        ctx.lineWidth = 4; ctx.strokeStyle = lit ? '#fff' : TEAL; ctx.stroke(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
-        icon(ctx, 'story', 1.1, TEAL);
-        txt(ctx, lab, 0, 100, { size: 34, family: 'Anton', weight: 400, color: '#fff' });
+        SKIN.box(ctx, -bw / 2, -bh / 2, bw, bh, { alt: true, hi: lit });
+        icon(ctx, 'story', 1.1, SKIN.fin === 'bold' || SKIN.fin === 'print' ? SKIN.ink : TEAL);
+        txt(ctx, lab, 0, 100, { size: 34, family: 'Anton', weight: 400, color: SKIN.ink });
         const qp = ep(lt, st + .35, st + .65, E.outBack);
         if (qp > 0) { ctx.save(); ctx.translate(bw / 2 - 12, -bh / 2 + 12); ctx.scale(qp, qp); ctx.beginPath(); ctx.arc(0, 0, 30, 0, 7); ctx.fillStyle = GOLD; ctx.fill(); txt(ctx, '?', 0, 14, { size: 40, family: 'Anton', weight: 400, color: INK }); ctx.restore(); }
         ctx.restore();
@@ -251,7 +274,7 @@ const KINDS = {
         pill(ctx, n.label, x, ly, d - .08, { size: 40, bg: GOLD, color: '#0A0F18', ls: .1 });
       });
       const ca = ep(lt, .3, .9);
-      txt(ctx, s.center, cx, cy + 8, { size: 76, family: 'Anton', weight: 400, color: rgba('#ffffff', ca) });
+      txt(ctx, s.center, cx, cy + 8, { size: fitSize(env, ctx, s.center, 'Anton', 400, 2 * (R - 100), 76, 40), family: 'Anton', weight: 400, color: rgba('#ffffff', ca) });   // inside the ring, clear of its four circles
       if (s.center_ta) txt(ctx, s.center_ta, cx, cy + 74, { size: 34, family: 'Noto Sans Tamil', weight: 700, color: rgba(GOLD, ca) });
       if (s.footer) wordsIn(ctx, s.footer, CX, 1290, lt - (cue(env, i, s.footer_cue) - T.start), { size: 56, family: 'Anton', weight: 400, color: '#fff', stagger: .08 });
     };
@@ -415,16 +438,14 @@ const KINDS = {
         const active = lt >= cues[k] && (k === s.cards.length - 1 || lt < cues[k + 1]), dim = active ? 1 : .5;
         const y = 580 + k * 250, cw = 860, ch = 220;
         ctx.save(); ctx.translate(CX + (active ? Math.sin(lt * 2) * 4 : 0), y); ctx.scale(lerp(.9, 1, p), p); ctx.globalAlpha = clamp(p * 2);
-        if (active) { ctx.shadowColor = rgba(GOLD, .75); ctx.shadowBlur = 36 + 28 * beatPulse(env, t); }
-        rrect(ctx, -cw / 2, -ch / 2, cw, ch, 28); ctx.fillStyle = 'rgba(16,18,24,.94)'; ctx.fill();
-        ctx.lineWidth = 3; ctx.strokeStyle = active ? GOLD : 'rgba(255,255,255,.16)'; ctx.stroke(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+        SKIN.box(ctx, -cw / 2, -ch / 2, cw, ch, { hi: active });
         ctx.save(); rrect(ctx, -cw / 2 + 14, -ch / 2 + 14, 270, ch - 28, 18); ctx.clip();
         ctx.globalAlpha = clamp(p * 2) * (active ? 1 : .55);
         cover(ctx, env.img[c.image], -cw / 2 + 14, -ch / 2 + 14, 270, ch - 28, { zoom: 1.12 + .12 * ep(lt, cues[k], cues[k] + 6, E.linear), fx: c.fx ?? .5, fy: c.fy ?? .4 });
         ctx.restore();
         ctx.globalAlpha = clamp(p * 2);
-        txt(ctx, String(k + 1).padStart(2, '0'), -cw / 2 + 312, -50, { size: 40, family: 'Anton', weight: 400, color: GOLD, align: 'left', alpha: dim });
-        c.lines.forEach((ln, j) => txt(ctx, ln, -cw / 2 + 312, 12 + j * 64, { size: 60, family: 'Anton', weight: 400, color: '#fff', align: 'left', alpha: dim }));
+        txt(ctx, String(k + 1).padStart(2, '0'), -cw / 2 + 312, -50, { size: 40, family: 'Anton', weight: 400, color: SKIN.mark, align: 'left', alpha: dim });
+        c.lines.forEach((ln, j) => txt(ctx, ln, -cw / 2 + 312, 12 + j * 64, { size: 60, family: 'Anton', weight: 400, color: SKIN.ink, align: 'left', alpha: dim }));
         ctx.restore(); ctx.globalAlpha = 1;
         if (active) sweep(ctx, lt - cues[k], .1, .9, { alpha: .12, width: 160 });
       });
@@ -553,8 +574,9 @@ const KINDS = {
         ring(ctx, lx, ly, lt - cl - .55, { color: GOLD, r0: R, r1: R + 260, w: 10 });
       }
       if (s.label) {                                          // the label hangs off the lens, on the side with room
-        const below = ty < fy0 + fh * .55, px = clamp(lx, 250, 730);
+        const below = ty < fy0 + fh * .55;
         let py = below ? ly + R + 95 : ly - R - 70;
+        const px = pillX(ctx, s.label, clamp(lx, 250, 730), py, 44, .08);
         if (lt > cb) { ctx.save(); ctx.globalAlpha = ep(lt, cb, cb + .3); ctx.strokeStyle = TEAL; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(lx, ly + (below ? R : -R)); ctx.lineTo(px, py + (below ? -32 : 32)); ctx.stroke(); ctx.restore(); ctx.globalAlpha = 1; }
         pill(ctx, s.label, px, py, lt - cb, { size: 44, bg: TEAL, color: INK, ls: .08, glow: rgba(TEAL, .6), keep: [head, subBand(env)] });
       }
@@ -601,12 +623,10 @@ const KINDS = {
         const pushed = k < n - 1 && lt > cues[k + 1] + .3 ? Math.exp(-(lt - cues[k + 1] - .3) * 5) * Math.sin((lt - cues[k + 1]) * 22) * .05 : 0;
         ctx.save(); ctx.translate(P.x, P.y - (1 - fall) * 170); ctx.rotate((1 - fall) * (k % 2 ? .3 : -.3) + pushed + Math.sin(lt * .9 + k) * .01);
         ctx.globalAlpha = clamp(d * 5);
-        if (last) { ctx.shadowColor = GOLD; ctx.shadowBlur = 40 + 30 * beatPulse(env, t); }
-        rrect(ctx, -P.w / 2, -P.h / 2, P.w, P.h, 22); ctx.fillStyle = last ? GOLD : '#12151B'; ctx.fill(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
-        ctx.lineWidth = 4; ctx.strokeStyle = last ? '#fff' : rgba(k % 2 ? TEAL : GOLD, .8); ctx.stroke();
+        SKIN.box(ctx, -P.w / 2, -P.h / 2, P.w, P.h, { hi: last, alt: !last && k % 2 === 1 });
         const size = fitSize(env, ctx, x.label, 'Anton', 400, P.w - 150, last ? 78 : 60, 34);
-        txt(ctx, x.label, 26, size * .36, { size, family: 'Anton', weight: 400, color: last ? INK : '#fff' });
-        txt(ctx, String(k + 1), -P.w / 2 + 50, 22, { size: 60, family: 'Anton', weight: 400, color: last ? rgba(INK, .5) : rgba(GOLD, .6) });
+        txt(ctx, x.label, 26, size * .36, { size, family: 'Anton', weight: 400, color: SKIN.ink });
+        txt(ctx, String(k + 1), -P.w / 2 + 50, 22, { size: 60, family: 'Anton', weight: 400, color: SKIN.mark });
         ctx.restore(); ctx.globalAlpha = 1;
         ring(ctx, P.x, P.y, d - .38, { color: last ? GOLD : TEAL, r0: 60, r1: P.w * .7, w: 8, d: .55 });
       });
@@ -684,11 +704,9 @@ const KINDS = {
           const d = lt - cs[j], y = ly(j); if (d < 0) return;
           const p = ep(d, 0, .4, E.outBack), w = 340, h = 92, hit = links.some(x => (k ? x.to : x.from) === j && lt > x.c + .45);
           ctx.save(); ctx.translate(x + (1 - p) * (k ? 120 : -120), y); ctx.globalAlpha = clamp(d * 4);
-          if (hit) { ctx.shadowColor = col; ctx.shadowBlur = 22 + 18 * beatPulse(env, t); }
-          rrect(ctx, -w / 2, -h / 2, w, h, 20); ctx.fillStyle = hit ? rgba(col, .22) : '#12151B'; ctx.fill(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
-          ctx.lineWidth = hit ? 5 : 3; ctx.strokeStyle = hit ? '#fff' : rgba(col, .8); ctx.stroke();
+          SKIN.box(ctx, -w / 2, -h / 2, w, h, { hi: hit, alt: k === 1 });
           const bs = fitSize(env, ctx, b.label, 'Inter', 900, w - 40, 40, 24);
-          txt(ctx, b.label, 0, bs * .36, { size: bs, weight: 900, color: '#fff' });
+          txt(ctx, b.label, 0, bs * .36, { size: bs, weight: 900, color: SKIN.ink });
           ctx.restore(); ctx.globalAlpha = 1;
         });
       });
@@ -1242,7 +1260,9 @@ export async function build(env, plan, tl) {
   useKit(plan);
   const screens = plan.screens.map((s, i) => {
     const T = tl.screens[i];
-    return { start: T.start, end: T.end, tin: s.in ? { type: s.in, d: s.in_d || .36 } : null, draw: KINDS[s.kind](env, s, i, T) };
+    const skin = makeSkin(finishOf(env, s), GOLD, TEAL, INK), draw = KINDS[s.kind](env, s, i, T);
+    return { start: T.start, end: T.end, tin: s.in ? { type: s.in, d: s.in_d || .36 } : null,
+      draw: (ctx, lt, t) => { SKIN = skin; try { draw(ctx, lt, t); } finally { SKIN = null; } } };
   });
   return {
     screens,

@@ -194,3 +194,7 @@ and stamp ink. The design kit still gives the colours, so 7 kits Ã— 4 finishes Ã
 Every piece arrives on its word: a `cue` (or `mark_cue`, `flip_cue`, `reveal_cue`, `winner_cue`) on the item it shows.
 A library graphic rests for 2 breakdowns, and the finish changes from the last breakdown that used the library (series card
 `library`). To find a graphic for a line: `python -m engine.mograph "aana the twist is..."`.
+
+**One look (Boss, 12 Dec):** the finish dresses every stage screen, not only the library: the older screens (title, pins,
+timeline, cards, chain and the rest) take the same type, labels, panels and picture frames. Pick a finish for the reel and
+the whole reel follows it.

@@ -4,6 +4,7 @@ the no-browser layout check finds no crash, overlap or spill in the demo in all 
 Run: python -m tests.test_mograph   (no keys, no Drive, no browser)"""
 import copy
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -110,6 +111,16 @@ def main():
         for r in rows:
             bad = r["errors"] + r["nan"] + r["overlaps"] + r["outside_safe"] + r["subtitle_band"] + r["too_long"]
             check(not bad, f"{r['finish']}: every frame draws, words never overlap or spill" + (f" ({bad[:2]})" if bad else ""))
+        # one look (Boss, 12 Dec): the older stage screens wear the four finishes too, and every stage test reel stays clean
+        stage = [str(p) for p in sorted((ROOT / "plans" / "reference").glob("*.json"))
+                 if json.loads(p.read_text(encoding="utf-8")).get("template") == "stage" and p != DEMO]
+        for path in stage:
+            out = subprocess.run([node, "engine/tools/library_layout.mjs", "--finishes", path], cwd=ROOT, capture_output=True, text=True, timeout=600)
+            rows = [json.loads(x) for x in out.stdout.splitlines() if x.startswith("{")]
+            bad = [b for r in rows for b in r["errors"] + r["nan"] + r["overlaps"] + r["outside_safe"] + r["subtitle_band"] + r["too_long"]]
+            check(len(rows) == 4 and not bad, f"{os.path.basename(path)}: clean in all four finishes" + (f" ({bad[:2]})" if bad else ""))
+        lib = (ROOT / "templates" / "stage" / "template.js").read_text(encoding="utf-8")
+        check("makeSkin(finishOf(env, s)" in lib, "every stage screen is drawn in its reel's finish")
     else:
         print("skip the layout check (no node here)")
     sys.exit(1 if failed else 0)

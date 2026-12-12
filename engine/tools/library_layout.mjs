@@ -112,5 +112,5 @@ for (let tt = 0; tt < tl.duration; tt += STEP) {
 }
 const ov = [...runs].filter(([, r]) => r.n * STEP >= .25).map(([k, r]) => `${k} @${r.first.toFixed(2)}-${r.last.toFixed(2)} y${r.y}`);
 console.log(JSON.stringify({ file: planPath, plan: plan.id, finish: plan.finish, design: plan.design, errors: [...errors].map(([k, v]) => k + ' ' + v), nan: [...PROBLEMS.nan], overlaps: ov,
-  outside_safe: [...PROBLEMS.safe].filter(([, v]) => v.n * STEP >= .25).map(([k, v]) => `${k} ${v.where}`), subtitle_band: [...PROBLEMS.band].filter(([, v]) => v * STEP >= .25).map(([k]) => k), too_long: [...new Set(env.warnings.filter(w => w.startsWith('library text')))] }));
+  outside_safe: [...PROBLEMS.safe].filter(([, v]) => v.n * STEP >= .25).map(([k, v]) => `${k} ${v.where}`), subtitle_band: [...PROBLEMS.band].filter(([, v]) => v * STEP >= .25).map(([k]) => k), too_long: [...new Set(env.warnings.filter(w => w.startsWith("library text") || w.startsWith("text squeezed")))] }));
 }

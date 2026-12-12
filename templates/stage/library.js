@@ -187,6 +187,60 @@ const words2 = (env, ctx, text, fam, wt, maxW, size, min, ls = 0) => {          
 };
 
 // ---------------------------------------------------------------- the graphics
+// ---------------------------------------------------------------- one look for every stage screen
+// Boss, 12 Dec: "make sure all the existing library all follow the same aesthetic so they all match". The reel's finish
+// also dresses the stage's older screens (title, pins, timeline, cards ...): their display type, labels, panels and
+// picture frames. Only the styling changes: positions, timing and words stay as each screen draws them.
+export function makeSkin(fin, A, B, INK) {
+  const L = look(fin, A, B, INK);
+  const lum = c => { const m = /^#([0-9a-f]{6})$/i.exec(String(c || '')); if (!m) return -1; const n = parseInt(m[1], 16); return ((n >> 16) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11) / 255; };
+  const SK = {
+    fin, L,
+    ink: L.ink,                                              // words on one of the finish's panels
+    soft: L.soft,
+    mark: fin === 'bold' ? rgba(INK, .62) : fin === 'print' ? 'rgba(23,19,14,.62)' : A,   // numbers and small marks on a panel
+    // the display face: Anton becomes the finish's heading face (glass and line set their type in Inter, like the library)
+    font(o) {
+      if (!o) return o;
+      const fam = o.family || 'Inter';
+      if (fam === 'Anton') {
+        if (fin === 'glass') return { ...o, family: 'Inter', weight: 800, ls: Math.min(o.ls || 0, 0) - .01 };
+        if (fin === 'line') return { ...o, family: 'Inter', weight: 600, ls: Math.max(o.ls || 0, .04) };
+        return o;
+      }
+      if (fam === 'Inter' && fin === 'line' && (o.weight ?? 800) >= 800) return { ...o, weight: 600, ls: (o.ls || 0) + .03 };
+      return o;
+    },
+    // a label pill: a lit one (it had a solid accent colour) and a quiet one (a dark or pale ground), in the finish's way
+    pill(o = {}) {
+      const bg = o.bg || '#F8C028', l = lum(bg), lit = l > .45, second = String(bg).toLowerCase() === String(B).toLowerCase();
+      const col = second ? B : A, q = { ...o, glow: null };
+      if (fin === 'glass') Object.assign(q, { family: 'Inter', weight: 800, bg: lit ? rgba(col, .3) : 'rgba(255,255,255,.1)', border: lit ? col : 'rgba(255,255,255,.3)', color: '#fff', glow: lit ? rgba(col, .35) : null });
+      else if (fin === 'bold') Object.assign(q, { family: 'Anton', weight: 400, ls: .03, bg: lit ? col : INK, border: lit ? null : col, color: lit ? INK : '#fff' });
+      else if (fin === 'line') Object.assign(q, { family: 'Inter', weight: 600, ls: .16, bg: 'rgba(5,6,8,.78)', border: lit ? col : rgba(col, .5), color: lit ? col : '#fff', glow: lit ? rgba(col, .45) : null });
+      else Object.assign(q, { family: 'Inter', weight: 800, bg: lit ? col : '#F2EBDD', border: '#17130E', color: '#17130E' });
+      return q;
+    },
+    pinBg: fin === 'glass' ? 'rgba(255,255,255,.14)' : fin === 'print' ? 'rgba(23,19,14,.92)' : 'rgba(5,6,8,.86)',
+    // a picture frame: thin frosted edge, thick colour edge, a glowing line, or a cream border on a hard coloured shadow
+    framed(ctx, img, cx, cy, w, h, o, draw) {
+      const q = { ...o };
+      if (fin === 'glass') Object.assign(q, { r: 30, edge: 'rgba(255,255,255,.4)', edgeW: 3 });
+      else if (fin === 'bold') Object.assign(q, { r: 18, edge: A, edgeW: 12 });
+      else if (fin === 'line') Object.assign(q, { r: 8, edge: A, edgeW: 3 });
+      else {
+        Object.assign(q, { r: 6, edge: '#F2EBDD', edgeW: 14 });
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(o.rot || 0); ctx.scale(o.scale || 1, o.scale || 1);
+        rrect(ctx, -w / 2 + 18, -h / 2 + 18, w, h, 6); ctx.fillStyle = A; ctx.fill(); ctx.restore();
+      }
+      draw(ctx, img, cx, cy, w, h, q);
+    },
+    // a panel the older screens draw words on (o: { hi, alt })
+    box(ctx, x, y, w, h, o = {}) { panel(ctx, L, x, y, w, h, o); },
+  };
+  return SK;
+}
+
 export function makeLibrary(K) {
   // K: { stage(env, ctx, t), colors() -> {A, B}, CX, MAXW, INK }
   const { CX, MAXW, INK } = K;
