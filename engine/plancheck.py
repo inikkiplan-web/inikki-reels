@@ -37,6 +37,8 @@ LOOK_KINDS = {
     "verdict": {"title", "stamp", "scale", "critics", "who", "stars", "end"},
     "flash": {"title", "date", "team", "fact", "end"},
 }
+from . import mograph                        # the motion library (AGENT.md 5.8): 22 more Stage graphics, named in templates/stage/library.json
+LOOK_KINDS["stage"] |= mograph.kinds()
 # the playful scenes of the bulletin look (Harish, 1-2 Dec): every update has one, a different one each time
 FUN_SCENES = ("match", "fight", "tug", "race", "rocket", "speedo", "levelup")
 LAST_KIND = {"poster-wall": "recap"}          # every other look ends on "end"
@@ -467,6 +469,8 @@ def check_new_graphics(plan, screens):
                     break
         elif k == "scene":
             E += check_scene(s, n)
+    if plan.get("template") == "stage":
+        E += mograph.check_screens(plan)            # the motion library's graphics: fields, list sizes, short labels, one finish
     return E
 
 
@@ -1628,6 +1632,10 @@ def check_look(plan, series):
         if not plan.get("reference"):
             check_unique(plan, series, tpl, rid, E, W)
             check_breakdown_variety(plan, series, rid, E, W)
+            if DATED_ID.match(rid) and rid[:10] >= str((series.get("library") or {}).get("since", "9999")):
+                e2, w2 = mograph.check_variety(plan, series, rid, at_make=AT_MAKE)   # library graphics rest; the finish changes
+                E += e2
+                W += w2
         need = {"timeline": ("heading", "events"), "meter": ("heading", "levels"), "versus": ("left", "right"), "web": ("center", "nodes")}
         for n, s in enumerate(screens, 1):
             for f in need.get(s.get("kind"), ()):

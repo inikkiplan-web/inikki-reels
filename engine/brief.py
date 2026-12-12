@@ -166,6 +166,11 @@ def looks_lately(n=4):
         if cool:
             out.append("- Cooling now (refused in the next breakdown): " + ", ".join(f"{k} (used in {v})" for k, v in cool.items()))
         out.append("- Hero visual drawn for the film: scene (the scene builder, templates/README.md), or board, climb, track, layers, detail.")
+        import datetime as _dt
+        from . import mograph                       # the motion library (AGENT.md 5.8): the finish to use, fresh graphics by story job
+        line = mograph.menu(_dt.datetime.now(_dt.timezone(_dt.timedelta(hours=5, minutes=30))).date().isoformat() + "-zzzz", card)
+        if line:
+            out.append("- " + line)
         out += variety_lately(card)
     except Exception as e:
         print("cooling list left out:", str(e)[:100])

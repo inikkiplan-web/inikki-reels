@@ -156,3 +156,45 @@ are the Stage kinds `detail`, `chain`, `quote` and `source` (templates/README.md
 Every breakdown has one hero visual drawn for its film: a `scene`, or `board`, `climb`, `track`, `layers` or `detail` when one of
 them shows the thing itself. Stock screens (meter, timeline, versus, cards, pins, moral, web, loop, standoff, technique) cool down
 between breakdowns (series card `graphics_cooldown`).
+
+
+## The motion library (12 Dec: a graphic for every job in the story, four ways each)
+The library sits in `templates/stage/library.js`; its catalogue, `templates/stage/library.json`, is what the plan check and the
+brief read. Pick by the job the beat does in the story, then let the finish make it look new. Fields for each: the catalogue's
+`needs`, `words` and `lists` (a limit reads [words, letters]), and the demo plan `plans/reference/breakdown-library-demo.json`.
+
+| Job | Graphic | Use it when | What moves |
+| --- | --- | --- | --- |
+| hook | `keyword` | The hook turns on one word (SILENCE, BETRAYAL, 1 SHOT). | One word framed like a film: the letterbox closes and the word rises out of a mask. |
+| numbers | `big_number` | One figure carries the point: a runtime, a count of takes, days of shooting. | One big number counts up inside a ring that fills. |
+| numbers | `stat_grid` | Several figures about one thing, said one after another. | Two to four numbers as tiles, each counting up as the voice names it. |
+| numbers | `percent_ring` | How much of something: of the film shot at night, of the songs cut. | A share out of 100: a ring (or a cut-paper pie) fills to it. |
+| comparison | `bar_compare` | Sizes side by side: screen time, takes per scene, days per schedule. | Two to four bars grow to their values; the one that matters glows. |
+| comparison | `spec_compare` | Point by point: the book against the film, two versions, two characters. | Two columns, a few rows of ticks, crosses or short values; the winner gets a crown. |
+| comparison | `rank_list` | An order: best scenes, biggest moments, the top three. | A ranked list counted down to number one, which wears a crown. |
+| cast | `cast_lineup` | The voice introduces who is who. | Two to four people as cards: face (or initials), name and role, each on its word. |
+| cast | `character_card` | The story turns on one person's nature. | One character in focus: portrait, name, role and two or three traits that fill like meters. |
+| time | `then_now` | Before and after: the original and the remake, a place then and now. | The earlier picture in grey, the later one wipes in beside it in colour; the gap is named. |
+| time | `year_scrub` | Years apart matter: how long it took, when each step happened. | A ruler of years slides under a fixed marker and stops on each year the voice names. |
+| quotes | `dialogue` | Who said what to whom matters more than the words alone. | A short exchange as message bubbles, each typed in after a moment of dots. |
+| quotes | `line_highlight` | One line of dialogue, with one word that carries it. | The line that matters, big, with a highlighter sweeping over its key word. |
+| reveal | `twist_flip` | The twist: what you saw against what it was. | A card shows what everyone thinks, then flips to show what is true. |
+| reveal | `spotlight_reveal` | One thing hidden in plain sight, in a still or as a word. | Darkness; a spotlight searches and locks onto the thing that matters. |
+| reveal | `redacted` | A secret, a name kept back, a word the film hides. | A line with one word blacked out; the bar is pulled away and the word shows. |
+| place | `map_route` | A journey, a chase, the places a story moves through. | A drawn map: a route travels between places and a pin drops at each with its name. |
+| place | `location_pin` | One place matters: where it was shot, where it is set. | A pin drops onto a dotted, turning globe with a radar sweep; the place and its coordinates appear. |
+| chapter | `chapter_card` | The reel moves into a new part (2 of 3). | A section break: a big number rises, the chapter's name slides in over progress marks. |
+| ending | `payoff_stamp` | The last beat before the end card: the answer in a few words. | The payoff in two to four words, sealed: a stamp, a badge, a seal or a drawn ring. |
+| process | `checklist` | A plan, an alibi, the steps of a heist, what had to go right. | Steps or conditions ticked off one by one: done, not done or still waiting. |
+| tension | `heartbeat` | Tension building: the last ten minutes, a countdown, a scare. | A heart monitor: the trace runs, the rate climbs and spikes on the moments the voice names. |
+
+**Finishes** (plan `"finish"`, or a screen's own; two at most in a reel; else the reel id picks): `glass` frosted panels and soft
+glow, `bold` flat colour blocks and thick type, `line` thin neon outlines that draw themselves on, `print` paper, an offset shadow
+and stamp ink. The design kit still gives the colours, so 7 kits × 4 finishes × 22 graphics never land on the same look twice.
+Every piece arrives on its word: a `cue` (or `mark_cue`, `flip_cue`, `reveal_cue`, `winner_cue`) on the item it shows.
+A library graphic rests for 2 breakdowns, and the finish changes from the last breakdown that used the library (series card
+`library`). To find a graphic for a line: `python -m engine.mograph "aana the twist is..."`.
+
+**One look (Boss, 12 Dec):** the finish dresses every stage screen, not only the library: the older screens (title, pins,
+timeline, cards, chain and the rest) take the same type, labels, panels and picture frames. Pick a finish for the reel and
+the whole reel follows it.

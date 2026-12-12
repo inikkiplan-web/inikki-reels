@@ -102,7 +102,14 @@ reference:   # Harish, 6 Dec: the Endgame reel (5 Dec, 28 s, recommended, not fl
 # Harish, 14 Nov 2026: every breakdown gets its own design. A plan names a design kit and builds its middle from the
 # graphics that fit this film's idea; the plan check refuses a kit or a build the last reels used (AGENT.md 5.8).
 unique_design: { since: "2026-11-15", window: 3, shape_window: 10, kits: [spotlight, blueprint, noir, neon, paper, forest, royal] }
-graphics: [scene, board, climb, track, layers, detail, chain, quote, source, versus, timeline, standoff, pins, cards, web, moral, loop, technique, meter]   # first the ones drawn for the film; the stock ones cool down
+graphics: [scene, board, climb, track, layers, detail, chain, quote, source, versus, timeline, standoff, pins, cards, web, moral, loop, technique, meter,
+           keyword, big_number, stat_grid, percent_ring, bar_compare, cast_lineup, character_card, then_now, year_scrub, dialogue, line_highlight,
+           spec_compare, rank_list, twist_flip, spotlight_reveal, redacted, map_route, location_pin, chapter_card, payoff_stamp, checklist, heartbeat]   # first the ones drawn for the film; the stock ones cool down; then the motion library
+# The motion library (Boss, 12 Dec; AGENT.md 5.8): 22 more graphics by story job (hook, numbers, cast, time, quotes, comparison,
+# reveal, place, chapter, ending, process, tension), each in four finishes (glass, bold, line, print), catalogue in
+# templates/stage/library.json. A library graphic rests for `cooldown` breakdowns; a reel's "finish" differs from the last
+# `finish_repeat` breakdowns that used the library. Refused while planning, only noted at Make. The brief names the fresh ones.
+library: { since: "2026-12-13", cooldown: 2, finish_repeat: 1, window: 6 }
 
 # Breakdowns v3 (Harish, 9 Dec; AGENT.md 5.16): built for retention and for followers who come back.
 # The plan check refuses a breakdown dated from `since` without these, or below the retention forecast (config/retention.yaml).
