@@ -1,5 +1,12 @@
 # Build log (plain words, newest first)
 
+## 12 Dec — The close-up guard now looks at every reel just before it posts
+Boss: the 12:30 Rajini birthday reel opened on his face filling the frame, the Pudhupettai pattern, yet nothing stopped it:
+it was made on 9 Dec, and the guard of 11 Dec ran only at Make and on bank reels. Post now judges the cover of every
+reel it is about to post (planned, bank, reserve, late, made before the guard), as made, and holds a close-up cover so a
+stand-in takes the slot. The Post log prints each judgement; an unjudged cover posts with an alert. engine/framecheck.py
+cover_closeup, engine/post.py closeup_cover; tests/test_framecheck.py. AGENT.md 5.10 #21.
+
 ## 11 Dec — Tidy-up after an audit: paused things really stop, the runs read less
 Boss asked for an audit of bloat and token waste. Found: the Refresh run was marked paused but the catch-up started it
 daily (run_due never read paused_jobs); the catch-up ran 16 times a day for a paused Breaking run; the brief, the run

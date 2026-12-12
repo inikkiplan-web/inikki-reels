@@ -347,6 +347,22 @@ def publish(drive, day, r, ctl, dry=False, forced=False):
     """Upload and publish one made reel. With dry=True: upload, let Instagram process and check it, never publish.
     A Trial Reel's Drive link stays open until it is published; it is removed when this returns.
     A bank or reserve reel first gets our own ElevenLabs score in its file (Harish, 10 Dec; engine/own_mix.py)."""
+    from . import framecheck                  # Boss, 12 Dec: the last look, whatever path brought the reel here (Post now too)
+    try:
+        near = framecheck.cover_closeup(r, day.date)
+    except Exception as e:
+        near = None
+        print(f"close-up guard: {r.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
+    if near is True:
+        if not dry:
+            day.upsert(r["reel_id"], state="held", reason=CLOSEUP_HELD)
+        status.alert(drive, "A reel with a close-up cover was not posted", f"{r['reel_id']}: {CLOSEUP_HELD}",
+                     "It was held; the next slot carries on.", "Nothing.", level="warn")
+        return False
+    if near is None and not dry:
+        status.alert(drive, "The close-up check could not run", f"{r['reel_id']}: its cover picture could not be judged "
+                     "(no face finder or no picture), so it posted unchecked.", "Posted as planned.",
+                     "Nothing now; if this repeats, ask a Workshop chat to look at the close-up guard.", level="warn")
     from .own_mix import guard
     r, why = guard(drive, day, r, ctl)
     if why:
@@ -520,6 +536,9 @@ def choose(day, bank, now, ctl, early_min=5):
         if now - dt.timedelta(hours=late) <= t <= now + dt.timedelta(minutes=early_min) and r.get("state") in ("ready", "held", "failed"):
             due.append(r)
     for r in sorted(due, key=lambda x: x["post_at"]):
+        if r.get("state") == "ready" and closeup_cover(r, day.date):     # Boss, 12 Dec: no close-up cover ever posts
+            day.upsert(r["reel_id"], state="held", reason=CLOSEUP_HELD)
+            r = day.get(r["reel_id"])
         if r.get("state") == "ready":
             return r
         kind, sub = pick_filler(day, bank, r.get("slot"), skip=(r["reel_id"],), series=r.get("series"), now=now, for_id=r["reel_id"])
@@ -580,6 +599,22 @@ def repeat(x):
         return False
 
 
+CLOSEUP_HELD = ("Its cover is one film star's face filling the picture, the kind of frame Instagram flags as not original "
+                "(Pudhupettai, 11 Dec). Held at posting time by the close-up guard; a stand-in takes the slot.")
+
+
+def closeup_cover(x, date=None):
+    """True when the reel about to post opens on a film close-up (engine/framecheck.py cover_closeup). Every reel goes
+    through it: planned, bank, reserve, late, and reels made before the guard (Boss, 12 Dec). Fail soft: False when the
+    picture cannot be judged; publish() then raises an alert."""
+    try:
+        from . import framecheck
+        return framecheck.cover_closeup(x, date or today()) is True
+    except Exception as e:
+        print(f"close-up guard: {x.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
+        return False
+
+
 def stale_bank(x, date=None):
     """A bank reel made before the stay-green rules (Harish, 3 Dec: YouTube thumbnails, "send this", "comment 1, 2 or 3")
     never posts: its plan is checked as if planned today (plancheck.check_stay_green). Fail soft: a reel with no plan
@@ -595,8 +630,7 @@ def stale_bank(x, date=None):
         rid = (date or today()) + str(p.get("id") or x["reel_id"])[10:]
         if plancheck.check_stay_green(p, p.get("template"), p.get("screens") or [], rid):
             return True
-        from . import framecheck                  # Boss, 11 Dec: a bank breakdown whose cover is a film close-up never posts
-        return framecheck.title_closeup(p, rid)
+        return closeup_cover(x, date or today())  # Boss, 11 Dec: a bank breakdown whose cover is a film close-up never posts
     except Exception:
         return True
 
@@ -614,13 +648,13 @@ def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
                 late = not x.get("reserve") and x.get("post_at") and dt.datetime.fromisoformat(x["post_at"]) < now - dt.timedelta(hours=3)
             except ValueError:
                 late = False
-            if late:
+            if late and not closeup_cover(x, day.date):
                 fresh.append(x)
     fresh.sort(key=lambda x: (x.get("series") != series, x.get("post_at") or ""))
     if fresh:
         return "fresh", fresh[0]
     from .own_mix import can_fix                       # Harish, 10 Dec: a stand-in reel posts only with our own ElevenLabs music
-    reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True))]
+    reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True)) and not closeup_cover(x, day.date)]
     mine = next((x for x in reserves if x.get("for_slot") in (t, for_id)), None) or \
         next((x for x in reserves if x.get("series") == series or not series), None)     # slot's series unknown: any reserve (made today)
     if mine:

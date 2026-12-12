@@ -12,9 +12,11 @@ thousands of pages, so Instagram matches it, whatever our voice says over it (AG
         screens.
 
 At Make (engine/render.py, the fix-it loop) a broken rule is fixed by putting another picture of the plan that is not a
-close-up in its place; what cannot be fixed holds the reel. At post time (engine/post.py stale_bank) a bank reel made
-before this guard, whose title picture is a close-up, never posts. Fail soft (rule 4): with no face finder, nothing is
-judged, and render prints why."""
+close-up in its place; what cannot be fixed holds the reel. At post time (engine/post.py) every breakdown about to post,
+planned, bank, reserve or made before this guard, has its cover picture judged once more (cover_closeup; Boss, 12 Dec:
+the 12:30 Rajini birthday reel, made on 9 Dec, would have posted on a close-up); a close-up cover never posts and a
+stand-in takes the slot. Fail soft (rule 4): with no face finder, nothing is judged, the log says why, and Post raises
+an alert."""
 import json
 import os
 import pathlib
@@ -157,6 +159,12 @@ def _fetch_title(plan, dst):
 def title_closeup(plan, rid=None):
     """True when a made plan's title picture (its cover) is a close-up. rid: the id it would post under (a bank reel is
     judged as if made on its posting day). Fail soft: False when it cannot be judged."""
+    return judge_title(plan, rid) is True
+
+
+def judge_title(plan, rid=None):
+    """True: the title picture is a close-up. False: it is not, or the rule does not apply. None: it could not be judged
+    (no face finder, no picture)."""
     if not applies(plan, rid):
         return False
     t = _title(plan)
@@ -173,13 +181,61 @@ def _judge(plan):
     try:
         from . import faces
         if faces.detector() is None:
-            return False
+            print("close-up guard: no face finder, title not judged", file=sys.stderr)
+            return None
         with tempfile.TemporaryDirectory() as d:
             p, a = _fetch_title(plan, os.path.join(d, "title.jpg"))
-            return bool(p) and is_closeup(faces.find(p, a.get("crop")))
+            if not p:
+                print(f"close-up guard: {plan.get('id')}: no title picture to judge", file=sys.stderr)
+                return None
+            found = faces.find(p, a.get("crop"))
+            m = faces.main_faces(found)
+            near = is_closeup(found)
+            print(f"close-up guard: {plan.get('id')}: title '{(plan.get('screens') or [{}])[_title(plan) or 0].get('image')}' "
+                  f"{len(m)} main face(s), biggest {max((f[3] for f in m), default=0):.2f} of the height: "
+                  + ("CLOSE-UP" if near else "ok"))
+            return near
     except Exception as e:
         print("close-up guard: title not judged:", str(e)[:120], file=sys.stderr)
+        return None
+
+
+SWAP = re.compile(r"screen (\d+): the close-up '([^']+)' gave way to '([^']+)'")
+
+
+def plan_of(rid):
+    """A made reel's plan file: the bank's, or its day's. None when neither is here."""
+    rid = str(rid or "")
+    for f in (pathlib.Path(ROOT) / "plans" / "bank" / f"{rid}.json", pathlib.Path(ROOT) / "plans" / rid[:10] / f"{rid}.json"):
+        if f.is_file():
+            return json.loads(f.read_text(encoding="utf-8"))
+    return None
+
+
+def as_made(plan, fixed):
+    """The plan with the swaps the fix-it loop made at Make (the reel record's `fixed` notes), so the title judged is the
+    picture the made reel really shows."""
+    plan = json.loads(json.dumps(plan))
+    sc = plan.get("screens") or []
+    for n in fixed or []:
+        for i, old, new in SWAP.findall(str(n)):
+            i = int(i) - 1
+            if 0 <= i < len(sc) and isinstance(sc[i], dict) and sc[i].get("image") == old and new in (plan.get("assets") or {}):
+                sc[i]["image"] = new
+    return plan
+
+
+def cover_closeup(rec, date):
+    """The last look before a reel posts (Boss, 12 Dec: "make sure any reel that gets posted doesn't have this issue,
+    including bank reels"). rec: its record in the day or bank file; date: the day it would post. True: its cover is a film
+    close-up, so it must not post. False: fine, or not a series this rule covers, or no plan file here. None: it could
+    not be judged."""
+    rid = str(rec.get("reel_id") or "")
+    plan = plan_of(rid)
+    if plan is None:
         return False
+    plan = as_made(plan, rec.get("fixed"))
+    return judge_title(plan, str(date) + rid[10:])
 
 
 if __name__ == "__main__":                    # python -m engine.framecheck <plan.json> [...]: is each title a close-up?
