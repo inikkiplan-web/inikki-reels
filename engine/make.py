@@ -162,13 +162,33 @@ def is_done(rec, h, retry=False):
     return rec.get("hash") == h and rec.get("state") in ("ready", "held")
 
 
+OWN_MUSIC_SINCE = "2026-12-10"                     # bank and reserve reels play our own scores from here (own_mix)
+
+
+def stuck_in_bank(rec):
+    """A ready bank reel that can never stand in: it plays an older track and has no voice-only copy, so Post cannot lay
+    our own score under it (own_mix, Harish 10 Dec) and skips it every time. Made again, it gets our own score and its
+    voice-only copy (Boss, 12 Dec: the 11:00 and 12:30 slots stayed empty because the bank had nothing it could post)."""
+    if not rec or rec.get("state") != "ready" or not rec.get("drive_reel"):
+        return False
+    if str(rec.get("made_at") or "") >= OWN_MUSIC_SINCE:
+        return False                                  # made under the own-music rule already: never made again in a loop
+    try:
+        from . import own_mix
+        return not own_mix.can_fix(dict(rec, from_bank=True))
+    except Exception:
+        return False
+
+
 def todo(day, bank, date, only=(), retry=False):
     files, bank_files = plan_files(date)
     out = []
     for p, ledger, is_bank in [(f, day, False) for f in files] + [(f, bank, True) for f in bank_files]:
         d = json.loads(p.read_text(encoding="utf-8"))
         rid = d.get("reel_id") or d.get("id") or p.stem
-        if (not only or rid in only) and not is_done(ledger.get(rid), plan_hash(p), retry):
+        if only and rid not in only:
+            continue
+        if not is_done(ledger.get(rid), plan_hash(p), retry) or (is_bank and stuck_in_bank(ledger.get(rid))):
             out.append((p, is_bank))
     return out
 
