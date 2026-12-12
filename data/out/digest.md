@@ -1,6 +1,6 @@
-**Fri 11 Dec** · 4 breakdowns posted, Dhruva Natchathiram at 18:00
-**Best:** Mr. Bhaarath breakdown: lowest early skip today, 40%
-**Weak:** Moonwalk breakdown: 55% skipped in the first seconds
-**Tomorrow:** Rajini's birthday: Petta's Kaali breakdown waits in the bank
-**Changed:** Quick Reviews at 17:00: Arivu GO 3.5, Mr. Bhaarath WAIT 3.1
-**Needs you:** 16 covers to hear and 1 short to study, see Drive requests
+**Sat 12 Dec** · 3 breakdowns posted, O.M breakdown at 18:00
+**Best:** Kabali breakdown: first shares in a week, 1.6% early
+**Weak:** Moonwalk breakdown: 66% skipped early, worst of yesterday's five
+**Tomorrow:** Soorarai Pottru's real ₹1 ticket waits in the bank
+**Changed:** Three new instrumental covers added: Kaavaalaa, Nenjukkul Peidhidum, Kanmani Anbodu
+**Needs you:** 19 covers to hear, see Drive requests

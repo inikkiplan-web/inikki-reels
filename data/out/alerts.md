@@ -82,3 +82,6 @@
 - 11 Dec 17:05 IST · No 'releases tomorrow' reel for Gurukulam: its 12 Dec date is still on Filmibeat only, no news source.
 - 11 Dec 17:05 IST · Lead for tomorrow: Rajini's birthday (12 Dec); the new bank breakdown 'Petta: why Kaali' fits a morning slot.
 - 12 Dec 05:48 IST · Plan run: 4 breakdowns planned, all pass the plan check (08:30 Kabali's AirAsia plane, 11:00 Arivu's school the crew fixed, 15:30 Love Bite's zombies after Miruthan, 18:00 O.M's seven-month wait for Mammootty). The booked 12:30 Rajini gate plan was left as approved, but the check notes its track own_grand_legend also played on 11 Dec (Petta): change the track in the Workshop if that matters.
+- 12 Dec 17:00 IST · Refresh run: bank breakdown added, Soorarai Pottru's real one-rupee ticket (Air Deccan, 2005, Rs 222 with taxes); passes the plan check, originality risk 46 (amber: only two cabin frames, no lead actor's face). Dated 13 Dec so it does not clash with today's angles.
+- 12 Dec 17:00 IST · Analyst: Kabali got the first shares in days (1.6% early) but 63% skipped early; Moonwalk's 66% skip is red. Mr. Bhaarath is the one green on skip and watch.
+- 12 Dec 17:00 IST · Lead for tomorrow: Scene's OTT date is confirmed this week; the Soorarai Pottru bank reel ties in with Suriya news.

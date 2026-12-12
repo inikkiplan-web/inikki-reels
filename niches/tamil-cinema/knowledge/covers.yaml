@@ -152,3 +152,30 @@ covers:
     status: to_hear
     added: "2026-12-11"
     note: Piano cover by Stunning Music - NAG; no singing. It is a YouTube short, so please check its length. For suspense and thriller reels.
+  - key: cover_kaavaalaa_keys
+    song: Kaavaalaa
+    film: Jailer
+    star: Rajinikanth
+    moods: [dance, fun, celebration]
+    link: "https://www.youtube.com/watch?v=WMHhMjdN7jw"
+    status: to_hear
+    added: "2026-12-12"
+    note: Keyboard cover, "(Instrumental)" in the title, no singing named. A dance/fun Rajini tune for his birthday week; no approved cover is a dance song.
+  - key: cover_nenjukkul_peidhidum_flute
+    song: Nenjukkul Peidhidum
+    film: Vaaranam Aayiram
+    star: Suriya
+    moods: [romance, feel_good, soft]
+    link: "https://www.youtube.com/watch?v=pToaiF7i_1o"
+    status: to_hear
+    added: "2026-12-12"
+    note: Flute cover by Gopi Krishnan. A feel-good Suriya melody (Harris Jayaraj); fits Suriya reels like Scene's OTT news.
+  - key: cover_kanmani_anbodu_piano
+    song: Kanmani Anbodu Kadhalan
+    film: Guna
+    star: Kamal Haasan
+    moods: [nostalgia, emotional, romance]
+    link: "https://www.youtube.com/watch?v=iAjFwOXZEvA"
+    status: to_hear
+    added: "2026-12-12"
+    note: Piano cover by Adithyha Jayakumar (Ilaiyaraaja song). A nostalgia pick for older-film breakdowns.
