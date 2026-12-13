@@ -613,17 +613,18 @@ viewer's own life, so the reel is more original and worth watching to the end. T
 6. The end card says the lesson in 6 words or fewer: drawn from the facts, about the viewer's own life, never a sermon
    and never an ask. Nothing after the payoff but the end card (5.16 rule 6).
 
-**Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (11:00 and 15:30, both
-in daylight; 08:30, 12:30 and 18:00 stay plain so the test has a fair pair), 30-60 s, at most 8 spoken screens. Our
-own voice makes about one line in 3 minutes when the free Space is busy (13 Dec Make job), so 8 lines fit its 35-minute
-cap and two such reels a day fit the 150-minute job; rendering is not a limit (a 26 s reel drew in 51 s). The plan check
+**Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (Boss, 13 Dec: all
+five breakdowns, 08:30, 11:00, 12:30, 15:30 and 18:00; a reel the Workshop books in those slots needs the layer too),
+30-60 s, at most 8 spoken screens. Our own voice keeps up: on 13 Dec the voice-ahead job made the 40 lines of five
+8-screen reels (about 65-70 s each, longer than the cap) on 12 free computers in 18 minutes, with no help from the Space
+(the slowest computer used 860 s of its 5,000); rendering is not a limit (a 26 s reel drew in 51 s). The plan check
 refuses a plan in a test slot without `v3.value` (context, history, lesson), without the label story_shape
 `value_layer`, with more than 8 spoken screens, or with an end-card line over 6 words (`engine/retention.py`
 `value_form`; test `tests/test_value_layer.py`). Every other rule (originality, faces, the forecast's bar) is unchanged.
 
-**How it is judged (Weekly run, 21 Dec).** Value reels against the plain daylight breakdowns of the same week: average
+**How it is judged (Weekly run, 21 Dec).** Value reels against the plain breakdowns of 7-13 Dec, slot by slot: average
 seconds watched, share watched, saves and shares per 1,000 reached, follows per 1,000 reached. Boss decides whether the
-layer stays, grows to more slots, or goes. Worked example (forecast, plain code): Arikomban as posted, 29 s, 30% watched
+layer stays or goes. Worked example (forecast, plain code): Arikomban as posted, 29 s, 30% watched
 (about 8.7 s); in the new shape, 44 s, 25% (about 11 s); error ±5 points.
 
 ## 6. Series system

@@ -126,7 +126,7 @@ v3:
   value_layer:          # Boss, 13 Dec: the film fact, then our own research (context, history) and one lesson for life (AGENT.md 5.17)
     since: "2026-12-14"   # a 7-day test: the Weekly run compares these slots with the plain breakdowns, then Boss decides
     until: "2026-12-20"
-    slots: ["11:00", "15:30"]    # two of the five, both in daylight; the other three stay plain, so the test has a fair pair
+    slots: ["08:30", "11:00", "12:30", "15:30", "18:00"]    # Boss, 13 Dec: all five; the Weekly run compares them with the plain breakdowns of 7-13 Dec
     length_s: [30, 60]           # 13 Dec: the Arikomban sample, forecast 38 s, ran 31.6 s spoken; Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
     max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
     need: [context, history, lesson]

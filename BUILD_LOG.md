@@ -22,6 +22,13 @@ runs real plans through the reel's sound step and compares. engine/voice_ahead.p
 engine/voice_clone.py (batch split into plan_lines, speak, keep, wait_for_ahead), engine/render/audio.py, engine/voice.py,
 config/voice-clone.yaml `ahead_*`; tests/test_voice_ahead.py. AGENT.md 4.4.
 
+## 13 Dec — Value layer on all five breakdowns (14 to 20 Dec)
+Boss: make every breakdown in the new research format, and check that five a day fit in our own voice. Test: the
+voice-ahead job ran on a test branch with five worst-case value plans (8 spoken screens, about 65-70 s each) and made
+all 40 lines on 12 free computers in 18 minutes, the Space switched off, nothing made or posted. So `v3.value_layer`
+slots are now all five; the Weekly run compares them with the plain breakdowns of 7-13 Dec, slot by slot.
+series.yaml, runs/plan.md, runs/weekly.md, AGENT.md 5.17, tests/test_value_layer.py.
+
 ## 13 Dec — Value layer: our own research and a lesson for life, a 7-day test (14 to 20 Dec)
 Boss: give each breakdown extra value from our own research (context and history), then something for the viewer's own
 life; look into open and closed loops, the voice and longer reels, and whether people would watch. Findings: Instagram

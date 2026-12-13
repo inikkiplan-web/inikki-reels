@@ -1,5 +1,5 @@
 {
- "made": "2026-12-13 07:29",
+ "made": "2026-12-13 11:20",
  "weights": {
   "hook": 35,
   "retention": 40,
@@ -2330,6 +2330,7 @@
   "Untried topic type: 'hidden detail' on 1 reel in 5 (v3.test).",
   "Untried hook style: 'hidden detail' on 1 reel in 5 (v3.test).",
   "Untried story shape: 'then vs now' on 1 reel in 5 (v3.test).",
+  "Untried ending type: 'life lesson' on 1 reel in 5 (v3.test).",
   "Too early to say (under 3 reels): topic type 'what almost was', topic type 'casting', topic type 'trending again', topic type 'new release', topic type 'hidden source', topic type 'ott drop'."
  ]
 }
