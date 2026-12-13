@@ -334,7 +334,10 @@ def voice_request(plan, prepared, V, drive):
 
 def no_backup_voice(drive=None):
     """True when no voice but Harish's own may speak (config/voice-clone.yaml only_voice). If that cannot be read, True:
-    a reel is held rather than spoken in a voice he has said no to."""
+    a reel is held rather than spoken in a voice he has said no to. The Make reels job (looks and samples, never posted,
+    no cloned voice there) sets REHEARSAL_VOICE=microsoft so its test reels still speak."""
+    if os.environ.get("REHEARSAL_VOICE") == "microsoft":
+        return False
     try:
         sys.path.insert(0, ROOT)
         from engine import voice as V

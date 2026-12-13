@@ -90,4 +90,9 @@ w = {"state": "held", "hash": "h", "reason": make.VOICE_WAIT + " It is being mad
 check(make.is_done(w, "h") is False, "a reel waiting for our voice is made again by the next Make run")
 check(make.is_done({"state": "held", "hash": "h", "reason": "Inspection: a face was cut"}, "h") is True, "other held reels stand")
 
+os.environ["REHEARSAL_VOICE"] = "microsoft"
+check(audio.no_backup_voice() is False, "the Make reels job's test reels of the looks (never posted) may still speak")
+os.environ.pop("REHEARSAL_VOICE")
+check(audio.no_backup_voice() is True, "everywhere else, no backup voice")
+
 raise SystemExit(1 if failed else 0)
