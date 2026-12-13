@@ -1,5 +1,5 @@
 """Harish's own voice (AGENT.md 4.4): the voice sample's words and the test lines come from the transcript's times, and
-since 9 Dec it is the main voice of every reel: 1.15x since 11 Dec, deeper or higher, ElevenLabs then Microsoft as backups. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
+since 9 Dec it is the main voice of every reel: 1.05x with a breath between lines since 13 Dec, deeper or higher, ElevenLabs then Microsoft as backups. Run: python -m tests.test_voice_clone (no keys, no Drive)"""
 import sys
 
 from engine import voice_clone as vc
@@ -33,13 +33,13 @@ check(C.get("enabled") is True and C.get("ref_to") and not ENGINE["voice"]["clon
 from engine.settings import AGENT
 check(AGENT["voice"]["provider"] == "clone" and AGENT["voice"]["backups"] == ["elevenlabs", "microsoft"], "our own voice first, then ElevenLabs, then Microsoft")
 
-# The Engine's main voice (Harish, 9 Dec): his own, at 1.15x (11 Dec), deeper or higher; ElevenLabs then Microsoft as backups.
+# The Engine's main voice (Harish, 9 Dec): his own, at 1.05x with a breath (13 Dec), deeper or higher; ElevenLabs then Microsoft as backups.
 import os
 import subprocess
 import tempfile
 from engine import voice as V
 
-check(C.get("speed") == 1.15 and set(C.get("tones") or {}) == {"deeper", "higher"}, "always 1.15x (reel pace, Harish 11 Dec), only the two approved tones")
+check(C.get("speed") == 1.05 and set(C.get("tones") or {}) == {"deeper", "higher"}, "always 1.05x with a breath between lines (Harish 13 Dec: clearer), only the two approved tones")
 check(vc.tone({"series": "breaking-news"}) == "deeper" and vc.tone({"series": "movie-updates"}) == "higher", "tone by series")
 check(vc.tone({"series": "movie-updates", "mood": "emotional tribute"}) == "deeper" and vc.tone({"series": "movie-review", "mood": "fun, hype"}) == "higher",
       "the mood decides before the series")
@@ -58,8 +58,10 @@ raw, out = os.path.join(tmp, "raw.wav"), os.path.join(tmp, "out.wav")
 subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=2.5", "-ar", "24000", raw], check=True)
 for name, semis in (C.get("tones") or {}).items():
     vc.finish(raw, out, semis)
-    s = vc._seconds(out)
-    check(abs(s - 2.5 / float(C["speed"])) < 0.08, f"{name}: the line comes out at exactly {C['speed']}x ({s:.2f} s from 2.50 s)")
+    import wave
+    with wave.open(out) as _w:                 # exact length from the file itself (ffmpeg's progress time runs a little short)
+        s = _w.getnframes() / _w.getframerate()
+    check(abs(s - 2.5 / float(C["speed"])) < 0.03, f"{name}: the line comes out at exactly {C['speed']}x ({s:.2f} s from 2.50 s)")
 seen = {}
 class _New:                       # gradio_client 2.x: the key is `token`
     def __init__(self, space, token=None, verbose=True):
@@ -114,4 +116,13 @@ import ast
 _tree = ast.parse(open(vc.__file__, encoding="utf-8").read())
 _last = _tree.body[-1]
 check(isinstance(_last, ast.If) and "__main__" in ast.unparse(_last.test), "the samples job's start is the file's last statement, so it sees every name (13 Dec)")
+check(0.3 <= vc.breath() <= 1.0, "a breath between lines in our own voice (13 Dec)")
+_b = C.get("breath_s")
+C["breath_s"] = 9
+check(vc.breath() == 1.5, "a breath is never longer than 1.5 s")
+C["breath_s"] = "x"
+check(vc.breath() == 0.0, "a bad breath setting means no extra pause (fail soft)")
+C["breath_s"] = _b
+_src = open(os.path.join(os.path.dirname(vc.__file__), "render", "audio.py"), encoding="utf-8").read()
+check("breath.get(i, 0.0)" in _src and _src.count("breath.get(i, 0.0)") == 2, "the reel's timeline and its length estimate both count the breath")
 sys.exit(1 if failed else 0)
