@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import traceback
 
 from .settings import load_yaml
@@ -301,7 +302,7 @@ def space_lines(job):
     except Exception as e:   # noqa: BLE001  not installed, down or asleep
         print("voice: the Space is not reachable, this computer speaks:", str(e)[:120], file=sys.stderr)
         return 0
-    made = 0
+    made, why = 0, ""
     for ln in job["lines"]:
         for _ in range(int(CFG.get("space_tries", 2))):
             try:
@@ -310,12 +311,38 @@ def space_lines(job):
                 subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", src, "-ac", "1", "-ar", str(job["sample_rate"]), ln["out"]], check=True)
                 made += 1
                 break
-            except Exception:   # noqa: BLE001  busy or out of free time: once more, then this computer
+            except Exception as e:   # noqa: BLE001  busy or out of free time: once more, then this computer
+                why = space_why(e)
                 continue
         else:
             break                            # the Space stopped answering: leave the rest to this computer
-    print(f"voice: {made} of {len(job['lines'])} lines made on the Space", file=sys.stderr)
+    # 13 Dec: the Space's own answer is printed, so the logs show why it stopped (out of free time, asleep, busy)
+    print(f"voice: {made} of {len(job['lines'])} lines made on the Space" + (f" (it said: {why})" if why else ""), file=sys.stderr)
     return made
+
+
+def space_why(e):
+    """The Space's answer when it makes no line, in one short line, with any key or link masked (CLAUDE.md rule 10)."""
+    t = " ".join(f"{type(e).__name__}: {e}".split())
+    t = re.sub(r"hf_[A-Za-z0-9]{6,}", "hf_***", t)
+    t = re.sub(r"https?://\S+", "<link>", t)
+    return t[:200]
+
+
+def local_budget(n_lines, now=None):
+    """Seconds the Make job's own computer may spend on this reel's missing lines: the model's load and each line, up to the
+    cap, and never past the Make job's end (MAKE_DEADLINE, seconds since 1970, set by make.yml) less a reserve for the
+    reel's picture. 0 means: not enough time left, the backup voice speaks at once (13 Dec)."""
+    want = int(CFG.get("local_seconds_load", 240)) + int(CFG.get("local_seconds_per_line", 240)) * max(0, int(n_lines))
+    secs = min(want, int(CFG.get("max_seconds_per_reel", 2100)))
+    try:
+        end = float(os.environ.get("MAKE_DEADLINE") or 0)
+    except ValueError:
+        end = 0
+    if end:
+        left = end - (time.time() if now is None else now) - int(CFG.get("job_reserve_seconds", 600))
+        secs = min(secs, int(left))
+    return secs if secs >= int(CFG.get("min_seconds_local", 300)) else 0
 
 
 def batch(plan, outdir, drive=None, reel_id=None):
@@ -347,27 +374,44 @@ def batch(plan, outdir, drive=None, reel_id=None):
                "lines": [{"text": texts[i], "out": clips[i]["file"] + ".raw.wav", "seed": seed + i} for i in todo]}
         space_lines(job)                     # fast and free first: AI4Bharat's Space (the same model); the rest on this computer
         job["lines"] = [ln for ln in job["lines"] if not os.path.exists(ln["out"])]
+        failed = None
         if job["lines"]:
+            secs = local_budget(len(job["lines"]))
             if not os.environ.get("CLONE_PY"):
-                return {"ok": False, "error": "our cloned voice is not set up on this job and the Space did not answer"}
-            jp = os.path.join(outdir, "job.json")
-            with open(jp, "w", encoding="utf-8") as f:
-                json.dump(job, f, ensure_ascii=False)
-            try:
-                subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=int(CFG.get("max_seconds_per_reel", 1200)))
-            except subprocess.TimeoutExpired:
-                return {"ok": False, "error": "our cloned voice took too long on this job"}
-            except Exception as e:
-                return {"ok": False, "error": f"our cloned voice did not answer ({str(e)[:120]})"}
+                failed = "our cloned voice is not set up on this job and the Space did not answer"
+            elif not secs:
+                failed = "too little time left in this Make job for our cloned voice"
+            else:
+                jp = os.path.join(outdir, "job.json")
+                with open(jp, "w", encoding="utf-8") as f:
+                    json.dump(job, f, ensure_ascii=False)
+                t0 = time.time()
+                try:
+                    subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=secs)
+                except subprocess.TimeoutExpired:
+                    failed = "our cloned voice took too long on this job"
+                except Exception as e:
+                    failed = f"our cloned voice did not answer ({str(e)[:120]})"
+                done = sum(1 for ln in job["lines"] if os.path.exists(ln["out"]))
+                print(f"voice: {done} of {len(job['lines'])} lines made on this computer in {int(time.time() - t0)} s "
+                      f"(allowed {secs} s)", file=sys.stderr)
+        # Every line that was made is finished and kept in Drive work/voice-cache, even when the reel goes to the backup
+        # voice, so a remake of the reel never makes it again (13 Dec: lines made before a timeout were thrown away).
+        missing = None
         for i in todo:
             c = clips[i]
             if not os.path.exists(c["file"] + ".raw.wav"):
-                return {"ok": False, "error": f"our cloned voice could not say line {i + 1}"}
+                missing = missing if missing is not None else i
+                continue
             finish(c["file"] + ".raw.wav", c["file"], semis)
             os.remove(c["file"] + ".raw.wav")
             with open(c["file"] + ".json", "w", encoding="utf-8") as f:
                 json.dump(words_even(texts[i], _seconds(c["file"])), f, ensure_ascii=False)
             V._cache_put(drive, c["name"], c["file"])
+        if failed:
+            return {"ok": False, "error": failed}
+        if missing is not None:
+            return {"ok": False, "error": f"our cloned voice could not say line {missing + 1}"}
     out = []
     for c in clips:
         with open(c["file"] + ".json", encoding="utf-8") as f:

@@ -27,4 +27,10 @@ deeper_series: [breaking-news, film-breakdown, trailer-breakdown, movie-review, 
 deeper_moods: [serious, tense, tension, emotional, sad, dark, grief, tribute, respect, death, controversy, warning]
 higher_moods: [fun, hype, mass, celebration, happy, light, romance, festive]
 # Guards (CLAUDE.md rules 4 and 5): a line the clone cannot make in time hands the whole reel to the backup voice.
-max_seconds_per_reel: 1200   # model load included; lines made once are kept in Drive work/voice-cache and cost nothing again
+# Time on the Make job's own computer (no graphics card), per reel: the model's load plus each line still to make, up to
+# the cap (13 Dec: a flat 20 minutes, and about 3 minutes a line, sent 10 of 23 reels from 10 to 13 Dec to ElevenLabs).
+local_seconds_load: 240
+local_seconds_per_line: 240
+max_seconds_per_reel: 2100   # cap; lines made once are kept in Drive work/voice-cache and cost nothing again
+min_seconds_local: 300       # less than this left in the Make job: the backup voice speaks at once, no waiting
+job_reserve_seconds: 600     # kept free at the end of the Make job for the reel's picture and its upload

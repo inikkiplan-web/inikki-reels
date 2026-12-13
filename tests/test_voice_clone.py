@@ -65,4 +65,49 @@ class _New:                       # gradio_client 2.x: the key is `token`
     def __init__(self, space, token=None, verbose=True):
         seen["token"] = True
 check(isinstance(vc.space_client(_New), _New) and seen.get("token"), "the Space is called with the key name its current library takes")
+
+# 13 Dec: time for our own voice on the Make job's computer, the Space's own answer in the log, lines kept after a timeout.
+import time as _t
+os.environ.pop("MAKE_DEADLINE", None)
+L, P, CAP = int(C["local_seconds_load"]), int(C["local_seconds_per_line"]), int(C["max_seconds_per_reel"])
+check(vc.local_budget(6) == min(CAP, L + 6 * P) and vc.local_budget(6) > 1200, "a 6-line reel gets more than the old flat 20 minutes")
+check(vc.local_budget(50) == CAP, "no reel gets more than the cap")
+now = _t.time()
+os.environ["MAKE_DEADLINE"] = str(now + int(C["job_reserve_seconds"]) + 400)
+check(vc.local_budget(6, now) == 400, "never past the Make job's end, less the reserve for the picture")
+os.environ["MAKE_DEADLINE"] = str(now + int(C["job_reserve_seconds"]) + 100)
+check(vc.local_budget(6, now) == 0, "too little time left: 0, the backup voice speaks at once")
+os.environ.pop("MAKE_DEADLINE", None)
+w = vc.space_why(RuntimeError("You have exceeded your GPU quota (60s requested vs. 0s left). hf_abcdefghijkl https://huggingface.co/pricing"))
+check("GPU quota" in w and "hf_abcdefghijkl" not in w and "https://" not in w, "the Space's answer is logged, with keys and links masked")
+
+kept = []
+calls = {}
+def _space(job):                  # the Space makes line 1 only
+    subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=200:duration=1.5", "-ar", "24000",
+                    job["lines"][0]["out"]], check=True)
+    return 1
+_saved = (vc.reference, vc.space_lines, V._cache_get, V._cache_put)
+vc.reference = lambda drive, wd: (raw, "one two")
+vc.space_lines = _space
+V._cache_get = lambda drive, name, out: False
+V._cache_put = lambda drive, name, path: kept.append(name)
+fake = os.path.join(tmp, "slow_clone.py")
+with open(fake, "w") as f:
+    f.write("import time\ntime.sleep(30)\n")
+os.environ["CLONE_PY"] = sys.executable
+_spk = vc.SPEAKER
+vc.SPEAKER = fake
+_cfg = dict(C)
+C.update(local_seconds_load=0, local_seconds_per_line=1, max_seconds_per_reel=1, min_seconds_local=1)
+try:
+    r = vc.batch({"series": "film-breakdown", "lines": [{"text": "line one 13 dec"}, {"text": "line two 13 dec"}]}, tempfile.mkdtemp(), None, "r-test")
+finally:
+    vc.reference, vc.space_lines, V._cache_get, V._cache_put = _saved
+    vc.SPEAKER = _spk
+    C.clear()
+    C.update(_cfg)
+    os.environ.pop("CLONE_PY", None)
+check(r.get("ok") is False and "too long" in r.get("error", ""), "a timeout still hands the reel to the backup voice (one voice per reel)")
+check(len(kept) == 1, "the line made before the timeout is kept in the voice cache, so it is never made again")
 sys.exit(1 if failed else 0)
