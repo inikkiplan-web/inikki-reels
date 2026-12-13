@@ -7,9 +7,27 @@ lasted only its last words plus the plan's tail (0.25 s), about 1.3 to 1.7 s, an
 mascot), so on today's five breakdowns it was never seen whole and the page name never showed. Now the last screen lasts at
 least 3.5 s and at least 1.2 s after its last word, set by the Engine whatever the plan says (config/engine.yaml `ending`,
 engine/render/ending.py, used by audio.py and the stand-in timing), and the loop fade is off (`loop_fade_s: 0`), so the
-complete end card holds for about 1.2 s and is the last frame. A reel with no music of ours stops 0.8 s after its last
-word (never a silence over 1 s); updates and reviews, whose end cards are already 3.4 to 6 s, never pass their longest
+complete end card holds for about 1.2 s and is the last frame. A reel with no music of ours at its end stops 0.8 s after its
+last word (never a silence over 1 s); updates and reviews, whose end cards are already 3.4 to 6 s, never pass their longest
 length. Reels already made (the bank) keep their old ending. tests/test_ending.py. AGENT.md 5.7 (the loop ending), 5.16 rule 7.
+
+## 13 Dec — Our own voice sharper and less machine-like (no reverb)
+Boss: make the voice sharper and less machine-like, not with a lot of reverb; see ElevenLabs' quality; give a sample.
+Next to ElevenLabs our clone was boxy around 900 Hz and dull above 5 kHz, and its lines had no finishing at all. Boss
+heard a before-and-after sample (same loudness) and chose "Use the sharper sound". Now every line of our own voice gets
+the same tone finish after pitch and speed: a gentle cut at 900 Hz, a small lift at 4.2 kHz and above 5.5 kHz, a
+de-esser and light levelling. Only tone filters are allowed (no echo or reverb); a finish that fails sends the line out
+without it. The finish is part of the voice cache's key, so lines are made again with it. The very high "air" ElevenLabs
+has is not in our clone's sound at all (24 kHz model); faking it only added fizz, so it is left out.
+config/voice-clone.yaml `polish`, engine/voice_clone.py polish() and finish(); tests. AGENT.md 4.4.
+
+## 13 Dec — Our own voice slower and clearer: 1.05x and a breath between lines
+Boss: the speech and message are still too fast; compare with the Soorarai Pottru and Kaakka Muttai reels. Both were
+spoken by ElevenLabs (Ashwin) at about 12 letters a second (1.8 to 1.9 words a second). Our own voice at 1.15x, with
+the clone's lines trimmed tight and 0.4 s between lines, ran about 15 (2.2 to 2.3 words a second) on the 12 and 13 Dec
+reels. Now our voice speaks at 1.05x (inside the 1 to 1.25x rule) with 0.6 s more pause after each line but the last:
+about 12 letters a second, the same pace. ElevenLabs and Microsoft are unchanged. config/voice-clone.yaml (speed,
+breath_s), engine/voice_clone.py breath(), engine/render/audio.py; tests. AGENT.md 4.4.
 
 ## 13 Dec — More reels in Boss's own voice, and the voice samples job works again
 From 10 to 13 Dec, 10 of 23 reels went out in ElevenLabs' voice, each for the same reason: "our cloned voice took too

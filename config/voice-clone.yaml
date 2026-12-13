@@ -18,7 +18,15 @@ sample_rate: 24000
 # 1.0 felt slightly slow. 9 Dec: his natural speed, 1.0; earlier the same day "always 1.25", then "the voice went fast"; only these two tones, a step either side of his own voice,
 # so it is his with a personal touch and not recognised straight away). Each line is made once from the clone, then
 # changed once: pitch by resampling (no stretching effects, no echo), then the speed back to exactly `speed`.
-speed: 1.15               # always; the Engine's fit-to-length speed-up never applies on top of it. Every reel 1.0 to 1.25 (engine/speed.py)
+# 13 Dec: "the clarity of speech and message ... too fast" next to the Soorarai Pottru and Kaakka Muttai reels (ElevenLabs,
+# about 12 letters a second). Our voice at 1.15x with short gaps ran about 15. Now 1.05x and a breath between lines: about 12.
+speed: 1.05               # always; the Engine's fit-to-length speed-up never applies on top of it. Every reel 1.0 to 1.25 (engine/speed.py)
+breath_s: 0.6             # extra pause after each line but the last, so each point lands before the next (0 to 1.5)
+# 13 Dec (Harish: "sharper and less machine like", not "a lot of reverb", like ElevenLabs; he chose this from a sample):
+# after pitch and speed, every line gets the same tone finish. Our clone was boxy around 900 Hz and dull above 5 kHz next to
+# ElevenLabs: a little cut there, a little lift for clarity, harsh "s" sounds tamed, levels evened out. No echo or reverb
+# (only tone filters are allowed, engine/voice_clone.py polish). Empty = off.
+polish: "highpass=f=70,equalizer=f=900:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.0:g=1.5,highshelf=f=5500:g=2,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80:makeup=2"
 tones:
   deeper: -1              # semitones: important topics (breaking news, reviews, breakdowns, serious moods)
   higher: 1               # updates and lighter, fun moods

@@ -257,17 +257,41 @@ def speed():
     return clamp(CFG.get("speed", 1.0))
 
 
+def breath():
+    """Seconds of extra pause after each line of a reel but the last, in our own voice (Harish, 13 Dec), 0 to 1.5."""
+    try:
+        return max(0.0, min(1.5, float(CFG.get("breath_s", 0) or 0)))
+    except (TypeError, ValueError):
+        return 0.0
+
+
+POLISH_FILTERS = {"highpass", "lowpass", "equalizer", "highshelf", "lowshelf", "deesser", "acompressor"}   # tone only: no echo or reverb
+
+
+def polish():
+    """The tone finish every line gets after pitch and speed (config/voice-clone.yaml `polish`), or "" when it is off or not
+    plain tone shaping: only the filters in POLISH_FILTERS, with simple settings (13 Dec, Harish: sharper, less machine-like,
+    no reverb)."""
+    v = str(CFG.get("polish") or "").strip()
+    if not v or not re.fullmatch(r"[a-z]+(=[A-Za-z0-9_.:=-]+)?(,[a-z]+(=[A-Za-z0-9_.:=-]+)?)*", v):
+        return ""
+    return v if all(f.split("=", 1)[0] in POLISH_FILTERS for f in v.split(",")) else ""
+
+
 def finish(raw, out, semitones):
-    """One change, once: the clone's line trimmed at its edges, its pitch moved by resampling, its speed set to `speed`."""
+    """One change, once: the clone's line trimmed at its edges, its pitch moved by resampling, its speed set to `speed`,
+    then its tone finished (`polish`). If the finish fails, the line goes out without it (CLAUDE.md rule 4)."""
     sr = int(CFG.get("sample_rate", 24000))
     p = 2 ** (float(semitones) / 12)
     trim = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
     tempo = speed() / p
-    for rs in (":resampler=soxr:precision=28", ""):              # the clean resampler when this ffmpeg has it
-        af = f"{trim},asetrate={sr}*{p:.6f},aresample={sr}{rs},atempo={tempo:.6f}"
-        r = subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), "-c:a", "pcm_s16le", out])
-        if r.returncode == 0:
-            return out
+    pol = polish()
+    for tone in ([pol, ""] if pol else [""]):
+        for rs in (":resampler=soxr:precision=28", ""):          # the clean resampler when this ffmpeg has it
+            af = f"{trim},asetrate={sr}*{p:.6f},aresample={sr}{rs},atempo={tempo:.6f}" + (f",{tone}" if tone else "")
+            r = subprocess.run([_ffmpeg(), "-y", "-v", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), "-c:a", "pcm_s16le", out])
+            if r.returncode == 0:
+                return out
     raise RuntimeError("the voice line could not be finished")
 
 
@@ -356,7 +380,7 @@ def batch(plan, outdir, drive=None, reel_id=None):
     clips, todo = [], []
     for i, t in enumerate(texts):
         key = hashlib.md5(json.dumps([t, CFG.get("model"), CFG.get("recording"), CFG.get("ref_from"), CFG.get("ref_to"), semis,
-                                      CFG.get("speed")], ensure_ascii=False).encode()).hexdigest()[:20]
+                                      CFG.get("speed")] + ([polish()] if polish() else []), ensure_ascii=False).encode()).hexdigest()[:20]
         name = f"clone_{key}.wav"
         out = os.path.join(outdir, name)
         clips.append({"line": i, "file": out, "name": name})

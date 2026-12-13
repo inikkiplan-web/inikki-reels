@@ -297,6 +297,7 @@ def main(plan_path, work):
 
     # 1. voice lines: the main voice (ElevenLabs) for the whole reel, else the backup (Microsoft) for the whole reel
     voice_clips, provider, voice_note, voice_speed = {}, None, None, None
+    breath = {}                                    # screen → extra seconds of pause after its line (our own voice)
     sys.path.insert(0, ROOT)
     from engine import speed as SPEED             # every reel between 1x and 1.25x (Harish, 11 Dec; engine/speed.py)
     spoken = [(i, s["voice"]) for i, s in enumerate(screens) if s.get("voice")] if voice_on else []
@@ -363,11 +364,21 @@ def main(plan_path, work):
                 mp3, words = voice_clips[i]
                 voice_clips[i] = drop_words(mp3, words, s["voice"], [d["ta"] for d in s["voice_drop"]],
                                             os.path.join(work, f"voice_{i}_cut.wav"))
+        # Our own voice takes a breath after each line but the last (Harish, 13 Dec: "the clarity of speech and message"
+        # too fast next to the Soorarai Pottru and Kaakka Muttai reels; config/voice-clone.yaml breath_s).
+        if provider == "clone" and voice_clips:
+            try:
+                from engine import voice_clone as VC
+                b = VC.breath()
+            except Exception:                                      # fail soft: no extra pause
+                b = 0.0
+            last = max(voice_clips)
+            breath = {i: b for i in voice_clips if i != last}
         # A reel that would run past its series' longest length is spoken a little faster (never above 1.15x, and never past
         # the 1.25x speed rule counting the voice's own speed: Harish, 11 Dec), not held.
         longest = (plan.get("length_s") or [0, 0])[-1]
         said = sum(len(decode(mp3, ch=1)) / SR for mp3, _ in voice_clips.values())
-        planned = sum((s.get("lead", 0.45 if i == 0 else 0.12) + s.get("tail", 0.3)) if i in voice_clips else float(s.get("dur", 3.0)) for i, s in enumerate(screens)) + said
+        planned = sum((s.get("lead", 0.45 if i == 0 else 0.12) + s.get("tail", 0.3) + breath.get(i, 0.0)) if i in voice_clips else float(s.get("dur", 3.0)) for i, s in enumerate(screens)) + said
         if longest and said and planned > float(longest) - 0.3 and provider != "clone":   # our own voice keeps its own speed, never sped up (Harish, 9 Dec)
             tempo = min(1.15, SPEED.fit_room(voice_speed), said / max(1.0, said - (planned - float(longest) + 0.5)))
             if tempo > 1.01:
@@ -395,7 +406,7 @@ def main(plan_path, work):
             # a look with a reading pace (bulletin) keeps its planned seconds as the floor: the voice may lengthen a
             # screen, never cut it below the time to read it (Harish, 4 Dec: voiced movie updates)
             floor = float(s["dur"]) if paced and s.get("dur") else 0.0
-            dur = max(s.get("min", 0.0), floor, lead + vd + s.get("tail", 0.3))
+            dur = max(s.get("min", 0.0), floor, lead + vd + s.get("tail", 0.3) + breath.get(i, 0.0))
             entry["voice_at"] = round(t + lead, 3)
             entry["voice_end"] = round(t + lead + vd, 3)
             entry["words"] = [{"w": w["w"], "t": round(t + lead + w["t"], 3), "d": round(w["d"], 3)} for w in words]
