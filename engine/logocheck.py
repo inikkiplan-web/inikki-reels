@@ -1,0 +1,204 @@
+"""Watermark guard (Boss, 12-13 Dec: no watermarked covers; "make sure there are guardrails to using trailer clips with
+watermarks"). No AI.
+
+Every picture a breakdown uses is a frame of a YouTube video (maxres1-3 at a quarter, half and three quarters of the
+video, maxresdefault its thumbnail). A channel's or studio's logo (Sun TV, Think Music, a fan page's name, a streaming
+tag) sits in the same place in every frame while the film moves under it. So three frames of the video are laid over
+each other: an outline present in all three at the same pixels is printed on top of the film, not part of it.
+
+    What is done with a picture that carries one (config picture_originality, `watermark`):
+    (1) crop: the logo is cut off by trimming the side (else the top or bottom) it sits on, keeping at least logo_keep_w
+        of the width and logo_keep_h of the height and every main face. A cut frame is a clean frame: nothing is smeared.
+    (2) swap: when no such cut exists (a logo in the middle, a branded border), another clean picture of the plan takes
+        its place.
+    (3) hold: when there is none, the reel is held, never posted with the logo.
+    Blurring is not used: a blurred patch looks cheap on the page and leaves the rest of someone else's frame as it was.
+
+At Make (engine/render.py, before drawing) the plan is fixed in place. At post time (engine/post.py) the cover of every
+reel about to post, bank reels made before this guard included, is judged once more (cover_logo). Fail soft (rule 4):
+a picture that cannot be judged (frames missing, the three frames nearly the same) is used as planned and logged."""
+import io
+import pathlib
+import re
+import sys
+import urllib.request
+
+from .settings import ENGINE, ROOT
+from . import framecheck as FC
+
+CACHE = pathlib.Path(ROOT) / "engine" / ".cache" / "logos"
+W, H, CELL = 640, 360, 20                 # frames are compared at this size, in 20 px cells (32 x 18)
+EDGE = 48                                 # brightness step that counts as an outline (0-255)
+CELL_SHARE = 0.12                         # a cell is printed on when this part of its pixels is an outline in every frame
+MOVE = 10                                 # the frames must differ by this much on average, or nothing can be told apart
+STATIC_MAX = 0.25                         # more of the frame than this standing still: a still camera, not a logo
+YT = re.compile(r"(?:^|/)([A-Za-z0-9_-]{11})_(maxresdefault|maxres[123]|sddefault|sd[123]|hqdefault|hq[123])\.jpg$")
+_seen = {}
+
+
+def cfg():
+    return FC.cfg()
+
+
+def video_of(a):
+    """(YouTube id, frame name) of an asset, or (None, None) for a picture that is not a YouTube frame."""
+    f = (a or {}).get("fetch") or {}
+    yid, frame = f.get("youtube"), f.get("frame")
+    if not yid:
+        m = YT.search(str((a or {}).get("src") or ""))
+        yid, frame = (m.group(1), m.group(2)) if m else (None, None)
+    frame = str(frame or "maxresdefault")
+    if (a or {}).get("prep") or not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(yid or "")) or not YT.search(f"{yid}_{frame}.jpg"):
+        return None, None
+    return yid, frame
+
+
+def _frame(yid, name):
+    p = CACHE / f"{yid}_{name}.jpg"
+    if not p.is_file():
+        req = urllib.request.Request(f"https://i.ytimg.com/vi/{yid}/{name}.jpg", headers={"User-Agent": "iNiKKi-reels"})
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(urllib.request.urlopen(req, timeout=30).read()[:8388608])
+    return p
+
+
+def find(frames):
+    """Logo boxes [x, y, w, h] (0..1) printed on every frame (PIL images of one video), [] for none, None when the frames
+    cannot tell (fewer than three, or nearly the same picture)."""
+    import numpy as np
+    if len(frames) < 3:
+        return None
+    g = [np.asarray(f.convert("L").resize((W, H)), dtype=np.int16) for f in frames]
+    if min(np.abs(a - b).mean() for i, a in enumerate(g) for b in g[i + 1:]) < MOVE:
+        return None
+    on = np.ones((H - 1, W - 1), bool)
+    for a in g:
+        on &= (np.abs(np.diff(a, axis=1))[:-1, :] + np.abs(np.diff(a, axis=0))[:, :-1]) > EDGE
+    on = np.pad(on, ((0, 1), (0, 1)))
+    cells = on.reshape(H // CELL, CELL, W // CELL, CELL).mean(axis=(1, 3)) >= CELL_SHARE
+    if cells.mean() > STATIC_MAX:
+        return None
+    boxes, todo = [], {(r, c) for r, c in zip(*np.nonzero(cells))}
+    while todo:                               # touching cells are one logo
+        group, edge = set(), [todo.pop()]
+        while edge:
+            r, c = edge.pop()
+            group.add((r, c))
+            for n in [(r + i, c + j) for i in (-1, 0, 1) for j in (-1, 0, 1)]:
+                if n in todo:
+                    todo.discard(n)
+                    edge.append(n)
+        rs, cs = [x[0] for x in group], [x[1] for x in group]
+        r0, r1, c0, c1 = max(min(rs) - 1, 0), min(max(rs) + 2, H // CELL), max(min(cs) - 1, 0), min(max(cs) + 2, W // CELL)
+        boxes.append([round(float(v), 4) for v in (c0 * CELL / W, r0 * CELL / H, (c1 - c0) * CELL / W, (r1 - r0) * CELL / H)])
+    return sorted(boxes)
+
+
+def logos(a):
+    """Logo boxes on an asset's video, [] for none, None when not judged. Same video, same answer (rule 2)."""
+    yid, frame = video_of(a)
+    if not yid:
+        return None
+    fam = re.match(r"maxres|sd|hq", frame).group(0)       # the thumbnail (…default) is judged by its video's frames
+    if (yid, fam) not in _seen:
+        try:
+            from PIL import Image
+            frames = [Image.open(io.BytesIO(_frame(yid, f"{fam}{n}").read_bytes())) for n in (1, 2, 3)]
+            _seen[(yid, fam)] = find(frames)
+        except Exception as e:
+            print(f"watermark guard: {yid}: not judged: {str(e)[:100]}", file=sys.stderr)
+            _seen[(yid, fam)] = None
+    return _seen[(yid, fam)]
+
+
+def _faces(a):
+    """The main faces' box on the whole picture, or None (no face finder, no faces)."""
+    try:
+        from . import faces
+        return faces.box(faces.find(_frame(*video_of(a))))
+    except Exception:
+        return None
+
+
+def _inside(b, c):
+    return b[0] >= c[0] - 1e-6 and b[1] >= c[1] - 1e-6 and b[0] + b[2] <= c[0] + c[2] + 1e-6 and b[1] + b[3] <= c[1] + c[3] + 1e-6
+
+
+def hits(crop, boxes):
+    """The logo boxes that show inside the picture's crop."""
+    x, y, w, h = crop or [0, 0, 1, 1]
+    return [b for b in boxes or [] if b[0] < x + w and b[0] + b[2] > x and b[1] < y + h and b[1] + b[3] > y]
+
+
+def cut(crop, boxes, face=None, c=None):
+    """The crop [x, y, w, h] that leaves out every logo box, trimming a side before the top or bottom (the reel is tall,
+    so its height is what keeps it sharp). None when no cut keeps enough of the picture and every main face."""
+    c = c or cfg()
+    kw, kh = float(c.get("logo_keep_w", 0.6)), float(c.get("logo_keep_h", 0.8))
+    x, y, w, h = crop or [0, 0, 1, 1]
+    for b in boxes:
+        if not hits([x, y, w, h], [b]):
+            continue                          # already outside the picture's crop
+        bx1, by1 = b[0] + b[2], b[1] + b[3]
+        tries = [[bx1, y, x + w - bx1, h], [x, y, b[0] - x, h], [x, by1, w, y + h - by1], [x, y, w, b[1] - y]]
+        ok = [t for t in tries if t[2] >= kw and t[3] >= kh and (face is None or _inside(face, t))]
+        if not ok:
+            return None
+        x, y, w, h = max(ok, key=lambda t: (t[3] >= h - 1e-6, t[2] * t[3]))
+    return [round(v, 4) for v in (x, y, w, h)]
+
+
+def guard(plan):
+    """Fix the plan in place. Returns (notes for the reel, problems that hold it)."""
+    if not FC.applies(plan) or str(plan.get("id") or plan.get("reel_id") or "")[:10] < str(cfg().get("logo_since", "9999")) \
+            or cfg().get("watermark", "crop") == "off":
+        return [], []
+    assets = plan.get("assets") or {}
+    notes, bad = [], []
+    for k, a in assets.items():
+        found = logos(a)
+        if not found:
+            continue
+        new = cut(a.get("crop"), found, _faces(a))
+        if new is None:
+            bad.append(k)
+        elif new != (a.get("crop") or [0, 0, 1, 1]):
+            notes.append(f"'{k}' was trimmed to leave out a channel or studio logo (watermark guard)")
+            old = a.get("crop") or [0, 0, 1, 1]
+            for _, h, f, kk in FC.uses(plan):     # keep each screen's framing on the same spot of the film
+                for ax, i in ((("fx" if f == "image" else f + "_fx"), 0), (("fy" if f == "image" else f + "_fy"), 1)):
+                    if kk == k and isinstance(h.get(ax), (int, float)):
+                        h[ax] = round(min(1, max(0, (old[i] + h[ax] * old[i + 2] - new[i]) / new[i + 2])), 4)
+            a["crop"] = new
+    if not bad:
+        return notes, []
+    clean = [k for k in assets if k not in bad and str((assets[k] or {}).get("src") or "").lower().endswith(FC.PICS)
+             and not re.search(r"poster|first.?look|title.?card", k + str((assets[k] or {}).get("src") or ""), re.I)]
+    problems = []
+    for n, (i, h, f, k) in enumerate(x for x in FC.uses(plan) if x[3] in bad):
+        if clean and not ("spot" in h or "label" in h):
+            h[f] = clean[n % len(clean)]
+            for ax in (("fx", "fy") if f == "image" else (f + "_fx", f + "_fy")):
+                h.pop(ax, None)
+            notes.append(f"screen {i + 1}: '{k}' carries a logo that cannot be trimmed off; '{h[f]}' took its place (watermark guard)")
+        else:
+            problems.append(f"screen {i + 1} shows '{k}', a picture with a channel or studio logo that cannot be trimmed off, "
+                            "and no clean picture can take its place")
+    return notes, problems
+
+
+def cover_logo(rec, date):
+    """The last look before a reel posts. True: its cover picture shows a logo, so it must not post. False: clean, not a
+    series this covers, or no plan file. None: not judged. A reel made before `logo_since` is judged as it was drawn;
+    one made after it, as the guard fixed it at Make (same frames, same fix)."""
+    rid = str(rec.get("reel_id") or "")
+    plan = FC.plan_of(rid)
+    if plan is None or str(date) < str(cfg().get("logo_since", "9999")) or not FC.applies(plan, str(date) + rid[10:]):
+        return False
+    plan = FC.as_made(plan, rec.get("fixed"))
+    if rid[:10] >= str(cfg().get("logo_since", "9999")):
+        guard(plan)
+    t = FC._title(plan)
+    a = (plan.get("assets") or {}).get(((plan.get("screens") or [{}])[t or 0] or {}).get("image")) or {}
+    found = logos(a)
+    return None if found is None else bool(hits(a.get("crop"), found))
