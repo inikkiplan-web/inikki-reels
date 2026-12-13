@@ -1,5 +1,17 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Gold score: only breakdowns that score 80 or more
+Boss: every reel at "gold reel standard", above 80, and a way to make good reels when the news is thin (a Ponniyin
+Selvan family tree). The old 65-76 marks were the planner's own grade and did not track results (r 0.13 on 40 measured
+breakdowns). engine/gold.py works the mark out from the plan instead: stop 25 (a dated reason, a known film, a short
+hook), hold 30 (the retention forecast), keep 30 (a screen worth saving, one line to repeat, a life ending, research),
+trust 15 (sources, our own angle, a hero visual). It ranks the 40 measured reels at r 0.40. From 14 Dec the plan check
+refuses a breakdown under 80 and post never sends one under 70 (bank and reserves too). The Plan run rewrites the
+weakest part twice, then takes the next topic, then an evergreen format (niches/tamil-cinema/evergreen.yaml, 8 formats
+and a queue). New motion graphic family_tree; it counts as a hero visual. The forecast now counts a name or a number
+on a cue as a new fact. Sample: plans/reference/evergreen-ponniyin-selvan-family.json (80). config/gold.yaml,
+engine/plancheck.py, engine/post.py, tests/test_gold.py. AGENT.md 5.18.
+
 ## 13 Dec — Watermark guard: no channel or studio logo on a picture we post
 Boss (12 Dec): no watermarked covers; then a task to put guardrails on trailer pictures with watermarks (blur them, skip
 them, or find a way to use them). Every breakdown picture is a frame of a YouTube upload, and the planner trimmed logos

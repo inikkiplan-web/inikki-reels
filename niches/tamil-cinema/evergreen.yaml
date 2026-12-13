@@ -1,0 +1,80 @@
+# Evergreen breakdowns (Boss, 13 Dec: "bend what breakdown is ... with already existing information").
+# When no fresh topic reaches the Gold score (config/gold.yaml, AGENT.md 5.18) after two rewrites and the next scout
+# topic, the Plan run builds one of these instead. Each format is a screen people save: a map of something they
+# half know. The film must be one people know (known_films below, or scout's Wikipedia titles), and every fact
+# carries a source in lead.sources. The value layer (context, history, lesson) still applies in test slots.
+# Formats name the motion-library graphic that carries the payoff (templates/stage/library.json).
+
+formats:
+  family_tree:
+    what: "Who is related to whom in a film's world: a royal house, a gangster clan, a family saga."
+    graphic: family_tree
+    hook: "The whole <film> family in 30 seconds."
+    payoff: "One person in the tree whose choice changed everything (crowned at the end)."
+    good_for: [Ponniyin Selvan, Vada Chennai, Thevar Magan, Baahubali, Kaaka Muttai]
+  universe_map:
+    what: "How a shared film universe joins up: which character crosses into which film."
+    graphic: web
+    hook: "Every <universe> film, joined in one map."
+    payoff: "The one character who links them all."
+    good_for: [Lokesh Cinematic Universe (Kaithi, Vikram, Leo)]
+  real_vs_reel:
+    what: "What really happened next to what the film showed, three to four points side by side."
+    graphic: spec_compare
+    hook: "<film> changed one thing about the real story."
+    payoff: "The one change, and why the film needed it."
+    good_for: [Soorarai Pottru, Jai Bhim, Ponniyin Selvan, Madras Cafe]
+  record_ladder:
+    what: "A ranked list with numbers: biggest openings, longest runs, most remade."
+    graphic: rank_list
+    hook: "Number one on this list surprised me."
+    payoff: "The surprise at the top."
+    good_for: [Rajinikanth, Vijay, Kamal Haasan]
+  one_actor_many_faces:
+    what: "One actor's looks or roles across years, as a timeline."
+    graphic: timeline
+    hook: "<actor> played this role <n> different ways."
+    payoff: "The pattern behind the choices."
+    good_for: [Vikram, Kamal Haasan, Suriya]
+  director_signature:
+    what: "A checklist of one director's habits, shown in their films."
+    graphic: checklist
+    hook: "Every <director> film has these <n> things."
+    payoff: "The one habit nobody notices."
+    good_for: [Mani Ratnam, Vetrimaaran, Lokesh Kanagaraj, Pa. Ranjith]
+  scene_map:
+    what: "A famous scene drawn as a map: where everyone stands and why."
+    graphic: map_route
+    hook: "Look where everyone stands in this scene."
+    payoff: "The placement that tells the story."
+    good_for: [Nayakan, Vikram, Kaithi]
+  then_now:
+    what: "A place, a look or a story, then and now."
+    graphic: then_now
+    hook: "<film>'s <place> looks like this today."
+    payoff: "What changed, and what it means."
+    good_for: [Vinnaithaandi Varuvaayaa, 96, Alaipayuthey]
+
+# The queue the Plan run takes first, in order. Add ideas here; the Weekly run drops ones already posted.
+queue:
+  - film: Ponniyin Selvan
+    format: family_tree
+    angle: "The prince who gave away the throne, waited 14 years, then built the Big Temple."
+    sample: plans/reference/evergreen-ponniyin-selvan-family.json
+  - film: Vikram
+    format: universe_map
+    angle: "How Kaithi, Vikram and Leo join up."
+  - film: Soorarai Pottru
+    format: real_vs_reel
+    angle: "What the film changed about Captain Gopinath's real airline story."
+  - film: Vada Chennai
+    format: family_tree
+    angle: "Who stands with whom in Vada Chennai's gangs, and who switches sides."
+  - film: Nayakan
+    format: scene_map
+    angle: "The famous 'why' scene, drawn as a map."
+
+# Films people know well enough for a stop score (engine/gold.py reads these with mainstream.yaml and scout.json).
+known_films: [Ponniyin Selvan, Ponniyin Selvan I, Ponniyin Selvan II, Vikram, Kaithi, Leo, Soorarai Pottru,
+  Vada Chennai, Nayakan, Thevar Magan, Baahubali, Jai Bhim, 96, Vinnaithaandi Varuvaayaa, Alaipayuthey, Asuran,
+  Kaaka Muttai, Madras, Enthiran, Petta, Jailer, Master]

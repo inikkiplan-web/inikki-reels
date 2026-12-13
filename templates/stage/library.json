@@ -815,6 +815,53 @@
      28
     ]
    }
+  },
+  "family_tree": {
+   "purpose": "cast",
+   "does": "A family tree: people as cards in up to three rows, lines grow between them (child, married, rival), one person is crowned at the payoff.",
+   "use_when": "Who is related to whom: a royal family, a gangster clan, a film universe's links. A screen people save.",
+   "needs": [
+    "people",
+    "links"
+   ],
+   "lists": {
+    "people": [
+     3,
+     7
+    ],
+    "links": [
+     2,
+     8
+    ]
+   },
+   "item_needs": {
+    "people": [
+     "id",
+     "name"
+    ],
+    "links": [
+     "from",
+     "to"
+    ]
+   },
+   "item_words": {
+    "people": {
+     "name": [
+      3,
+      20
+     ],
+     "role": [
+      3,
+      18
+     ]
+    }
+   },
+   "words": {
+    "heading": [
+     5,
+     28
+    ]
+   }
   }
  }
 }

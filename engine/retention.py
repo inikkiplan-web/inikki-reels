@@ -54,6 +54,7 @@ def _walk_cues(node, out, parent=None):
                 continue
             if k == "cue" or k.endswith("_cue") or k == "tilt_cue":
                 txt = node.get("label") or node.get("text") or node.get("phrase") or node.get("slam_text") \
+                    or node.get("name") or node.get("value") \
                     or (str(node.get("to")) if isinstance(node.get("to"), (int, float)) else None)
                 out.append((v, txt))
             elif k == "cues" and isinstance(v, dict):

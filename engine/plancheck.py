@@ -1713,6 +1713,11 @@ def check_look(plan, series):
     RE, RW = retention.gate(plan, rid)
     E += RE
     W += RW
+    # The Gold score (Boss, 13 Dec; AGENT.md 5.18): a breakdown takes a slot only at 80 or more
+    from . import gold
+    GE, GW = gold.gate({**plan, "id": rid})
+    E += GE
+    W += GW
     return E, W
 
 

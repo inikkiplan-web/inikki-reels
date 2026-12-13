@@ -8,3 +8,5 @@ pacing, loop, timely and original. Send and comment triggers are judged on the c
 Value under 6 = fail. Give the total out of 100 and the 2
 weakest lines with one fix each. Write the scores into the plan as "virality": {"value": n, ...,
 "total_100": n}. No other text.
+For breakdowns from 14 Dec this grade is only a note: the gate is the Gold score worked out by code
+(`python -m engine.gold <plan>`, AGENT.md 5.18), 80 or more. Use its printed fixes, weakest part first.

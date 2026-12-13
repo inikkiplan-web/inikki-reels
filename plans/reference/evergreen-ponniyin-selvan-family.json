@@ -1,0 +1,375 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-14-breakdown-ponniyin-selvan-family",
+ "design": "royal",
+ "finish": "glass",
+ "lead": {
+  "topic": "Ponniyin Selvan: the whole Chola family, and the prince who gave away the throne",
+  "angle": "evergreen_family_tree",
+  "film": "Ponniyin Selvan",
+  "point": "Arulmozhi gave the throne to his uncle in 971, waited 14 years, became Raja Raja in 985 and built the Big Temple in 1010.",
+  "insight": "The novel and films ask who will sit on the Chola throne. History answers it: the prince the people wanted stepped aside for his uncle Uttama, and that prince became Raja Raja I.",
+  "analysis": "Our own angle: the family tree makes the question of the films simple, and the dates show that stepping aside was the start of his rise, not the end.",
+  "why_now": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uttama_Chola (son of Gandaraditya and Sembiyan Mahadevi; cousin of Sundara Chola; Thiruvalangadu plates: Arulmozhi stepped aside for his paternal uncle Uttama; ruled 971 to 985; Aditha Karikalan killed in 971)",
+   "https://en.wikipedia.org/wiki/Parantaka_Chola_II (Sundara Chola's children: Aditya II, Kundavai, Rajaraja I)",
+   "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur (built in 1010 by Rajaraja I; known as the Big Temple)"
+  ],
+  "inspired_by": "own idea (Boss, 13 Dec: a Ponniyin Selvan family tree as an evergreen breakdown)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Ponniyin Selvan",
+  "known": true,
+  "evergreen": "family_tree",
+  "tell": "Raja Raja gave away the throne in 971, waited 14 years, then built the Big Temple."
+ },
+ "assets": {},
+ "screens": [
+  {
+   "kind": "title",
+   "film": "PONNIYIN SELVAN",
+   "type": "WHO GAVE AWAY THE THRONE?",
+   "slam_at": 0.1,
+   "voice": "சோழ குடும்பம். முப்பது நொடியில.",
+   "voice_tg": "Chola kudumbam. Muppadhu nodiyila.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "family_tree",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "heading": "THE CHOLA HOUSE",
+   "people": [
+    {
+     "id": "sundara",
+     "name": "Sundara Chola",
+     "role": "the king",
+     "gen": 0,
+     "cue": {
+      "word": "சுந்தர"
+     }
+    },
+    {
+     "id": "uttama",
+     "name": "Uttama",
+     "role": "his cousin",
+     "gen": 0,
+     "cue": {
+      "word": "உத்தம"
+     }
+    },
+    {
+     "id": "aditha",
+     "name": "Aditha Karikalan",
+     "role": "eldest son",
+     "gen": 1,
+     "cue": {
+      "word": "ஆதித்த"
+     }
+    },
+    {
+     "id": "kundavai",
+     "name": "Kundavai",
+     "role": "daughter",
+     "gen": 1,
+     "cue": {
+      "word": "குந்தவை."
+     }
+    },
+    {
+     "id": "arulmozhi",
+     "name": "Arulmozhi",
+     "role": "youngest son",
+     "gen": 1,
+     "cue": {
+      "word": "அருள்மொழி."
+     }
+    }
+   ],
+   "links": [
+    {
+     "from": "sundara",
+     "to": "aditha",
+     "type": "child"
+    },
+    {
+     "from": "sundara",
+     "to": "kundavai",
+     "type": "child"
+    },
+    {
+     "from": "sundara",
+     "to": "arulmozhi",
+     "type": "child"
+    },
+    {
+     "from": "sundara",
+     "to": "uttama",
+     "type": "cousin"
+    }
+   ],
+   "focus": {
+    "id": "arulmozhi",
+    "label": "THE FUTURE RAJA RAJA",
+    "cue": {
+     "word": "யாரு?"
+    }
+   },
+   "voice": "சுந்தர சோழருக்கு மூணு பிள்ளைங்க. ஆதித்த கரிகாலன். குந்தவை. அருள்மொழி. கூடவே cousin உத்தம சோழர். ராஜா யாரு?",
+   "voice_tg": "Sundara Chola-ku moonu pillainga. Aditha Karikalan. Kundavai. Arulmozhi. Koodave cousin Uttama Chola. Raja yaaru?",
+   "sfx": [
+    {
+     "at": {
+      "word": "யாரு?"
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "year_scrub",
+   "in": "push",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "THE THRONE, YEAR BY YEAR",
+   "from": 965,
+   "to": 1015,
+   "stops": [
+    {
+     "year": 971,
+     "label": "He steps aside",
+     "cue": {
+      "word": "971ல"
+     }
+    },
+    {
+     "year": 985,
+     "label": "Crowned Raja Raja",
+     "cue": {
+      "word": "985ல"
+     }
+    },
+    {
+     "year": 1010,
+     "label": "The Big Temple",
+     "cue": {
+      "word": "1010ல"
+     }
+    }
+   ],
+   "voice": "971ல அண்ணன் கொலை. அருள்மொழி சித்தப்பாவுக்கு விட்டுக்கொடுத்தார். 985ல ராஜராஜ சோழன். 1010ல பெரிய கோயில்.",
+   "voice_tg": "971-la annan kolai. Arulmozhi chithappavukku vittukoduthaar. 985-la Rajaraja Chozhan. 1010-la Periya Kovil.",
+   "sfx": [
+    {
+     "at": {
+      "word": "1010ல"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "stat_grid",
+   "in": "zoom",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "WHAT WAITING BUILT",
+   "stats": [
+    {
+     "value": "14",
+     "label": "years he waited",
+     "cue": {
+      "word": "பதினாலு"
+     }
+    },
+    {
+     "value": "29",
+     "label": "years as king",
+     "cue": {
+      "word": "இருபத்தொன்பது"
+     }
+    },
+    {
+     "value": "1010",
+     "label": "the Big Temple",
+     "cue": {
+      "word": "கோயில்."
+     }
+    }
+   ],
+   "voice": "பதினாலு வருஷம் காத்திருந்தார். இருபத்தொன்பது வருஷம் ஆண்டார். அந்த கோயில்.",
+   "voice_tg": "Padhinaalu varusham kaathirundhaar. Irubathonbadhu varusham aandaar. Andha kovil.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கோயில்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "விட்டுக்கொடுக்கறது தோல்வி இல்ல.",
+   "voice_tg": "Vittukodukkaradhu tholvi illa.",
+   "echo": "PONNIYIN SELVAN · THE CHOLA HOUSE",
+   "question": [
+    {
+     "text": "STEPPING ASIDE",
+     "size": 110
+    },
+    {
+     "text": "ISN'T LOSING",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "SAVE IT FOR YOUR NEXT REWATCH",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_folk_raw_short",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 2,
+    "track": "own_folk_raw_short",
+    "from": 28,
+    "mood": "the history"
+   },
+   {
+    "screen": 4,
+    "track": "own_folk_raw_short",
+    "from": 63,
+    "mood": "the payoff and the lesson"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4)."
+ },
+ "worth_it": {
+  "learn": "Raja Raja stepped aside for his uncle in 971 and became the king who built the Big Temple.",
+  "stop": "The whole Chola family in 30 seconds.",
+  "why_now": "Evergreen: no fresh topic reached the Gold score.",
+  "send_to": "The friend watching Ponniyin Selvan who keeps asking who is who.",
+  "best_angle": "Yes: the tree answers the film's question, the dates are the value, the lesson is one line."
+ },
+ "package": {
+  "caption": [
+   "The whole Chola family from Ponniyin Selvan, in one tree.",
+   "Sundara Chola had three children: Aditha Karikalan, Kundavai and Arulmozhi.",
+   "In 971 Aditha was killed. The people wanted Arulmozhi as king, but he stepped aside for his uncle Uttama.",
+   "He was crowned Raja Raja in 985 and built Thanjavur's Big Temple in 1010.",
+   "Stepping aside isn't losing.",
+   "Save this for your next rewatch.",
+   "Sources: Wikipedia (Uttama Chola, Parantaka II, Brihadisvara Temple)."
+  ],
+  "hashtags": [
+   "#PonniyinSelvan",
+   "#RajaRajaChola",
+   "#ManiRatnam",
+   "#CholaHistory",
+   "#TamilCinema"
+  ],
+  "cover": "PONNIYIN SELVAN: THE WHOLE FAMILY",
+  "slot": "11:00",
+  "first_comment": "Which one of them would you have made king?"
+ },
+ "slot_reason": "Evergreen sample for the Gold system (AGENT.md 5.18); in a value-layer test slot it carries the value form.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A gold family tree: lines grow as the voice names each person, and the crown lands on Arulmozhi.",
+  "question": {
+   "screen": 1,
+   "text": "Who gets the Chola throne?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 1.6
+  },
+  "next": "SAVE IT FOR YOUR NEXT REWATCH",
+  "comment_q": "Which one of them would you have made king?",
+  "loop": true,
+  "labels": {
+   "topic_type": "evergreen",
+   "hook_style": "number",
+   "story_shape": "value_layer",
+   "ending_type": "lesson",
+   "visual_idea": "family_tree"
+  },
+  "value": {
+   "context": "The films: Mani Ratnam's Ponniyin Selvan I and II, from Kalki's novel about who gets the Chola throne.",
+   "history": "971: Aditha Karikalan killed, Arulmozhi steps aside for his uncle Uttama; 985: crowned Raja Raja I; 1010: the Big Temple.",
+   "lesson": "Stepping aside isn't losing."
+  }
+ },
+ "value": {
+  "context": "Ponniyin Selvan's question: who gets the throne",
+  "history": "971 step aside, 985 crowned, 1010 Big Temple",
+  "lesson": "Stepping aside isn't losing.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Evergreen family tree: the tree, three dates, one lesson; about 35 s.",
+ "reference": true,
+ "reference_note": "Evergreen example (Boss, 13 Dec; AGENT.md 5.18): the fallback when no fresh topic reaches the Gold score. Copy the shape, not the words. Stills: the Make run adds wide frames from the official trailer; names and roles carry the tree, not faces."
+}
