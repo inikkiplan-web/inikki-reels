@@ -23,6 +23,8 @@ def check_look(plan_path, plan):
     rid = plan.get("reel_id") or plan["id"]
     work = ROOT / "engine" / ".work" / rid
     sums = []
+    # stand-in timing, no voice service (13 Dec: no backup voice, and this job has no cloned voice; the pictures are checked)
+    subprocess.run([sys.executable, str(ROOT / "engine" / "render" / "standin.py"), str(plan_path), str(work)], cwd=str(ROOT), check=True)
     for _ in range(2):
         subprocess.run(["node", str(ROOT / "engine" / "render" / "render.mjs"), str(plan_path), "--stills", "1.5,8,15", "--skip-audio"],
                        cwd=str(ROOT), check=True, stdout=subprocess.DEVNULL)
