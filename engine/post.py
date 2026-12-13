@@ -662,15 +662,16 @@ def stale_bank(x, date=None):
 
 
 def own_voice_ok(x):
-    """Boss, 13 Dec ("Block them"): while no other voice may speak (voice-clone.yaml only_voice), a bank reel fills a slot
-    only if it was made in his cloned voice. Reels made before 13 Dec have no record of their voice, so they never fill."""
+    """Boss, 13 Dec: while no other voice may speak (voice-clone.yaml only_voice), a bank reel made from now on fills a slot
+    only in his cloned voice. Older bank reels (no record of their voice) and ElevenLabs ones still fill: "Old bank reels
+    is fine with eleven labs voice" (he first said "Block them", then this, the same afternoon)."""
     try:
         from .voice import only_own, order
         if not (only_own() and order() == ["clone"]):
             return True
     except Exception:
         pass
-    return x.get("voice") == "clone"
+    return x.get("voice") in (None, "", "clone", "elevenlabs")
 
 
 def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):

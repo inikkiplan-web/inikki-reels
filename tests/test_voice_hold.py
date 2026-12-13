@@ -93,8 +93,8 @@ check(make.is_done({"state": "held", "hash": "h", "reason": "Inspection: a face 
 # 4. Boss, 13 Dec ("Block them"): a bank reel fills an empty slot only if it was made in his voice.
 from engine import post
 check(post.own_voice_ok({"voice": "clone"}), "a bank reel made in his voice may fill a slot")
-check(not post.own_voice_ok({"voice": "elevenlabs"}) and not post.own_voice_ok({"voice": "microsoft"}) and not post.own_voice_ok({}),
-      "a bank reel in another voice, or made before its voice was recorded, never fills a slot")
+check(post.own_voice_ok({}) and post.own_voice_ok({"voice": "elevenlabs"}), "older bank reels and ElevenLabs ones still fill (Boss, 13 Dec)")
+check(not post.own_voice_ok({"voice": "microsoft"}), "a bank reel recorded in the Microsoft voice never fills a slot")
 src = open("engine/make.py", encoding="utf-8").read()
 check('voice=r.get("voice")' in src, "the Make job records each reel's voice")
 
