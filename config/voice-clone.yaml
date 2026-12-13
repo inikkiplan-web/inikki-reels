@@ -1,7 +1,11 @@
 # Harish's own voice, cloned with AI4Bharat IndicF5 (AGENT.md 4.4). Approved 9 Dec: the main voice of every reel.
-# ElevenLabs, then Microsoft, are the backups. The Control Room's "Main voice" switch can still pick another.
+# No backup voice (Harish, 13 Dec, only_voice below); the Control Room's "Main voice" switch can still pick another.
 # A change here starts the voice-clone job by itself: new samples in Drive voice-clone/samples/<date>/.
 enabled: true             # false: the Engine never speaks with it (ElevenLabs, then Microsoft, speak instead)
+# Harish, 13 Dec: "I cannot keep microsoft voice as back up" (ElevenLabs to be cancelled). While his voice is the main voice,
+# no other voice ever speaks a reel: a reel his voice cannot say in time is held and made again later in the same Make job
+# (its lines made so far are kept), and a reserve in his voice takes its slot. false: ElevenLabs, then Microsoft, as before.
+only_voice: true
 model: ai4bharat/IndicF5  # the same model in both places, so the voice is the same wherever it is made
 space: ai4bharat/IndicF5  # first: AI4Bharat's free Space on a fast shared graphics card (a test line takes seconds)
 space_api: /synthesize_speech
@@ -42,3 +46,11 @@ local_seconds_per_line: 240
 max_seconds_per_reel: 2100   # cap; lines made once are kept in Drive work/voice-cache and cost nothing again
 min_seconds_local: 300       # less than this left in the Make job: the backup voice speaks at once, no waiting
 job_reserve_seconds: 600     # kept free at the end of the Make job for the reel's picture and its upload
+# Voice ahead (13 Dec, Harish: "free and reliable, no fall back", ElevenLabs to be cancelled). As soon as the day's plans
+# land, the voice-ahead job makes every line in our own voice on many free GitHub computers at once (the repository is
+# public, so they cost nothing) and keeps them in Drive work/voice-cache; the Make job then finds them ready and waits for
+# any still being made instead of making them again one by one. engine/voice_ahead.py, .github/workflows/voice-ahead.yml.
+ahead_lines_per_shard: 3     # lines per computer: about 3 to 4 minutes each, so a day's lines are ready in about 20 minutes
+ahead_shards_max: 12         # computers at once (a free account runs 20 jobs at a time; the rest stay free for Make and Post)
+ahead_wait_max_s: 3600       # the Make job waits at most this long after the voice-ahead job started
+ahead_poll_s: 30             # how often the Make job looks for a line that is being made ahead

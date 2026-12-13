@@ -84,8 +84,18 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
         cmd.append("--skip-audio")
     if snap is not None:
         cmd += ["--stills", snap or "0.5,4,8"]
-    subprocess.run(cmd, cwd=str(ROOT), check=True)
     work = ROOT / "engine" / ".work" / rid
+    hold = work / "voice_hold.json"                         # audio.py leaves this when our own voice could not say the reel
+    if hold.exists():
+        hold.unlink()
+    try:
+        subprocess.run(cmd, cwd=str(ROOT), check=True)
+    except subprocess.CalledProcessError:
+        if hold.exists():                                   # Harish, 13 Dec: no backup voice; Make holds the reel and tries again
+            from .voice import VoiceHold
+            with open(hold, encoding="utf-8") as f:
+                raise VoiceHold(json.load(f).get("why") or "our cloned voice could not say every line") from None
+        raise
     if snap is not None:
         stills = sorted(str(p) for p in work.glob("still_*.jpg"))
         print("stills:", *stills, sep="\n  ")
@@ -348,6 +358,8 @@ def _voice(res, plan, series, work, local, notes, drive=None):
                 res["voice_speed"] = r["speed"]
             if r.get("note"):
                 notes.append(r["note"])
+        elif "microsoft" not in V.order(None, drive):      # Harish, 13 Dec: no other voice and no silent reel; Make holds it
+            raise V.VoiceHold(str(r.get("error") or "our cloned voice could not say every line")[:200])
         else:
             notes.append(f"Voice could not be recorded ({r.get('error')}). This reel is the silent version with music and full on-screen text.")
             res["voice_failed"] = True

@@ -87,7 +87,7 @@ jobs:
             ~/clone-venv
             ~/.cache/huggingface
           key: clone-voice-${{ hashFiles('requirements-voice-clone-local.txt') }}
-      - name: Set up our own voice (if this fails, ElevenLabs then Microsoft speak)
+      - name: Set up our own voice (if this fails, the reel is held for his voice, never another voice)
         if: steps.c.outputs.todo == 'true'
         continue-on-error: true
         run: |

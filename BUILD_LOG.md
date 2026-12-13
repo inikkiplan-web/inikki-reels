@@ -1,5 +1,27 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — No backup voice: a reel his voice cannot say is held
+Boss: "Is it absolutely reliable? I cannot keep microsoft voice as back up." While his voice is the main voice, no other
+voice ever speaks a reel (config/voice-clone.yaml `only_voice: true`): voice.order() is his voice alone, the reel's sound
+step (engine/render/audio.py) stops with a note instead of using Microsoft, the classic path no longer makes a silent
+reel, and render raises VoiceHold. The Make job holds the reel ("Waiting for your voice"), makes it again at the end of
+the same run (its lines made so far are kept), and every later Make run tries it again; a reserve in his voice takes the
+slot and one alert names the reels. tests/test_voice_hold.py. AGENT.md 4.4.
+
+## 13 Dec — Our own voice made ahead, free, on many computers at once
+Boss: "how do we make it something we rely upon for every single reel with no fail jobs? And fast", then "we need the
+free and reliable, no fall back, as I will cancel ElevenLabs soon". Why reels left his voice: AI4Bharat's free Space counts
+60 seconds of its daily GPU time for every line it makes (its code asks for the default), so a free account's 5 minutes
+make about 5 lines a day; the rest were made one by one on the Make job's computer at about 4 minutes a line, and a
+6-line reel ran past its time. A paid graphics card was ruled out (Boss: free). Now the new voice-ahead job makes the
+day's lines as soon as the plans land, on up to 12 free GitHub computers at once (public repository: no cost), about 3
+lines each, earliest post first, and keeps them in the voice cache; the Make job finds them ready and waits for any still
+being made instead of making them again. The lines are worked out by the reel's own steps (audio.py said_lines and
+voice_request, voice.clone_plan, voice_clone.plan_lines), so a line made ahead is the very line the reel asks for; a test
+runs real plans through the reel's sound step and compares. engine/voice_ahead.py, .github/workflows/voice-ahead.yml,
+engine/voice_clone.py (batch split into plan_lines, speak, keep, wait_for_ahead), engine/render/audio.py, engine/voice.py,
+config/voice-clone.yaml `ahead_*`; tests/test_voice_ahead.py. AGENT.md 4.4.
+
 ## 13 Dec — Value layer: our own research and a lesson for life, a 7-day test (14 to 20 Dec)
 Boss: give each breakdown extra value from our own research (context and history), then something for the viewer's own
 life; look into open and closed loops, the voice and longer reels, and whether people would watch. Findings: Instagram

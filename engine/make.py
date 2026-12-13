@@ -157,6 +157,8 @@ def is_done(rec, h, retry=False):
         return True
     if retry and rec.get("state") in ("held", "failed") and not str(rec.get("reason", "")).startswith("Plan check"):
         return False
+    if rec.get("state") == "held" and str(rec.get("reason", "")).startswith(VOICE_WAIT):
+        return False                               # held only for our own voice: every Make run tries it again
     if rec.get("hash") == h and rec.get("state") == "skipped" and rec.get("reason") == "Skipped by Harish.":
         return True                                # his skip stands; the reel is not made again
     return rec.get("hash") == h and rec.get("state") in ("ready", "held")
@@ -230,6 +232,7 @@ def still_waiting(rec, plan, is_bank, h, tight, cap_day, ctl):
     return not dayplan.live(ctl, plan.get("series", ""))
 
 
+VOICE_WAIT = "Waiting for your voice: your cloned voice could not say every line in time."
 DRAFT_NOTE = "Draft series: made for you to watch; it is never posted. Move the series to trial in the Control Room to post it."
 
 
@@ -303,7 +306,9 @@ def main():
     out_root = "finished" if ctl.phase == "live" else "rehearsal"
     made, held, skipped = [], [], []
     tests(drive, ctl, out_root)
-    for path, is_bank in jobs:
+    from .voice import VoiceHold
+    again, voice_held = set(), []                                         # reels held for our own voice, tried once more at the end
+    for path, is_bank in jobs:                              # (jobs grows while we go: a held reel is added back once)
         plan = json.loads(path.read_text(encoding="utf-8"))
         rid, series = plan.get("reel_id") or plan.get("id") or path.stem, plan.get("series", "")
         pslot = str((plan.get("package") or {}).get("slot") or "")
@@ -379,6 +384,19 @@ def main():
         ledger.save()
         try:
             r = render.render(str(path), drive=drive, to_drive=f"rehearsal/drafts/{series}" if draft else f"{out_root}/{'bank' if is_bank else date}")
+        except VoiceHold as e:                              # Harish, 13 Dec: never another voice, never a silent reel
+            print(f"voice: {rid} held for our own voice: {e}", file=sys.stderr)
+            if rid not in again:                            # its lines made so far are kept; the rest are tried again later
+                again.add(rid)
+                jobs.append((path, is_bank))
+                ledger.upsert(rid, state="held", reason=f"{VOICE_WAIT} It is being made again later in this run.")
+                ledger.save()
+                continue
+            ledger.upsert(rid, state="held", reason=f"{VOICE_WAIT} It will not post in another voice; a reserve in your voice takes its slot.")
+            ledger.save()
+            held.append(rid)
+            voice_held.append(rid)
+            continue
         except Exception as e:
             traceback.print_exc()
             ledger.upsert(rid, state="failed", reason=f"Could not be made: {str(e)[:160]}")
@@ -411,7 +429,13 @@ def main():
                "bank_ready": len(bank.reels("ready"))}
     status.write(drive, "make.json", summary)
     print(json.dumps(summary, ensure_ascii=False))
-    if held:
+    if voice_held:
+        status.alert(drive, f"{len(voice_held)} reel(s) waiting for your voice for {date}",
+                     "Your cloned voice could not say every line of " + ", ".join(voice_held[:4]) + " in time, twice.",
+                     "They will not post in another voice. A reserve in your voice takes their slot, and the next Make run "
+                     "tries them again.", "nothing", level="warn")
+    if [h for h in held if h not in voice_held]:
+        held = [h for h in held if h not in voice_held]
         status.alert(drive, f"{len(held)} reel(s) held for {date}",
                      "Some reels did not pass the plan check or inspection: " + ", ".join(held[:4]) + ".",
                      "They will not post. A reserve or a bank reel takes their slot.", "nothing", level="warn")

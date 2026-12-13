@@ -40,6 +40,7 @@ jobs:
       # The main voice only on a run started by hand; the automatic re-render after a change uses the free backup voice.
       ELEVENLABS_API_KEY: ${{ github.event_name == 'workflow_dispatch' && (secrets.ELEVENLABS_API_KEY || secrets.ELEVEN_LABS_API_KEY || secrets.ELEVENLABS_KEY || secrets.ELEVEN_API_KEY || secrets.XI_API_KEY) || '' }}
       FOLDER: ${{ github.event_name == 'push' && 'rehearsal/golden-check' || inputs.drive_folder }}
+      REHEARSAL_VOICE: microsoft    # test reels of the looks only, never posted; no cloned voice on this job (13 Dec)
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with: { fetch-depth: 0 }      # the golden test asks git which looks a push changed

@@ -288,6 +288,75 @@ def match_word(words, key):
     return None
 
 
+def said_lines(spoken):
+    """The words each voice line is spoken as: names as the pronunciation list says (niche knowledge), years, dates and
+    amounts as Tamil words (30 Nov 2026; engine/tamil_numbers.py). → (TN or None, [(said text, join info), ...]).
+    The reel and the voice-ahead job (engine/voice_ahead.py) both use this, so a line made ahead is found by the reel."""
+    sys.path.insert(0, ROOT)
+    try:                                                       # names said the way the pronunciation list says (niche knowledge)
+        import yaml
+        from engine.settings import niche_dir
+        says = yaml.safe_load((niche_dir() / "knowledge" / "pronunciations.yaml").read_text(encoding="utf-8")) or {}
+    except Exception:
+        says = {}
+
+    def said(t):
+        for k in sorted(says, key=len, reverse=True):
+            t = t.replace(str(k), str(says[k]))
+        return t
+    # The plan keeps its digits; the word timings are joined back to one per written word, so subtitles and word cues still match.
+    try:
+        from engine import tamil_numbers as TN
+        return TN, [TN.prepare(said(text), text) for _, text in spoken]
+    except Exception as e:                                     # fail soft: the line is said as written
+        print("voice: numbers left as written:", str(e)[:120], file=sys.stderr)
+        return None, [(said(text), None) for _, text in spoken]
+
+
+def spoken_screens(plan):
+    """[(screen index, its voice line)] of a reel whose voice is on, else []."""
+    vcfg = plan.get("voice", {})
+    return [(i, s["voice"]) for i, s in enumerate(plan["screens"]) if s.get("voice")] if bool(vcfg.get("on")) else []
+
+
+def voice_request(plan, prepared, V, drive):
+    """What the reel asks the voices for: provider, voice, speed, the lines as said, series, tone and mood."""
+    vcfg = plan.get("voice", {})
+    cfg = {k: vcfg[k] for k in ("provider", "voice", "elevenlabs_voice", "speed", "settings") if vcfg.get(k)}
+    series_cfg = V.series_voice(drive, plan.get("series"))    # the series' Voice block, with Control Room changes
+    for k in ("provider", "elevenlabs_voice", "speed"):
+        if series_cfg.get(k):
+            cfg.setdefault(k, series_cfg[k])
+    cfg["lines"] = [{"text": text} for text, _ in prepared]
+    cfg.update(series=plan.get("series"), tone=vcfg.get("tone"), mood=reel_mood(plan))   # our own voice's tone (deeper or higher)
+    return cfg
+
+
+def no_backup_voice(drive=None):
+    """True when no voice but Harish's own may speak (config/voice-clone.yaml only_voice). If that cannot be read, True:
+    a reel is held rather than spoken in a voice he has said no to. The Make reels job (looks and samples, never posted,
+    no cloned voice there) sets REHEARSAL_VOICE=microsoft so its test reels still speak."""
+    if os.environ.get("REHEARSAL_VOICE") == "microsoft":
+        return False
+    try:
+        sys.path.insert(0, ROOT)
+        from engine import voice as V
+        return "microsoft" not in V.order(None, drive)
+    except Exception:
+        return True
+
+
+HOLD_FILE = "voice_hold.json"
+
+
+def hold_for_voice(work, why):
+    """Stop this reel: our own voice could not say it and no other voice may. The Make job reads the note and holds it."""
+    with open(os.path.join(work, HOLD_FILE), "w", encoding="utf-8") as f:
+        json.dump({"why": str(why or "our cloned voice could not say every line")[:200]}, f, ensure_ascii=False)
+    print("voice: held, our own voice could not say every line and no other voice speaks:", why, file=sys.stderr)
+    sys.exit(3)
+
+
 def main(plan_path, work):
     plan = json.load(open(plan_path, encoding="utf-8"))
     os.makedirs(work, exist_ok=True)
@@ -300,40 +369,16 @@ def main(plan_path, work):
     breath = {}                                    # screen → extra seconds of pause after its line (our own voice)
     sys.path.insert(0, ROOT)
     from engine import speed as SPEED             # every reel between 1x and 1.25x (Harish, 11 Dec; engine/speed.py)
-    spoken = [(i, s["voice"]) for i, s in enumerate(screens) if s.get("voice")] if voice_on else []
+    spoken = spoken_screens(plan)
     if spoken:
         V = drive = why = None
         sys.path.insert(0, ROOT)
-        try:                                                       # names said the way the pronunciation list says (niche knowledge)
-            import yaml
-            from engine.settings import niche_dir
-            says = yaml.safe_load((niche_dir() / "knowledge" / "pronunciations.yaml").read_text(encoding="utf-8")) or {}
-        except Exception:
-            says = {}
-
-        def said(t):
-            for k in sorted(says, key=len, reverse=True):
-                t = t.replace(str(k), str(says[k]))
-            return t
-        # Years, dates and amounts said as Tamil words, for both voices (30 Nov 2026; engine/tamil_numbers.py). The plan keeps
-        # its digits; the word timings are joined back to one per written word, so subtitles and word cues still match.
-        try:
-            from engine import tamil_numbers as TN
-            prepared = [TN.prepare(said(text), text) for _, text in spoken]
-        except Exception as e:                                     # fail soft: the line is said as written
-            TN, prepared = None, [(said(text), None) for _, text in spoken]
-            print("voice: numbers left as written:", str(e)[:120], file=sys.stderr)
+        TN, prepared = said_lines(spoken)
         joined = (lambda words, p: TN.join_words(words, p)) if TN else (lambda words, p: words)
         try:
             from engine import voice as V
             drive = V.job_drive()
-            cfg = {k: vcfg[k] for k in ("provider", "voice", "elevenlabs_voice", "speed", "settings") if vcfg.get(k)}
-            series_cfg = V.series_voice(drive, plan.get("series"))    # the series' Voice block, with Control Room changes
-            for k in ("provider", "elevenlabs_voice", "speed"):
-                if series_cfg.get(k):
-                    cfg.setdefault(k, series_cfg[k])
-            cfg["lines"] = [{"text": text} for text, _ in prepared]
-            cfg.update(series=plan.get("series"), tone=vcfg.get("tone"), mood=reel_mood(plan))   # our own voice's tone (deeper or higher)
+            cfg = voice_request(plan, prepared, V, drive)
             r, why = V.main_voice(cfg, os.path.join(VOICE_CACHE, "elevenlabs"), drive, plan.get("reel_id") or plan.get("id"))
             if r:
                 provider = r.get("provider") or "elevenlabs"
@@ -344,6 +389,10 @@ def main(plan_path, work):
         except Exception as e:                       # fail soft: the backup voice speaks
             why = str(e)[:160]
             print("voice: main voice skipped:", why, file=sys.stderr)
+        if not voice_clips and no_backup_voice(drive):
+            # Harish, 13 Dec: "I cannot keep microsoft voice as back up". The reel is held, never spoken by another voice;
+            # the Make job makes it again (its lines made so far are kept) and a reserve in his voice takes its slot.
+            hold_for_voice(work, why)
         if not voice_clips:
             rates = {i: SPEED.clamp_rate(screens[i].get("rate", vcfg.get("rate", "+25%"))) for i, _ in spoken}
 

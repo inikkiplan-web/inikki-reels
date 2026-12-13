@@ -381,6 +381,20 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
 
 
 # ---------------------------------------------------------------- one reel's voice
+class VoiceHold(RuntimeError):
+    """Our own voice could not say a reel and no other voice may (only_own): the reel is held, never posted in another voice."""
+
+
+def only_own():
+    """Harish, 13 Dec: "I cannot keep microsoft voice as back up". True: while his voice is the main voice, no other voice
+    speaks (config/voice-clone.yaml only_voice)."""
+    try:
+        from .voice_clone import CFG as _C
+    except ImportError:
+        from engine.voice_clone import CFG as _C
+    return bool(_C.get("enabled")) and bool(_C.get("only_voice"))
+
+
 def order(want=None, drive=None):
     """Which voice first, then the backups. `want` is a plan's or a series' own choice; else Harish's setting; else the file.
     Harish, 9 Dec: his own voice first, ElevenLabs then Microsoft as backups. Plans write "microsoft" to mean "a free voice";
@@ -388,6 +402,8 @@ def order(want=None, drive=None):
     lv = live(drive)
     main = str(lv.get("provider") or cfg().get("provider") or "elevenlabs").lower()
     first = str(want or main).lower()
+    if main == "clone" and only_own():  # Harish, 13 Dec: no backup voice at all; a reel his voice cannot say is held
+        return ["clone"]
     if main == "clone":                 # guardrail (Harish, 9 Dec): while his own voice is the main voice, no plan or series
         first = "clone"                 # picks another; the others speak only when his voice cannot (then an alert says so)
     first = first if first in PROVIDERS else (main if main in PROVIDERS else "elevenlabs")
@@ -485,13 +501,18 @@ def main_voice_missed_without_any(drive, reel_id, why):
 NAMES = {"clone": "Our own voice", "elevenlabs": "ElevenLabs", "microsoft": "The Microsoft voice"}
 
 
+def clone_plan(plan, drive=None):
+    """The reel's request for our own voice, with the Control Room's tone unless the plan chose one (also used by the
+    voice-ahead job, engine/voice_ahead.py, so the lines it makes ahead are the very lines the reel asks for)."""
+    t = str(live(drive).get("clone_tone") or "auto").lower()
+    return dict(plan, tone=plan.get("tone") or (t if t != "auto" else None))
+
+
 def clone_voice(plan, outdir, drive=None, reel_id=None):
     """Harish's own voice (engine/voice_clone.py). → the result, ok or not (its error says why in plain words)."""
     try:
         from . import voice_clone as VC
-        t = str(live(drive).get("clone_tone") or "auto").lower()
-        p = dict(plan, tone=plan.get("tone") or (t if t != "auto" else None))       # the Control Room's tone, unless the plan chose
-        r = VC.batch(p, outdir, drive, reel_id)
+        r = VC.batch(clone_plan(plan, drive), outdir, drive, reel_id)
     except Exception as ex:                                   # fail soft: the next voice speaks (CLAUDE.md rule 4)
         r = {"ok": False, "error": f"our cloned voice failed ({str(ex)[:120]})"}
     if r.get("ok"):
