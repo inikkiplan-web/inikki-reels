@@ -3,7 +3,7 @@
 One list of what wins and what loses on this page: hook types, formats, endings and topics.
 The Engine and the weekly review update the counts. The Script Writer and Series Maker read this
 list, never the raw data. Counts start from Harish's 11 sample reels and the page on 10 Nov 2026.
-Won = above the page median views for that week (week of 15 Nov: 599); lost = below. Week of 15 Nov is a small sample (8 reels). Week of 29 Nov: 35 reels, page median 197. Week to 1 Dec: 37 reels, page median 150 (only reels not counted before are added). Week to 6 Dec: 39 reels, page median 162 (5 Dec reels with numbers added).
+Won = above the page median views for that week (week of 15 Nov: 599); lost = below. Week of 15 Nov is a small sample (8 reels). Week of 29 Nov: 35 reels, page median 197. Week to 1 Dec: 37 reels, page median 150 (only reels not counted before are added). Week to 6 Dec: 39 reels, page median 162 (5 Dec reels with numbers added). Week to 13 Dec: 24 reels, page median 774 (19 breakdowns posted 7-13 Dec added).
 
 ## Hook types
 | Hook type | Example | Won | Lost | Note |
@@ -11,7 +11,7 @@ Won = above the page median views for that week (week of 15 Nov: 599); lost = be
 | Tanglish question about something felt but not noticed | "Phone-a thoda vidala. Yen?" | 0 | 0 | Breakdown house style |
 | Money or number in the hook | "Why did Suriya need ₹25,000?" | 1 | 0 | Feels concrete; "Suriya three ₹200 cr" 1704 views (2.8× median, wk 15 Nov) |
 | Contradiction in 4 words | "Vikram's breakthrough. No buyers." | 0 | 0 | Viral-story style |
-| Play-along challenge | "Guess the Tamil Movie #3" | 1 | 0 | 104K views, one data point |
+| Play-along challenge | "Guess the Tamil Movie #3" | 1 | 0 | 104K views, one data point; studied: Kadhai Club's guess the movie in 5 clues 3.5× their median (wk 13 Dec) |
 | Hidden detail in a cult film (studied) | "Vada Chennai detail you missed" | 0 | 0 | Expert FX: 405K, 5.9× their median; 4 of their top 5 (lab/study/patterns.md, 22 Nov) |
 | A director's own set story (studied) | "Rajkumar mimics Mammootty" | 0 | 0 | World Filmology: 15× their median; 2.1M on YouTube. Check in 2 sources, credit the interview |
 | A countable fact the viewer can check | "Face hidden for 12 shots" | 0 | 0 | Level Up: 1.7× their median |
@@ -21,6 +21,10 @@ Won = above the page median views for that week (week of 15 Nov: 599); lost = be
 | A prop or costume's secret life across films (studied) | "The wig in Kalakalappu was made for another film" | 0 | 0 | World Filmology: Sundar C on Amitabh Mama's wig, 1.0M on YouTube, 43 s (wk 1 Dec) |
 | A craft formula as numbered parts across famous Tamil films (studied) | "5 things every goosebump interval block has" | 0 | 0 | Kadhai Club: 1.6× their median, 91 s; Baashha, Vikram, Vada Chennai. A list is worth keeping: fits #38 (saves) (wk 6 Dec) |
 | A star's warm real-life moment, told slowly (studied) | "On a solo trip, a stranger sang to Manikandan in Tamil" | 0 | 0 | World Filmology: 3.2× their median, 66 s, 0.9 words a second; the star is in this week's news (Makkal Kaavalan) (wk 6 Dec) |
+| A funny true set story with a twist at the end (studied) | "Vijay's new Rolls-Royce, and the fans who saw only Sathish" | 0 | 0 | World Filmology: Sathish 2.3M, Napoleon's Panju Mittai dance 1.9M, Parthiban on V.K. Ramasamy 1.1M on YouTube (their median 1.0M). Told in our words, 2 sources, credit the interview (wk 13 Dec) |
+| A star on a newcomer who made it with no backing (studied) | "No background, no godfather: how Rishikanth made it" | 0 | 0 | World Filmology: Manikandan on Rishikanth 10.3× their Instagram median, 1.1M on YouTube (wk 13 Dec) |
+| The director on details he planned (studied) | "Every small thing in Dorothy was planned" | 0 | 0 | World Filmology: Karthik Subbaraj 1.5× their median. The shape for the hidden-detail test (#44) (wk 13 Dec) |
+| A numbered how-to over films (studied) | "5 things to steal for your treatment note" | 0 | 0 | Kadhai Club: 4.5× their median, 93 s; their best lesson yet (wk 13 Dec) |
 | The big number on screen by second 3 (updates) | "₹643 CR IN ONE YEAR" | 3 | 0 | Watch-through 40-44% against 16-19% for updates with no number (wk 1 Dec). Change #32 |
 
 ## Formats
@@ -28,7 +32,7 @@ Won = above the page median views for that week (week of 15 Nov: 599); lost = be
 | --- | --- | --- | --- |
 | Guess the Movie (3 clues, countdown, reveal) | 1 | 0 | Travels to non-followers |
 | Card breakdown with real clips | 1 | 0 | The page's identity; Kaithi 1237 views (2× median, wk 15 Nov) |
-| Breakdown of a loved Tamil film (wk 29 Nov to wk 6 Dec) | 7 | 2 | Virumaandi 2524, Maaveeran 1656, Master 1593, Viduthalai 1289, Jigarthanda 711, Asuran "the novel came first" 616 (3.8× median 162), Pariyerum Perumal 151; lost: Vikram Vedha 146 (1 day old), Visaranai "the lockup was real" 146 (1 day old) |
+| Breakdown of a loved Tamil film (wk 29 Nov to wk 13 Dec) | 19 | 9 | Wk 13 Dec (median 774): won Nayakan 1588, Vada Chennai "Dhanush was Rajan" 1535, Mr. Bhaarath 1407, Chandramukhi 1392, Kadaisi Vivasayi 1381, Train 1377, Mandela 1369, Scene 1349, Lubber Pandhu 1273, Baashha 1089, Love Bite 1047, Muthu 818; lost Thalapathi 730, Kaaka Muttai 690, NKPK 604, Moonwalk 451, Demonte Colony 265, Soorarai Pottru 256, Dhruva Natchathiram 198. Before: Virumaandi 2524, Maaveeran 1656, Master 1593, Viduthalai 1289, Jigarthanda 711, Asuran "the novel came first" 616 (3.8× median 162), Pariyerum Perumal 151; lost: Vikram Vedha 146 (1 day old), Visaranai "the lockup was real" 146 (1 day old) |
 | Breakdown of a Hollywood film (wk 29 Nov to wk 6 Dec) | 3 | 6 | Won: Taxi Driver 302 (08:31, 2× median), F1 231, Se7en 204. Lost: Prestige 124, Fallout 36, Shawshank 19, the bank stand-ins Memento 32, Parasite 26 (29 Nov), Endgame "Iron Man line" 63 (5 Dec). Changes #31, #33 |
 | News update (bulletin) | 2 | 2 | Won: Suriya ₹200 cr, OM trailer. Lost: Jail Mates teaser, Sathyavan Savithiri trailer (small films) |
 | Watch This Next (poster wall) | 0 | 1 | Courtroom dramas: 3 views, barely shown; too early to judge |
@@ -37,7 +41,8 @@ Won = above the page median views for that week (week of 15 Nov: 599); lost = be
 ## Endings
 | Ending | Won | Lost |
 | --- | --- | --- |
-| A recap card on the payoff screen, 3 words, film and year (change #38, testing from 7 Dec) | 0 | 0 |
+| A recap card on the payoff screen (#38): undone 13 Dec by the week table (#40) | - | - |
+| A relatable ending, about the viewer's own life (v3 label "relatable") | 5 | 0 | v3 score 56 against 39 on average, 47% watched (wk 13 Dec); the value layer's lesson line builds on it |
 | A question that asks nothing back ("Watching it in Tamil?") | 0 | 0 |
 | Retired 3 Dec, asks are not allowed (#39): "Send to that friend", "Got it at clue 1, 2 or 3? Comment." (won 1), "Know someone starting over?", the 1/2/3 choice (#30) | - | - |
 
@@ -56,7 +61,10 @@ Won = above the page median views for that week (week of 15 Nov: 599); lost = be
 | Pongal 2027 dates of big films (wk 29 Nov) | 2 | 0 | Vettuvam five languages 1262, Pocket Novel Pongal 1128 |
 | "Three films this Friday" lists (wk 1 Dec) | 0 | 2 | Friday three films 122 (79% skipped), breaking "Friday 4 Dec" 134 (75% skipped): no number, no star up front. Change #32 |
 | Hollywood news in an update (wk 1 Dec, wk 6 Dec) | 0 | 2 | Avengers: Doomsday presales 31 views, 86% skipped (08:30); Doomsday ₹79 Cr 127, 64% skipped (red) |
-| The real story or book behind a loved Tamil film (wk 6 Dec) | 1 | 1 | Asuran from the novel Vekkai 616 (shares 0.5%, green); Visaranai's real lockup 146 (1 day old). Soorarai Pottru "Army, not Air Force" posted 6 Dec |
+| The real story or book behind a loved Tamil film (wk 6 Dec to wk 13 Dec) | 1 | 4 | Asuran from the novel Vekkai 616 (shares 0.5%, green); lost: Visaranai's real lockup 146, NKPK "it really happened" 604, Demonte Colony "the street is real" 265, Soorarai Pottru ₹1 ticket 256 (wk 13 Dec, median 774). v3 score 30 against 39 |
+| A dated reason to watch today: release, trailer, OTT drop, birthday, anniversary (wk 13 Dec) | 6 | 2 | Won Mr. Bhaarath 1407, Chandramukhi (Rajini birthday) 1392, Train 1377, Mandela anniversary 1369, Scene on Netflix 1349, Love Bite trailer 1047; lost Moonwalk trailer 451, Dhruva Natchathiram "since 2017" 198 |
+| What almost was, or a behind-the-scenes fact (wk 13 Dec) | 4 | 1 | Nayakan real don 1588, Vada Chennai "Dhanush was Rajan" 1535, Baashha dropped scene 1089, Muthu found in Singapore 818; lost Thalapathi "Rajini was Karna" 730 |
+| A writing technique told on its own ("screenplay" topic, v3) | - | - | 15 reels: v3 score 27 against 39, 18% watched. Dropped (#43) |
 | Small film's trailer or release (wk 29 Nov) | 2 | 3 | All near the median, none big. Above: Hello Kadhal trailer week 285, Delivery Boy 269. Below: Hello Kadhal trailer 160, Mouna Mozhigal 163, Minnum Oar Iravu 147 |
 
 ## Borrowed ideas (from the inspiration inbox)

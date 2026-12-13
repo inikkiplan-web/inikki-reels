@@ -4,10 +4,10 @@ One page per series at most (AGENT.md 9.3). Rules that were old, replaced or con
 Harish's hard rules are never undone by numbers (AGENT.md 8.4). Soft rules are tests with an end date.
 
 ## What the numbers have shown (latest first, keep 4)
+- Week to 13 Dec (24 reels, middle reel 774 views): breakdowns lead (19 reels, middle 1,089; Nayakan 1,588, Vada Chennai "Dhanush was Rajan" 1,535) and people watch more of them (37.8% against 26.6%), but likes, saves and comments are red. Real-story reels lose (Soorarai Pottru ₹1 ticket 256, Demonte Colony 265). Updates fell to 4 reels, 179 in the middle. Followers flat at about 3,260.
 - Week to 6 Dec (39 reels, middle reel 162 views): breakdowns lead (middle 267; Asuran "the novel came first" 616) and are the only series people share (0.2%), but their saves fell to 0.2% against 0.5% (red, #38). Updates are skipped less (52.8% against 61.9%). Hollywood still loses (Endgame breakdown 63, Doomsday update 127); the 6th O.M box-office reel got 72. Followers flat at about 3,265 since 2 Dec.
 - Week to 1 Dec (37 reels, middle reel 150 views): updates that open on a big number keep 40-44% to the end; lists and promos with no number keep 16-19%. Hollywood bank stand-ins lose (Memento 32, Parasite 26); the 5th reel on one film's box office loses (O.M day 10, 62).
 - Since 24 Nov Instagram shows the page less to non-followers (10 reels carried film background music; about 1,000 views a reel fell to about 150). It lifts about 30 days after the last flagged reel: licensed music only (AGENT.md 5.4).
-- Over the month (to 1 Dec): film-breakdown's middle reel 1295 views, twice the page's 647. Reels around 20:00 get about 5× the views of reels around 21:00.
 
 ## Every series
 **The standard (AGENT.md 5.10):** worth it → script first → clear title screen → music from frame 1 that follows the story → lots of animation → the series' own look → length set by the content → honest facts, no spoilers. Ask before every reel: what will they learn, why stop, why now, who would they send it to?
@@ -27,8 +27,9 @@ Harish's hard rules are never undone by numbers (AGENT.md 8.4). Soft rules are t
 - Music follows the story (intrigue → tension → release) and changes on a beat at the turn.
 - **Hard rules (Harish):** #22 music clearly under the voice but present; the voice natural, paced, loud and clear · #25 several points allowed, each clear, worth it and in plain words; the hook says what the reel is about · #26 graphics drawn fresh for each reel, each screen shows exactly its line; a person gets a person-style visual (portrait card, name, role), never a grid or diagram for its own sake · #27 a real person behind a character is introduced by who they are ("Bommi is based on Bhargavi, Gopinath's wife") · #28 seamless loop: the last line runs straight into the hook, never ends on a dangling word · #29 no word said twice in a row; listen back and redo.
 - Retired 3 Dec (#30, the 1/2/3 choice on the last screen and in the first comment): Meta never recommends a reel that asks for a reply (no asks anywhere: #39 under every series).
-- Soft rule (#38, from 7 Dec, test on 1 breakdown in 5 until 10 reels, judged on save rate): the payoff screen carries a recap card, the named technique or real fact in 3 words or fewer with the film and year, big and still under the last spoken line; the line still runs straight into the hook (#28). Never a "save" ask.
-- Soft rule (#31, from 30 Nov, judged after 10 breakdowns): at least 4 of 5 breakdowns on Tamil films; Hollywood only when it is in this week's Tamil news. #33 (from 1 Dec): the bank follows it too, at least 3 of its 4 on Tamil films, and a failed breakdown is replaced by a Tamil one.
+- Undone 13 Dec by the week table (#40, #41): the recap card (#38) and "4 of 5 on Tamil films" (#31, #33). Tamil films still win on views: all 19 breakdowns this week were Tamil.
+- Rule (#43, from 14 Dec): no "screenplay" topics (a writing technique told on its own): 27 against 39 on average over 15 reels. Lead with a dated reason, a person, a detail or a fact. "Real story" is watched one more week.
+- v3 test (#44, from 14 Dec, 1 breakdown a day of 5, until 10 reels or 2 weeks): topic type "hidden_detail", one small detail inside a film people know; the plan sets v3.test "topic_type: hidden_detail" and still carries the value layer. Winning so far, keep when it fits: ending "relatable" (56 against 39, 5 reels), music "noir electronic" (57, 3 reels).
 - Avoid (#19): "whose eyes tell the story" angles with no fact the viewer can check on screen.
 
 ## movie-updates

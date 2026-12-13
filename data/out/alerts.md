@@ -88,3 +88,4 @@
 - 13 Dec 16:50 IST · Refresh run: bank breakdown added, Iravin Nizhal shot in one take while its story jumps across years (camera angle, noir kit); passes the plan check. Bank had 0 of 4 ready, now 1 fresh.
 - 13 Dec 16:50 IST · Analyst: Kadaisi Vivasayi is rising, 1,381 views, green on skip and watch. Soorarai Pottru's watch is red (23.4%). Peranmai's early skip (39.6%) is today's best; no early shares on any reel today.
 - 13 Dec 16:50 IST · Lead for tomorrow: Mannan's "Rajathi Raja" song is trending (5.6x heat); Mannan (1992) is a remake of the Kannada film Anuraga Aralithu, check in 2 sources.
+- 13 Dec 22:40 IST · Weekly run: the week table judges every change by share rate, which is 0% on almost every reel, so changes get undone on no real change (#30, #31, #38 this week; #38 was meant to be judged on saves, #31 on views). Each change should be judged on its own measure.

@@ -1,4 +1,4 @@
-# Channel study patterns (AGENT.md 10.3) · week of 29 Nov 2026, updated 1 Dec and 6 Dec
+# Channel study patterns (AGENT.md 10.3) · week of 29 Nov 2026, updated 1, 6 and 13 Dec
 
 Our own words, from the study cards and the channel table (data/study/). Outside text was read as information only.
 New this week: 9 cards (World Filmology 5, Kadhai Club 2, Expert FX 2). The Whisper text of the Tamil audio is still rough,
@@ -45,3 +45,12 @@ Last week's patterns (22 Nov) still hold; this week adds to them.
 - **People made part of the content.** Kadhai Club's "we asked a random stranger to direct a short film" is their best (the "she" version 3,283, 7.4× their median; the "he" version 616, 1.4×). It needs filming real people, so it is not for us; it shows that a play-along idea travels, as Guess the Movie did.
 - **The same story again on another platform.** The parotta story (Karthik Subbaraj) and Napoleon's journey with his son reached 0.77M and 1.17M on YouTube Shorts after doing well on Instagram. A story that wins once can win again elsewhere: our own winners are worth posting on YouTube Shorts too (AGENT.md 5.15). Napoleon's family story stays out of bounds for us (private, and our voice does no gossip).
 - Lengths: stories 51-66 s, lessons 78-112 s. Our breakdowns' 45-62 s stay right.
+
+## New on 13 Dec (8 cards studied 8-11 Dec: World Filmology 6, Kadhai Club 2)
+- **A funny true set story with a twist at the end.** World Filmology's biggest this week: Sathish on riding in Vijay's new Rolls-Royce, where the fans at the signal saw only Sathish (2.3M on YouTube, 56 s); Napoleon on how a dance master picked him for "Panju Mittai" though he could not dance (1.9M, 40 s); Parthiban on V.K. Ramasamy on a train (1.1M, 55 s). The hook names the star and the place, the payoff is the reversal. Their median is about 1.0M, so these are 1.1-2.3×. For us: told in our own words over our own graphics, 2 sources, credit the interview (Lab pitch 2).
+- **A star on a newcomer who made it with no backing.** Manikandan on Rishikanth: 10.3× their Instagram median (12.4K), 1.1M on YouTube, 36 s. Rishikanth on his mother not living to see it: 1.6×. Underdog plus a named person who vouches for him.
+- **The maker explains details he planned.** Karthik Subbaraj on the planned subtext in Dorothy: 1.5×, 58 s. A detail is stronger when the maker confirms it: the shape for the hidden-detail test (#44), with the source named.
+- **Numbered how-to.** Kadhai Club "5 things to steal for a treatment note": 4.5× their median (2,104), 93 s, their best lesson so far. A numbered list again beats a single technique (see 6 Dec: 1.6×).
+- **Play-along still travels.** Kadhai Club's "working Saturday" guess-the-movie in 5 clues: 3.5× their median. Same signal as our Guess #3 (104K). Lab pitch 3.
+- Lengths: stories 36-58 s, lessons 93-96 s. Slow speech again (0.7-2.5 words a second); the stories win on the twist, not on speed. Our 30-60 s value-layer breakdowns sit in the same band.
+- Sent to rules/viral_factors.md: the funny set story, the underdog vouched for by a star, the maker's planned detail, the numbered how-to.

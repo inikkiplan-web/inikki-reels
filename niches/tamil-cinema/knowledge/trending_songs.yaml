@@ -3,23 +3,22 @@
 # (only songs on Harish's approved list go on a reel, music.ig_audio.approved_only). The video file always keeps our own
 # free music. Organic posts only.
 # Format: - {song: "...", film: "...", why: "...", search: "words that find its official audio on YouTube"}
-# Week of 6 Dec 2026: one search (DT Next "Instagram Rewind 2026: 10 Tamil songs that ruled Reels", December; Spotify
-# "Instagram trending Tamil" playlists) plus this week's news watch (official uploads and their heat).
-# New: FA FA FA, Aasa Kooda (DT Next reels list); Mayile, Gujili Masthu (24 Dec releases, song race in the news);
-# Kolar (Mr. Bhaarath, out 11 Dec); Irul Enbathey Nijam (a dark song: no approved song fits suspense yet);
-# Kannan Varum Velai (an old Deepavali song back at 45x its usual pace: nostalgia, no approved song fits it yet).
-# Dropped this week (no fresh sign): Respectaa (Scene), God Mode (Karuppu), Adiye Sonali, Don'u Don'u Don'u.
-# God Mode stays on Harish's approved list; this file is only about what is trending.
+# Week of 13 Dec 2026: one search (DT Next "Instagram Rewind 2026: 10 Tamil songs that ruled Reels" and its December
+# trending-sounds note; Spotify "Trending Insta Reels 2026") plus this week's news watch (official uploads and their heat).
+# New: Unakke Nizhalaanen (Scene video song, 35x heat on 13 Dec); Rajathi Raja (Mannan, 4K re-upload, 6x);
+# Kaatu Puli (Peranmai, 8K re-upload, 5.4x): old songs re-uploaded in 4K/8K keep getting heat (Kannan Varum Velai last week).
+# Dropped this week (no fresh sign): Kombendhi (Scene's new video song took its place), Kolar (Mr. Bhaarath is out, no new
+# heat), Irul Enbathey Nijam (Demonte Colony 3 moved to Pongal, no new heat), Kannan Varum Velai.
+# Adiye Sonali showed up in the search again but undated, so it stays off.
 songs:
-  - {song: "Veezha Veera", film: "O.M: Operation Mole", why: "DT Next lists it among India's trending reels sounds in December; top of the Instagram-trending Tamil playlists; matched on Instagram", search: "Veezha Veera O.M Operation Mole official lyric video"}
+  - {song: "Veezha Veera", film: "O.M: Operation Mole", why: "DT Next lists it among India's trending reels sounds in December; still top of the Instagram-trending Tamil playlists", search: "Veezha Veera O.M Operation Mole official lyric video"}
   - {song: "FA FA FA", film: "O.M: Operation Mole", why: "on India's trending reels music list (DT Next, December); loud and playful, for box-office updates", search: "FA FA FA O.M Operation Mole Sai Abhyankkar official video song"}
-  - {song: "Kombendhi", film: "Scene", why: "still hot: 3.3 lakh views on the official short today, 8x its usual pace; Scene on Netflix since 4 Dec", search: "Kombendhi Scene Suriya Sushin Shyam official video song"}
-  - {song: "Aasa Kooda", film: "Sai Abhyankkar single", why: "about 18 lakh reels use it (DT Next); soft and catchy", search: "Aasa Kooda Sai Abhyankkar Sai Smriti official video"}
-  - {song: "Pavazha Malli", film: "Sai Abhyankkar single", why: "still on DT Next's reels list and the trending playlists; go-to for soft, romantic reels", search: "Pavazha Malli Sai Abhyankkar official video"}
-  - {song: "Raga of Revenge", film: "DC", why: "on DT Next's reels list for action and transition edits; strong for tense updates", search: "Raga of Revenge DC official audio"}
-  - {song: "Pesamale", film: "independent single (Siri Xander, Arra Aria Khayal)", why: "still on DT Next's reels list and the trending playlists; matched on Instagram", search: "Pesamale Siri Xander official song"}
-  - {song: "Mayile", film: "Moonwalk", why: "A.R. Rahman; 24.8 lakh views, 4.6x the usual pace (news watch, 6 Dec); film out 24 Dec", search: "Mayile Moonwalk Prabhudeva AR Rahman official video song"}
-  - {song: "Gujili Masthu", film: "Raawadi", why: "12.4 lakh views in its first days (news watch, 6 Dec); film out 24 Dec; playful", search: "Gujili Masthu Raawadi official video song"}
-  - {song: "Kolar", film: "Mr. Bhaarath", why: "Anirudh; lyric video out 6 Dec, 4.1 lakh views the same day; film out 11 Dec", search: "Kolar lyric video Mr Bhaarath Anirudh Think Music"}
-  - {song: "Irul Enbathey Nijam", film: "Demonte Colony 3", why: "Sam CS; 5.4 lakh views in hours, 249x the usual pace (news watch, 6 Dec); dark, for suspense", search: "Irul Enbathey Nijam lyrical video Demonte Colony 3 Sam CS"}
-  - {song: "Kannan Varum Velai", film: "Deepavali (2007)", why: "an old song re-released in 8K, 45x its usual pace (news watch, 6 Dec); warm nostalgia", search: "Kannan Varum Velai Deepavali Jayam Ravi Bhavana video song"}
+  - {song: "Pavazha Malli", film: "Sai Abhyankkar single", why: "named in DT Next's Instagram Rewind 2026 as a song that shaped Reels this year; go-to for soft, romantic reels", search: "Pavazha Malli Sai Abhyankkar official video"}
+  - {song: "Aasa Kooda", film: "Sai Abhyankkar single", why: "in DT Next's Instagram Rewind 2026 list; about 18 lakh reels use it; soft and catchy", search: "Aasa Kooda Sai Abhyankkar Sai Smriti official video"}
+  - {song: "Raga of Revenge", film: "DC", why: "in DT Next's Rewind list for action and transition edits; strong for tense updates", search: "Raga of Revenge DC official audio"}
+  - {song: "Pesamale", film: "independent single (Siri Xander, Arra Aria Khayal)", why: "in DT Next's Rewind list and the trending playlists; matched on Instagram", search: "Pesamale Siri Xander official song"}
+  - {song: "Unakke Nizhalaanen", film: "Scene", why: "video song out 13 Dec, 4.3 lakh views the same evening, 35x its usual pace (news watch); Scene is on Netflix; Sushin Shyam", search: "Unakke Nizhalaanen Scene Suriya Nazriya Sushin Shyam video song"}
+  - {song: "Mayile", film: "Moonwalk", why: "A.R. Rahman; 24.8 lakh views at 4.6x pace (6 Dec); film out 24 Dec, so it peaks this fortnight", search: "Mayile Moonwalk Prabhudeva AR Rahman official video song"}
+  - {song: "Gujili Masthu", film: "Raawadi", why: "12.4 lakh views in its first days (6 Dec); film out 24 Dec; playful", search: "Gujili Masthu Raawadi official video song"}
+  - {song: "Rajathi Raja", film: "Mannan (1992)", why: "4K re-upload on 13 Dec, 6x its usual pace (news watch); Ilaiyaraaja, Rajinikanth: nostalgia, and Rajini's birthday week", search: "Rajathi Raja Mannan Rajinikanth Ilaiyaraaja video song"}
+  - {song: "Kaatu Puli", film: "Peranmai (2009)", why: "8K re-upload on 13 Dec, 5.4x its usual pace (news watch); Vidyasagar; rousing, for strong payoffs", search: "Kaatu Puli Peranmai Jayam Ravi Vidyasagar video song"}
