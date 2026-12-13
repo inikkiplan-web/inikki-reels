@@ -257,6 +257,14 @@ def speed():
     return clamp(CFG.get("speed", 1.0))
 
 
+def breath():
+    """Seconds of extra pause after each line of a reel but the last, in our own voice (Harish, 13 Dec), 0 to 1.5."""
+    try:
+        return max(0.0, min(1.5, float(CFG.get("breath_s", 0) or 0)))
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def finish(raw, out, semitones):
     """One change, once: the clone's line trimmed at its edges, its pitch moved by resampling, its speed set to `speed`."""
     sr = int(CFG.get("sample_rate", 24000))

@@ -1,5 +1,13 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Our own voice slower and clearer: 1.05x and a breath between lines
+Boss: the speech and message are still too fast; compare with the Soorarai Pottru and Kaakka Muttai reels. Both were
+spoken by ElevenLabs (Ashwin) at about 12 letters a second (1.8 to 1.9 words a second). Our own voice at 1.15x, with
+the clone's lines trimmed tight and 0.4 s between lines, ran about 15 (2.2 to 2.3 words a second) on the 12 and 13 Dec
+reels. Now our voice speaks at 1.05x (inside the 1 to 1.25x rule) with 0.6 s more pause after each line but the last:
+about 12 letters a second, the same pace. ElevenLabs and Microsoft are unchanged. config/voice-clone.yaml (speed,
+breath_s), engine/voice_clone.py breath(), engine/render/audio.py; tests. AGENT.md 4.4.
+
 ## 13 Dec — More reels in Boss's own voice, and the voice samples job works again
 From 10 to 13 Dec, 10 of 23 reels went out in ElevenLabs' voice, each for the same reason: "our cloned voice took too
 long on this job". The free Space made only a few lines a run (often 6, then 2, then none), the rest went to the Make
