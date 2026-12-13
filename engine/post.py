@@ -363,6 +363,18 @@ def publish(drive, day, r, ctl, dry=False, forced=False):
         status.alert(drive, "The close-up check could not run", f"{r['reel_id']}: its cover picture could not be judged "
                      "(no face finder or no picture), so it posted unchecked.", "Posted as planned.",
                      "Nothing now; if this repeats, ask a Workshop chat to look at the close-up guard.", level="warn")
+    from . import logocheck                   # Boss, 12 Dec: no watermarked covers, bank reels included
+    try:
+        logo = logocheck.cover_logo(r, day.date)
+    except Exception as e:
+        logo = None
+        print(f"watermark guard: {r.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
+    if logo is True:
+        if not dry:
+            day.upsert(r["reel_id"], state="held", reason=LOGO_HELD)
+        status.alert(drive, "A reel with a logo on its cover was not posted", f"{r['reel_id']}: {LOGO_HELD}",
+                     "It was held; the next slot carries on.", "Nothing.", level="warn")
+        return False
     from .own_mix import guard
     r, why = guard(drive, day, r, ctl)
     if why:
@@ -536,8 +548,9 @@ def choose(day, bank, now, ctl, early_min=5):
         if now - dt.timedelta(hours=late) <= t <= now + dt.timedelta(minutes=early_min) and r.get("state") in ("ready", "held", "failed"):
             due.append(r)
     for r in sorted(due, key=lambda x: x["post_at"]):
-        if r.get("state") == "ready" and closeup_cover(r, day.date):     # Boss, 12 Dec: no close-up cover ever posts
-            day.upsert(r["reel_id"], state="held", reason=CLOSEUP_HELD)
+        why = r.get("state") == "ready" and cover_held(r, day.date)     # Boss, 12 Dec: no close-up or watermarked cover posts
+        if why:
+            day.upsert(r["reel_id"], state="held", reason=why)
             r = day.get(r["reel_id"])
         if r.get("state") == "ready" and unoriginal(r, day.date):     # the last check before posting (AGENT.md 5.10 #22)
             day.upsert(r["reel_id"], state="held", reason="Originality risk too high for today (AGENT.md 5.10 #22): a stand-in posts.")
@@ -606,16 +619,27 @@ CLOSEUP_HELD = ("Its cover is one film star's face filling the picture, the kind
                 "(Pudhupettai, 11 Dec). Held at posting time by the close-up guard; a stand-in takes the slot.")
 
 
+LOGO_HELD = ("Its cover picture carries a channel or studio logo (a watermark), which marks the frame as someone else's. "
+             "Held at posting time by the watermark guard; a stand-in takes the slot.")
+
+
+def cover_held(x, date=None):
+    """Why the reel about to post must not: its cover is a film close-up (engine/framecheck.py cover_closeup) or carries a
+    logo (engine/logocheck.py cover_logo); None when it may. Every reel goes through it: planned, bank, reserve, late,
+    and reels made before the guards (Boss, 12 Dec). Fail soft: None when the picture cannot be judged; publish() then
+    raises an alert."""
+    from . import framecheck, logocheck
+    for judge, why in ((framecheck.cover_closeup, CLOSEUP_HELD), (logocheck.cover_logo, LOGO_HELD)):
+        try:
+            if judge(x, date or today()) is True:
+                return why
+        except Exception as e:
+            print(f"cover check: {x.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
+    return None
+
+
 def closeup_cover(x, date=None):
-    """True when the reel about to post opens on a film close-up (engine/framecheck.py cover_closeup). Every reel goes
-    through it: planned, bank, reserve, late, and reels made before the guard (Boss, 12 Dec). Fail soft: False when the
-    picture cannot be judged; publish() then raises an alert."""
-    try:
-        from . import framecheck
-        return framecheck.cover_closeup(x, date or today()) is True
-    except Exception as e:
-        print(f"close-up guard: {x.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
-        return False
+    return cover_held(x, date) is not None
 
 
 def unoriginal(x, date=None):

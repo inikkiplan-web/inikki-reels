@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Watermark guard: no channel or studio logo on a picture we post
+Boss (12 Dec): no watermarked covers; then a task to put guardrails on trailer pictures with watermarks (blur them, skip
+them, or find a way to use them). Every breakdown picture is a frame of a YouTube upload, and the planner trimmed logos
+only when it noticed them. A logo stays in the same place on every frame while the film moves, so engine/logocheck.py
+lays the video's three frames (maxres1-3) over each other and keeps only the outlines found in all three. On 61 real
+breakdowns it found logos on 37 of 198 pictures: 36 real logos (Prime Video, Netflix, Ayngaran, Raj TV, Aditya, Noise
+and Grains) and one burned-in subtitle line. Choice: trim, not blur. At Make the picture is trimmed on the logo's side (40% of the width and 60% of
+the height kept, faces kept); else another clean picture; else the reel is held. Post judges every cover from 14 Dec,
+bank reels too (as drawn). Faint see-through text and designed thumbnails are not caught. config/engine.yaml
+picture_originality `watermark`, `logo_*`; engine/render.py, engine/post.py (cover_held); tests/test_logocheck.py.
+
 ## 13 Dec — Old bank reels may fill slots again
 Boss, the same afternoon: "Old bank reels is fine with eleven labs voice". post.own_voice_ok now lets older bank reels
 (no voice record) and ElevenLabs ones fill an empty slot; only a bank reel recorded in the Microsoft voice is kept out.

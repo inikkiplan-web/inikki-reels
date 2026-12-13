@@ -490,3 +490,8 @@ picture_originality:            # Boss, 11 Dec: Pudhupettai (and Padayappa on 10
   series: [film-breakdown, trailer-breakdown]
   closeup_h: 0.6                # one main face at least this part of the picture's height is a close-up
   closeup_screens_max: 1        # a close-up shows sharp on at most this many screens, and never on the title screen (the cover)
+  watermark: crop               # a channel or studio logo on a picture (engine/logocheck.py): trim it off, else another picture,
+                                # else hold the reel; "off" stops the guard. Never blurred (Boss, 12 Dec: no watermarked covers)
+  logo_since: "2026-12-14"      # Make fixes reels for this day on; Post judges every cover posting from this day, bank included
+  logo_keep_w: 0.4              # a trim keeps at least this part of the picture's width (the tall reel shows about a third)
+  logo_keep_h: 0.6              # and of its height (height is what keeps the tall reel sharp)
