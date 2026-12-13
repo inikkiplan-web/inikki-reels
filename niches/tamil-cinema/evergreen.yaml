@@ -1,0 +1,425 @@
+# Evergreen breakdowns (Boss, 13 Dec): "bend what breakdown is ... with already existing information", and "as wide
+# and broad as possible, as many formats as possible ... in context and relevance to today's date, news, cine events ...
+# keep ideating and expanding ... something unique each and every single time".
+# When no fresh topic reaches the Gold score (AGENT.md 5.18), the Plan run runs `python -m engine.evergreen`: it pairs
+# these formats with today's scout topics and today's date (calendar), drops any film or format used too recently, and
+# prints the best pitches. A pitch tied to a dated topic also earns the Gold score's "now" points. Every day the Plan run
+# adds new ideas below (ideas_per_day) and may invent a new format (new_formats); the Weekly run keeps what scored.
+# Each format names the motion-library graphic that carries its payoff (templates/stage/library.json). Facts still need
+# two sources each (5.10); a format is a shape, never a fact. "any" fits a day with no dated topic.
+formats:
+  family_tree:
+    what: 'Who is related to whom: a royal house, a gang, a family saga.'
+    graphic: family_tree
+    hook: The whole {film} family in 30 seconds.
+    payoff: The one person whose choice changed everything.
+    fits:
+    - anniversary
+    - round_year
+    - re_release
+    - sequel_news
+    - new_release
+    - any
+  character_web:
+    what: Who stands with whom, who betrays whom, drawn as one web.
+    graphic: family_tree
+    hook: Every side in {film}, on one screen.
+    payoff: The one who switched sides.
+    fits:
+    - ott_drop
+    - new_release
+    - anniversary
+    - trending_again
+    - any
+  one_actor_many_faces:
+    what: One actor's roles across the years, as a timeline.
+    graphic: year_scrub
+    hook: '{star} played the same kind of role {n} different ways.'
+    payoff: The pattern behind the choices.
+    fits:
+    - birthday
+    - new_release
+    - award
+    - any
+  career_firsts:
+    what: 'An actor''s or director''s firsts: first film, first hit, first award, first double role.'
+    graphic: stat_grid
+    hook: '{star}''s firsts, in 30 seconds.'
+    payoff: The first nobody remembers.
+    fits:
+    - birthday
+    - round_year
+    - award
+  duo_map:
+    what: 'An actor and director pair (or actor and composer): every film together, and what each one changed.'
+    graphic: rank_list
+    hook: '{a} and {b} made {n} films together.'
+    payoff: The film that made the pair.
+    fits:
+    - birthday
+    - new_release
+    - new_trailer
+    - sequel_news
+    - any
+  debut_then_now:
+    what: Where a star started, and where they stand now.
+    graphic: then_now
+    hook: '{star}''s first film looked like this.'
+    payoff: What stayed the same.
+    fits:
+    - birthday
+    - round_year
+    - award
+  voice_behind:
+    what: 'The people we hear but never see: dubbing artists, singers, the voice of a famous character.'
+    graphic: cast_lineup
+    hook: You've heard this voice in {n} films.
+    payoff: The face behind the voice.
+    fits:
+    - birthday
+    - new_release
+    - any
+  almost_cast:
+    what: Who almost played the role, and why it changed (only with two sources).
+    graphic: twist_flip
+    hook: '{film} almost had a different hero.'
+    payoff: Why the switch made the film.
+    fits:
+    - anniversary
+    - round_year
+    - casting
+    - re_release
+    - any
+  real_vs_reel:
+    what: What really happened next to what the film showed, three or four points.
+    graphic: spec_compare
+    hook: '{film} changed one thing about the real story.'
+    payoff: The one change, and why the film needed it.
+    fits:
+    - new_release
+    - ott_drop
+    - anniversary
+    - news
+    - any
+  history_behind:
+    what: 'The real history under a period film: who, when, where.'
+    graphic: year_scrub
+    hook: The real history behind {film}, in 4 dates.
+    payoff: Where the film and history split.
+    fits:
+    - new_release
+    - re_release
+    - anniversary
+    - round_year
+    - independence_day
+    - any
+  source_story:
+    what: 'Where the story came from: a novel, a play, a news story, an older film.'
+    graphic: twist_flip
+    hook: '{film} started as a {source}.'
+    payoff: What the film kept, and what it dropped.
+    fits:
+    - new_release
+    - anniversary
+    - sequel_news
+    - any
+  remake_tree:
+    what: One story remade across languages, as a tree of versions.
+    graphic: family_tree
+    hook: '{film} has been made {n} times.'
+    payoff: The version that did it best, by the numbers.
+    fits:
+    - new_release
+    - re_release
+    - news
+    - any
+  title_meaning:
+    what: What the title really means, and how the film earns it.
+    graphic: redacted
+    hook: Most people miss what {film} means.
+    payoff: The scene where the title pays off.
+    fits:
+    - new_trailer
+    - new_release
+    - ott_drop
+    - any
+  line_origin:
+    what: 'A famous dialogue: who said it, in which scene, and why it stuck.'
+    graphic: line_highlight
+    hook: Everyone quotes this line. Few know the scene.
+    payoff: What the line really answers.
+    fits:
+    - birthday
+    - anniversary
+    - trending_again
+    - any
+  timeline_untangled:
+    what: A non-linear film put back in order.
+    graphic: year_scrub
+    hook: '{film} in the order it really happened.'
+    payoff: The scene that changes once you see the order.
+    fits:
+    - ott_drop
+    - re_release
+    - anniversary
+    - any
+  symbol_tracker:
+    what: One object or colour that keeps coming back in a film, and what it tracks.
+    graphic: checklist
+    hook: Watch for this {object} in {film}.
+    payoff: The last time it appears.
+    fits:
+    - ott_drop
+    - new_release
+    - anniversary
+    - any
+  mythology_parallel:
+    what: 'An epic hiding inside a film (Ramayana, Mahabharata, Silappathikaram): who maps to whom.'
+    graphic: family_tree
+    hook: '{film} is secretly the {epic}.'
+    payoff: The one character who breaks the pattern.
+    fits:
+    - anniversary
+    - re_release
+    - new_release
+    - festival
+    - any
+  sequel_watchlist:
+    what: What to remember before the sequel or the next film in a universe.
+    graphic: checklist
+    hook: Watch {n} things before {sequel}.
+    payoff: The one scene the sequel will answer.
+    fits:
+    - sequel_news
+    - new_trailer
+    - new_release
+  universe_map:
+    what: 'How a shared film universe joins up: who crosses into which film.'
+    graphic: map_route
+    hook: Every {universe} film, joined in one map.
+    payoff: The character who links them all.
+    fits:
+    - sequel_news
+    - new_trailer
+    - new_release
+    - any
+  director_signature:
+    what: A checklist of one director's habits, shown in their films.
+    graphic: checklist
+    hook: Every {director} film has these {n} things.
+    payoff: The habit nobody notices.
+    fits:
+    - birthday
+    - new_release
+    - new_trailer
+    - any
+  composer_motif:
+    what: How a composer marks a hero or a place, drawn as a pattern across films (no copied audio).
+    graphic: bar_compare
+    hook: '{composer} hides the same idea in {n} films.'
+    payoff: Where you heard it first.
+    fits:
+    - birthday
+    - new_release
+    - award
+    - any
+  location_map:
+    what: 'Where a film was shot: real places on a map, and what each stood in for.'
+    graphic: map_route
+    hook: '{film} was shot in {n} places you can visit.'
+    payoff: The set that was never a real place.
+    fits:
+    - new_release
+    - ott_drop
+    - summer_holidays
+    - any
+  set_secrets:
+    what: How one set or prop was built, and the trick behind it.
+    graphic: spotlight_reveal
+    hook: This {film} set was not what it looks like.
+    payoff: How they did it.
+    fits:
+    - new_release
+    - ott_drop
+    - anniversary
+    - any
+  by_the_numbers:
+    what: 'The film in numbers: shooting days, crowd size, cuts, songs, budget only with sources.'
+    graphic: stat_grid
+    hook: '{film} by the numbers.'
+    payoff: The number that explains the film.
+    fits:
+    - new_release
+    - anniversary
+    - round_year
+    - box_office
+    - any
+  colour_code:
+    what: The colours a film uses for each world or person.
+    graphic: bar_compare
+    hook: '{film} tells you who to trust with colour.'
+    payoff: The scene where the colours swap.
+    fits:
+    - ott_drop
+    - new_trailer
+    - any
+  record_ladder:
+    what: 'A ranked list with numbers: biggest openings, longest runs, most remade.'
+    graphic: rank_list
+    hook: Number one on this list surprised me.
+    payoff: The surprise at the top.
+    fits:
+    - box_office
+    - new_release
+    - birthday
+    - year_end
+    - any
+  year_in_review:
+    what: The year in Tamil cinema in five films or five moments.
+    graphic: rank_list
+    hook: '{year} in Tamil cinema, in 5 films.'
+    payoff: The film that will last.
+    fits:
+    - year_end
+    - new_year
+  decade_map:
+    what: How one kind of film changed decade by decade.
+    graphic: year_scrub
+    hook: How the Tamil {genre} changed in {n} years.
+    payoff: Where it is heading now.
+    fits:
+    - round_year
+    - new_release
+    - any
+  box_office_race:
+    what: Two or three films released together, and how each ran.
+    graphic: bar_compare
+    hook: '{a} and {b} opened the same week. One won.'
+    payoff: Why it won.
+    fits:
+    - box_office
+    - festival
+    - new_release
+    - anniversary
+  festival_films:
+    what: Films set during a festival, and what the festival does in the story.
+    graphic: rank_list
+    hook: '{n} Tamil films where {festival} changes everything.'
+    payoff: The scene that feels most like home.
+    fits:
+    - festival
+    - pongal
+    - tamil_new_year
+    - christmas
+    - new_year
+  dialect_map:
+    what: 'Where a film''s slang comes from: Madurai, Kongu, Chennai, Nellai, Jaffna.'
+    graphic: map_route
+    hook: Where {film}'s dialogue really comes from.
+    payoff: The word only that town uses.
+    fits:
+    - new_release
+    - ott_drop
+    - any
+  food_in_film:
+    what: 'Food scenes that tell the story: who eats with whom, and what it means.'
+    graphic: checklist
+    hook: Watch what they eat in {film}.
+    payoff: The meal that ends the story.
+    fits:
+    - festival
+    - pongal
+    - new_release
+    - any
+  then_now_place:
+    what: A place in a film, then and now.
+    graphic: then_now
+    hook: '{film}''s {place} looks like this today.'
+    payoff: What changed, and what it means.
+    fits:
+    - anniversary
+    - round_year
+    - re_release
+    - any
+  watch_order:
+    what: A franchise or a director's films in the best order to watch them.
+    graphic: checklist
+    hook: The right order to watch {series}.
+    payoff: The one most people skip.
+    fits:
+    - sequel_news
+    - new_release
+    - holiday
+    - year_end
+    - summer_holidays
+  if_you_liked:
+    what: Three older films that share what made today's new release work.
+    graphic: rank_list
+    hook: Liked {film}? Watch these 3 next.
+    payoff: The one that did it first.
+    fits:
+    - new_release
+    - ott_drop
+    - trending_again
+  scene_map:
+    what: 'A famous scene drawn as a map: where everyone stands and why.'
+    graphic: map_route
+    hook: Look where everyone stands in this scene.
+    payoff: The placement that tells the story.
+    fits:
+    - anniversary
+    - trending_again
+    - re_release
+    - any
+calendar:
+  01-01: new_year
+  01-14: pongal
+  01-15: pongal
+  01-26: republic_day
+  02-14: valentines
+  04-14: tamil_new_year
+  05-01: may_day
+  08-15: independence_day
+  10-02: gandhi_jayanti
+  11-14: childrens_day
+  12-25: christmas
+  ranges:
+  - from: 12-15
+    to: 12-31
+    tag: year_end
+  - from: 04-15
+    to: 05-31
+    tag: summer_holidays
+  - from: 12-20
+    to: 01-02
+    tag: holiday
+queue:
+- film: Ponniyin Selvan
+  format: family_tree
+  angle: The prince who gave away the throne, waited 14 years, then built the Big Temple.
+  sample: plans/reference/evergreen-ponniyin-selvan-family.json
+- film: Vikram
+  format: universe_map
+  angle: How Kaithi, Vikram and Leo join up.
+- film: Soorarai Pottru
+  format: real_vs_reel
+  angle: What the film changed about the real airline story.
+- film: Vada Chennai
+  format: character_web
+  angle: Who stands with whom in Vada Chennai, and who switches sides.
+- film: Nayakan
+  format: scene_map
+  angle: The famous 'why' scene, drawn as a map.
+ideas: []
+new_formats: {}
+rules:
+  format_gap_days: 7
+  film_gap_days: 21
+  max_pitches: 10
+  per_topic: 2
+  ideas_per_day: 3
+
+# Films most of our audience knows (engine/gold.py reads these with mainstream.yaml and scout.json).
+known_films: [Ponniyin Selvan, Ponniyin Selvan I, Ponniyin Selvan II, Vikram, Kaithi, Leo, Soorarai Pottru,
+  Vada Chennai, Nayakan, Thevar Magan, Baahubali, Jai Bhim, 96, Vinnaithaandi Varuvaayaa, Alaipayuthey, Asuran,
+  Kaaka Muttai, Madras, Enthiran, Petta, Jailer, Master]

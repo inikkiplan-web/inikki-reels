@@ -555,6 +555,10 @@ def choose(day, bank, now, ctl, early_min=5):
         if r.get("state") == "ready" and unoriginal(r, day.date):     # the last check before posting (AGENT.md 5.10 #22)
             day.upsert(r["reel_id"], state="held", reason="Originality risk too high for today (AGENT.md 5.10 #22): a stand-in posts.")
             r = day.get(r["reel_id"])
+        low = r.get("state") == "ready" and below_floor(r, day.date)     # Boss, 13 Dec: nothing under the gold floor posts (AGENT.md 5.18)
+        if low:
+            day.upsert(r["reel_id"], state="held", reason=low)
+            r = day.get(r["reel_id"])
         if r.get("state") == "ready":
             return r
         kind, sub = pick_filler(day, bank, r.get("slot"), skip=(r["reel_id"],), series=r.get("series"), now=now, for_id=r["reel_id"])
@@ -662,6 +666,25 @@ def unoriginal(x, date=None):
         return True
 
 
+def below_floor(x, date=None):
+    """Boss, 13 Dec ("only posts reels above 70 mark"; AGENT.md 5.18): a breakdown, planned, reserve or bank, posts only
+    when its plan's Gold score, marked as if planned today, is at least the floor (config/gold.yaml). Returns the reason
+    it is held, or "" to let it post. A reel whose plan file is not here is left to the originality rule (unseen is held
+    there already)."""
+    rid = str(x.get("reel_id") or "")
+    f = next((g for g in (ROOT / "plans" / "bank" / f"{rid}.json", ROOT / "plans" / rid[:10] / f"{rid}.json") if g.exists()), None)
+    if f is None:
+        return ""
+    try:
+        from . import gold
+        p = json.loads(f.read_text(encoding="utf-8"))
+        rid2 = str(date or today()) + str(p.get("id") or rid)[10:]
+        ok, mark = gold.floor_ok({**p, "id": rid2})
+    except Exception:   # noqa: BLE001  fail soft: the score is a bar, a broken read never stops the day
+        return ""
+    return "" if ok else f"Gold score {mark}/100 is under the floor of {gold.cfg().get('floor', 70)} (AGENT.md 5.18): a stronger reel takes the slot."
+
+
 def stale_bank(x, date=None):
     """A bank reel made before the stay-green rules (Harish, 3 Dec: YouTube thumbnails, "send this", "comment 1, 2 or 3")
     never posts: its plan is checked as if planned today (plancheck.check_stay_green). Fail soft: a reel with no plan
@@ -711,20 +734,21 @@ def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
                 late = not x.get("reserve") and x.get("post_at") and dt.datetime.fromisoformat(x["post_at"]) < now - dt.timedelta(hours=3)
             except ValueError:
                 late = False
-            if late and not closeup_cover(x, day.date) and not unoriginal(x, day.date):
+            if late and not closeup_cover(x, day.date) and not unoriginal(x, day.date) and not below_floor(x, day.date):
                 fresh.append(x)
     fresh.sort(key=lambda x: (x.get("series") != series, x.get("post_at") or ""))
     if fresh:
         return "fresh", fresh[0]
     from .own_mix import can_fix                       # Harish, 10 Dec: a stand-in reel posts only with our own ElevenLabs music
     reserves = [x for x in ready if x.get("reserve") and can_fix(dict(x, was_reserve=True)) and not closeup_cover(x, day.date)
-                and not unoriginal(x, day.date)]
+                and not unoriginal(x, day.date) and not below_floor(x, day.date)]
     mine = next((x for x in reserves if x.get("for_slot") in (t, for_id)), None) or \
         next((x for x in reserves if x.get("series") == series or not series), None)     # slot's series unknown: any reserve (made today)
     if mine:
         return "reserve", mine
     b = next((x for x in bank.reels("ready") if x.get("drive_reel") and x["reel_id"] not in skip and long_enough(x) and not repeat(x)
-              and not stale_bank(x, day.date) and can_fix(dict(x, from_bank=True)) and own_voice_ok(x)), None)
+              and not stale_bank(x, day.date) and can_fix(dict(x, from_bank=True)) and own_voice_ok(x)
+              and not below_floor(x, day.date)), None)
     if b:
         return "bank", b
     return ("reserve", reserves[0]) if reserves else (None, None)

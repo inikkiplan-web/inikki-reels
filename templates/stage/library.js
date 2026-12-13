@@ -1022,5 +1022,78 @@ export function makeLibrary(K) {
           flash(ctx, lt, cs[cur], { alpha: .2, d: .18, color: '#E5484D' }); }
       };
     },
+
+    // ============ CAST: who is related to whom ============
+    // a family tree (Boss, 13 Dec: "a family tree diagram of how the family works"): people as cards in up to three rows
+    // (generations), drawn in as the voice names them; lines grow between them (child, married, rival); one person is
+    // crowned at the payoff. Up to 7 people, at most 3 to a row, so every name stays big.
+    family_tree(env, s, i, T) {
+      const ps = (s.people || []).slice(0, 7), ids = ps.map((x, k) => String(x.id || k));
+      const cs = ps.map((x, k) => at(env, i, T, x.cue, .3 + k * .7));
+      const gens = [...new Set(ps.map(x => clamp(Math.round(Number(x.gen) || 0), 0, 2)))].sort();
+      const rows = gens.map(g => ps.map((x, k) => k).filter(k => clamp(Math.round(Number(ps[k].gen) || 0), 0, 2) === g).slice(0, 3));
+      const top = s.heading ? 470 : 420, rh = rows.length > 2 ? 220 : 260, gap = rows.length > 2 ? 50 : 120;
+      const y0 = top + (BOTTOM - 60 - top - (rows.length * rh + (rows.length - 1) * gap)) / 2 + rh / 2;
+      const pos = {};
+      rows.forEach((row, r) => row.forEach((k, j) => {
+        const n = row.length, w = n === 1 ? 520 : n === 2 ? 410 : 290, span = n * w + (n - 1) * 24;
+        pos[k] = { x: CX - span / 2 + w / 2 + j * (w + 24), y: y0 + r * (rh + gap), w, h: rh };
+      }));
+      const byId = id => ids.indexOf(String(id));
+      const links = (s.links || []).map(l => ({ ...l, a: byId(l.from), b: byId(l.to) })).filter(l => l.a >= 0 && l.b >= 0 && pos[l.a] && pos[l.b]);
+      const lc = links.map(l => l.cue ? at(env, i, T, l.cue, Math.max(cs[l.a], cs[l.b])) : Math.max(cs[l.a], cs[l.b]) + .15);
+      const F = s.focus || {}, fk = byId(F.id), fc = fk >= 0 ? at(env, i, T, F.cue, cs[fk] + 1) : Infinity;
+      return (ctx, lt, t) => {
+        K.stage(env, ctx, t); fade(1); const L = Lk(env, s);
+        heading(env, ctx, L, s.heading, lt, CX, MAXW);
+        const lineCol = L.fin === 'bold' ? INK : L.fin === 'print' ? PINK : L.A;
+        // the lines first, under the cards
+        links.forEach((l, j) => {
+          const p = ep(lt, lc[j], lc[j] + .7, E.inOutCubic); if (p <= 0) return;
+          const A = pos[l.a], B = pos[l.b], type = l.type || 'child';
+          ctx.save(); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+          ctx.strokeStyle = type === 'rival' ? '#E5484D' : lineCol; ctx.lineWidth = L.fin === 'line' ? 4 : 6;
+          if (type === 'rival') ctx.setLineDash([18, 14]);
+          if (L.fin === 'glass' || L.fin === 'line') { ctx.shadowColor = type === 'rival' ? '#E5484D' : L.A; ctx.shadowBlur = 18; }
+          let pts;
+          if (type === 'child') {                     // down from the parent, across, down into the child
+            const ya = A.y + A.h / 2, yb = B.y - B.h / 2, ym = (ya + yb) / 2;
+            pts = [[A.x, ya], [A.x, ym], [B.x, ym], [B.x, yb]];
+          } else if (Math.abs(A.y - B.y) < 2) {      // the same row: side to side
+            const dir = B.x > A.x ? 1 : -1; pts = [[A.x + dir * A.w / 2, A.y], [B.x - dir * B.w / 2, B.y]];
+          } else {                                    // another row: a straight line between the card edges
+            const dir = B.y > A.y ? 1 : -1; pts = [[A.x, A.y + dir * A.h / 2], [B.x, B.y - dir * B.h / 2]];
+          }
+          const seg = pts.slice(1).map((q, k) => Math.hypot(q[0] - pts[k][0], q[1] - pts[k][1])), tot = seg.reduce((a, b) => a + b, 0);
+          let left = tot * p; ctx.beginPath(); ctx.moveTo(...pts[0]);
+          for (let k = 0; k < seg.length && left > 0; k++) { const r = Math.min(1, left / seg[k]); ctx.lineTo(lerp(pts[k][0], pts[k + 1][0], r), lerp(pts[k][1], pts[k + 1][1], r)); left -= seg[k]; }
+          ctx.stroke(); ctx.setLineDash([]); ctx.shadowBlur = 0;
+          const mid = [(pts[0][0] + pts[pts.length - 1][0]) / 2, (pts[0][1] + pts[pts.length - 1][1]) / 2], q = ep(lt, lc[j] + .5, lc[j] + .8, E.outBack);
+          if (q > 0 && type === 'married') heart(ctx, mid[0], mid[1] + 6, 30 * q, L.fin === 'bold' ? INK : '#E5484D');
+          if (q > 0 && type === 'rival') cross(ctx, mid[0], mid[1], 34, q, '#E5484D', 8);
+          ctx.restore();
+        });
+        // the people
+        const cur = cs.reduce((a, c, j) => (lt >= c ? j : a), -1);
+        ps.forEach((x, k) => {
+          const P = pos[k]; if (!P) return;
+          const d = lt - cs[k], crowned = k === fk && lt >= fc;
+          card(ctx, L, P.x, P.y + drift(lt, k * 1.1) * .4, P.w, P.h, d, { hi: crowned || (k === cur && fk < 0), alt: Number(x.gen) % 2 === 1 }, () => {
+            const r = 38, py = -P.h / 2 + 20 + r;
+            portrait(env, ctx, L, env.img[x.image], x.name, 0, py, r, { fx: x.fx, fy: x.fy, zoom: x.zoom });
+            const nm = String(x.name || '').toUpperCase(), w2 = words2(env, ctx, nm, L.name[0], L.name[1], P.w - 36, 42, 24, L.name[2]);
+            const ny = py + r + 10 + w2.size * .8;
+            w2.lines.forEach((ln, j) => txt(ctx, ln, 0, ny + j * w2.size * 1.02, f(L, 'name', w2.size, L.ink)));
+            if (x.role) { const rr = String(x.role).toUpperCase(), rs = fitSize(env, ctx, rr, L.lab[0], L.lab[1], P.w - 40, 24, 16, L.lab[2]);
+              txt(ctx, rr, 0, P.h / 2 - 14, f(L, 'lab', rs, L.fin === 'bold' ? rgba(INK, .7) : L.fin === 'print' ? 'rgba(23,19,14,.62)' : L.A, { alpha: ep(d, .25, .55) })); }
+          });
+          if (crowned) { const q = ep(lt, fc, fc + .45, E.outBack); crown(ctx, P.x, P.y - P.h / 2 - 34 - 10 * (1 - q), 38 * q, L.fin === 'bold' ? INK : '#F5C451');
+            ring(ctx, P.x, P.y, lt - fc, { color: L.A, r0: 40, r1: 260, w: 7, d: .6 }); }
+        });
+        if (fk >= 0 && F.label && lt >= fc) { const P = pos[fk], lab = String(F.label).toUpperCase(), y = Math.min(BOTTOM - 10, P.y + P.h / 2 + 50);
+          pill(ctx, lab, inX(ctx, lab, P.x, y, 34), y, lt - fc - .2, { size: 34, color: L.fin === 'bold' ? INK : '#fff', bg: L.fin === 'bold' ? L.A : '#0b0d12', border: L.A });
+          flash(ctx, lt, fc, { alpha: .18, d: .2, color: L.A }); }
+      };
+    },
   };
 }

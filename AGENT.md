@@ -627,6 +627,63 @@ seconds watched, share watched, saves and shares per 1,000 reached, follows per 
 layer stays or goes. Worked example (forecast, plain code): Arikomban as posted, 29 s, 30% watched
 (about 8.7 s); in the new shape, 44 s, 25% (about 11 s); error ±5 points.
 
+### 5.18 Gold score: only breakdowns that score 80 or more are made and posted (Boss, 13 Dec; from 14 Dec)
+**Why.** Boss: "each and every single reel goes out above the 80 mark ... all of them are gold reel standard", and what to
+do when a topic is weak: bend what a breakdown is, with what we already know about past films (a Ponniyin Selvan family
+tree). Until now the "mark" was the planner's own 8-line grade (`virality.total_100`, skill `score-reel`), and on 40
+measured breakdowns it did not track results (r 0.13 with the after-post score, engine/bdscore.py; -0.14 with views).
+A grade the writer gives himself can always say 80. So the gold mark is worked out by code from the plan.
+
+**What the evidence says (our page, 40 measured breakdowns, 14 Nov to 12 Dec; research).**
+| Finding | Evidence |
+| --- | --- |
+| A dated reason to watch today wins | release, OTT drop, birthday, anniversary, trailer or trend topics averaged 54.5 measured against 38.7 for the rest (r 0.53, 11 of 40) |
+| What people watch through matters | our retention forecast (5.16) tracks the measured score at r 0.41; longer reels scored lower (r -0.38) |
+| Sends and saves are the gap | Mosseri, 19 May 2024: "more important than watch time or like and comment counts is send rates"; Socialinsider, Oct 2025 to Mar 2026, 21.3M posts: reels median share rate 0.10%, save rate 0.04%. Our payoff part (shares, saves, follows per 1,000 reached) is near 0 on almost every December reel |
+| A screen worth keeping gets saved | carousels, the post people keep, have the highest save rate (Socialinsider); Berger and Milkman 2012: useful content is shared more |
+| What worked for us | hooks with a contrast or a number, a reveal at the end, an ending about the viewer's own life; screenplay and real-story topics, late slots and the paper design did worst |
+
+**The score (`engine/gold.py`, settings `config/gold.yaml`), out of 100.**
+1. Stop (25): a dated reason to watch today, within 14 days (10); a film our audience knows (8); a hook of 9 words or
+   fewer that names the film, in a style that works for us (7).
+2. Hold (30): the retention forecast against the bar for the reel's length (5.16): 15 at the bar, 30 at 8 points above.
+3. Keep (30): one screen worth a screenshot, with 4 or more items (a family tree, ranked list, timeline, map) (10); one
+   line a viewer repeats to a friend, `gold.tell`, 20 words or fewer with a name or a number (8); an ending about the
+   viewer's own life (6); our own research with dates (6).
+4. Trust (15): 2 or more sources and every screen sourced (5); our own angle (5); one hero visual drawn for the film (5).
+Back-test on the 40 measured breakdowns: the gold score ranks them at r 0.40, three times the old grade (0.13). It is a
+guide, not a promise: the slot, the cover and the day move results too. The Weekly run re-checks it (`python -m engine.gold
+--backtest`) and the weights change only on Boss's word.
+
+**The gate and the loop.** A breakdown dated 14 Dec or later under 80 is refused by the plan check (Make holds it and
+a reserve fills, as before). The Plan run scores before it saves (`python -m engine.gold <plan>`), then:
+1. Rewrite the weakest part, from the fixes it prints. Up to 2 rewrites.
+2. Still under 80: drop the topic and take the next one from the scout.
+3. No fresh topic reaches 80: build an evergreen breakdown, a film everyone knows bent into a format people save,
+   picked for today (below). Example: `plans/reference/evergreen-ponniyin-selvan-family.json`
+   (75, 76, then 80 after two rewrites). The motion library draws the family tree (`family_tree`).
+**Evergreen, picked for the day (Boss, 13 Dec: "as wide and broad as possible ... in context and relevance to today's
+date, news, cine events ... keep ideating and expanding ... something unique each and every single time").**
+`niches/tamil-cinema/evergreen.yaml` holds 36 formats in five families: people (family tree, character web, one actor's
+many faces, firsts, actor-director pairs, the voice behind, who almost played it), story (real against reel, the history
+behind, where the story came from, remakes as a tree, what the title means, where a famous line comes from, a timeline
+put in order, a symbol that keeps coming back, an epic hidden inside, what to know before the sequel, a universe map),
+craft (a director's habits, a composer's pattern, where it was shot, a set's secret, the film in numbers, its colours),
+numbers (a record ladder, the year in five films, a genre decade by decade, a box-office race) and culture (festival
+films, where the slang comes from, food scenes, a place then and now, the order to watch, three films if you liked
+today's). Each format says which days it fits: a scout topic type (birthday, release, OTT drop, anniversary, festival,
+box office ...), a calendar moment (Pongal, Tamil New Year, Christmas, the last two weeks of the year ...) or any day.
+`python -m engine.evergreen` pairs the formats with today's scout topics and calendar, drops a format used in the last
+7 days, a film used in the last 21, and any film and format pair ever planned, and prints up to 10 pitches, at most two
+per topic so the list stays wide. A pitch tied to a dated topic carries its `gold.now`. The plan records
+`gold.evergreen` (the format), so tomorrow's list knows. Every Plan run also writes 3 new ideas into `ideas` (date, film,
+format, angle, which topic or date led to it), drawn from today's news and from what we have posted, and may invent one
+new format in `new_formats` (what, graphic, hook, payoff, fits). The Weekly run keeps a new format that scored and drops
+one that did not.
+
+At post time a breakdown under 70 never goes out, bank and reserve reels included (`engine/post.py` below_floor): an
+empty slot is better than a weak reel. In the value-layer test (5.17) an evergreen reel still carries the value form.
+
 ## 6. Series system
 
 ### 6.1 What a series is

@@ -1,0 +1,44 @@
+# The Gold score (Boss, 13 Dec; AGENT.md 5.18, engine/gold.py). Plain code, no AI cost.
+# Every breakdown plan gets a mark out of 100 BEFORE it is made, in four parts that follow what people do with a reel:
+# stop (do they stop scrolling?), hold (do they stay?), keep (do they save, send or follow?) and trust (is it true and ours?).
+# Boss: "each and every single reel goes out above the 80 mark ... gold reel standard".
+since: "2026-12-14"          # plans dated from here must reach `gate`
+series: [film-breakdown, trailer-breakdown]
+gate: 80                     # a plan takes a slot only at 80 or more (the plan check refuses less; Make holds it)
+floor: 70                    # nothing posts under 70, ever: bank reels and reserves included (post.py)
+rewrites: 2                  # the Plan run rewrites the weakest part up to 2 times, then changes the topic, then uses evergreen
+
+parts: {stop: 25, hold: 30, keep: 30, trust: 15}
+
+stop:                        # will people stop scrolling? (our data: a dated reason on a known film = +16 on the measured score)
+  now: 10                    # a dated reason to watch today: a release, OTT drop, birthday, anniversary, round year, trailer, trending
+  now_window_days: [-14, 7]  # the reason's date may be up to 14 days before the plan's day and 7 after
+  now_types: [new_release, ott_drop, birthday, anniversary, round_year, new_trailer, trending_again, re_release, sequel_news, news]
+  known: 8                   # a film most of our audience has seen or heard of
+  known_trailer_views: 1000000   # or an official video of the film with this many views (asset "views")
+  hook: 7                    # first spoken line short (3), the cover names the film (2), a hook style that works for us (2)
+  hook_words: 9
+  good_hooks: [contrast, number, real_person, myth_bust]
+
+hold:                        # will they stay? the retention forecast (engine/retention.py), against the bar for its length
+  points_at_bar: 15          # a forecast right on the bar earns half
+  full_above_bar: 0.08       # 8 points of share watched over the bar earns all 30
+  zero_below_bar: 0.08       # 8 points under it earns none
+
+keep:                        # will they save, send or follow? Our weakest part: payoff (shares, saves, follows) is near 0 on most reels
+  keepable: 10               # a screen people would screenshot: a family tree, a map, a ranked list, a timeline ...
+  keepable_kinds: [family_tree, rank_list, stat_grid, timeline, year_scrub, map_route, cast_lineup, web, then_now,
+                   checklist, spec_compare, bar_compare, source, board, chain]
+  keepable_items: 4          # full marks when it carries at least this many items (people, years, places, steps)
+  tell: 8                    # the one line a viewer repeats to a friend: gold.tell, 20 words or fewer, with a name or number
+  tell_words: 20
+  ending: 6                  # an ending about the viewer's own life (ending_type relatable or lesson, or v3.value.lesson)
+  good_endings: [relatable, lesson, reveal_line]
+  research: 6                # our own research: context and history (v3.value), or 3 dated facts in the voice
+
+trust:                       # is it true and is it ours? (Instagram's originality test, AGENT.md 5.10 #11)
+  sources: 5                 # 2 or more sources, and every screen but the end names one
+  original: 5                # originality.story rare 5, known 3, everywhere 0; or our own analysis in lead.analysis
+  hero: 5                    # one visual idea drawn for this film (v3.signature) carried by an illustrated or library graphic
+
+evergreen: niches/tamil-cinema/evergreen.yaml   # formats that need no news: used when no fresh topic reaches the gate

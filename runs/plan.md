@@ -52,6 +52,7 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
 - **Value layer test, 14-20 Dec (Boss, 13 Dec):** all five breakdowns add our own research and end on one
   lesson for life. Read AGENT.md 5.17 and copy plans/reference/breakdown-value-arikomban.json.
+- **Gold 80+ (14 Dec on):** `python -m engine.gold <plan>`; under 80, 5.18's loop; `python -m engine.evergreen`; 3 new ideas daily.
 
 ## The work
 Wear the hats in order (the cards in `team/`): Researcher → Script Writer → Content Specialist → Marketing Expert →

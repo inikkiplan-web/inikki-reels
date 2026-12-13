@@ -42,4 +42,4 @@ unique_design: { since: "2026-11-15", window: 3, shape_window: 10, kits: [spotli
 graphics: [scene, detail, board, track, layers, chain, quote, source, versus, timeline, standoff, pins, cards, web, moral, loop, technique, meter]   # first the ones drawn for the film; the stock ones cool down
 graphics_cooldown: { meter: 10, timeline: 1, versus: 1, cards: 1, pins: 1, moral: 1, web: 1, loop: 1, standoff: 1, technique: 1 }   # AGENT.md 5.8
 one_point: { since: "2026-11-23", point_words: 25, min_sources: 2 }   # AGENT.md 5.7: one point, facts line by line
-hero_kinds: [scene, detail, board, track, layers, climb]
+hero_kinds: [scene, detail, board, track, layers, climb, family_tree]

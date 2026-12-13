@@ -1,0 +1,345 @@
+"""The Gold score (Boss, 13 Dec; AGENT.md 5.18). Plain code, no AI cost.
+
+A breakdown plan gets a mark out of 100 before it is made, in four parts that follow what a viewer does:
+  stop  25  will they stop scrolling?   a dated reason today, a film they know, a short hook that names it
+  hold  30  will they stay?             the retention forecast (engine/retention.py) against the bar for its length
+  keep  30  will they save, send, follow?   a screen worth a screenshot, one line to repeat, an ending about their life,
+                                        our own research
+  trust 15  is it true and is it ours?  sources on every screen, our own angle, one visual idea drawn for this film
+A plan takes a slot only at `gate` (80); nothing posts under `floor` (70). The mark is checked by code from what is in
+the plan, so it cannot be talked up; the self-graded "virality" lines stay in the plan as notes only (they bunched at
+61-76 and did not track results: r 0.13 on 35 measured breakdowns). The Weekly run back-tests it against the measured
+breakdown score (engine/bdscore.py) and shows how well it ranks reels, so it is never trusted more than it has earned.
+
+    python -m engine.gold plans/2026-12-14/*.json     the mark, its parts and what to fix first
+    python -m engine.gold --backtest                  the mark against what our posted breakdowns really did"""
+import datetime as dt
+import json
+import re
+import statistics
+import sys
+from pathlib import Path
+
+from .settings import ROOT, load_yaml
+
+CFG_PATH = "config/gold.yaml"
+ITEM_KEYS = ("people", "events", "stops", "items", "nodes", "steps", "clues", "rows", "bars", "stats", "links", "layers",
+             "lanes", "pins", "cards")
+
+
+def cfg():
+    return load_yaml(CFG_PATH) or {}
+
+
+def _words(t):
+    return [w for w in re.split(r"\s+", str(t or "").strip()) if w]
+
+
+def _rid(plan):
+    return str(plan.get("id") or plan.get("reel_id") or "")
+
+
+def _day(plan):
+    try:
+        return dt.date.fromisoformat(_rid(plan)[:10])
+    except ValueError:
+        return None
+
+
+def applies(plan, C=None):
+    """Breakdown plans dated from `since`, not references or dropped plans."""
+    C = C or cfg()
+    return plan.get("series") in (C.get("series") or []) and _rid(plan)[:10] >= str(C.get("since", "9999")) \
+        and not plan.get("reference") and not plan.get("dropped")
+
+
+def _known_films():
+    """Films most of our audience knows: the scout's cult list, the mainstream list and the film bank's names."""
+    names = set()
+    try:
+        sc = json.loads((ROOT / "data" / "out" / "scout.json").read_text(encoding="utf-8"))
+        names |= {k.lower() for k in (sc.get("wiki_titles") or {})}
+    except (OSError, ValueError):
+        pass
+    for rel in ("niches/tamil-cinema/knowledge/mainstream.yaml", "niches/tamil-cinema/evergreen.yaml"):
+        y = load_yaml(rel) if (ROOT / rel).exists() else {}
+        for key in ("films", "known_films", "mainstream"):
+            for x in y.get(key) or []:
+                names.add(str(x.get("film") if isinstance(x, dict) else x).lower())
+    return {n for n in names if n and n != "none"}
+
+
+def _film(plan):
+    lead = plan.get("lead") or {}
+    g = plan.get("gold") or {}
+    return str(g.get("film") or lead.get("film") or (plan.get("screens") or [{}])[0].get("film") or "").strip()
+
+
+# ---------------------------------------------------------------- the four parts
+def part_stop(plan, C, known=None):
+    S = C.get("stop") or {}
+    pts, why, fix = 0.0, [], []
+    g, lead, v3 = plan.get("gold") or {}, plan.get("lead") or {}, plan.get("v3") or {}
+    lab = v3.get("labels") or {}
+    # a dated reason to watch today
+    now = g.get("now") if isinstance(g.get("now"), dict) else None
+    day = _day(plan)
+    ok_now = False
+    if now and now.get("type") in (S.get("now_types") or []):
+        try:
+            on = dt.date.fromisoformat(str(now.get("on"))[:10])
+            lo, hi = S.get("now_window_days") or [-14, 7]
+            ok_now = day is None or lo <= (on - day).days <= hi    # a round year counts on its own date, like the rest
+        except ValueError:
+            ok_now = False
+    elif not now and lab.get("topic_type") in (S.get("now_types") or []) and lead.get("why_now"):
+        ok_now = True                                         # older plans: the label and the why-now line
+    if ok_now:
+        pts += S.get("now", 10)
+        why.append("a dated reason to watch today")
+    else:
+        fix.append("Give it a dated reason to watch today (gold.now: a release, OTT drop, birthday, anniversary, round year, "
+                   "trailer or trend from the scout, within 14 days)")
+    # a film people know
+    film = _film(plan).lower()
+    known = _known_films() if known is None else known
+    views = max([int(a.get("views") or 0) for a in (plan.get("assets") or {}).values() if isinstance(a, dict)] or [0])
+    if film and (film in known or any(film == k.split(" (")[0] for k in known)) or g.get("known") is True and views >= int(S.get("known_trailer_views", 10 ** 6)):
+        pts += S.get("known", 8)
+        why.append("a film our audience knows")
+    elif views >= int(S.get("known_trailer_views", 10 ** 6)):
+        pts += S.get("known", 8)
+        why.append(f"a film people know ({views:,} views on its official video)")
+    else:
+        pts += S.get("known", 8) * .25
+        fix.append("Pick a film most of our audience knows (on the scout's list, or an official video over 1M views)")
+    # the hook: short, names the film, a style that works for us
+    first = next((s for s in plan.get("screens") or [] if isinstance(s, dict) and (s.get("voice_tg") or s.get("voice"))), {})
+    n = len(_words(first.get("voice_tg") or first.get("voice")))
+    h = 0.0
+    if 0 < n <= int(S.get("hook_words", 9)):
+        h += 3
+    else:
+        fix.append(f"Say the hook in {S.get('hook_words', 9)} words or fewer (it has {n})")
+    cover = str((plan.get("package") or {}).get("cover") or "")
+    if film and film.split()[0].lower() in cover.lower():
+        h += 2
+    if lab.get("hook_style") in (S.get("good_hooks") or []):
+        h += 2
+    pts += min(h, S.get("hook", 7))
+    return round(pts, 1), why, fix
+
+
+def part_hold(plan, C):
+    from . import retention
+    H = C.get("hold") or {}
+    full = (C.get("parts") or {}).get("hold", 30)
+    try:
+        fc = retention.forecast(plan, retention.cfg())
+    except Exception as e:   # noqa: BLE001  a plan the forecast cannot read earns nothing here
+        return 0.0, [], [f"The retention forecast could not read the plan ({e})"]
+    bar = retention.bar_for(fc["length"], retention.cfg())
+    d = fc["share"] - bar
+    mid = float(H.get("points_at_bar", full / 2))
+    if d >= 0:
+        pts = mid + (full - mid) * min(1.0, d / float(H.get("full_above_bar", .08)))
+    else:
+        pts = max(0.0, mid * (1 + d / float(H.get("zero_below_bar", .08))))
+    why = [f"forecast {fc['share'] * 100:.0f}% watched at {fc['length']:.0f} s (bar {bar * 100:.0f}%)"]
+    fix = [] if pts >= full - .5 else [f"Raise the forecast to {(bar + float(H.get('full_above_bar', .08))) * 100:.0f}%: "
+                                         + "; ".join(fc.get("fixes", [])[:3])]
+    return round(pts, 1), why, fix
+
+
+def _items(s):
+    for k in ITEM_KEYS:
+        if isinstance(s.get(k), list):
+            return len(s[k])
+    if s.get("left") and s.get("right"):
+        return 2
+    return 0
+
+
+def part_keep(plan, C):
+    K = C.get("keep") or {}
+    pts, why, fix = 0.0, [], []
+    g, v3, lead = plan.get("gold") or {}, plan.get("v3") or {}, plan.get("lead") or {}
+    screens = [s for s in plan.get("screens") or [] if isinstance(s, dict)]
+    # a screen worth a screenshot
+    keep = [s for s in screens if s.get("kind") in (K.get("keepable_kinds") or [])]
+    best = max([_items(s) for s in keep] or [0])
+    if keep and best >= int(K.get("keepable_items", 4)):
+        pts += K.get("keepable", 10)
+        why.append(f"a screen worth saving ({keep[0]['kind']}, {best} items)")
+    elif keep:
+        pts += K.get("keepable", 10) * .6
+        fix.append(f"Make the {keep[0]['kind']} screen carry {K.get('keepable_items', 4)} or more items, so it is worth a screenshot")
+    else:
+        fix.append("Add one screen people would screenshot: a family tree, a map, a ranked list or a timeline of the facts")
+    # one line to repeat
+    tell = g.get("tell") or lead.get("point")
+    tw = len(_words(tell))
+    if tell and tw <= int(K.get("tell_words", 20)) + (0 if g.get("tell") else 5) and re.search(r"[0-9]|[A-Z][a-z]", str(tell)):
+        pts += K.get("tell", 8)
+        why.append("one line a viewer can repeat")
+    else:
+        fix.append(f"Write gold.tell: the one line a viewer repeats to a friend, {K.get('tell_words', 20)} words or fewer, with a name or a number")
+    # an ending about their own life
+    lab = v3.get("labels") or {}
+    if lab.get("ending_type") in (K.get("good_endings") or []) or (v3.get("value") or {}).get("lesson"):
+        pts += K.get("ending", 6)
+        why.append("an ending about the viewer's own life")
+    else:
+        fix.append("End on the viewer's own life (ending_type relatable, or the value layer's lesson)")
+    # our own research
+    val = v3.get("value") or {}
+    years = set(re.findall(r"\b(1[89]\d\d|20\d\d)\b", " ".join(str(s.get("voice_tg") or s.get("voice") or "") for s in screens)))
+    if (val.get("context") and val.get("history")) or len(years) >= 3:
+        pts += K.get("research", 6)
+        why.append("our own research (context and history)")
+    elif val or years:
+        pts += K.get("research", 6) * .5
+        fix.append("Add context and history with dates (v3.value), so the reel teaches something beyond the film")
+    else:
+        fix.append("Add our own research: context and history with dates (v3.value)")
+    return round(pts, 1), why, fix
+
+
+HERO = {"scene", "board", "climb", "track", "layers", "detail", "family_tree", "web", "map_route", "year_scrub", "chain"}
+
+
+def part_trust(plan, C):
+    T = C.get("trust") or {}
+    pts, why, fix = 0.0, [], []
+    lead, v3 = plan.get("lead") or {}, plan.get("v3") or {}
+    screens = [s for s in plan.get("screens") or [] if isinstance(s, dict)]
+    body = [s for s in screens if s.get("kind") not in ("end",)]
+    srcs = lead.get("sources") or []
+    unsourced = [i for i, s in enumerate(body, 1) if s.get("src") in (None, "", [])]
+    if len(srcs) >= 2 and not unsourced:
+        pts += T.get("sources", 5)
+        why.append(f"{len(srcs)} sources, every screen sourced")
+    elif len(srcs) >= 2:
+        pts += T.get("sources", 5) * .6
+        fix.append(f"Name a source on screens {', '.join(map(str, unsourced[:4]))}")
+    else:
+        fix.append("Use 2 or more sources (lead.sources)")
+    story = ((plan.get("originality") or {}).get("story") or "").lower()
+    if story == "rare" or lead.get("analysis"):
+        pts += T.get("original", 5)
+        why.append("our own angle")
+    elif story == "known":
+        pts += T.get("original", 5) * .6
+        fix.append("Find the angle few pages have told (originality.story rare), or add our own analysis")
+    else:
+        fix.append("Our own angle: a story few pages have told, or our own analysis (lead.analysis)")
+    if v3.get("signature") and any(s.get("kind") in HERO for s in screens):
+        pts += T.get("hero", 5)
+        why.append("a visual idea drawn for this film")
+    else:
+        fix.append("Carry the reel on one visual idea drawn for this film (v3.signature and a scene or illustrated graphic)")
+    return round(pts, 1), why, fix
+
+
+def score(plan, C=None, known=None):
+    """{"total", "parts": {stop, hold, keep, trust}, "max", "why", "fixes" (weakest part first), "verdict"}."""
+    C = C or cfg()
+    P = C.get("parts") or {"stop": 25, "hold": 30, "keep": 30, "trust": 15}
+    got = {"stop": part_stop(plan, C, known), "hold": part_hold(plan, C), "keep": part_keep(plan, C), "trust": part_trust(plan, C)}
+    parts = {k: min(float(P[k]), v[0]) for k, v in got.items()}
+    total = round(sum(parts.values()))
+    short = sorted(P, key=lambda k: parts[k] - P[k])          # the part furthest from full first
+    fixes = [f for k in short for f in got[k][2]]
+    gate, floor = int(C.get("gate", 80)), int(C.get("floor", 70))
+    verdict = "gold" if total >= gate else "rewrite" if total >= floor else "change the topic"
+    return {"total": total, "parts": {k: round(v) for k, v in parts.items()}, "max": P, "why": [w for k in P for w in got[k][1]],
+            "fixes": fixes[:5], "weakest": short[0], "verdict": verdict}
+
+
+def gate(plan, C=None):
+    """The plan check's refusal (engine/plancheck.py): a breakdown dated from `since` under the gate. Returns (E, W)."""
+    C = C or cfg()
+    if not applies(plan, C):
+        return [], []
+    r = score(plan, C)
+    line = (f"Gold score {r['total']}/100 (stop {r['parts']['stop']}/{r['max']['stop']}, hold {r['parts']['hold']}/{r['max']['hold']}, "
+            f"keep {r['parts']['keep']}/{r['max']['keep']}, trust {r['parts']['trust']}/{r['max']['trust']})")
+    if r["total"] < int(C.get("gate", 80)):
+        return [f"{line} is under {C.get('gate', 80)} (AGENT.md 5.18). Rewrite the {r['weakest']} part first: "
+                + "; ".join(r["fixes"][:3]) + "."], []
+    return [], [line + "."]
+
+
+def floor_ok(plan, C=None):
+    """Post time (engine/post.py): may this plan's reel go out? (ok, mark). Only breakdowns are marked; under `floor` never posts."""
+    C = C or cfg()
+    if plan.get("series") not in (C.get("series") or []) or plan.get("reference"):
+        return True, None
+    r = score(plan, C)
+    return r["total"] >= int(C.get("floor", 70)), r["total"]
+
+
+# ---------------------------------------------------------------- the back-test (Weekly run)
+def backtest():
+    """The mark against the measured breakdown score on every posted breakdown we have the plan for."""
+    from . import retention
+    res = json.loads((ROOT / "data" / "out" / "breakdowns.json").read_text(encoding="utf-8"))
+    P = retention.plan_paths()
+    C, known, rows = cfg(), _known_films(), []
+    for r in res.get("reels") or []:
+        p = P.get(r["reel_id"])
+        if not p:
+            continue
+        try:
+            plan = json.loads(Path(p).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        g = score(plan, C, known)
+        vir = (plan.get("virality") or {}).get("total_100")
+        rows.append({"reel_id": r["reel_id"], "gold": g["total"], "parts": g["parts"], "measured": r["score"], "views": r["views"],
+                     "share": r["share"], "self_grade": vir, "slot": str(r.get("posted", ""))[11:16]})
+
+    def corr(a, b):
+        if len(a) < 3 or statistics.pstdev(a) == 0 or statistics.pstdev(b) == 0:
+            return None
+        ma, mb = statistics.mean(a), statistics.mean(b)
+        return round(sum((x - ma) * (y - mb) for x, y in zip(a, b)) / (len(a) * statistics.pstdev(a) * statistics.pstdev(b)), 2)
+    g = [x["gold"] for x in rows]
+    m = [x["measured"] for x in rows]
+    sv = [(x["self_grade"], x["measured"]) for x in rows if x["self_grade"]]
+    top = sorted(rows, key=lambda x: -x["measured"])
+    q = max(1, len(rows) // 4)
+    out = {"n": len(rows), "r_gold": corr(g, m), "r_self_grade": corr([a for a, _ in sv], [b for _, b in sv]) if sv else None,
+           "gold_top_quarter": round(statistics.mean(x["gold"] for x in top[:q]), 1) if rows else None,
+           "gold_bottom_quarter": round(statistics.mean(x["gold"] for x in top[-q:]), 1) if rows else None,
+           "measured_if_gold_70": round(statistics.mean([x["measured"] for x in rows if x["gold"] >= 70] or [0]), 1),
+           "measured_if_under_70": round(statistics.mean([x["measured"] for x in rows if x["gold"] < 70] or [0]), 1),
+           "n_gold_70": sum(1 for x in rows if x["gold"] >= 70), "rows": rows}
+    return out
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "--backtest":
+        b = backtest()
+        print(f"Gold score back-test on {b['n']} measured breakdowns: ranks them r {b['r_gold']} "
+              f"(the self-graded virality lines: r {b['r_self_grade']}).")
+        print(f"  measured score when gold >= 70: {b['measured_if_gold_70']} ({b['n_gold_70']} reels); under 70: {b['measured_if_under_70']}")
+        print(f"  gold of our best quarter: {b['gold_top_quarter']}; of our worst quarter: {b['gold_bottom_quarter']}")
+        for x in sorted(b["rows"], key=lambda x: -x["gold"])[:40]:
+            print(f"  gold {x['gold']:>3}  measured {x['measured']:>3}  self {x['self_grade'] or '-':>3}  {x['slot']}  {x['reel_id']}")
+        return 0
+    C, known = cfg(), _known_films()
+    for f in argv:
+        plan = json.loads(Path(f).read_text(encoding="utf-8"))
+        r = score(plan, C, known)
+        P = r["max"]
+        print(f"{r['total']:>3}/100  {r['verdict'].upper():<16} {Path(f).name}")
+        print("       " + "  ".join(f"{k} {r['parts'][k]}/{P[k]}" for k in P))
+        for w in r["fixes"][:3]:
+            print("       fix: " + w)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
