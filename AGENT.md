@@ -589,6 +589,42 @@ follows). The slot label is the real posting hour.
 
 ---
 
+### 5.17 Value layer: our own research and a lesson for life (Boss, 13 Dec; a test from 14 to 20 Dec)
+**Why.** Boss: give each breakdown more value from our own research (context, history), then something relevant to the
+viewer's own life, so the reel is more original and worth watching to the end. Today's Arikomban reel is the example.
+
+**What the evidence says.**
+| Finding | Evidence |
+| --- | --- |
+| Instagram counts seconds watched, not only the share | Mosseri, Feb 2025: ranking weighs "not only the percentage of a video that was watched, but also the number of seconds"; 10 s on a 60 s reel counts as 10 s on a 10 s reel |
+| Over 90 s hurts reach | Instagram's creator team, May 2024: "Reels that are longer than 90 seconds can hurt distribution" |
+| Our longer daylight breakdowns held people longer and were saved far more | daylight slots only (21 breakdowns, 14 Nov to 12 Dec): over 45 s (6 reels) median 13.4 s watched, 1,483 views, 43 shares and 89 saves in all; under 30 s (12 reels) 8.1 s, 1,352 views, 21 shares, 15 saves. A small sample, and the long ones were November reels in the older style |
+| Curiosity works as an expected reward, and it helps memory | Kang et al. 2009: curious people paid more to see the answer and remembered surprising answers better a week later |
+| An unanswered question does not by itself stick in memory | Ghibellini and Meier 2025, a meta-analysis: "no memory advantage for unfinished tasks" (the Zeigarnik effect). So we never leave a question open: every loop we open, we close |
+| Useful and awe-inspiring content is shared more | Berger and Milkman 2012, "What makes online content viral" |
+
+**The shape (the Plan run copies `plans/reference/breakdown-value-arikomban.json`).**
+1. Hook (by second 3): a thing everyone knows, and the open question.
+2. The film fact (the breakdown, as before).
+3. A second question, opened before the first is answered (a re-hook at about a quarter of the reel).
+4. Context and history: 2-3 screens, each with a date, number or place, each fact in 2 sources (5.10 #8).
+5. The payoff, late (55-92%), which answers both questions.
+6. The end card says the lesson in 6 words or fewer: drawn from the facts, about the viewer's own life, never a sermon
+   and never an ask. Nothing after the payoff but the end card (5.16 rule 6).
+
+**Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (11:00 and 15:30, both
+in daylight; 08:30, 12:30 and 18:00 stay plain so the test has a fair pair), 30-60 s, at most 8 spoken screens. Our
+own voice makes about one line in 3 minutes when the free Space is busy (13 Dec Make job), so 8 lines fit its 35-minute
+cap and two such reels a day fit the 150-minute job; rendering is not a limit (a 26 s reel drew in 51 s). The plan check
+refuses a plan in a test slot without `v3.value` (context, history, lesson), without the label story_shape
+`value_layer`, with more than 8 spoken screens, or with an end-card line over 6 words (`engine/retention.py`
+`value_form`; test `tests/test_value_layer.py`). Every other rule (originality, faces, the forecast's bar) is unchanged.
+
+**How it is judged (Weekly run, 21 Dec).** Value reels against the plain daylight breakdowns of the same week: average
+seconds watched, share watched, saves and shares per 1,000 reached, follows per 1,000 reached. Boss decides whether the
+layer stays, grows to more slots, or goes. Worked example (forecast, plain code): Arikomban as posted, 29 s, 30% watched
+(about 8.7 s); in the new shape, 44 s, 25% (about 11 s); error ±5 points.
+
 ## 6. Series system
 
 ### 6.1 What a series is

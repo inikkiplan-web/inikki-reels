@@ -30,6 +30,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   it was). From the score table: keep what wins, drop what loses, and pick **one** new thing to try on about 1 reel in 5
   (`v3.test` names the one variable) for the coming week; write it as a numbered change in `rules/changes.md`. A change
   becomes a rule only after 10 reels or 2 weeks, and is undone if its results fall 20%. Fewer than 3 reels: too early.
+- Value layer test (AGENT.md 5.17, until 20 Dec): put its reels (story_shape `value_layer`) next to the plain daylight
+  breakdowns of the week in the report: seconds watched, share watched, saves, shares and follows per 1,000 reached.
 - Advisor (skill `advisor-voice`): the weekly report (AGENT.md 16.5, one screen) to `data/out/weekly_report.md`.
 
 ## Always

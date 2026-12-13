@@ -1,5 +1,18 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Value layer: our own research and a lesson for life, a 7-day test (14 to 20 Dec)
+Boss: give each breakdown extra value from our own research (context and history), then something for the viewer's own
+life; look into open and closed loops, the voice and longer reels, and whether people would watch. Findings: Instagram
+weighs seconds watched as well as the share (Mosseri, Feb 2025) and says over 90 s hurts reach (May 2024); in our
+daylight slots the breakdowns over 45 s kept a median 13.4 s watched against 8.1 s under 30 s, with far more saves
+(6 reels against 12, a small sample). An open question helps only while it is open: every loop is closed. Our own voice
+makes about a line in 3 minutes when the free Space is busy, so a value reel keeps to 8 spoken screens; rendering is no
+limit. Now the 11:00 and 15:30 breakdowns carry the layer for 7 days (hook, film fact, a second question, 2-3 screens of
+history with sources, the payoff, the lesson in 6 words on the end card), 30-60 s; the other three stay plain, and the
+Weekly run compares them. niches/tamil-cinema/series/film-breakdown/series.yaml `v3.value_layer`, engine/retention.py
+value_form(), runs/plan.md, runs/weekly.md, plans/reference/breakdown-value-arikomban.json; tests/test_value_layer.py.
+AGENT.md 5.17.
+
 ## 13 Dec — The end card lands in full and holds to the last frame
 Boss: "The reels in the end always cut really fast and don't wait to show the last frame". A breakdown's last screen
 lasted only its last words plus the plan's tail (0.25 s), about 1.3 to 1.7 s, and the loop fade (19 Nov) covered its last
