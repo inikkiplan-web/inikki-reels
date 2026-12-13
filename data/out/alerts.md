@@ -85,3 +85,6 @@
 - 12 Dec 17:00 IST · Refresh run: bank breakdown added, Soorarai Pottru's real one-rupee ticket (Air Deccan, 2005, Rs 222 with taxes); passes the plan check, originality risk 46 (amber: only two cabin frames, no lead actor's face). Dated 13 Dec so it does not clash with today's angles.
 - 12 Dec 17:00 IST · Analyst: Kabali got the first shares in days (1.6% early) but 63% skipped early; Moonwalk's 66% skip is red. Mr. Bhaarath is the one green on skip and watch.
 - 12 Dec 17:00 IST · Lead for tomorrow: Scene's OTT date is confirmed this week; the Soorarai Pottru bank reel ties in with Suriya news.
+- 13 Dec 16:50 IST · Refresh run: bank breakdown added, Iravin Nizhal shot in one take while its story jumps across years (camera angle, noir kit); passes the plan check. Bank had 0 of 4 ready, now 1 fresh.
+- 13 Dec 16:50 IST · Analyst: Kadaisi Vivasayi is rising, 1,381 views, green on skip and watch. Soorarai Pottru's watch is red (23.4%). Peranmai's early skip (39.6%) is today's best; no early shares on any reel today.
+- 13 Dec 16:50 IST · Lead for tomorrow: Mannan's "Rajathi Raja" song is trending (5.6x heat); Mannan (1992) is a remake of the Kannada film Anuraga Aralithu, check in 2 sources.

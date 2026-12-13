@@ -179,3 +179,21 @@ covers:
     status: to_hear
     added: "2026-12-12"
     note: Piano cover by Adithyha Jayakumar (Ilaiyaraaja song). A nostalgia pick for older-film breakdowns.
+  - key: cover_vikram_vedha_bgm
+    song: Vikram Vedha Theme (BGM)
+    film: Vikram Vedha
+    star: Vijay Sethupathi
+    moods: [suspense, rivalry, tense]
+    link: "https://www.youtube.com/watch?v=U8KH5H8enaw"
+    status: to_hear
+    added: "2026-12-13"
+    note: BGM cover by Raj Bharath (1.26M views; Sam C.S. theme). Rivalry and suspense have the fewest covers.
+  - key: cover_ennodu_nee_irundhaal_violin
+    song: Ennodu Nee Irundhaal
+    film: I
+    star: Vikram
+    moods: [emotional, romance, soft]
+    link: "https://www.youtube.com/watch?v=E_M_BQGmD1E"
+    status: to_hear
+    added: "2026-12-13"
+    note: Violin cover by Binesh Babu (240k views; A.R. Rahman song). Emotional has few covers.
