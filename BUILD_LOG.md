@@ -11,6 +11,11 @@ weakest part twice, then takes the next topic, then an evergreen format (niches/
 and a queue). New motion graphic family_tree; it counts as a hero visual. The forecast now counts a name or a number
 on a cue as a new fact. Sample: plans/reference/evergreen-ponniyin-selvan-family.json (80). config/gold.yaml,
 engine/plancheck.py, engine/post.py, tests/test_gold.py. AGENT.md 5.18.
+Boss, later the same evening: evergreen as wide as possible, picked for the day's date and news, new ideas every day,
+never the same twice. evergreen.yaml now holds 36 formats in five families, each tagged with the days it fits (scout
+topic types, calendar moments, any day). engine/evergreen.py pairs them with today's scout topics and calendar, drops a
+format used in the last 7 days, a film used in 21 and any pair ever planned, and prints up to 10 pitches, two per topic
+at most. The Plan run adds 3 ideas a day and may invent a format; the Weekly run keeps or drops new formats.
 
 ## 13 Dec — Watermark guard: no channel or studio logo on a picture we post
 Boss (12 Dec): no watermarked covers; then a task to put guardrails on trailer pictures with watermarks (blur them, skip

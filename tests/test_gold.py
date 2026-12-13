@@ -92,6 +92,46 @@ def test_post_holds_a_bank_reel_under_the_floor():
     assert post.below_floor({"reel_id": "no-such-reel"}, "2026-12-14") == ""
 
 
+def test_evergreen_formats_are_wide_and_drawable():
+    from engine import evergreen as EV
+    C = EV.cfg()
+    F = EV.formats(C)
+    assert len(F) >= 30
+    lib = json.loads((ROOT / "templates/stage/library.json").read_text(encoding="utf-8"))["graphics"]
+    for name, spec in F.items():
+        assert spec["graphic"] in lib, name
+        assert spec.get("hook") and spec.get("payoff") and spec.get("fits"), name
+
+
+def test_evergreen_picks_for_the_day_and_never_repeats():
+    import datetime as dt
+    from engine import evergreen as EV
+    C = EV.cfg()
+    day = dt.date(2026, 12, 14)
+    tops = [{"type": "birthday", "topic": "A star's birthday", "on": "2026-12-14", "rank": 70},
+            {"type": "ott_drop", "topic": "Film A", "film": "Film A", "on": "2026-12-12", "rank": 60}]
+    ps = EV.pitches(day, C, hist=[], tops=tops)
+    assert len({p["format"] for p in ps}) == len(ps) >= 6          # one pitch per format
+    assert ps[0]["now"] and ps[0]["trigger"] in ("birthday", "ott_drop")
+    assert max(sum(1 for p in ps if p["subject"] == x) for x in {p["subject"] for p in ps}) <= 2
+    # a format used this week and a film and format pair ever used are dropped
+    hist = [(day - dt.timedelta(days=3), "", "one_actor_many_faces"), (day - dt.timedelta(days=200), "film a", "if_you_liked")]
+    ps2 = EV.pitches(day, C, hist=hist, tops=tops)
+    assert "one_actor_many_faces" not in {p["format"] for p in ps2}
+    assert not any(p["film"] == "Film A" and p["format"] == "if_you_liked" for p in ps2)
+    # a film used in the last 21 days is dropped
+    ps3 = EV.pitches(day, C, hist=[(day - dt.timedelta(days=5), "film a", "")], tops=tops)
+    assert not any(p["film"] == "Film A" for p in ps3)
+
+
+def test_evergreen_calendar():
+    import datetime as dt
+    from engine import evergreen as EV
+    assert {"christmas", "year_end", "holiday"} <= set(EV.calendar_tags(dt.date(2026, 12, 25)))
+    assert "holiday" in EV.calendar_tags(dt.date(2027, 1, 1)) and "new_year" in EV.calendar_tags(dt.date(2027, 1, 1))
+    assert "pongal" in EV.calendar_tags(dt.date(2027, 1, 14))
+
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):

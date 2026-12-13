@@ -32,6 +32,9 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   becomes a rule only after 10 reels or 2 weeks, and is undone if its results fall 20%. Fewer than 3 reels: too early.
 - Value layer test (AGENT.md 5.17, until 20 Dec): put its reels (story_shape `value_layer`, all five slots from 14 Dec)
   next to the plain breakdowns of 7-13 Dec, slot by slot, in the report: seconds watched, share watched, saves, shares and follows per 1,000 reached.
+- Gold score (AGENT.md 5.18): run `python -m engine.gold --backtest` and put its line in the report. In
+  `niches/tamil-cinema/evergreen.yaml`, keep each new format that scored 80+ and did well, drop one that did not, and
+  clear `ideas` already used.
 - Advisor (skill `advisor-voice`): the weekly report (AGENT.md 16.5, one screen) to `data/out/weekly_report.md`.
 
 ## Always

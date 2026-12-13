@@ -659,10 +659,28 @@ guide, not a promise: the slot, the cover and the day move results too. The Week
 a reserve fills, as before). The Plan run scores before it saves (`python -m engine.gold <plan>`), then:
 1. Rewrite the weakest part, from the fixes it prints. Up to 2 rewrites.
 2. Still under 80: drop the topic and take the next one from the scout.
-3. No fresh topic reaches 80: build an evergreen breakdown (`niches/tamil-cinema/evergreen.yaml`): a film everyone knows,
-   bent into a format people save: a family tree, a universe map, real against reel, a record ladder, one actor's many
-   faces, a director's habits, a scene drawn as a map, then and now. Example: `plans/reference/evergreen-ponniyin-selvan-family.json`
+3. No fresh topic reaches 80: build an evergreen breakdown, a film everyone knows bent into a format people save,
+   picked for today (below). Example: `plans/reference/evergreen-ponniyin-selvan-family.json`
    (75, 76, then 80 after two rewrites). The motion library draws the family tree (`family_tree`).
+**Evergreen, picked for the day (Boss, 13 Dec: "as wide and broad as possible ... in context and relevance to today's
+date, news, cine events ... keep ideating and expanding ... something unique each and every single time").**
+`niches/tamil-cinema/evergreen.yaml` holds 36 formats in five families: people (family tree, character web, one actor's
+many faces, firsts, actor-director pairs, the voice behind, who almost played it), story (real against reel, the history
+behind, where the story came from, remakes as a tree, what the title means, where a famous line comes from, a timeline
+put in order, a symbol that keeps coming back, an epic hidden inside, what to know before the sequel, a universe map),
+craft (a director's habits, a composer's pattern, where it was shot, a set's secret, the film in numbers, its colours),
+numbers (a record ladder, the year in five films, a genre decade by decade, a box-office race) and culture (festival
+films, where the slang comes from, food scenes, a place then and now, the order to watch, three films if you liked
+today's). Each format says which days it fits: a scout topic type (birthday, release, OTT drop, anniversary, festival,
+box office ...), a calendar moment (Pongal, Tamil New Year, Christmas, the last two weeks of the year ...) or any day.
+`python -m engine.evergreen` pairs the formats with today's scout topics and calendar, drops a format used in the last
+7 days, a film used in the last 21, and any film and format pair ever planned, and prints up to 10 pitches, at most two
+per topic so the list stays wide. A pitch tied to a dated topic carries its `gold.now`. The plan records
+`gold.evergreen` (the format), so tomorrow's list knows. Every Plan run also writes 3 new ideas into `ideas` (date, film,
+format, angle, which topic or date led to it), drawn from today's news and from what we have posted, and may invent one
+new format in `new_formats` (what, graphic, hook, payoff, fits). The Weekly run keeps a new format that scored and drops
+one that did not.
+
 At post time a breakdown under 70 never goes out, bank and reserve reels included (`engine/post.py` below_floor): an
 empty slot is better than a weak reel. In the value-layer test (5.17) an evergreen reel still carries the value form.
 
