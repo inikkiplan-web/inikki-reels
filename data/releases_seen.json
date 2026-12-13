@@ -182,9 +182,15 @@
   },
   "606": {
    "film": "606",
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "first_seen": "2026-12-01",
-   "history": []
+   "history": [
+    {
+     "from": "2026-12-11",
+     "to": "2026-12-18",
+     "on": "2026-12-14"
+    }
+   ]
   },
   "arivu": {
    "film": "Arivu",
@@ -322,6 +328,12 @@
    "film": "Superhero",
    "date": "2026-12-11",
    "first_seen": "2026-12-09",
+   "history": []
+  },
+  "deluxe": {
+   "film": "Deluxe",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-14",
    "history": []
   }
  },

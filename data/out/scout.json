@@ -13,16 +13,6 @@
   },
   {
    "type": "new_release",
-   "topic": "606",
-   "film": "606",
-   "on": "2026-12-11",
-   "why": "in theatres 2 days ago (date not confirmed)",
-   "confirmed": false,
-   "in_days": -2,
-   "rank": 55
-  },
-  {
-   "type": "new_release",
    "topic": "Gurukulam",
    "film": "Gurukulam",
    "on": "2026-12-12",
@@ -100,8 +90,28 @@
   },
   {
    "type": "new_release",
+   "topic": "606",
+   "film": "606",
+   "on": "2026-12-18",
+   "why": "in theatres in 5 days (date not confirmed)",
+   "confirmed": false,
+   "in_days": 5,
+   "rank": 35
+  },
+  {
+   "type": "new_release",
    "topic": "Navoria",
    "film": "Navoria",
+   "on": "2026-12-18",
+   "why": "in theatres in 5 days (date not confirmed)",
+   "confirmed": false,
+   "in_days": 5,
+   "rank": 35
+  },
+  {
+   "type": "new_release",
+   "topic": "Deluxe",
+   "film": "Deluxe",
    "on": "2026-12-18",
    "why": "in theatres in 5 days (date not confirmed)",
    "confirmed": false,
@@ -257,5 +267,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-13 16:42"
+ "made": "2026-12-13 23:42"
 }
