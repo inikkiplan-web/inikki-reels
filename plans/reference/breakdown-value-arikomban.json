@@ -89,8 +89,8 @@
    "type": "HE WASN'T A THIEF",
    "fy": 0.4,
    "slam_at": 0.1,
-   "voice": "அரிக்கொம்பன் உண்மையான யானை. திருடன் இல்ல.",
-   "voice_tg": "Arikomban unmaiyaana yaanai. Thirudan illa.",
+   "voice": "ஊரே திருடன்னு சொன்ன யானை. இப்போ படம்.",
+   "voice_tg": "Oore thirudan-nu sonna yaanai. Ippo padam.",
    "sfx": [
     {
      "at": 0.1,
@@ -100,6 +100,86 @@
    "src": [
     0
    ]
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "THE FILM · OUT DEC 11",
+   "ground": "floor",
+   "backdrop": "a2",
+   "props": [
+    {
+     "id": "m1",
+     "icon": "mountain",
+     "x": 0.25,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "பச்சமலை,"
+     },
+     "enter": "rise",
+     "label": "PACHAMALAI",
+     "label_at": "below"
+    },
+    {
+     "id": "m2",
+     "icon": "mountain",
+     "x": 0.75,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "கொல்லிமலை"
+     },
+     "enter": "rise",
+     "label": "KOLLI HILLS",
+     "label_at": "below"
+    },
+    {
+     "id": "h1",
+     "icon": "house",
+     "x": 0.3,
+     "y": 0.68,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "h2",
+     "icon": "house",
+     "x": 0.7,
+     "y": 0.68,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "கிராமம்"
+     },
+     "enter": "pop"
+    }
+   ],
+   "slam_text": "BY MITHUN MAHESHWARAN",
+   "slam_cue": {
+    "word": "படம்."
+   },
+   "voice": "அரிக்கொம்பன். மிதுன் மகேஸ்வரன் படம். பச்சமலை, கொல்லிமலை காட்டுல ரெண்டு கிராமம் கட்டினாங்க.",
+   "voice_tg": "Arikomban. Mithun Maheshwaran padam. Pachamalai, Kollimalai kaattula rendu giraamam kattinaanga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "படம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
   },
   {
    "kind": "spotlight_reveal",
@@ -117,8 +197,8 @@
    "cue": {
     "word": "அரிசி."
    },
-   "voice": "அரி-ன்னா அரிசி. ஒரே ரேஷன் கடைய, ஒரு வருஷத்துல ஒன்பது தடவை உடைச்சான்.",
-   "voice_tg": "Ari-nna arisi. Ore ration kadaiya, oru varushathula onbadhu thadavai udaichaan.",
+   "voice": "அரி-ன்னா அரிசி. ஒரே ரேஷன் கடைய, ஒன்பது தடவை உடைச்சான்.",
+   "voice_tg": "Ari-nna arisi. Ore ration kadaiya, onbadhu thadavai udaichaan.",
    "sfx": [
     {
      "at": {
@@ -191,183 +271,14 @@
      }
     }
    ],
-   "voice": "1987ல அம்மாவ இழந்த குட்டி. 2002ல அவன் புல்வெளில முன்னூறு வீடு. 2023ல ரெண்டு தடவை இடமாற்றம்.",
-   "voice_tg": "1987-la ammava izhandha kutti. 2002-la avan pulvelila munnooru veedu. 2023-la rendu thadavai idamaatram.",
+   "voice": "1987ல அம்மாவ இழந்த குட்டி. 2002ல அவன் வழியில முன்னூறு வீடு. 2023ல ரெண்டு தடவை இடமாற்றம்.",
+   "voice_tg": "1987-la ammava izhandha kutti. 2002-la avan vazhiyila munnooru veedu. 2023-la rendu thadavai idamaatram.",
    "sfx": [
     {
      "at": {
       "word": "இடமாற்றம்."
      },
      "type": "whoosh"
-    }
-   ],
-   "tail": 0.12,
-   "lead": 0.05
-  },
-  {
-   "kind": "scene",
-   "in": "whip",
-   "src": [
-    0
-   ],
-   "heading": "301 COLONY",
-   "ground": "floor",
-   "props": [
-    {
-     "id": "h1",
-     "icon": "house",
-     "x": 0.25,
-     "y": 0.62,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "யானை"
-     },
-     "enter": "pop"
-    },
-    {
-     "id": "h2",
-     "icon": "house",
-     "x": 0.5,
-     "y": 0.62,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "யானை"
-     },
-     "enter": "pop"
-    },
-    {
-     "id": "a",
-     "icon": "arrow",
-     "x": 0.5,
-     "y": 0.82,
-     "size": 0.9,
-     "color": "red",
-     "cue": {
-      "word": "வழி-ன்னு,"
-     },
-     "enter": "rise",
-     "label": "ELEPHANT ROUTE",
-     "label_at": "below"
-    },
-    {
-     "id": "b",
-     "icon": "book",
-     "x": 0.8,
-     "y": 0.32,
-     "size": 0.5,
-     "color": "white",
-     "cue": {
-      "word": "வனத்துறையே"
-     },
-     "enter": "drop",
-     "label": "WARNED",
-     "label_at": "below"
-    },
-    {
-     "id": "x",
-     "icon": "cross",
-     "x": 0.2,
-     "y": 0.32,
-     "size": 0.5,
-     "color": "red",
-     "cue": {
-      "word": "குறையல."
-     },
-     "enter": "pop",
-     "label": "CONFLICT STAYED",
-     "label_at": "below"
-    }
-   ],
-   "voice": "அது யானை வழி-ன்னு, வனத்துறையே எச்சரிச்சது. இடம் மாத்தியும், மோதல் குறையல.",
-   "voice_tg": "Adhu yaanai vazhi-nnu, vanathuraiye echarichadhu. Idam maathiyum, modhal kuraiyala.",
-   "sfx": [
-    {
-     "at": {
-      "word": "குறையல."
-     },
-     "type": "stamp"
-    }
-   ],
-   "tail": 0.12,
-   "lead": 0.05
-  },
-  {
-   "kind": "scene",
-   "in": "push",
-   "src": [
-    0
-   ],
-   "heading": "THE FILM",
-   "ground": "floor",
-   "backdrop": "a2",
-   "props": [
-    {
-     "id": "m1",
-     "icon": "mountain",
-     "x": 0.25,
-     "y": 0.35,
-     "size": 0.9,
-     "color": "second",
-     "cue": {
-      "word": "காட்டுக்குள்ள"
-     },
-     "enter": "rise",
-     "label": "PACHAIMALAI",
-     "label_at": "below"
-    },
-    {
-     "id": "m2",
-     "icon": "mountain",
-     "x": 0.75,
-     "y": 0.35,
-     "size": 0.9,
-     "color": "second",
-     "cue": {
-      "word": "காட்டுக்குள்ள"
-     },
-     "enter": "rise",
-     "label": "KOLLI HILLS",
-     "label_at": "below"
-    },
-    {
-     "id": "h1",
-     "icon": "house",
-     "x": 0.3,
-     "y": 0.68,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "ரெண்டு"
-     },
-     "enter": "pop"
-    },
-    {
-     "id": "h2",
-     "icon": "house",
-     "x": 0.7,
-     "y": 0.68,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "கிராமம்"
-     },
-     "enter": "pop"
-    }
-   ],
-   "slam_text": "SAME STORY",
-   "slam_cue": {
-    "word": "கதை."
-   },
-   "voice": "இப்போ படம், காட்டுக்குள்ள ரெண்டு கிராமம் கட்டி எடுத்தாங்க. அதே கதை.",
-   "voice_tg": "Ippo padam, kaattukkulla rendu giraamam katti eduthaanga. Adhe kadhai.",
-   "sfx": [
-    {
-     "at": {
-      "word": "கதை."
-     },
-     "type": "stamp"
     }
    ],
    "tail": 0.12,
@@ -479,11 +390,12 @@
  },
  "package": {
   "caption": [
-   "Arikomban, the rice tusker, broke into one ration shop nine times in a year. But the story starts long before the shop.",
-   "In 1987 locals found him as a one-year-old calf; his mother died three months later. In 2002 about 300 families were housed on the grassland the forest officer had called an elephant route: 301 Colony. In 2023 he was moved twice, and an expert committee found the conflict did not fall.",
-   "The new Tamil film named after him built two tribal villages inside a forest. The same story, again.",
+   "Arikomban, out in theatres on 11 Dec, is Mithun Maheshwaran's new Tamil film, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests. It is named after a real wild tusker from Kerala.",
+   "The whole town called that tusker a thief: he broke into one ration shop nine times in a year. But the shop stood on his old road.",
+   "In 1987 locals found him as a one-year-old calf whose mother had died. In 2002 about 300 families were housed on the grassland the forest officer had called an elephant route: 301 Colony. In 2023 he was moved twice, and an expert committee found the conflict did not fall.",
+   "Don't move the problem. Change the road.",
    "What habit of yours keeps walking the old road?",
-   "Sources: Wikipedia, The Wire Science, South First, DT Next."
+   "Sources: DT Next, News Today, Wikipedia, The Wire Science, South First."
   ],
   "hashtags": [
    "#Arikomban",
@@ -504,11 +416,11 @@
   "signature": "A red elephant-route arrow runs under every screen, and the payoff lights it up: HIS OLD ROAD.",
   "question": {
    "screen": 1,
-   "text": "If Arikomban was not a thief, what was he doing?"
+   "text": "The whole town called Arikomban a thief. Was he?"
   },
   "payoff": {
-   "screen": 7,
-   "at": 2.5
+   "screen": 6,
+   "at": 3.2
   },
   "next": "JOHN DOE'S QUIET COP · 11 AM",
   "comment_q": "What habit of yours keeps walking the old road?",
@@ -521,8 +433,8 @@
    "visual_idea": "road_then_now"
   },
   "value": {
-   "context": "1987: a one-year-old calf whose mother died in a cardamom estate (locals' account); 2002: about 300 families housed on that grassland, which the forest officer had called an elephant route (301 Colony)",
-   "history": "2023: moved twice, to Periyar and then Kalakkad; an expert committee found the conflict in Chinnakanal did not fall",
+   "context": "The film: Arikomban, out 11 Dec, written, directed and led by Mithun Maheshwaran, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests; named after the real Kerala tusker. 1987: a calf whose mother died (locals' account).",
+   "history": "2002: about 300 families housed on his route (301 Colony); 2023: moved twice, to Periyar and then Kalakkad; an expert committee found the conflict in Chinnakanal did not fall.",
    "lesson": "Moving a problem does not end it; change the road that leads to it."
   }
  },
@@ -544,7 +456,7 @@
   "lesson": "Moving a problem does not end it; change the road that leads to it.",
   "lesson_in_payoff": true
  },
- "length_reason": "Value layer test: the film fact plus the real history (1987, 2002, 2023) and one life lesson; about 45-50 s.",
+ "length_reason": "Value layer test: the film up front (title, director, where shot), then the real history (1987, 2002, 2023) and one life lesson; about 40-45 s.",
  "reference": true,
  "reference_note": "Value layer example (Boss, 13 Dec; AGENT.md 5.17): today's Arikomban breakdown rebuilt in the new shape. Copy the shape, not the words."
 }
