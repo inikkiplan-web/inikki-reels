@@ -1,0 +1,498 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2099-12-14-voice-test-value-4",
+ "design": "forest",
+ "finish": "bold",
+ "lead": {
+  "topic": "Arikomban: the film is named after a real rice-raiding tusker",
+  "angle": "set_production_design",
+  "point": "Arikomban is named after a real Kerala tusker that broke into ration shops for rice; the film built two tribal villages inside a forest.",
+  "insight": "Arikomban is a real wild tusker from Chinnakanal near Munnar, Kerala. The name joins the Malayalam words ari (rice) and komban (tusker): he broke into ration shops and kitchens for rice, and one ration shop on Panniyar Estate was broken into nine times in a year. In 2023 Kerala moved him to Periyar; he wandered into Cumbum in Tamil Nadu and was finally released in the Kalakkad forest near Upper Kodayar. Mithun Maheshwaran's Tamil film Arikomban, inspired by the tusker, opened on 11 Dec; two tribal settlements were built in the forests of Pachaimalai and Kolli Hills to shoot it.",
+  "why_now": "Arikomban opened in theatres on 11 Dec.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arikomban (name: ari = rice, komban = tusker; Chinnakanal; ration shops and kitchens; Panniyar Estate shop nine times in a year; moved to Periyar on 29 Apr 2023; Cumbum; released near Upper Kodayar, Kalakkad)",
+   "https://www.dtnext.in/entertainment/cinema/arikomban-set-for-december-11-release (inspired by the real tusker; Mithun Maheshwaran's debut; two tribal settlements built in Pachaimalai and Kolli Hills; 11 Dec release)",
+   "https://newstodaynet.com/2026/10/31/sasikumar-releases-teaser-of-mithun-maheswarans-arikomban/ (Mithun writes, directs and stars; two villages recreated with sets inside a forest)",
+   "https://www.youtube.com/watch?v=TFHPvIX_f50 (Saregama Tamil: Arikomban official trailer)",
+   "https://science.thewire.in/environment/changing-landscapes-altered-realities-the-making-of-arikomban/ (1987 calf and mother in Muttukadu cardamom estate, locals' account; 2001-2002 about 300 landless tribal families resettled on grassland, the DFO called it an elephant corridor; 301 Colony)",
+   "https://thesouthfirst.com/keralam/gods-to-tribal-communities-troublemakers-to-the-rest-what-is-driving-chinnakanals-elephants-out-of-the-forests/ (301 families, 301 acres; expert committee: translocation had not reduced conflict in Chinnakanal)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, DT Next, News Today)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "assets": {
+  "a1": {
+   "src": "engine/.cache/stills/arikomban/nrNz7SAr0X8_maxres1.jpg",
+   "fetch": {
+    "youtube": "nrNz7SAr0X8",
+    "frame": "maxres1"
+   },
+   "views": 1381962,
+   "shows": "a crowd of tribal villagers in the film's forest settlement (wide group shot)"
+  },
+  "a2": {
+   "src": "engine/.cache/stills/arikomban/uuUTdwY2bdI_maxres1.jpg",
+   "fetch": {
+    "youtube": "uuUTdwY2bdI",
+    "frame": "maxres1"
+   },
+   "views": 29370,
+   "shows": "villagers dancing by torchlight at night in the settlement"
+  },
+  "a3": {
+   "src": "engine/.cache/stills/arikomban/1a8XI9t7peQ_maxres1.jpg",
+   "fetch": {
+    "youtube": "1a8XI9t7peQ",
+    "frame": "maxres1"
+   },
+   "views": 14418,
+   "shows": "village women and children resting under trees in the settlement"
+  },
+  "a5": {
+   "src": "engine/.cache/stills/arikomban/nrNz7SAr0X8_maxres3.jpg",
+   "fetch": {
+    "youtube": "nrNz7SAr0X8",
+    "frame": "maxres3"
+   },
+   "views": 1381962,
+   "shows": "forest officers driving a jeep through the forest (side characters)"
+  },
+  "a4": {
+   "src": "engine/.cache/stills/arikomban/TFHPvIX_f50_maxres2.jpg",
+   "fetch": {
+    "youtube": "TFHPvIX_f50",
+    "frame": "maxres2"
+   },
+   "views": 1063685,
+   "shows": "a forest officer and an old tribal man talking in the forest (side characters)"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "a1",
+   "film": "ARIKOMBAN",
+   "type": "HE WASN'T A THIEF",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "1978 Hindi Trishul remake adhu. Appaavai pazhivaangura magan, Rajini. Appaavaa nadichadhu yaaru? Sathyaraj.",
+   "voice_tg": "1978 Hindi Trishul remake adhu. Appaavai pazhivaangura magan, Rajini. Appaavaa nadichadhu yaaru? Sathyaraj.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "THE FILM · OUT DEC 11",
+   "ground": "floor",
+   "backdrop": "a2",
+   "props": [
+    {
+     "id": "m1",
+     "icon": "mountain",
+     "x": 0.25,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "பச்சமலை,"
+     },
+     "enter": "rise",
+     "label": "PACHAMALAI",
+     "label_at": "below"
+    },
+    {
+     "id": "m2",
+     "icon": "mountain",
+     "x": 0.75,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "கொல்லிமலை"
+     },
+     "enter": "rise",
+     "label": "KOLLI HILLS",
+     "label_at": "below"
+    },
+    {
+     "id": "h1",
+     "icon": "house",
+     "x": 0.3,
+     "y": 0.68,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "h2",
+     "icon": "house",
+     "x": 0.7,
+     "y": 0.68,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "கிராமம்"
+     },
+     "enter": "pop"
+    }
+   ],
+   "slam_text": "BY MITHUN MAHESHWARAN",
+   "slam_cue": {
+    "word": "படம்."
+   },
+   "voice": "Rajini-ya vida, naalu vayasu chinnavar. Vettuvam teaser-la, moonu kaalam olinjirukku. Kadhai ore kelvi: yaaru thalaivan? Koottangal modhudhu.",
+   "voice_tg": "Rajini-ya vida, naalu vayasu chinnavar. Vettuvam teaser-la, moonu kaalam olinjirukku. Kadhai ore kelvi: yaaru thalaivan? Koottangal modhudhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "படம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spotlight_reveal",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "image": "a3",
+   "spot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "label": "ARI = RICE",
+   "kicker": "9 raids, one shop",
+   "cue": {
+    "word": "அரிசி."
+   },
+   "voice": "Sarpatta Arya, Attakathi Dinesh, kooda Sobhita Dhulipala. Ranjith solraar: idhu action-um, science fiction-um.",
+   "voice_tg": "Sarpatta Arya, Attakathi Dinesh, kooda Sobhita Dhulipala. Ranjith solraar: idhu action-um, science fiction-um.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஒன்பது"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spotlight_reveal",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "image": "a4",
+   "spot": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "label": "HIS OLD ROAD",
+   "kicker": "before the shop",
+   "cue": {
+    "word": "இடம்,"
+   },
+   "voice": "Kadandha kaalam, nigazhkaalam, edhirkaalam. Moonu kaalathulayum adhe sandai. Arivu padathukku mudhal vimarsanangal vandhaachu.",
+   "voice_tg": "Kadandha kaalam, nigazhkaalam, edhirkaalam. Moonu kaalathulayum adhe sandai. Arivu padathukku mudhal vimarsanangal vandhaachu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "வழி."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "year_scrub",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "HIS ROAD, THEN OURS",
+   "from": 1984,
+   "to": 2026,
+   "stops": [
+    {
+     "year": 1987,
+     "label": "Calf, mother dies",
+     "cue": {
+      "word": "1987ல"
+     }
+    },
+    {
+     "year": 2002,
+     "label": "300 homes",
+     "cue": {
+      "word": "2002ல"
+     }
+    },
+    {
+     "year": 2023,
+     "label": "Moved twice",
+     "cue": {
+      "word": "2023ல"
+     }
+    }
+   ],
+   "voice": "Moonu vimarsanangal serthu paarthaa 3.5 star. Theatrela paarkkalaam. Pen kalvi patriya nermaiyaana kadhai. Mudhal paadhi mattum medhuvaa pogudhu.",
+   "voice_tg": "Moonu vimarsanangal serthu paarthaa 3.5 star. Theatrela paarkkalaam. Pen kalvi patriya nermaiyaana kadhai. Mudhal paadhi mattum medhuvaa pogudhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "இடமாற்றம்."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "then_now",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "heading": "SO WHAT WAS HE?",
+   "left": {
+    "year": "THEN",
+    "label": "A RICE THIEF",
+    "image": "a3"
+   },
+   "right": {
+    "year": "NOW",
+    "label": "HIS OLD ROAD",
+    "image": "a5"
+   },
+   "gap_label": "NOT A THEFT",
+   "cue": {
+    "word": "திருடல."
+   },
+   "now_cue": {
+    "word": "வழியில"
+   },
+   "voice": "Rendu per paaraatturaanga. Hollywood Reporter mattum paadam edukkura maadhiri irukkunnu solludhu.",
+   "voice_tg": "Rendu per paaraatturaanga. Hollywood Reporter mattum paadam edukkura maadhiri irukkunnu solludhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நடந்தான்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "then_now",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "heading": "SO WHAT WAS HE?",
+   "left": {
+    "year": "THEN",
+    "label": "A RICE THIEF",
+    "image": "a3"
+   },
+   "right": {
+    "year": "NOW",
+    "label": "HIS OLD ROAD",
+    "image": "a5"
+   },
+   "gap_label": "NOT A THEFT",
+   "cue": {
+    "word": "திருடல."
+   },
+   "now_cue": {
+    "word": "வழியில"
+   },
+   "voice": "Message ulla social drama pidichaa, idhu unga padam. Mister Bhaarath padathukku mudhal vimarsanangal vandhaachu.",
+   "voice_tg": "Message ulla social drama pidichaa, idhu unga padam. Mister Bhaarath padathukku mudhal vimarsanangal vandhaachu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நடந்தான்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "a5",
+   "voice": "Ini train-la, indha coach nyaabagam.",
+   "voice_tg": "Ini train-la, indha coach nyaabagam.",
+   "echo": "ARIKOMBAN · HE WASN'T A THIEF",
+   "question": [
+    {
+     "text": "DON'T MOVE THE PROBLEM",
+     "size": 110
+    },
+    {
+     "text": "CHANGE THE ROAD",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: JOHN DOE'S QUIET COP · 11 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_folk_raw_short",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 3,
+    "track": "own_folk_raw_short",
+    "from": 28,
+    "mood": "the history"
+   },
+   {
+    "screen": 6,
+    "track": "own_folk_raw_short",
+    "from": 63,
+    "mood": "the payoff and the lesson"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Arikomban was walking a road he knew before people built on it; moving him did not end the conflict.",
+  "stop": "He was called a thief. The land says otherwise.",
+  "why_now": "Arikomban opened on 11 Dec.",
+  "send_to": "The friend who says 'just move it somewhere else'.",
+  "best_angle": "Yes: the film fact opens it, the real history is the value, the lesson is one line anyone can use."
+ },
+ "package": {
+  "caption": [
+   "Arikomban, out in theatres on 11 Dec, is Mithun Maheshwaran's new Tamil film, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests. It is named after a real wild tusker from Kerala.",
+   "The whole town called that tusker a thief: he broke into one ration shop nine times in a year. But the shop stood on his old road.",
+   "In 1987 locals found him as a one-year-old calf whose mother had died. In 2002 about 300 families were housed on the grassland the forest officer had called an elephant route: 301 Colony. In 2023 he was moved twice, and an expert committee found the conflict did not fall.",
+   "Don't move the problem. Change the road.",
+   "What habit of yours keeps walking the old road?",
+   "Sources: DT Next, News Today, Wikipedia, The Wire Science, South First."
+  ],
+  "hashtags": [
+   "#Arikomban",
+   "#MithunMaheshwaran",
+   "#ArikombanMovie",
+   "#Chinnakanal",
+   "#TamilCinema"
+  ],
+  "cover": "ARIKOMBAN: HE WASN'T A THIEF",
+  "slot": "15:30",
+  "first_comment": "Before Arikomban, the tusker was known as Chinnakomban."
+ },
+ "slot_reason": "Test slot 11:00: value layer (AGENT.md 5.17).",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A red elephant-route arrow runs under every screen, and the payoff lights it up: HIS OLD ROAD.",
+  "question": {
+   "screen": 1,
+   "text": "The whole town called Arikomban a thief. Was he?"
+  },
+  "payoff": {
+   "screen": 6,
+   "at": 3.2
+  },
+  "next": "JOHN DOE'S QUIET COP · 11 AM",
+  "comment_q": "What habit of yours keeps walking the old road?",
+  "loop": true,
+  "labels": {
+   "topic_type": "new_release",
+   "hook_style": "hidden_detail",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "road_then_now"
+  },
+  "value": {
+   "context": "The film: Arikomban, out 11 Dec, written, directed and led by Mithun Maheshwaran, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests; named after the real Kerala tusker. 1987: a calf whose mother died (locals' account).",
+   "history": "2002: about 300 families housed on his route (301 Colony); 2023: moved twice, to Periyar and then Kalakkad; an expert committee found the conflict in Chinnakanal did not fall.",
+   "lesson": "Moving a problem does not end it; change the road that leads to it."
+  }
+ },
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 8,
+  "original": 8,
+  "total_100": 68
+ },
+ "value": {
+  "context": "1987 calf; 2002 resettlement on an elephant corridor (301 Colony)",
+  "history": "moved twice in 2023, conflict did not fall (expert committee)",
+  "lesson": "Moving a problem does not end it; change the road that leads to it.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer test: the film up front (title, director, where shot), then the real history (1987, 2002, 2023) and one life lesson; about 40-45 s.",
+ "test_only": "Voice timing test: five value-layer reels in one day. Never made or posted."
+}

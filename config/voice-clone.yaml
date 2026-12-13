@@ -9,7 +9,7 @@ only_voice: true
 model: ai4bharat/IndicF5  # the same model in both places, so the voice is the same wherever it is made
 space: ai4bharat/IndicF5  # first: AI4Bharat's free Space on a fast shared graphics card (a test line takes seconds)
 space_api: /synthesize_speech
-space_tries: 2            # busy, down or out of free time: the job makes the rest on its own computer (free, slower)
+space_tries: 0            # busy, down or out of free time: the job makes the rest on its own computer (free, slower)
 drive_folder: voice-clone # Drive only (private); the recording never goes into the repository
 recording: my_voice.mp3
 transcript: my_voice_transcript.txt
