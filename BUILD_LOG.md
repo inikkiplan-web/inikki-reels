@@ -1,5 +1,11 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Bank reels in other voices never fill a slot
+Boss: "Block them" (older bank reels made in ElevenLabs or Microsoft). The Make job now records each reel's voice in the
+ledger (`voice`), and post.pick_filler lets a bank reel fill an empty slot only if it was made in his cloned voice
+(post.own_voice_ok, while only_voice is on). Bank reels made before today have no record and never fill.
+tests/test_voice_hold.py. AGENT.md 4.4.
+
 ## 13 Dec — No backup voice: a reel his voice cannot say is held
 Boss: "Is it absolutely reliable? I cannot keep microsoft voice as back up." While his voice is the main voice, no other
 voice ever speaks a reel (config/voice-clone.yaml `only_voice: true`): voice.order() is his voice alone, the reel's sound

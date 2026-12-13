@@ -661,6 +661,18 @@ def stale_bank(x, date=None):
         return True
 
 
+def own_voice_ok(x):
+    """Boss, 13 Dec ("Block them"): while no other voice may speak (voice-clone.yaml only_voice), a bank reel fills a slot
+    only if it was made in his cloned voice. Reels made before 13 Dec have no record of their voice, so they never fill."""
+    try:
+        from .voice import only_own, order
+        if not (only_own() and order() == ["clone"]):
+            return True
+    except Exception:
+        pass
+    return x.get("voice") == "clone"
+
+
 def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
     """Who fills a slot at time t whose own reel is held, failed or missing. Fresh first (Harish, 25 Nov; AGENT.md 12.3):
     (1) a reel made today that missed its own time (same series first), (2) a reserve meant for this slot or of this
@@ -687,7 +699,7 @@ def pick_filler(day, bank, t, skip=(), series=None, now=None, for_id=None):
     if mine:
         return "reserve", mine
     b = next((x for x in bank.reels("ready") if x.get("drive_reel") and x["reel_id"] not in skip and long_enough(x) and not repeat(x)
-              and not stale_bank(x, day.date) and can_fix(dict(x, from_bank=True))), None)
+              and not stale_bank(x, day.date) and can_fix(dict(x, from_bank=True)) and own_voice_ok(x)), None)
     if b:
         return "bank", b
     return ("reserve", reserves[0]) if reserves else (None, None)

@@ -409,7 +409,7 @@ def main():
                       reason=(DRAFT_NOTE if draft else None) if ok else held_reason(r["qc"].get("problems") or ["not uploaded"]),
                       seconds=round(r["total_s"], 1), cover_t=r["cover_t"], music=r["music"], drive_reel=r["ids"].get("reel"),
                       drive_reel_voice=r["ids"].get("reel_voice"), ig_audio=r.get("ig_audio") or plan.get("ig_audio"),
-                      voiced=bool((plan.get("voice") or {}).get("on")), about=about_of(plan),
+                      voiced=bool((plan.get("voice") or {}).get("on")), voice=r.get("voice"), about=about_of(plan),
                       drive_cover=r["ids"].get("cover"), link=r["link"], caption=cap, first_comment=comment,
                       images_made=r["images_made"], made_at=status.now().isoformat(timespec="seconds"),
                       fixed=(fixed + list(r.get("fixed") or [])) or None)

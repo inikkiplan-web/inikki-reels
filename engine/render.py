@@ -227,7 +227,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     first = (plan.get("screens") or [{}])[0]
     return {"ok": report["pass"], "reel": str(final), "qc": report, "total_s": total, "reel_id": rid, "link": link, "ids": ids,
             "cover_t": cover_t, "music": music, "images_made": 0, "notes": notes, "fixed": fixed, "ig_audio": plan.get("ig_audio"),
-            "hook": (plan.get("package") or {}).get("cover") or first.get("film")}
+            "hook": (plan.get("package") or {}).get("cover") or first.get("film"), "voice": tl.get("voice_provider")}
 
 
 def _ig_on(plan):
@@ -580,7 +580,8 @@ def render(plan_path, local=False, to_drive=None, snap=None, debug_safe=False, d
         print("uploaded to Drive", folder, "→", link)
     shutil.rmtree(work, ignore_errors=True)
     return {"ok": report["pass"], "reel": final, "qc": report, "total_s": total, "reel_id": reel_id, "link": link, "ids": ids, "cover_t": round(ct, 2),
-            "music": res["music_resolved"]["name"], "images_made": res.get("images_made", 0), "notes": res.get("notes", []), "hook": res.get("hook")}
+            "music": res["music_resolved"]["name"], "images_made": res.get("images_made", 0), "notes": res.get("notes", []), "hook": res.get("hook"),
+            "voice": res.get("voice_provider")}
 
 
 def main():
