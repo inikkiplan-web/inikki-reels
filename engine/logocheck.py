@@ -29,7 +29,7 @@ from . import framecheck as FC
 
 CACHE = pathlib.Path(ROOT) / "engine" / ".cache" / "logos"
 W, H, CELL = 640, 360, 20                 # frames are compared at this size, in 20 px cells (32 x 18)
-EDGE = 48                                 # brightness step that counts as an outline (0-255)
+EDGE = 32                                 # brightness step that counts as an outline (0-255)
 CELL_SHARE = 0.12                         # a cell is printed on when this part of its pixels is an outline in every frame
 MOVE = 10                                 # the frames must differ by this much on average, or nothing can be told apart
 STATIC_MAX = 0.25                         # more of the frame than this standing still: a still camera, not a logo
