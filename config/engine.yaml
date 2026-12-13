@@ -259,6 +259,11 @@ pacing:                         # Harish, 1 Dec: readable but not slow (27 s was
   scene_min_s: { race: 6.0, speedo: 5.0, levelup: 5.5 }   # the playful scenes need time to play out and to read (2 Dec)
   rocket_lead_s: 2.6            # a rocket: lift-off, then each stop holds
   rocket_stop_s: 1.4
+ending:                         # Boss, 13 Dec: "the reels in the end always cut really fast and don't wait to show the last frame"
+  min_s: 3.5                    # the last screen lasts at least this long: the end card lands in full (about 2.6 s), then holds
+  after_voice_s: 1.2            # and at least this long after its last word
+  silent_after_voice_s: 0.8     # a reel with no music of ours stops this soon after the last word (never a silence over 1 s)
+  loop_fade_s: 0                # the fade back to the opening frame (19 Nov loop); 0: the last frame holds to the very end
 inspection:                     # Harish, 7 Dec: a planned pause never holds a reel; a real fault still does
   hold_max_s: 3.5               # a still inside one screen up to this long is that screen's planned hold (the result being read)
   end_hold_max_s: 5.0           # the last screen may stand still to the end this long

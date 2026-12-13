@@ -14,6 +14,17 @@ runs real plans through the reel's sound step and compares. engine/voice_ahead.p
 engine/voice_clone.py (batch split into plan_lines, speak, keep, wait_for_ahead), engine/render/audio.py, engine/voice.py,
 config/voice-clone.yaml `ahead_*`; tests/test_voice_ahead.py. AGENT.md 4.4.
 
+## 13 Dec — The end card lands in full and holds to the last frame
+Boss: "The reels in the end always cut really fast and don't wait to show the last frame". A breakdown's last screen
+lasted only its last words plus the plan's tail (0.25 s), about 1.3 to 1.7 s, and the loop fade (19 Nov) covered its last
+0.75 s with the opening frame. The end card needs about 2.3 s to land (the question, the NEXT pill, @inikki_reels, the
+mascot), so on today's five breakdowns it was never seen whole and the page name never showed. Now the last screen lasts at
+least 3.5 s and at least 1.2 s after its last word, set by the Engine whatever the plan says (config/engine.yaml `ending`,
+engine/render/ending.py, used by audio.py and the stand-in timing), and the loop fade is off (`loop_fade_s: 0`), so the
+complete end card holds for about 1.2 s and is the last frame. A reel with no music of ours at its end stops 0.8 s after its
+last word (never a silence over 1 s); updates and reviews, whose end cards are already 3.4 to 6 s, never pass their longest
+length. Reels already made (the bank) keep their old ending. tests/test_ending.py. AGENT.md 5.7 (the loop ending), 5.16 rule 7.
+
 ## 13 Dec — Our own voice sharper and less machine-like (no reverb)
 Boss: make the voice sharper and less machine-like, not with a lot of reverb; see ElevenLabs' quality; give a sample.
 Next to ElevenLabs our clone was boxy around 900 Hz and dull above 5 kHz, and its lines had no finishing at all. Boss
