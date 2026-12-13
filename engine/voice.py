@@ -485,13 +485,18 @@ def main_voice_missed_without_any(drive, reel_id, why):
 NAMES = {"clone": "Our own voice", "elevenlabs": "ElevenLabs", "microsoft": "The Microsoft voice"}
 
 
+def clone_plan(plan, drive=None):
+    """The reel's request for our own voice, with the Control Room's tone unless the plan chose one (also used by the
+    voice-ahead job, engine/voice_ahead.py, so the lines it makes ahead are the very lines the reel asks for)."""
+    t = str(live(drive).get("clone_tone") or "auto").lower()
+    return dict(plan, tone=plan.get("tone") or (t if t != "auto" else None))
+
+
 def clone_voice(plan, outdir, drive=None, reel_id=None):
     """Harish's own voice (engine/voice_clone.py). → the result, ok or not (its error says why in plain words)."""
     try:
         from . import voice_clone as VC
-        t = str(live(drive).get("clone_tone") or "auto").lower()
-        p = dict(plan, tone=plan.get("tone") or (t if t != "auto" else None))       # the Control Room's tone, unless the plan chose
-        r = VC.batch(p, outdir, drive, reel_id)
+        r = VC.batch(clone_plan(plan, drive), outdir, drive, reel_id)
     except Exception as ex:                                   # fail soft: the next voice speaks (CLAUDE.md rule 4)
         r = {"ok": False, "error": f"our cloned voice failed ({str(ex)[:120]})"}
     if r.get("ok"):

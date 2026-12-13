@@ -366,78 +366,157 @@ def local_budget(n_lines, now=None):
     return secs if secs >= int(CFG.get("min_seconds_local", 300)) else 0
 
 
-def batch(plan, outdir, drive=None, reel_id=None):
-    """Every line of a reel in Harish's voice. → {"ok", "provider": "clone", "tone", "clips": [{"line","file","seconds","words"}]}
-    or {"ok": False, "error"}. Lines made before (Drive work/voice-cache) are reused; one failed line fails the reel (one voice per reel)."""
-    if not CFG.get("enabled"):
-        return {"ok": False, "error": "our cloned voice is switched off (config/voice-clone.yaml)"}
-    from . import voice as V
-    os.makedirs(outdir, exist_ok=True)
+def line_key(text, semis):
+    """The name a finished line is kept under in Drive work/voice-cache: its words and everything that changes its sound."""
+    return hashlib.md5(json.dumps([text, CFG.get("model"), CFG.get("recording"), CFG.get("ref_from"), CFG.get("ref_to"), semis,
+                                   CFG.get("speed")] + ([polish()] if polish() else []), ensure_ascii=False).encode()).hexdigest()[:20]
+
+
+def plan_lines(plan, reel_id=None):
+    """A reel's lines as our own voice makes them: (tone, semitones, [{"line", "text", "name", "seed"}]). The reel (batch)
+    and the voice-ahead job (engine/voice_ahead.py) both use this, so a line made ahead is the very line the reel asks for."""
     tn = tone(plan)
     semis = (CFG.get("tones") or {}).get(tn, 0)
-    texts = [str(l["text"]).strip() for l in plan["lines"]]
     seed = int(hashlib.md5(str(reel_id or "reel").encode()).hexdigest()[:7], 16)           # same plan, same reel (rule 2)
-    clips, todo = [], []
-    for i, t in enumerate(texts):
-        key = hashlib.md5(json.dumps([t, CFG.get("model"), CFG.get("recording"), CFG.get("ref_from"), CFG.get("ref_to"), semis,
-                                      CFG.get("speed")] + ([polish()] if polish() else []), ensure_ascii=False).encode()).hexdigest()[:20]
-        name = f"clone_{key}.wav"
-        out = os.path.join(outdir, name)
-        clips.append({"line": i, "file": out, "name": name})
-        if not (os.path.exists(out) and os.path.getsize(out) > 1000 and os.path.exists(out + ".json")) and not V._cache_get(drive, name, out):
-            todo.append(i)
+    items = []
+    for i, l in enumerate(plan["lines"]):
+        t = str(l["text"]).strip()
+        items.append({"line": i, "text": t, "name": f"clone_{line_key(t, semis)}.wav", "seed": seed + i})
+    return tn, semis, items
+
+
+def have(item, outdir, drive):
+    """True when the finished line (sound and word timings) is here, or was fetched from Drive work/voice-cache."""
+    from . import voice as V
+    out = os.path.join(outdir, item["name"])
+    return (os.path.exists(out) and os.path.getsize(out) > 1000 and os.path.exists(out + ".json")) or V._cache_get(drive, item["name"], out)
+
+
+def cached(item, drive):
+    """True when the finished line is already kept in Drive work/voice-cache (a look only, nothing downloaded)."""
+    from . import voice as V
+    try:
+        folder = drive.folder(V.CACHE_FOLDER)
+        return bool(drive.find_child(folder, item["name"]) and drive.find_child(folder, item["name"] + ".json"))
+    except Exception:
+        return False
+
+
+def ahead_running(drive, now=None):
+    """The voice-ahead job's note (Drive status/voice-ahead.json) when it is making lines right now, else None."""
+    if not drive:
+        return None
+    try:
+        st = drive.read_json("status", "voice-ahead.json") or {}
+    except Exception:
+        return None
+    t = time.time() if now is None else now
+    if st.get("state") == "running" and 0 <= t - float(st.get("started") or 0) <= int(CFG.get("ahead_wait_max_s", 3600)):
+        return st
+    return None
+
+
+def wait_for_ahead(todo, outdir, drive, sleep=time.sleep):
+    """While the voice-ahead job is making this day's lines on its many computers at once, wait for the missing ones to
+    land in the voice cache instead of making them again here, one by one (13 Dec, Harish: "free and reliable, no
+    fall back"). Never past the Make job's end less its reserve. → the lines still missing."""
+    st = ahead_running(drive)
+    if not st or not todo or not {it["name"] for it in todo} & {x.get("name") for x in st.get("todo") or []}:
+        return todo                          # not on its list (a plan changed or came later): made here at once
+    end = float(st.get("started") or time.time()) + int(CFG.get("ahead_wait_max_s", 3600))
+    try:
+        dl = float(os.environ.get("MAKE_DEADLINE") or 0)
+    except ValueError:
+        dl = 0
+    if dl:
+        end = min(end, dl - int(CFG.get("job_reserve_seconds", 600)) - int(CFG.get("min_seconds_local", 300)))
+    print(f"voice: {len(todo)} line(s) are being made ahead on other computers; waiting for them", file=sys.stderr)
+    while todo and time.time() < end:
+        sleep(int(CFG.get("ahead_poll_s", 30)))
+        todo = [it for it in todo if not have(it, outdir, drive)]
+        if not ahead_running(drive):          # the job ended: one last look, then this computer makes the rest
+            todo = [it for it in todo if not have(it, outdir, drive)]
+            break
+    return todo
+
+
+def speak(todo, outdir, drive, secs=None):
+    """Make the raw sound of each line in `todo` (<outdir>/<name>.raw.wav): AI4Bharat's Space first (fast, free while its
+    daily time lasts), then this computer (free, about 3 to 4 minutes a line). → why it stopped early, or None."""
+    ref, rtext = reference(drive, os.path.join(outdir, "_ref"))
+    job = {"model": CFG["model"], "ref": ref, "ref_text": rtext, "sample_rate": int(CFG.get("sample_rate", 24000)),
+           "lines": [{"text": it["text"], "out": os.path.join(outdir, it["name"]) + ".raw.wav", "seed": it["seed"]} for it in todo]}
+    space_lines(job)                     # fast and free first: AI4Bharat's Space (the same model); the rest on this computer
+    job["lines"] = [ln for ln in job["lines"] if not os.path.exists(ln["out"])]
+    if not job["lines"]:
+        return None
+    secs = local_budget(len(job["lines"])) if secs is None else secs
+    if not os.environ.get("CLONE_PY"):
+        return "our cloned voice is not set up on this job and the Space did not answer"
+    if not secs:
+        return "too little time left in this Make job for our cloned voice"
+    jp = os.path.join(outdir, "job.json")
+    with open(jp, "w", encoding="utf-8") as f:
+        json.dump(job, f, ensure_ascii=False)
+    t0, failed = time.time(), None
+    try:
+        subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=secs)
+    except subprocess.TimeoutExpired:
+        failed = "our cloned voice took too long on this job"
+    except Exception as e:
+        failed = f"our cloned voice did not answer ({str(e)[:120]})"
+    done = sum(1 for ln in job["lines"] if os.path.exists(ln["out"]))
+    print(f"voice: {done} of {len(job['lines'])} lines made on this computer in {int(time.time() - t0)} s "
+          f"(allowed {secs} s)", file=sys.stderr)
+    return failed
+
+
+def keep(todo, outdir, drive, semis):
+    """Finish every line that was made (pitch, speed, tone) and keep it in Drive work/voice-cache, even when the reel goes
+    to another voice, so it is never made twice (13 Dec: lines made before a timeout were thrown away). → the first
+    line still missing, or None."""
+    from . import voice as V
+    missing = None
+    for it in todo:
+        f = os.path.join(outdir, it["name"])
+        if not os.path.exists(f + ".raw.wav"):
+            missing = missing if missing is not None else it["line"]
+            continue
+        finish(f + ".raw.wav", f, semis)
+        os.remove(f + ".raw.wav")
+        with open(f + ".json", "w", encoding="utf-8") as fh:
+            json.dump(words_even(it["text"], _seconds(f)), fh, ensure_ascii=False)
+        V._cache_put(drive, it["name"], f)
+    return missing
+
+
+def batch(plan, outdir, drive=None, reel_id=None):
+    """Every line of a reel in Harish's voice. → {"ok", "provider": "clone", "tone", "clips": [{"line","file","seconds","words"}]}
+    or {"ok": False, "error"}. Lines made before (Drive work/voice-cache, often by the voice-ahead job) are reused; one
+    failed line fails the reel (one voice per reel)."""
+    if not CFG.get("enabled"):
+        return {"ok": False, "error": "our cloned voice is switched off (config/voice-clone.yaml)"}
+    os.makedirs(outdir, exist_ok=True)
+    tn, semis, items = plan_lines(plan, reel_id)
+    todo = [it for it in items if not have(it, outdir, drive)]
+    reused = len(items) - len(todo)
+    todo = wait_for_ahead(todo, outdir, drive)
     if todo:
         try:
-            ref, rtext = reference(drive, os.path.join(outdir, "_ref"))
+            failed = speak(todo, outdir, drive)
         except Exception as e:
             return {"ok": False, "error": f"the voice sample could not be read ({str(e)[:120]})"}
-        job = {"model": CFG["model"], "ref": ref, "ref_text": rtext, "sample_rate": int(CFG.get("sample_rate", 24000)),
-               "lines": [{"text": texts[i], "out": clips[i]["file"] + ".raw.wav", "seed": seed + i} for i in todo]}
-        space_lines(job)                     # fast and free first: AI4Bharat's Space (the same model); the rest on this computer
-        job["lines"] = [ln for ln in job["lines"] if not os.path.exists(ln["out"])]
-        failed = None
-        if job["lines"]:
-            secs = local_budget(len(job["lines"]))
-            if not os.environ.get("CLONE_PY"):
-                failed = "our cloned voice is not set up on this job and the Space did not answer"
-            elif not secs:
-                failed = "too little time left in this Make job for our cloned voice"
-            else:
-                jp = os.path.join(outdir, "job.json")
-                with open(jp, "w", encoding="utf-8") as f:
-                    json.dump(job, f, ensure_ascii=False)
-                t0 = time.time()
-                try:
-                    subprocess.run([os.environ["CLONE_PY"], SPEAKER, jp], check=True, timeout=secs)
-                except subprocess.TimeoutExpired:
-                    failed = "our cloned voice took too long on this job"
-                except Exception as e:
-                    failed = f"our cloned voice did not answer ({str(e)[:120]})"
-                done = sum(1 for ln in job["lines"] if os.path.exists(ln["out"]))
-                print(f"voice: {done} of {len(job['lines'])} lines made on this computer in {int(time.time() - t0)} s "
-                      f"(allowed {secs} s)", file=sys.stderr)
-        # Every line that was made is finished and kept in Drive work/voice-cache, even when the reel goes to the backup
-        # voice, so a remake of the reel never makes it again (13 Dec: lines made before a timeout were thrown away).
-        missing = None
-        for i in todo:
-            c = clips[i]
-            if not os.path.exists(c["file"] + ".raw.wav"):
-                missing = missing if missing is not None else i
-                continue
-            finish(c["file"] + ".raw.wav", c["file"], semis)
-            os.remove(c["file"] + ".raw.wav")
-            with open(c["file"] + ".json", "w", encoding="utf-8") as f:
-                json.dump(words_even(texts[i], _seconds(c["file"])), f, ensure_ascii=False)
-            V._cache_put(drive, c["name"], c["file"])
+        missing = keep(todo, outdir, drive, semis)
         if failed:
             return {"ok": False, "error": failed}
         if missing is not None:
             return {"ok": False, "error": f"our cloned voice could not say line {missing + 1}"}
     out = []
-    for c in clips:
-        with open(c["file"] + ".json", encoding="utf-8") as f:
-            out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": _seconds(c["file"]), "words": json.load(f)})
-    return {"ok": True, "provider": "clone", "speed": speed(), "tone": tn, "reused": len(texts) - len(todo), "clips": out}
+    for it in items:
+        f = os.path.join(outdir, it["name"])
+        with open(f + ".json", encoding="utf-8") as fh:
+            out.append({"line": it["line"], "file": os.path.abspath(f), "seconds": _seconds(f), "words": json.load(fh)})
+    return {"ok": True, "provider": "clone", "speed": speed(), "tone": tn, "reused": reused, "clips": out}
 
 
 # Last, after every name it uses is defined (13 Dec: in the middle of the file, the samples job ran main() before
