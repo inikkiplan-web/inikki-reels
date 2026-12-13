@@ -1,0 +1,469 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-13-breakdown-raawadi-engineer-to-hero",
+ "design": "royal",
+ "finish": "bold",
+ "lead": {
+  "topic": "Raawadi: Basil Joseph, from Infosys engineer to his first full Tamil role",
+  "angle": "performance",
+  "point": "Raawadi's lead Basil Joseph was an Infosys engineer making short films, then directed Minnal Murali; Raawadi is his first full Tamil role.",
+  "insight": "Basil Joseph studied engineering at CET Trivandrum and worked two years at Infosys in Technopark, making short films alongside. He assisted Vineeth Sreenivasan on Thira (2013), then directed Kunjiramayanam (2015), Godha (2017) and Minnal Murali (2021), and became a lead actor (Jaya Jaya Jaya Jaya Hey, Sookshmadarshini, Ponman). Vignesh Vadivel's Raawadi, with L.K. Akshay Kumar, is his first full-fledged Tamil role. Its 24 Dec release was postponed on 10 Dec; a new date is to come.",
+  "why_now": "Raawadi's 24 Dec release was postponed on 10 Dec; the film is in this week's news.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basil_Joseph (B.Tech at CET Trivandrum; two years at Infosys, Technopark; short films during that stint; assistant on Thira; directed Kunjiramayanam 2015, Godha 2017, Minnal Murali 2021)",
+   "https://www.hollywoodreporterindia.com/features/insight/raawadi-to-be-basil-josephs-first-full-fledged-tamil-role-lk-akshay-kumar-anirudh (Raawadi is Basil Joseph's first full-fledged Tamil role; with L.K. Akshay Kumar)",
+   "https://www.dtnext.in/entertainment/cinema/basil-joseph-starrer-raawadis-release-postponed (24 Dec release postponed after talks with distributors; new date soon; Vignesh Vadivel directs; Tamil and Malayalam)",
+   "https://www.lokmattimes.com/entertainment/basil-joseph-to-make-tamil-film-debut-with-raawadi-teaser-out (Basil Joseph's Tamil debut, Raawadi)",
+   "https://www.youtube.com/watch?v=RCHZwF_-43k (Seven Screen Studio: Raawadi release date announcement)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, The Hollywood Reporter India, DT Next, Lokmat Times)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "assets": {
+  "r1": {
+   "src": "engine/.cache/stills/raawadi/XFkH5Z-ZtCk_maxres2.jpg",
+   "fetch": {
+    "youtube": "XFkH5Z-ZtCk",
+    "frame": "maxres2"
+   },
+   "views": 3330682,
+   "shows": "a gang of friends celebrating around a garlanded man (wide group shot)"
+  },
+  "r2": {
+   "src": "engine/.cache/stills/raawadi/tFycaCGdaEk_maxres3.jpg",
+   "fetch": {
+    "youtube": "tFycaCGdaEk",
+    "frame": "maxres3"
+   },
+   "views": 16944,
+   "shows": "the crew around a camera on set, from the shoot-wrap video"
+  },
+  "r3": {
+   "src": "engine/.cache/stills/raawadi/XFkH5Z-ZtCk_maxres3.jpg",
+   "fetch": {
+    "youtube": "XFkH5Z-ZtCk",
+    "frame": "maxres3"
+   },
+   "views": 3330682,
+   "shows": "the lead in glasses smiling in a dim corridor"
+  },
+  "r4": {
+   "src": "engine/.cache/stills/raawadi/RCHZwF_-43k_maxres3.jpg",
+   "fetch": {
+    "youtube": "RCHZwF_-43k",
+    "frame": "maxres3"
+   },
+   "views": 184995,
+   "shows": "the official release-date card: In cinemas 24.12.26"
+  },
+  "r5": {
+   "src": "engine/.cache/stills/raawadi/5Je6-r92hNg_maxres3.jpg",
+   "fetch": {
+    "youtube": "5Je6-r92hNg",
+    "frame": "maxres3"
+   },
+   "views": 1255006,
+   "shows": "the gang dancing in a corridor, from the Gujili Masthu video"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "r1",
+   "film": "RAAWADI",
+   "type": "THE ENGINEER WHO BECAME HERO",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "ராவடி ஹீரோ, ஒரு காலத்துல இன்ஃபோசிஸ் இன்ஜினியர்.",
+   "voice_tg": "Raawadi hero, oru kaalathula Infosys engineer.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "TECHNOPARK, KERALA",
+   "ground": "city",
+   "backdrop": "r2",
+   "props": [
+    {
+     "id": "off",
+     "icon": "building",
+     "x": 0.25,
+     "y": 0.58,
+     "size": 1.1,
+     "color": "white",
+     "cue": {
+      "word": "டெக்னோபார்க்."
+     },
+     "enter": "rise",
+     "label": "INFOSYS",
+     "label_at": "below"
+    },
+    {
+     "id": "clk",
+     "icon": "clock",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 0.7,
+     "color": "second",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "வேலை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "cam",
+     "icon": "camera",
+     "x": 0.75,
+     "y": 0.58,
+     "size": 1.0,
+     "color": "accent",
+     "cue": {
+      "word": "ஷார்ட்"
+     },
+     "enter": "pop",
+     "label": "SHORT FILMS",
+     "label_at": "below"
+    }
+   ],
+   "links": [
+    {
+     "from": "off",
+     "to": "cam",
+     "cue": {
+      "word": "கூடவே,"
+     },
+     "style": "arrow"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 2,
+    "unit": "YEARS AT INFOSYS",
+    "cue": {
+     "word": "ரெண்டு"
+    },
+    "d": 0.6,
+    "x": 0.5,
+    "y": 0.12
+   },
+   "voice": "திருவனந்தபுரம் டெக்னோபார்க். ரெண்டு வருஷம் வேலை. கூடவே, ஷார்ட் பிலிம்ஸ்.",
+   "voice_tg": "Thiruvananthapuram Technopark. Rendu varusham velai. Koodave, short films.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஷார்ட்"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "year_scrub",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "heading": "THEN, THE DIRECTOR",
+   "from": 2012,
+   "to": 2023,
+   "stops": [
+    {
+     "year": 2015,
+     "label": "Kunjiramayanam",
+     "cue": {
+      "word": "குஞ்சிராமாயணம்,"
+     }
+    },
+    {
+     "year": 2017,
+     "label": "Godha",
+     "cue": {
+      "word": "கோதா,"
+     }
+    },
+    {
+     "year": 2021,
+     "label": "Minnal Murali",
+     "cue": {
+      "word": "மின்னல்"
+     }
+    }
+   ],
+   "voice": "அப்புறம் டைரக்டர். குஞ்சிராமாயணம், கோதா, மின்னல் முரளி.",
+   "voice_tg": "Appuram director. Kunjiramayanam, Godha, Minnal Murali.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மின்னல்"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    0,
+    1,
+    3
+   ],
+   "image": "r3",
+   "spot": {
+    "x": 0.6,
+    "y": 0.38
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "பேசில்"
+   },
+   "label": "BASIL JOSEPH",
+   "label_cue": {
+    "word": "ஜோசஃப்."
+   },
+   "heading": "1ST FULL TAMIL ROLE",
+   "voice": "அவர் தான் பேசில் ஜோசஃப். இது, அவரோட முதல் முழு தமிழ் ரோல்.",
+   "voice_tg": "Avar thaan Basil Joseph. Idhu, avaroda mudhal muzhu Tamil role.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஜோசஃப்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    2
+   ],
+   "heading": "THE DATE MOVED",
+   "ground": "none",
+   "backdrop": "r4",
+   "props": [
+    {
+     "id": "cl",
+     "icon": "clock",
+     "x": 0.3,
+     "y": 0.6,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "ரிலீஸ்."
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "x",
+     "icon": "cross",
+     "x": 0.5,
+     "y": 0.45,
+     "size": 1.2,
+     "color": "red",
+     "cue": {
+      "word": "தள்ளிப்போச்சு."
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "தள்ளிப்போச்சு."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.72,
+     "y": 0.6,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "தேதி"
+     },
+     "enter": "pop",
+     "label": "NEW DATE SOON",
+     "label_at": "below"
+    }
+   ],
+   "slam_text": "POSTPONED",
+   "slam_cue": {
+    "word": "தள்ளிப்போச்சு."
+   },
+   "voice": "டிசம்பர் 24 ரிலீஸ். ஆனா, தேதி தள்ளிப்போச்சு.",
+   "voice_tg": "December 24 release. Aana, thedhi thallippochu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "தள்ளிப்போச்சு."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "r5",
+   "voice": "இன்ஜினியர், இப்போ தமிழ் ஹீரோ.",
+   "voice_tg": "Engineer, ippo Tamil hero.",
+   "echo": "RAAWADI · THE ENGINEER WHO BECAME HERO",
+   "question": [
+    {
+     "text": "ENGINEER, DIRECTOR,",
+     "size": 130
+    },
+    {
+     "text": "TAMIL HERO",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: ANOTHER DETAIL YOU MISSED · TOMORROW 8:30 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_mass_kuthu_twist",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 3,
+    "track": "own_mass_kuthu_twist",
+    "from": 14,
+    "mood": "the turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_mass_kuthu_twist",
+    "from": 26,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Basil Joseph went from Infosys engineer and short-film maker to Minnal Murali's director, and Raawadi is his first full Tamil role.",
+  "stop": "Raawadi's hero was once an Infosys engineer.",
+  "why_now": "Raawadi's release was just postponed.",
+  "send_to": "The engineer friend who still talks about making a film.",
+  "best_angle": "Yes: Tamil fans know Basil the actor; fewer know the engineer and director behind him."
+ },
+ "package": {
+  "caption": [
+   "Before cinema, Basil Joseph worked two years at Infosys in Technopark, Thiruvananthapuram, and made short films alongside.",
+   "He went on to direct Kunjiramayanam, Godha and Minnal Murali, then became a lead actor. Raawadi, with L.K. Akshay Kumar, is his first full Tamil role; its 24 Dec release has been postponed and a new date is coming.",
+   "The detail you missed, in every Tamil film.",
+   "Which Basil Joseph film did you watch first?",
+   "Sources: Wikipedia, The Hollywood Reporter India, DT Next, Lokmat Times."
+  ],
+  "hashtags": [
+   "#Raawadi",
+   "#BasilJoseph",
+   "#MinnalMurali",
+   "#LKAkshayKumar",
+   "#TamilCinema"
+  ],
+  "cover": "RAAWADI: THE ENGINEER WHO BECAME HERO",
+  "slot": "18:00",
+  "first_comment": "Basil Joseph began as an assistant director to Vineeth Sreenivasan on Thira (2013)."
+ },
+ "slot_reason": "Sunday 18:00: a feel-good Malayalam-Tamil crossover for the evening, in this week's news.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "An Infosys block links to a camera, then a year ruler runs through his three films before the name is revealed.",
+  "question": {
+   "screen": 1,
+   "text": "Which hero was once an Infosys engineer?"
+  },
+  "payoff": {
+   "screen": 4
+  },
+  "next": "ANOTHER DETAIL YOU MISSED · TOMORROW 8:30 AM",
+  "comment_q": "Which Basil Joseph film did you watch first?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "reveal_at_end",
+   "ending_type": "callback_loop",
+   "visual_idea": "office_to_camera"
+  }
+ },
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 67
+ }
+}

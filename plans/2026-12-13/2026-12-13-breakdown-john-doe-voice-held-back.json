@@ -1,0 +1,444 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-13-breakdown-john-doe-voice-held-back",
+ "design": "neon",
+ "finish": "glass",
+ "lead": {
+  "topic": "John Doe: Madhumita asked Arjun Das to hold back",
+  "angle": "sound_music",
+  "point": "In John Doe, now on Netflix, director Madhumita had Arjun Das hold back his commanding presence: Chandru needed restraint, fragility and humanity.",
+  "insight": "John Doe, written and directed by Madhumita, is a Tamil thriller about 18 missing children, with Arjun Das as police officer Chandru on a case along the Kerala-Tamil Nadu border. It opened in theatres on 13 Nov and Netflix India has put out its trailer for the streaming release. In a Filmibeat interview Madhumita said Arjun has a commanding presence, but Chandru needed restraint, fragility and humanity. Arjun Das is best known for intense, big-voiced roles in Kaithi and Master.",
+  "why_now": "John Doe has just arrived on Netflix (Netflix India trailer, 11 Dec).",
+  "sources": [
+   "https://www.khaleejtimes.com/entertainment/arjun-das-john-doe-tamil-thriller-missing-children (Arjun Das in a Tamil thriller about 18 missing children)",
+   "https://www.filmibeat.com/tamil/news/2026/john-doe-madhumita-reveals-what-makes-arjun-das-chandru-different-film-interview-539437.html (Madhumita: Arjun has a commanding presence, but Chandru needed restraint, fragility and humanity)",
+   "https://www.filmibeat.com/tamil/news/2026/john-doe-ott-release-date-update-when-where-to-watch-arjun-das-sanchana-natarajan-film-online-540421.html (theatres 13 Nov; Netflix; police officer on a case at the Kerala-Tamil Nadu border; directed by Madhumita)",
+   "https://www.youtube.com/watch?v=xRhHTW7ceSM (Netflix India: John Doe official trailer)",
+   "https://en.wikipedia.org/wiki/Arjun_Das (roles in Kaithi and Master)"
+  ],
+  "inspired_by": "own idea (facts from Khaleej Times, Filmibeat, Wikipedia)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "assets": {
+  "j1": {
+   "src": "engine/.cache/stills/john-doe/PiwwvwiPCBc_maxres3.jpg",
+   "fetch": {
+    "youtube": "PiwwvwiPCBc",
+    "frame": "maxres3"
+   },
+   "views": 187210,
+   "shows": "two police officers inside a small police station, wide shot",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.9
+   ]
+  },
+  "j2": {
+   "src": "engine/.cache/stills/john-doe/AvM8PZUgxRI_maxres1.jpg",
+   "fetch": {
+    "youtube": "AvM8PZUgxRI",
+    "frame": "maxres1"
+   },
+   "views": 3897483,
+   "shows": "a woman crying out on a street at night (side character)"
+  },
+  "j3": {
+   "src": "engine/.cache/stills/john-doe/PiwwvwiPCBc_maxres2.jpg",
+   "fetch": {
+    "youtube": "PiwwvwiPCBc",
+    "frame": "maxres2"
+   },
+   "views": 187210,
+   "shows": "Chandru in uniform facing another officer in the station",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.85
+   ]
+  },
+  "j4": {
+   "src": "engine/.cache/stills/john-doe/xRhHTW7ceSM_maxres3.jpg",
+   "fetch": {
+    "youtube": "xRhHTW7ceSM",
+    "frame": "maxres3"
+   },
+   "views": 900513,
+   "shows": "Chandru's quiet face in an office, streaming logo cropped out",
+   "crop": [
+    0.25,
+    0.16,
+    0.6,
+    0.84
+   ]
+  },
+  "j5": {
+   "src": "engine/.cache/stills/john-doe/AvM8PZUgxRI_maxres3.jpg",
+   "fetch": {
+    "youtube": "AvM8PZUgxRI",
+    "frame": "maxres3"
+   },
+   "views": 3897483,
+   "shows": "two women holding each other in a parked car (side characters)"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "j1",
+   "film": "JOHN DOE",
+   "type": "THE VOICE HE HELD BACK",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "ஜான் டோல, அர்ஜுன் தாஸோட பெரிய பலத்த மறைச்சாங்க.",
+   "voice_tg": "John Doe-la, Arjun Das-oda periya balatha maraichaanga.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0,
+    2
+   ],
+   "heading": "THE CASE",
+   "ground": "map",
+   "backdrop": "j2",
+   "props": [
+    {
+     "id": "pin",
+     "icon": "pin",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 0.8,
+     "color": "red",
+     "cue": {
+      "word": "பார்டர்."
+     },
+     "enter": "drop",
+     "label": "KERALA · TN BORDER",
+     "label_at": "below"
+    },
+    {
+     "id": "kids",
+     "icon": "crowd",
+     "x": 0.32,
+     "y": 0.64,
+     "size": 1.0,
+     "color": "white",
+     "cue": {
+      "word": "குழந்தைங்க,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "fade",
+       "cue": {
+        "word": "காணாம"
+       }
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.7,
+     "y": 0.64,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "போறாங்க."
+     },
+     "enter": "pop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 18,
+    "unit": "MISSING CHILDREN",
+    "cue": {
+     "word": "பதினெட்டு"
+    },
+    "d": 0.8,
+    "x": 0.5,
+    "y": 0.12
+   },
+   "voice": "கேரளா, தமிழ்நாடு பார்டர். பதினெட்டு குழந்தைங்க, காணாம போறாங்க.",
+   "voice_tg": "Kerala, Tamilnadu border. Padhinettu kuzhandhainga, kaanaama poraanga.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பதினெட்டு"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "image": "j3",
+   "spot": {
+    "x": 0.55,
+    "y": 0.4
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "சந்துரு"
+   },
+   "label": "CHANDRU",
+   "label_cue": {
+    "word": "சந்துரு"
+   },
+   "heading": "NOW ON NETFLIX",
+   "voice": "கேஸ், போலீஸ் ஆஃபீசர் சந்துரு கைல. இப்போ நெட்ஃப்ளிக்ஸ்ல.",
+   "voice_tg": "Case, police officer Chandru kaila. Ippo Netflix-la.",
+   "sfx": [
+    {
+     "at": {
+      "word": "நெட்ஃப்ளிக்ஸ்ல."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "versus",
+   "in": "whip",
+   "src": [
+    4,
+    1
+   ],
+   "heading": "THE USUAL ARJUN?",
+   "left": {
+    "label": "KAITHI · MASTER",
+    "sub": "THE BIG VOICE",
+    "cue": {
+     "word": "கைதி,"
+    }
+   },
+   "right": {
+    "image": "j4",
+    "label": "CHANDRU",
+    "sub": "HELD BACK",
+    "cue": {
+     "word": "இங்க,"
+    }
+   },
+   "tilt": 1,
+   "tilt_cue": {
+    "word": "அடக்கி"
+   },
+   "slam_text": "HOLD BACK",
+   "slam_cue": {
+    "word": "வாசி."
+   },
+   "voice": "கைதி, மாஸ்டர்ல, அதிகாரமான குரல். இங்க, டைரக்டர் சொன்னது: அடக்கி வாசி.",
+   "voice_tg": "Kaithi, Master-la, adhigaaramaana kural. Inga, director sonnadhu: adakki vaasi.",
+   "sfx": [
+    {
+     "at": {
+      "word": "வாசி."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "dialogue",
+   "in": "push",
+   "src": [
+    1
+   ],
+   "heading": "WHY, IN HER WORDS",
+   "lines": [
+    {
+     "who": "MADHUMITA",
+     "text": "Arjun has a commanding presence",
+     "cue": {
+      "word": "மதுமிதா"
+     }
+    },
+    {
+     "who": "MADHUMITA",
+     "text": "Chandru needed restraint",
+     "cue": {
+      "word": "அடக்கம்,"
+     }
+    },
+    {
+     "who": "MADHUMITA",
+     "text": "Fragility and humanity",
+     "cue": {
+      "word": "மனிதத்தன்மை."
+     }
+    }
+   ],
+   "voice": "மதுமிதா சொல்றாங்க: சந்துருக்கு வேண்டியது அடக்கம், பலவீனம், மனிதத்தன்மை.",
+   "voice_tg": "Madhumita solraanga: Chandru-kku vendiyadhu adakkam, balaveenam, manidhathanmai.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மனிதத்தன்மை."
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "j5",
+   "voice": "குறைச்சு பேசுறது தான் பலம்.",
+   "voice_tg": "Kuraichu pesuradhu thaan balam.",
+   "echo": "JOHN DOE · THE VOICE HE HELD BACK",
+   "question": [
+    {
+     "text": "LESS VOICE,",
+     "size": 130
+    },
+    {
+     "text": "MORE CHANDRU",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: PERANMAI'S HIDDEN 16 · 12:30 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_noir_mind",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 3,
+    "track": "own_noir_mind",
+    "from": 28,
+    "mood": "the turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_noir_mind",
+    "from": 63,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "For John Doe, Madhumita asked Arjun Das to hold back his big presence: Chandru is built on restraint and fragility.",
+  "stop": "They hid Arjun Das's biggest strength.",
+  "why_now": "John Doe has just reached Netflix.",
+  "send_to": "The friend who knows every Arjun Das line from Kaithi.",
+  "best_angle": "Yes: everyone knows his voice; few know the director asked him to hold it back."
+ },
+ "package": {
+  "caption": [
+   "John Doe follows police officer Chandru (Arjun Das) on a case of 18 missing children along the Kerala-Tamil Nadu border. It is now on Netflix.",
+   "Director Madhumita told Filmibeat that Arjun has a commanding presence, but Chandru needed restraint, fragility and humanity. So the big voice of Kaithi and Master is held back here.",
+   "The detail you missed, in every Tamil film.",
+   "Which Arjun Das do you like more: the loud one or the quiet one?",
+   "Sources: Khaleej Times, Filmibeat, Wikipedia."
+  ],
+  "hashtags": [
+   "#JohnDoe",
+   "#ArjunDas",
+   "#Madhumita",
+   "#SanchanaNatarajan",
+   "#NetflixIndia"
+  ],
+  "cover": "JOHN DOE: THE VOICE HE HELD BACK",
+  "slot": "11:00",
+  "first_comment": "John Doe opened in theatres on 13 Nov before coming to Netflix."
+ },
+ "slot_reason": "Sunday 11:00: a new Netflix thriller for the lazy Sunday watchlist.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A versus: the big-voiced Arjun of Kaithi and Master tilts away to a quiet Chandru; then the director's three words type in.",
+  "question": {
+   "screen": 1,
+   "text": "Which strength of Arjun Das did John Doe hide, and why?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "PERANMAI'S HIDDEN 16 · 12:30 PM",
+  "comment_q": "Which Arjun Das do you like more: the loud one or the quiet one?",
+  "loop": true,
+  "labels": {
+   "topic_type": "ott_drop",
+   "hook_style": "shock_claim",
+   "story_shape": "one_detail_deep",
+   "ending_type": "relatable",
+   "visual_idea": "voice_versus"
+  }
+ },
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 8,
+  "original": 7,
+  "total_100": 67
+ }
+}

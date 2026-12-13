@@ -1,0 +1,513 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-13-breakdown-thagappan-seventeen-year-wait",
+ "design": "spotlight",
+ "finish": "line",
+ "lead": {
+  "topic": "Thagappan: a director who waited 17 years now shoots fast",
+  "angle": "hidden_details",
+  "point": "Thagappan's director spent 17 years as office assistant and associate director, then shot Kida in 22 days and Jiiva's Thagappan in 40.",
+  "insight": "Ra. Venkat made his directing debut with Kida (2023) after more than 17 years in the industry, including work as an office assistant and an associate director; Kida's shoot finished within 22 days and it was picked for IFFI's Indian Panorama in 2022. His second film Thagappan, a father-son drama with Jiiva and Rajisha Vijayan shot around Madurai in a single schedule, wrapped in 40 days, five days ahead of plan. Its trailer came out on 11 Dec; it opens on 24 Dec.",
+  "why_now": "Thagappan's trailer (11 Dec) is one of the fastest-rising Tamil videos this week; the film opens on 24 Dec.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kida_(film) (Ra. Venkat's debut after over 17 years, as office assistant and associate director; shoot within 22 days; IFFI Indian Panorama 2022)",
+   "https://www.dtnext.in/entertainment/cinema/jiivas-thagappan-to-hit-theatres-on-dec-24 (Jiiva's Thagappan, directed by Ra. Venkat of Kida, in theatres 24 Dec)",
+   "https://newstodaynet.com/2026/08/31/jiiva-starrer-thagappan-wraps-shooting-in-40-days/ (shoot completed in 40 days, five days ahead of schedule)",
+   "https://www.91mobiles.com/entertainment/thagappan-movie-224200 (father-son drama; shot in a single schedule around Madurai)",
+   "https://www.youtube.com/watch?v=KueirYhyjBU (Think Music India: Thagappan trailer, 11 Dec)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, DT Next, News Today, 91mobiles)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "assets": {
+  "t1": {
+   "src": "engine/.cache/stills/thagappan/KueirYhyjBU_maxres1.jpg",
+   "fetch": {
+    "youtube": "KueirYhyjBU",
+    "frame": "maxres1"
+   },
+   "views": 3361596,
+   "shows": "the father laughing among a group of men at a village gathering (group shot)"
+  },
+  "t2": {
+   "src": "engine/.cache/stills/thagappan/Tj8j_2jh-5M_maxres1.jpg",
+   "fetch": {
+    "youtube": "Tj8j_2jh-5M",
+    "frame": "maxres1"
+   },
+   "views": 5052230,
+   "shows": "the father in sunglasses under trees, from the Thangapulla song video"
+  },
+  "t3": {
+   "src": "engine/.cache/stills/kida/L61LJxF_MyQ_maxres3.jpg",
+   "fetch": {
+    "youtube": "L61LJxF_MyQ",
+    "frame": "maxres3"
+   },
+   "views": 408144,
+   "shows": "Kida: the grandson shouting in the village, channel logo cropped out",
+   "crop": [
+    0.12,
+    0.12,
+    0.88,
+    0.88
+   ]
+  },
+  "t4": {
+   "src": "engine/.cache/stills/thagappan/KueirYhyjBU_maxres2.jpg",
+   "fetch": {
+    "youtube": "KueirYhyjBU",
+    "frame": "maxres2"
+   },
+   "views": 3361596,
+   "shows": "a woman lighting an oil lamp at night (side frame)"
+  },
+  "t5": {
+   "src": "engine/.cache/stills/kida/L61LJxF_MyQ_maxres2.jpg",
+   "fetch": {
+    "youtube": "L61LJxF_MyQ",
+    "frame": "maxres2"
+   },
+   "views": 408144,
+   "shows": "Kida: the butcher at his stall, channel logo cropped out",
+   "crop": [
+    0.12,
+    0.12,
+    0.88,
+    0.88
+   ]
+  },
+  "t6": {
+   "src": "engine/.cache/stills/thagappan/Tj8j_2jh-5M_maxres3.jpg",
+   "fetch": {
+    "youtube": "Tj8j_2jh-5M",
+    "frame": "maxres3"
+   },
+   "views": 5052230,
+   "shows": "the father leaning on a wall, smiling, wide shot with trees"
+  },
+  "t7": {
+   "src": "engine/.cache/stills/thagappan/Tj8j_2jh-5M_maxres2.jpg",
+   "fetch": {
+    "youtube": "Tj8j_2jh-5M",
+    "frame": "maxres2"
+   },
+   "views": 5052230,
+   "shows": "the father and a friend smiling in a room"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "t1",
+   "film": "THAGAPPAN",
+   "type": "THE 17-YEAR WAIT",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "தகப்பன் இயக்குநர், அந்த நாற்காலிக்கு பதினேழு வருஷம் காத்திருந்தார்.",
+   "voice_tg": "Thagappan iyakkunar, andha naarkaalikku padhinezhu varusham kaathirundhaar.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "RA. VENKAT'S CLIMB",
+   "ground": "floor",
+   "backdrop": "t2",
+   "props": [
+    {
+     "id": "a",
+     "icon": "letter",
+     "x": 0.2,
+     "y": 0.68,
+     "size": 0.8,
+     "color": "white",
+     "cue": {
+      "word": "ஆஃபீஸ்"
+     },
+     "enter": "pop",
+     "label": "OFFICE ASSISTANT",
+     "label_at": "below"
+    },
+    {
+     "id": "b",
+     "icon": "clapper",
+     "x": 0.5,
+     "y": 0.52,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "அசோசியேட்"
+     },
+     "enter": "pop",
+     "label": "ASSOCIATE",
+     "label_at": "below"
+    },
+    {
+     "id": "c",
+     "icon": "throne",
+     "x": 0.8,
+     "y": 0.36,
+     "size": 1.0,
+     "color": "accent",
+     "cue": {
+      "word": "டைரக்டர்."
+     },
+     "enter": "drop",
+     "label": "DIRECTOR",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "டைரக்டர்."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "cue": {
+      "word": "அப்புறம்"
+     },
+     "style": "arrow"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "cue": {
+      "word": "டைரக்டர்."
+     },
+     "style": "arrow"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 17,
+    "unit": "YEARS",
+    "cue": {
+     "word": "ரா."
+    },
+    "d": 1.2,
+    "x": 0.5,
+    "y": 0.14
+   },
+   "voice": "ரா. வெங்கட். ஆஃபீஸ் அசிஸ்டன்ட், அப்புறம் அசோசியேட் டைரக்டர்.",
+   "voice_tg": "Ra. Venkat. Office assistant, appuram associate director.",
+   "sfx": [
+    {
+     "at": {
+      "word": "டைரக்டர்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "src": [
+    0
+   ],
+   "image": "t3",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.3,
+   "cue": {
+    "word": "கிடா."
+   },
+   "label": "22-DAY SHOOT",
+   "label_cue": {
+    "word": "இருபத்திரெண்டே"
+   },
+   "heading": "FIRST FILM: KIDA",
+   "voice": "முதல் படம் கிடா. இருபத்திரெண்டே நாள்ல ஷூட்டிங் முடிஞ்சது.",
+   "voice_tg": "Mudhal padam Kida. Irubathirende naalla shooting mudinjadhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "இருபத்திரெண்டே"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    1,
+    3
+   ],
+   "heading": "IN THEATRES DEC 24",
+   "ground": "none",
+   "backdrop": "t4",
+   "props": [
+    {
+     "id": "dad",
+     "icon": "person",
+     "x": 0.36,
+     "y": 0.6,
+     "size": 1.2,
+     "color": "accent",
+     "cue": {
+      "word": "அப்பா"
+     },
+     "enter": "rise",
+     "label": "FATHER",
+     "label_at": "below"
+    },
+    {
+     "id": "son",
+     "icon": "person",
+     "x": 0.6,
+     "y": 0.66,
+     "size": 0.75,
+     "color": "white",
+     "cue": {
+      "word": "மகன்"
+     },
+     "enter": "rise",
+     "label": "SON",
+     "label_at": "below"
+    },
+    {
+     "id": "h",
+     "icon": "heart",
+     "x": 0.48,
+     "y": 0.36,
+     "size": 0.6,
+     "color": "red",
+     "cue": {
+      "word": "கதை,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "கதை,"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pin",
+     "icon": "pin",
+     "x": 0.8,
+     "y": 0.3,
+     "size": 0.6,
+     "color": "second",
+     "cue": {
+      "word": "மதுரை"
+     },
+     "enter": "drop",
+     "label": "MADURAI",
+     "label_at": "below"
+    }
+   ],
+   "voice": "இப்போ ஜீவாவோட தகப்பன். அப்பா மகன் கதை, மதுரை பக்கம்.",
+   "voice_tg": "Ippo Jiiva-voda Thagappan. Appa magan kadhai, Madurai pakkam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மதுரை"
+     },
+     "type": "pop"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "then_now",
+   "in": "push",
+   "src": [
+    2,
+    0
+   ],
+   "heading": "SHOOT DAYS",
+   "left": {
+    "year": 2023,
+    "label": "KIDA: 22 DAYS",
+    "image": "t5"
+   },
+   "right": {
+    "year": 2026,
+    "label": "THAGAPPAN: 40 DAYS",
+    "image": "t6"
+   },
+   "gap_label": "5 DAYS EARLY",
+   "cue": {
+    "word": "நாப்பது"
+   },
+   "now_cue": {
+    "word": "மொத்த"
+   },
+   "voice": "நாப்பது நாள்ல மொத்த ஷூட்டிங். ப்ளான விட, அஞ்சு நாள் முன்னாடியே.",
+   "voice_tg": "Naappadhu naalla mottha shooting. Plan-a vida, anju naal munnaadiye.",
+   "sfx": [
+    {
+     "at": {
+      "word": "முன்னாடியே."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "t7",
+   "voice": "காத்திருந்தவர், இப்போ வேகமா ஓடுறார்.",
+   "voice_tg": "Kaathirundhavar, ippo vegamaa oduraar.",
+   "echo": "THAGAPPAN · THE 17-YEAR WAIT",
+   "question": [
+    {
+     "text": "17 YEARS WAITING,",
+     "size": 130
+    },
+    {
+     "text": "40 DAYS SHOOTING",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: RAAWADI'S ENGINEER HERO · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_grand_sacrifice",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_grand_sacrifice",
+    "from": 34,
+    "mood": "the turn into the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_grand_sacrifice",
+    "from": 65,
+    "mood": "loop: back to the opening motif"
+   }
+  ],
+  "duck": 0.32,
+  "level_db": -20,
+  "xfade": 0.6,
+  "fade_out": 0.8,
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Ra. Venkat waited 17 years to direct; Kida took 22 days to shoot and Jiiva's Thagappan 40, five days early.",
+  "stop": "A director who waited 17 years for the chair.",
+  "why_now": "Thagappan's trailer is out and the film opens on 24 Dec.",
+  "send_to": "The friend who cried at Kida.",
+  "best_angle": "Yes: the trailer is everywhere; the man behind it and his speed are not."
+ },
+ "package": {
+  "caption": [
+   "Ra. Venkat spent more than 17 years in cinema, as an office assistant and an associate director, before his first film Kida. Its shoot was done within 22 days and it went to IFFI's Indian Panorama.",
+   "His second film is Jiiva's Thagappan, a father-son story shot around Madurai in one schedule: 40 days, five days ahead of plan. It opens on 24 Dec.",
+   "The detail you missed, in every Tamil film.",
+   "Did you watch Kida? Which scene stayed with you?",
+   "Sources: Wikipedia, DT Next, News Today, 91mobiles."
+  ],
+  "hashtags": [
+   "#Thagappan",
+   "#Jiiva",
+   "#RaVenkat",
+   "#Kida",
+   "#RajishaVijayan"
+  ],
+  "cover": "THAGAPPAN: THE 17-YEAR WAIT",
+  "slot": "15:30",
+  "first_comment": "Kida was picked for the Indian Panorama at IFFI 2022, a year before it reached theatres."
+ },
+ "slot_reason": "Sunday 15:30: a family film for the afternoon, trailer in the news.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A climb from office desk to director's throne, counted in 17 years; then two shoot clocks: 22 days, 40 days.",
+  "question": {
+   "screen": 1,
+   "text": "Who waited 17 years for the director's chair?"
+  },
+  "payoff": {
+   "screen": 5
+  },
+  "next": "RAAWADI'S ENGINEER HERO · 6 PM",
+  "comment_q": "Did you watch Kida? Which scene stayed with you?",
+  "loop": true,
+  "labels": {
+   "topic_type": "new_trailer",
+   "hook_style": "real_person",
+   "story_shape": "then_vs_now",
+   "ending_type": "callback_loop",
+   "visual_idea": "career_climb"
+  }
+ },
+ "virality": {
+  "value": 7,
+  "hook": 7,
+  "send_trigger": 6,
+  "comment_trigger": 6,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 8,
+  "original": 7,
+  "total_100": 65
+ }
+}
