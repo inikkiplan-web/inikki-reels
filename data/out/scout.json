@@ -1,33 +1,24 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "topics": [
   {
-   "type": "birthday",
-   "topic": "Rajinikanth's birthday",
-   "on": "2026-12-12",
-   "in_days": 0,
-   "why": "today; flag risk 30: rare frames only, never the star's iconic moment",
-   "risk": 30,
-   "rank": 75
-  },
-  {
-   "type": "ott_drop",
-   "topic": "John Doe",
-   "film": "John Doe",
+   "type": "new_release",
+   "topic": "Arivu",
+   "film": "Arivu",
    "on": "2026-12-11",
-   "why": "on Netflix yesterday (date not confirmed)",
-   "confirmed": false,
-   "in_days": -1,
-   "rank": 60
+   "why": "in theatres 2 days ago",
+   "confirmed": true,
+   "in_days": -2,
+   "rank": 70
   },
   {
    "type": "new_release",
    "topic": "606",
    "film": "606",
    "on": "2026-12-11",
-   "why": "in theatres yesterday (date not confirmed)",
+   "why": "in theatres 2 days ago (date not confirmed)",
    "confirmed": false,
-   "in_days": -1,
+   "in_days": -2,
    "rank": 55
   },
   {
@@ -35,16 +26,6 @@
    "topic": "Gurukulam",
    "film": "Gurukulam",
    "on": "2026-12-12",
-   "why": "in theatres today (date not confirmed)",
-   "confirmed": false,
-   "in_days": 0,
-   "rank": 55
-  },
-  {
-   "type": "new_release",
-   "topic": "Arikomban",
-   "film": "Arikomban",
-   "on": "2026-12-11",
    "why": "in theatres yesterday (date not confirmed)",
    "confirmed": false,
    "in_days": -1,
@@ -55,9 +36,9 @@
    "topic": "Vadamanjuviratu",
    "film": "Vadamanjuviratu",
    "on": "2026-12-11",
-   "why": "in theatres yesterday (date not confirmed)",
+   "why": "in theatres 2 days ago (date not confirmed)",
    "confirmed": false,
-   "in_days": -1,
+   "in_days": -2,
    "rank": 55
   },
   {
@@ -65,9 +46,9 @@
    "topic": "Superhero",
    "film": "Superhero",
    "on": "2026-12-11",
-   "why": "in theatres yesterday (date not confirmed)",
+   "why": "in theatres 2 days ago (date not confirmed)",
    "confirmed": false,
-   "in_days": -1,
+   "in_days": -2,
    "rank": 55
   },
   {
@@ -75,9 +56,9 @@
    "topic": "Nova",
    "film": "Nova",
    "on": "2026-12-11",
-   "why": "in theatres yesterday (date not confirmed)",
+   "why": "in theatres 2 days ago (date not confirmed)",
    "confirmed": false,
-   "in_days": -1,
+   "in_days": -2,
    "rank": 55
   },
   {
@@ -92,16 +73,26 @@
    "topic": "Vettri Payanam",
    "film": "Vettri Payanam",
    "on": "2026-12-14",
-   "why": "in theatres in 2 days (date not confirmed)",
+   "why": "in theatres tomorrow (date not confirmed)",
    "confirmed": false,
-   "in_days": 2,
-   "rank": 47
+   "in_days": 1,
+   "rank": 51
   },
   {
    "type": "new_release",
    "topic": "Rakkayie",
    "film": "Rakkayie",
    "on": "2026-12-14",
+   "why": "in theatres tomorrow (date not confirmed)",
+   "confirmed": false,
+   "in_days": 1,
+   "rank": 51
+  },
+  {
+   "type": "new_release",
+   "topic": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+   "film": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+   "on": "2026-12-15",
    "why": "in theatres in 2 days (date not confirmed)",
    "confirmed": false,
    "in_days": 2,
@@ -109,13 +100,13 @@
   },
   {
    "type": "new_release",
-   "topic": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
-   "film": "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
-   "on": "2026-12-15",
-   "why": "in theatres in 3 days (date not confirmed)",
+   "topic": "Navoria",
+   "film": "Navoria",
+   "on": "2026-12-18",
+   "why": "in theatres in 5 days (date not confirmed)",
    "confirmed": false,
-   "in_days": 3,
-   "rank": 43
+   "in_days": 5,
+   "rank": 35
   }
  ],
  "trailers_seen": [
@@ -266,5 +257,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-12 23:42"
+ "made": "2026-12-13 16:42"
 }

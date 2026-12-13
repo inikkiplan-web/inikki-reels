@@ -52,11 +52,11 @@ model:                       # a survival curve: share still watching at each se
   loop_bonus: 0.04           # a last line that flows into the hook adds rewatch time (share of length)
 
 calibration:                 # measured = a + b x raw (fitted by --calibrate; n and the error are shown with every forecast)
-  a: 0.0464
-  b: 0.5498
-  n: 44
-  mae: 0.0541
-  fitted: "2026-12-09"
-  r: 0.394                  # how well it ranks reels (1 = perfectly, 0 = not at all)
-  mae_guess_average: 0.0562  # the error of just guessing the average, to compare
-  length_error_s: 3.9       # how far the predicted length was from the rendered length
+  a: -0.0096
+  b: 0.9328
+  n: 57
+  mae: 0.0635
+  fitted: "2026-12-13"
+  r: 0.686                  # how well it ranks reels (1 = perfectly, 0 = not at all)
+  mae_guess_average: 0.0921  # the error of just guessing the average, to compare
+  length_error_s: 10.7       # how far the predicted length was from the rendered length
