@@ -23,8 +23,12 @@ def test_a_test_slot_needs_the_layer():
     p = _plan()
     del p["v3"]["value"]
     assert any("11:00 slot is in the test" in e for e in R.value_form(p, V))
-    p["package"]["slot"] = "08:30"              # a plain slot stays plain
+    p["package"]["slot"] = "17:00"              # a time outside the test stays plain
     assert R.value_form(p, V) == []
+
+
+def test_all_five_breakdown_slots_carry_it():
+    assert V["slots"] == ["08:30", "11:00", "12:30", "15:30", "18:00"]   # Boss, 13 Dec: every breakdown of the day
 
 
 def test_outside_the_test_days_nothing_is_asked():
