@@ -1,5 +1,15 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Our own voice sharper and less machine-like (no reverb)
+Boss: make the voice sharper and less machine-like, not with a lot of reverb; see ElevenLabs' quality; give a sample.
+Next to ElevenLabs our clone was boxy around 900 Hz and dull above 5 kHz, and its lines had no finishing at all. Boss
+heard a before-and-after sample (same loudness) and chose "Use the sharper sound". Now every line of our own voice gets
+the same tone finish after pitch and speed: a gentle cut at 900 Hz, a small lift at 4.2 kHz and above 5.5 kHz, a
+de-esser and light levelling. Only tone filters are allowed (no echo or reverb); a finish that fails sends the line out
+without it. The finish is part of the voice cache's key, so lines are made again with it. The very high "air" ElevenLabs
+has is not in our clone's sound at all (24 kHz model); faking it only added fizz, so it is left out.
+config/voice-clone.yaml `polish`, engine/voice_clone.py polish() and finish(); tests. AGENT.md 4.4.
+
 ## 13 Dec — Our own voice slower and clearer: 1.05x and a breath between lines
 Boss: the speech and message are still too fast; compare with the Soorarai Pottru and Kaakka Muttai reels. Both were
 spoken by ElevenLabs (Ashwin) at about 12 letters a second (1.8 to 1.9 words a second). Our own voice at 1.15x, with

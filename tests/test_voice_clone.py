@@ -125,4 +125,19 @@ check(vc.breath() == 0.0, "a bad breath setting means no extra pause (fail soft)
 C["breath_s"] = _b
 _src = open(os.path.join(os.path.dirname(vc.__file__), "render", "audio.py"), encoding="utf-8").read()
 check("breath.get(i, 0.0)" in _src and _src.count("breath.get(i, 0.0)") == 2, "the reel's timeline and its length estimate both count the breath")
+# 13 Dec (Harish: sharper, less machine-like, no reverb): the tone finish every line gets after pitch and speed.
+_pol = C.get("polish")
+check(vc.polish() and "equalizer" in vc.polish() and "deesser" in vc.polish(), "every line of our own voice gets the sharper tone finish")
+for _bad in ("aecho=0.8:0.9:1000:0.3", "equalizer=f=900,areverb", "highpass=f=70;rm", "highpass=f=70,[a]amix"):
+    C["polish"] = _bad
+    check(vc.polish() == "", f"no echo, reverb or anything but tone shaping in the finish ({_bad})")
+C["polish"] = "equalizer=f=notanumber"
+_t2 = tempfile.mkdtemp()
+_raw2, _out2 = os.path.join(_t2, "raw.wav"), os.path.join(_t2, "out.wav")
+subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=1.5", "-ar", "24000", _raw2], check=True)
+vc.finish(_raw2, _out2, 0)
+check(os.path.getsize(_out2) > 1000, "a finish that fails sends the line out without it (fail soft)")
+C["polish"] = _pol
+_key_src = open(vc.__file__, encoding="utf-8").read()
+check("+ ([polish()] if polish() else [])" in _key_src, "a new tone finish makes the lines again (it is part of the voice cache's key)")
 sys.exit(1 if failed else 0)
