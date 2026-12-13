@@ -416,6 +416,15 @@ def main(plan_path, work):
         entry["end"] = round(t + dur, 3)
         tl.append(entry)
         t += dur
+    # the end card lands in full and holds before the reel ends (Boss, 13 Dec; engine/render/ending.py)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ending
+    END = ending.settings(ENGINE)
+    # music at the end: the last section's track, if it will really play (a film track is dropped, a missing one stands in)
+    _last = ((plan.get("music") or {}).get("sections") or [{}])[-1].get("track")
+    has_music = bool(_last) and licence_ok(_last) and bool(track_ok(_last) or stand_in_track(_last, plan.get("reel_id") or plan.get("id") or ""))
+    end_cap = (plan.get("length_s") or [0, 0])[-1] if paced else None      # the looks held to their length keep it
+    t = ending.apply(tl, END, has_music, end_cap) if tl else t
     total = round(t, 3)
     N = int(round(total * SR))
 
@@ -580,7 +589,8 @@ def main(plan_path, work):
     write(limit(vc * vgain), "audio_voice.wav")
 
     timeline = {"id": plan["id"], "duration": total, "fps": plan.get("fps", 30), "screens": tl,
-                "beats": sorted(set(beats)), "music": sec_out, "sfx": fx_events}
+                "beats": sorted(set(beats)), "music": sec_out, "sfx": fx_events,
+                "ending": {"loop_fade_s": END["loop_fade_s"]}}
     if voice_on:
         timeline["voice_provider"], timeline["voice_note"] = provider, voice_note
         if voice_speed:
