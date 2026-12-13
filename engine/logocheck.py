@@ -8,7 +8,8 @@ each other: an outline present in all three at the same pixels is printed on top
 
     What is done with a picture that carries one (config picture_originality, `watermark`):
     (1) crop: the logo is cut off by trimming the side (else the top or bottom) it sits on, keeping at least logo_keep_w
-        of the width and logo_keep_h of the height and every main face. A cut frame is a clean frame: nothing is smeared.
+        of the width and logo_keep_h of the height (the tall reel shows about a third of a wide frame's width) and every
+        main face. A trimmed frame is a clean frame: nothing is smeared.
     (2) swap: when no such cut exists (a logo in the middle, a branded border), another clean picture of the plan takes
         its place.
     (3) hold: when there is none, the reel is held, never posted with the logo.
@@ -134,14 +135,14 @@ def cut(crop, boxes, face=None, c=None):
     """The crop [x, y, w, h] that leaves out every logo box, trimming a side before the top or bottom (the reel is tall,
     so its height is what keeps it sharp). None when no cut keeps enough of the picture and every main face."""
     c = c or cfg()
-    kw, kh = float(c.get("logo_keep_w", 0.6)), float(c.get("logo_keep_h", 0.8))
+    kw, kh = float(c.get("logo_keep_w", 0.4)), float(c.get("logo_keep_h", 0.6))
     x, y, w, h = crop or [0, 0, 1, 1]
     for b in boxes:
         if not hits([x, y, w, h], [b]):
             continue                          # already outside the picture's crop
         bx1, by1 = b[0] + b[2], b[1] + b[3]
         tries = [[bx1, y, x + w - bx1, h], [x, y, b[0] - x, h], [x, by1, w, y + h - by1], [x, y, w, b[1] - y]]
-        ok = [t for t in tries if t[2] >= kw and t[3] >= kh and (face is None or _inside(face, t))]
+        ok = [t for t in tries if t[2] >= min(kw, w) and t[3] >= min(kh, h) and (face is None or _inside(face, t))]
         if not ok:
             return None
         x, y, w, h = max(ok, key=lambda t: (t[3] >= h - 1e-6, t[2] * t[3]))
