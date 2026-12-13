@@ -121,5 +121,13 @@ v3:
   labels: [topic_type, hook_style, story_shape, ending_type, visual_idea]
   topic_types: [birthday, anniversary, new_release, ott_drop, new_trailer, trending_again, true_story, hidden_detail]
   hook_styles: [shock_claim, hidden_detail, real_person, number, contrast, myth_bust]
-  story_shapes: [reveal_at_end, countdown, then_vs_now, chain, one_detail_deep]
-  ending_types: [relatable, callback_loop, reveal_line, next_tease]
+  story_shapes: [reveal_at_end, countdown, then_vs_now, chain, one_detail_deep, value_layer]
+  ending_types: [relatable, callback_loop, reveal_line, next_tease, life_lesson]
+  value_layer:          # Boss, 13 Dec: the film fact, then our own research (context, history) and one lesson for life (AGENT.md 5.17)
+    since: "2026-12-14"   # a 7-day test: the Weekly run compares these slots with the plain breakdowns, then Boss decides
+    until: "2026-12-20"
+    slots: ["11:00", "15:30"]    # two of the five, both in daylight; the other three stay plain, so the test has a fair pair
+    length_s: [35, 60]           # Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
+    max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
+    need: [context, history, lesson]
+    lesson_words: 6              # the lesson, spoken on the end card, in at most this many Tanglish words

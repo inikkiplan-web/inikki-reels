@@ -384,6 +384,33 @@ def v3_form(plan, series):
         if long:
             E.append(f"Screen {i}: '{long[0]}' is {len(_words(long[0]))} words; at most {lim} words in one block (premium standard, AGENT.md 5.10 #20).")
     E += visuals(plan)
+    E += value_form(plan, V.get("value_layer") or {})
+    return E
+
+
+def value_form(plan, V):
+    """The value layer (Boss, 13 Dec; AGENT.md 5.17): the film fact, then our own research (context, history), then one
+    lesson for the viewer's life, said on the end card. A plan in one of the test's slots must carry it. Returns errors."""
+    if not V:
+        return []
+    rid = str(plan.get("id") or plan.get("reel_id") or "")
+    slot = str((plan.get("package") or {}).get("slot") or plan.get("slot") or "")
+    v3 = plan.get("v3") or {}
+    val = v3.get("value")
+    in_test = str(V.get("since", "9999")) <= rid[:10] <= str(V.get("until", "0000")) and slot in (V.get("slots") or [])
+    if not val:
+        return ["Value layer (AGENT.md 5.17): the " + slot + " slot is in the test; add v3.value with context, history and lesson."] if in_test else []
+    E = [f"Value layer: v3.value has no '{k}'." for k in V.get("need") or [] if not val.get(k)]
+    if (v3.get("labels") or {}).get("story_shape") != "value_layer":
+        E.append("Value layer: label story_shape 'value_layer' (the Weekly run compares it with the plain breakdowns).")
+    screens = [s for s in plan.get("screens") or [] if isinstance(s, dict)]
+    voiced = [s for s in screens if s.get("voice") or s.get("voice_tg")]
+    if len(voiced) > int(V.get("max_voiced_screens", 8)):
+        E.append(f"Value layer: {len(voiced)} spoken screens; at most {V.get('max_voiced_screens', 8)} (our own voice's time cap).")
+    end = screens[-1] if screens and screens[-1].get("kind") == "end" else None
+    said = _words((end or {}).get("voice_tg") or (end or {}).get("voice"))
+    if not said or len(said) > int(V.get("lesson_words", 6)):
+        E.append(f"Value layer: the end card says the lesson in 1 to {V.get('lesson_words', 6)} words (nothing after the payoff but the end card).")
     return E
 
 
