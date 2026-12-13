@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — More reels in Boss's own voice, and the voice samples job works again
+From 10 to 13 Dec, 10 of 23 reels went out in ElevenLabs' voice, each for the same reason: "our cloned voice took too
+long on this job". The free Space made only a few lines a run (often 6, then 2, then none), the rest went to the Make
+job's own computer at about 3 minutes a line, and a flat 20 minutes a reel was not enough for 6 or 7 lines. Now a reel
+gets the model's load plus 4 minutes a line (cap 35 minutes), the Make job has 150 minutes (was 90; public repository, no
+cost) and stops our voice 10 minutes before its end, the day's reels are made earliest post first, lines made before a
+timeout are kept, and the log prints the Space's own answer so the next fix can see why it stops. The voice samples job
+had failed since 9 Dec because it ran Python 3.10 and pillow 13.0.0 needs 3.11: it now runs 3.12, as the Make job does.
+Speed rule unchanged (1.15x, 1 to 1.25x). config/voice-clone.yaml, engine/voice_clone.py, engine/make.py, make.yml,
+voice-clone.yml; tests/test_voice_clone.py, tests/test_make_order.py. AGENT.md 4.4.
+
 ## 12 Dec — A motion library: 22 storytelling graphics, each in four finishes
 Boss: "a much bigger motion graphics library ... a huge set of libraries to use from, and each of it looks different",
 something that helps tell the story. Breakdowns had 21 stage screens, most of them for one kind of beat. Now there are 22

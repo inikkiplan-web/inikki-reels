@@ -189,8 +189,19 @@ def todo(day, bank, date, only=(), retry=False):
         if only and rid not in only:
             continue
         if not is_done(ledger.get(rid), plan_hash(p), retry) or (is_bank and stuck_in_bank(ledger.get(rid))):
-            out.append((p, is_bank))
-    return out
+            out.append((p, is_bank, slot_of(d)))
+    # The day's reels in order of their post time, earliest first, then the bank (13 Dec: by name before, so the 08:30 reel
+    # could wait behind later ones while our own voice takes its time).
+    return [(p, b) for p, b, _ in sorted(out, key=lambda x: (x[1], x[2]))]
+
+
+def slot_of(plan):
+    """A plan's post time as HH:MM for sorting; no time sorts last."""
+    s = str(plan.get("slot") or (plan.get("package") or {}).get("slot") or "")
+    if not re.fullmatch(r"\d{1,2}:\d{2}", s):
+        return "99:99"
+    h, m = s.split(":")
+    return f"{int(h):02d}:{m}"
 
 
 def saving(drive, ctl):

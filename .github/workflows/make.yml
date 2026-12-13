@@ -36,7 +36,10 @@ jobs:
   make:
     name: Make the reels (nothing is posted here)
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # 150 minutes (13 Dec, was 90): our own voice is made on this computer when the Space cannot, about 3 minutes a line,
+    # and a flat 20 minutes a reel sent reels to ElevenLabs. MAKE_DEADLINE below stops the clone in time to finish the reels.
+    # The repository is public, so the extra time costs no runner minutes.
+    timeout-minutes: 150
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVEN_LABS_API_KEY || secrets.ELEVENLABS_KEY || secrets.ELEVEN_API_KEY || secrets.XI_API_KEY }}
@@ -54,6 +57,7 @@ jobs:
       - name: Anything new to make?
         id: c
         run: |
+          echo "MAKE_DEADLINE=$(( $(date +%s) + 140 * 60 ))" >> "$GITHUB_ENV"   # our own voice stops 10 minutes before the job's end
           pip install -q -r requirements-light.txt
           python -m engine.make --check ${DATE:+--date $DATE} ${ONLY:+--only $ONLY} $RETRY
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
