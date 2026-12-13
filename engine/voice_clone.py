@@ -111,7 +111,7 @@ def by_space(st):
     try:
         client = space_client(Client)
     except Exception as e:  # the Space is down or asleep: the local step makes every line
-        print("Space not reachable:", str(e)[:200])
+        print("Space not reachable:", space_why(e))
         return
     for ln in st["lines"]:
         if ln["file"]:
@@ -122,7 +122,7 @@ def by_space(st):
                 ln.update(file=_wav(res if isinstance(res, str) else res[0], ln["n"]), made_on="space", error=None)
                 break
             except Exception as e:  # busy or out of free time: try once more, then leave it to the local step
-                ln["error"] = str(e)[:200]
+                ln["error"] = space_why(e)
         print(f"line {ln['n']}: {'made on the Space' if ln['file'] else 'left for this computer'}")
         _save(st)
 
@@ -185,9 +185,6 @@ def main(argv=None):
     if a.upload:
         sys.exit(0 if upload(st, a.upload) else 1)
 
-
-if __name__ == "__main__":
-    main()
 
 
 # ---------------------------------------------------------------- the Engine's main voice (Harish approved, 9 Dec)
@@ -417,3 +414,9 @@ def batch(plan, outdir, drive=None, reel_id=None):
         with open(c["file"] + ".json", encoding="utf-8") as f:
             out.append({"line": c["line"], "file": os.path.abspath(c["file"]), "seconds": _seconds(c["file"]), "words": json.load(f)})
     return {"ok": True, "provider": "clone", "speed": speed(), "tone": tn, "reused": len(texts) - len(todo), "clips": out}
+
+
+# Last, after every name it uses is defined (13 Dec: in the middle of the file, the samples job ran main() before
+# space_client existed, so it never tried the Space and made every sample on its own computer).
+if __name__ == "__main__":
+    main()
