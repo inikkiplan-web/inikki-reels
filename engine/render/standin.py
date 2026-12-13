@@ -33,9 +33,15 @@ def timeline(plan):
         e["end"] = round(t + dur, 3)
         tl.append(e)
         t += dur
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ending                                                             # the end card holds (as audio.py)
+    END = ending.settings(ENGINE)
+    has_music = any(s.get("track") for s in (plan.get("music") or {}).get("sections") or [])
+    t = ending.apply(tl, END, has_music, (plan.get("length_s") or [0, 0])[-1] if paced else None) if tl else t
     beats = [round(k * 0.5, 3) for k in range(int(t / 0.5) + 1)]          # a steady 120 bpm stand-in beat
     return {"id": plan.get("id") or plan.get("reel_id"), "duration": round(t, 3), "fps": plan.get("fps", 30), "screens": tl,
-            "beats": beats, "music": [], "sfx": [], "voice_provider": "stand-in", "voice_note": "stand-in timing, no voice"}
+            "beats": beats, "music": [], "sfx": [], "voice_provider": "stand-in", "voice_note": "stand-in timing, no voice",
+            "ending": {"loop_fade_s": END["loop_fade_s"]}}
 
 
 def main(plan_path, work):
