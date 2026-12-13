@@ -1,0 +1,115 @@
+"""The watermark guard (Boss, 12 Dec: no watermarked covers; engine/logocheck.py). No network: frames are drawn here."""
+import copy
+import json
+import random
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+from engine import logocheck as LC
+
+ok = True
+
+
+def t(name, cond):
+    global ok
+    print(("ok   " if cond else "FAIL ") + name)
+    ok &= bool(cond)
+
+
+def scene(seed):
+    """A made-up film frame: soft shapes, different each time."""
+    r = random.Random(seed)
+    im = Image.new("RGB", (1280, 720), tuple(r.randint(0, 255) for _ in range(3)))
+    d = ImageDraw.Draw(im)
+    for _ in range(60):
+        x, y = r.randint(-100, 1280), r.randint(-100, 720)
+        d.ellipse([x, y, x + r.randint(40, 400), y + r.randint(40, 300)], fill=tuple(r.randint(0, 255) for _ in range(3)))
+    return im.filter(ImageFilter.GaussianBlur(2))
+
+
+def stamp(im, where=(1080, 30), alpha=255):
+    """A channel's name printed on the frame, as a YouTube upload carries it."""
+    o = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(o).text(where, "SUN TV", font=ImageFont.load_default(size=40), fill=(255, 255, 255, alpha),
+                           stroke_width=2, stroke_fill=(0, 0, 0, alpha))
+    return Image.alpha_composite(im.convert("RGBA"), o).convert("RGB")
+
+
+def bars(im):
+    im = im.copy()
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 1280, 90], fill=0)
+    d.rectangle([0, 630, 1280, 720], fill=0)
+    return im
+
+
+F = [scene(s) for s in (1, 2, 3)]
+t("a clean video has no logo", LC.find(F) == [])
+top_right = LC.find([stamp(f) for f in F])
+t("a channel name in the corner is found", len(top_right) == 1 and top_right[0][0] > 0.75 and top_right[0][1] < 0.05)
+see = LC.find([stamp(f, alpha=110) for f in F])
+t("a see-through logo is found too", len(see) == 1 and see[0][0] == top_right[0][0])
+t("black bars above and below are not a logo", LC.find([bars(f) for f in F]) == [])
+t("the same picture three times cannot tell", LC.find([F[0]] * 3) is None)
+t("two frames are not enough", LC.find(F[:2]) is None)
+
+TR, BL, MID = [0.8125, 0.0, 0.1875, 0.1667], [0.0, 0.72, 0.19, 0.17], [0.3, 0.25, 0.4, 0.5]
+t("a corner logo is trimmed off the side", LC.cut(None, [TR]) == [0, 0, 0.8125, 1])
+t("a logo already outside the crop changes nothing", LC.cut([0.0, 0.2, 0.8, 0.8], [TR]) == [0.0, 0.2, 0.8, 0.8])
+t("a logo in the middle cannot be trimmed", LC.cut(None, [MID]) is None)
+t("a face in the way: the top is trimmed instead", LC.cut(None, [TR], face=[0.7, 0.3, 0.2, 0.4]) == [0, 0.1667, 1, 0.8333])
+t("two corners: both trimmed", LC.cut(None, [TR, BL]) == [0.19, 0, 0.6225, 1])
+
+plan = json.load(open("plans/2026-12-13/2026-12-13-breakdown-john-doe-voice-held-back.json", encoding="utf-8"))
+plan["id"] = "2026-12-14" + plan["id"][10:]
+real = LC.logos, LC._faces
+LC._faces = lambda a: None
+try:
+    marks = {"PiwwvwiPCBc": [TR], "AvM8PZUgxRI": [MID]}          # j1 and j3: a corner bug; j2 and j5: a logo mid-frame
+    LC.logos = lambda a: marks.get(LC.video_of(a)[0], [])
+    p = copy.deepcopy(plan)
+    notes, held = LC.guard(p)
+    t("the title picture is trimmed, not dropped", p["assets"]["j1"]["crop"] == [0.0, 0.0, 0.8125, 0.9] and p["screens"][0]["image"] == "j1")
+    t("its framing stays on the same spot", p["screens"][0]["fy"] == 0.4)
+    t("a picture that cannot be trimmed gives way to a clean one", p["screens"][1]["backdrop"] in ("j1", "j3", "j4")
+      and p["screens"][5]["bg"] in ("j1", "j3", "j4"))
+    t("the reel says what was done", any("trimmed" in n for n in notes) and any("took its place" in n for n in notes) and not held)
+
+    marks = {k: [MID] for k in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
+    p = copy.deepcopy(plan)
+    notes, held = LC.guard(p)
+    t("no clean picture left: the reel is held, in plain words", held and "logo" in held[0])
+    t("a labelled detail keeps its picture and holds instead", p["screens"][2]["image"] == "j3" or not marks)
+
+    p = copy.deepcopy(plan)
+    p["id"] = "2026-12-13" + p["id"][10:]
+    t("a reel before the guard's first day is left as planned", LC.guard(p) == ([], []) and p == dict(plan, id=p["id"]))
+    p = copy.deepcopy(plan)
+    p["id"], p["series"] = "2026-12-14" + p["id"][10:], "movie-updates"
+    t("other series keep their own rules", LC.guard(p) == ([], []))
+    LC.logos = lambda a: None
+    t("frames that cannot be judged: used as planned (fail soft)", LC.guard(copy.deepcopy(plan)) == ([], []))
+
+    # --- the last look before posting: the cover, bank reels made before the guard included
+    from engine import framecheck as FC
+    real_plan = FC.plan_of
+    FC.plan_of = lambda rid: copy.deepcopy(dict(plan, id=rid))
+    try:
+        LC.logos = lambda a: marks.get(LC.video_of(a)[0], [])
+        marks = {"PiwwvwiPCBc": [TR]}
+        old = {"reel_id": "2026-12-09-breakdown-john-doe-voice-held-back"}
+        new = {"reel_id": "2026-12-14-breakdown-john-doe-voice-held-back"}
+        t("a bank reel made before the guard, logo on its cover: not posted", LC.cover_logo(old, "2026-12-14") is True)
+        t("a reel made after it was trimmed at Make: posts", LC.cover_logo(new, "2026-12-14") is False)
+        t("before the guard's first day nothing is judged at Post", LC.cover_logo(old, "2026-12-13") is False)
+        marks = {}
+        t("a clean cover posts", LC.cover_logo(old, "2026-12-14") is False)
+        LC.logos = lambda a: None
+        t("a cover that cannot be judged is left to the alert (fail soft)", LC.cover_logo(old, "2026-12-14") is None)
+    finally:
+        FC.plan_of = real_plan
+finally:
+    LC.logos, LC._faces = real
+
+if not ok:
+    raise SystemExit(1)

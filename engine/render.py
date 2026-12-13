@@ -72,6 +72,16 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
             json.dump(plan, f, ensure_ascii=False, indent=1)
         notes.append("Our own music instead of film songs: " + ", ".join(f"{a} → {b}" for a, b in swapped))
         print("music:", notes[-1])
+    from . import logocheck                                 # Boss, 12 Dec: no channel or studio logo on a picture we post
+    try:
+        logo_notes, logo_hold = logocheck.guard(plan)
+    except Exception as e:
+        logo_notes, logo_hold = [], []
+        print("watermark guard skipped:", str(e)[:120])
+    if logo_notes:
+        with open(plan_path, "w", encoding="utf-8") as f:
+            json.dump(plan, f, ensure_ascii=False, indent=1)
+        print("watermark guard:", " ".join(logo_notes))
     if drive is not None:                                   # the plan's tracks from the music library in Drive
         from .drive import plan_tracks, sync_music
         _, missing = sync_music(drive, plan_tracks(plan))
@@ -106,7 +116,7 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     # the fix-it loop (Harish, 29 Nov; engine/visual.py): a face that went out of frame gets its crop centred on it and the
     # reel is made once more, with the same voice and timing (--skip-audio: no new voice credits)
     from . import visual, framecheck
-    fixed, faces_by = [], {}
+    fixed, faces_by = list(logo_notes), {}
     try:
         faces_by = json.loads((work / "faces.json").read_text(encoding="utf-8"))
     except Exception:
@@ -149,8 +159,8 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     except Exception as e:
         closeup = []
         print("close-up guard skipped:", str(e)[:120])
-    if closeup:
-        report["problems"] += closeup
+    if closeup or logo_hold:
+        report["problems"] += closeup + logo_hold
         report["pass"] = False
     elif framecheck.applies(plan) and not faces_by and plan.get("assets"):
         report["warnings"].append("close-up guard: no faces were read, so the pictures were not checked for close-ups")
