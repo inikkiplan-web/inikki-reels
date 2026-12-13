@@ -110,4 +110,8 @@ finally:
     os.environ.pop("CLONE_PY", None)
 check(r.get("ok") is False and "too long" in r.get("error", ""), "a timeout still hands the reel to the backup voice (one voice per reel)")
 check(len(kept) == 1, "the line made before the timeout is kept in the voice cache, so it is never made again")
+import ast
+_tree = ast.parse(open(vc.__file__, encoding="utf-8").read())
+_last = _tree.body[-1]
+check(isinstance(_last, ast.If) and "__main__" in ast.unparse(_last.test), "the samples job's start is the file's last statement, so it sees every name (13 Dec)")
 sys.exit(1 if failed else 0)
