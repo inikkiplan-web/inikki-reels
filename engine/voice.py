@@ -381,6 +381,20 @@ def elevenlabs_batch(plan, outdir, drive=None, reel_id=None, sub=None):
 
 
 # ---------------------------------------------------------------- one reel's voice
+class VoiceHold(RuntimeError):
+    """Our own voice could not say a reel and no other voice may (only_own): the reel is held, never posted in another voice."""
+
+
+def only_own():
+    """Harish, 13 Dec: "I cannot keep microsoft voice as back up". True: while his voice is the main voice, no other voice
+    speaks (config/voice-clone.yaml only_voice)."""
+    try:
+        from .voice_clone import CFG as _C
+    except ImportError:
+        from engine.voice_clone import CFG as _C
+    return bool(_C.get("enabled")) and bool(_C.get("only_voice"))
+
+
 def order(want=None, drive=None):
     """Which voice first, then the backups. `want` is a plan's or a series' own choice; else Harish's setting; else the file.
     Harish, 9 Dec: his own voice first, ElevenLabs then Microsoft as backups. Plans write "microsoft" to mean "a free voice";
@@ -388,6 +402,8 @@ def order(want=None, drive=None):
     lv = live(drive)
     main = str(lv.get("provider") or cfg().get("provider") or "elevenlabs").lower()
     first = str(want or main).lower()
+    if main == "clone" and only_own():  # Harish, 13 Dec: no backup voice at all; a reel his voice cannot say is held
+        return ["clone"]
     if main == "clone":                 # guardrail (Harish, 9 Dec): while his own voice is the main voice, no plan or series
         first = "clone"                 # picks another; the others speak only when his voice cannot (then an alert says so)
     first = first if first in PROVIDERS else (main if main in PROVIDERS else "elevenlabs")

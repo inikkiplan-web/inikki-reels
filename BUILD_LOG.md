@@ -1,5 +1,13 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — No backup voice: a reel his voice cannot say is held
+Boss: "Is it absolutely reliable? I cannot keep microsoft voice as back up." While his voice is the main voice, no other
+voice ever speaks a reel (config/voice-clone.yaml `only_voice: true`): voice.order() is his voice alone, the reel's sound
+step (engine/render/audio.py) stops with a note instead of using Microsoft, the classic path no longer makes a silent
+reel, and render raises VoiceHold. The Make job holds the reel ("Waiting for your voice"), makes it again at the end of
+the same run (its lines made so far are kept), and every later Make run tries it again; a reserve in his voice takes the
+slot and one alert names the reels. tests/test_voice_hold.py. AGENT.md 4.4.
+
 ## 13 Dec — Our own voice made ahead, free, on many computers at once
 Boss: "how do we make it something we rely upon for every single reel with no fail jobs? And fast", then "we need the
 free and reliable, no fall back, as I will cancel ElevenLabs soon". Why reels left his voice: AI4Bharat's free Space counts

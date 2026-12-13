@@ -332,6 +332,28 @@ def voice_request(plan, prepared, V, drive):
     return cfg
 
 
+def no_backup_voice(drive=None):
+    """True when no voice but Harish's own may speak (config/voice-clone.yaml only_voice). If that cannot be read, True:
+    a reel is held rather than spoken in a voice he has said no to."""
+    try:
+        sys.path.insert(0, ROOT)
+        from engine import voice as V
+        return "microsoft" not in V.order(None, drive)
+    except Exception:
+        return True
+
+
+HOLD_FILE = "voice_hold.json"
+
+
+def hold_for_voice(work, why):
+    """Stop this reel: our own voice could not say it and no other voice may. The Make job reads the note and holds it."""
+    with open(os.path.join(work, HOLD_FILE), "w", encoding="utf-8") as f:
+        json.dump({"why": str(why or "our cloned voice could not say every line")[:200]}, f, ensure_ascii=False)
+    print("voice: held, our own voice could not say every line and no other voice speaks:", why, file=sys.stderr)
+    sys.exit(3)
+
+
 def main(plan_path, work):
     plan = json.load(open(plan_path, encoding="utf-8"))
     os.makedirs(work, exist_ok=True)
@@ -364,6 +386,10 @@ def main(plan_path, work):
         except Exception as e:                       # fail soft: the backup voice speaks
             why = str(e)[:160]
             print("voice: main voice skipped:", why, file=sys.stderr)
+        if not voice_clips and no_backup_voice(drive):
+            # Harish, 13 Dec: "I cannot keep microsoft voice as back up". The reel is held, never spoken by another voice;
+            # the Make job makes it again (its lines made so far are kept) and a reserve in his voice takes its slot.
+            hold_for_voice(work, why)
         if not voice_clips:
             rates = {i: SPEED.clamp_rate(screens[i].get("rate", vcfg.get("rate", "+25%"))) for i, _ in spoken}
 

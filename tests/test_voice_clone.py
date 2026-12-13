@@ -46,13 +46,23 @@ check(vc.tone({"series": "movie-updates", "mood": "emotional tribute"}) == "deep
 check(vc.tone({"series": "breaking-news", "tone": "higher"}) == "higher", "a plan's own tone wins")
 w = vc.words_even("ரஜினி தான் கர்ணன்.", 2.0)
 check(len(w) == 3 and w[0]["t"] == 0 and w[-1]["t"] + w[-1]["d"] <= 2.0 and w[-1]["w"] == "கர்ணன்", "word times share the line")
-check(V.order("microsoft") == ["clone", "elevenlabs", "microsoft"], "plans that say microsoft (a free voice) get our own voice first")
+check(V.only_own() and V.order("microsoft") == ["clone"] and V.order("elevenlabs") == ["clone"] and V.order(None) == ["clone"],
+      "Harish 13 Dec: no backup voice at all while his voice is the main one (a reel it cannot say is held)")
+C["only_voice"] = False
+check(V.order("microsoft") == ["clone", "elevenlabs", "microsoft"], "only_voice off: plans that say microsoft (a free voice) get our own voice first")
 check(V.order("elevenlabs")[0] == "clone" and V.order(None)[-1] == "microsoft", "guardrail (9 Dec): no plan picks another voice while ours is the main one; Microsoft is always last")
+C["only_voice"] = True
 os.environ.pop("CLONE_PY", None)
 os.environ.pop("ELEVENLABS_API_KEY", None)
 V.note_use = lambda *a, **k: None
 r, why = V.main_voice({"provider": "microsoft", "lines": [{"text": "x"}]}, tempfile.mkdtemp() + "/elevenlabs", None, "r1")
 check(r is None and ("not set up" in why or "could not be read" in why), "no clone on the job: the backups speak, and the reason is kept")
+spoke = []
+keep_ms = V.microsoft_batch
+V.microsoft_batch = lambda *a, **k: spoke.append("microsoft") or {"ok": True, "clips": []}
+r = V.batch({"lines": [{"text": "x"}]}, tempfile.mkdtemp(), drive=None, reel_id="r0")
+V.microsoft_batch = keep_ms
+check(not r.get("ok") and not spoke and r.get("error"), "only_voice: our voice cannot speak, so no other voice speaks and the reason is kept")
 tmp = tempfile.mkdtemp()
 raw, out = os.path.join(tmp, "raw.wav"), os.path.join(tmp, "out.wav")
 subprocess.run([vc._ffmpeg(), "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=2.5", "-ar", "24000", raw], check=True)
