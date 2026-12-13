@@ -41,7 +41,7 @@ def empty_slot_fill():
     now = status.now().replace(hour=11, minute=2, second=0, microsecond=0)
     day, bank = Day(d, now.date().isoformat()), Bank(d)
     day.upsert("upd-0830", series="movie-updates", slot="08:30", post_at=now.replace(hour=8, minute=30).isoformat(), state="posted")
-    bank.upsert("bank-old-voice", series="film-breakdown", state="ready", drive_reel="folder0", drive_reel_voice="vfolder0")   # made before 13 Dec: never fills
+    bank.upsert("bank-ms-voice", series="film-breakdown", state="ready", voice="microsoft", drive_reel="folder0", drive_reel_voice="vfolder0")   # never fills
     bank.upsert("bank-kaithi", series="film-breakdown", state="ready", voice="clone", drive_reel="folder1", drive_reel_voice="vfolder1")
     r = post.fill_empty_slot(day, bank, now, ctl, times=["08:30", "11:00", "12:30"])
     check(r and r["reel_id"] == "bank-kaithi" and r["slot"] == "11:00", "an empty 11:00 slot is filled from the bank")

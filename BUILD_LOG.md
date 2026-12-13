@@ -1,5 +1,10 @@
 # Build log (plain words, newest first)
 
+## 13 Dec — Old bank reels may fill slots again
+Boss, the same afternoon: "Old bank reels is fine with eleven labs voice". post.own_voice_ok now lets older bank reels
+(no voice record) and ElevenLabs ones fill an empty slot; only a bank reel recorded in the Microsoft voice is kept out.
+New reels are still made only in his voice. tests/test_voice_hold.py, tests/test_brief.py. AGENT.md 4.4.
+
 ## 13 Dec — Bank reels in other voices never fill a slot
 Boss: "Block them" (older bank reels made in ElevenLabs or Microsoft). The Make job now records each reel's voice in the
 ledger (`voice`), and post.pick_filler lets a bank reel fill an empty slot only if it was made in his cloned voice
