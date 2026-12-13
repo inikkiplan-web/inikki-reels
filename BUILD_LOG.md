@@ -8,7 +8,7 @@ daylight slots the breakdowns over 45 s kept a median 13.4 s watched against 8.1
 (6 reels against 12, a small sample). An open question helps only while it is open: every loop is closed. Our own voice
 makes about a line in 3 minutes when the free Space is busy, so a value reel keeps to 8 spoken screens; rendering is no
 limit. Now the 11:00 and 15:30 breakdowns carry the layer for 7 days (hook, film fact, a second question, 2-3 screens of
-history with sources, the payoff, the lesson in 6 words on the end card), 35-60 s; the other three stay plain, and the
+history with sources, the payoff, the lesson in 6 words on the end card), 30-60 s; the other three stay plain, and the
 Weekly run compares them. niches/tamil-cinema/series/film-breakdown/series.yaml `v3.value_layer`, engine/retention.py
 value_form(), runs/plan.md, runs/weekly.md, plans/reference/breakdown-value-arikomban.json; tests/test_value_layer.py.
 AGENT.md 5.17.

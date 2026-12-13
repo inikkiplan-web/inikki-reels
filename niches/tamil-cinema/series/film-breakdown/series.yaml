@@ -127,7 +127,7 @@ v3:
     since: "2026-12-14"   # a 7-day test: the Weekly run compares these slots with the plain breakdowns, then Boss decides
     until: "2026-12-20"
     slots: ["11:00", "15:30"]    # two of the five, both in daylight; the other three stay plain, so the test has a fair pair
-    length_s: [35, 60]           # Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
+    length_s: [30, 60]           # 13 Dec: the Arikomban sample, forecast 38 s, ran 31.6 s spoken; Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
     max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
     need: [context, history, lesson]
     lesson_words: 6              # the lesson, spoken on the end card, in at most this many Tanglish words

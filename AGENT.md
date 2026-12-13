@@ -613,7 +613,7 @@ viewer's own life, so the reel is more original and worth watching to the end. T
    and never an ask. Nothing after the payoff but the end card (5.16 rule 6).
 
 **Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (11:00 and 15:30, both
-in daylight; 08:30, 12:30 and 18:00 stay plain so the test has a fair pair), 35-60 s, at most 8 spoken screens. Our
+in daylight; 08:30, 12:30 and 18:00 stay plain so the test has a fair pair), 30-60 s, at most 8 spoken screens. Our
 own voice makes about one line in 3 minutes when the free Space is busy (13 Dec Make job), so 8 lines fit its 35-minute
 cap and two such reels a day fit the 150-minute job; rendering is not a limit (a 26 s reel drew in 51 s). The plan check
 refuses a plan in a test slot without `v3.value` (context, history, lesson), without the label story_shape

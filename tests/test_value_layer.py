@@ -56,7 +56,7 @@ def test_missing_parts_and_label():
 
 def test_the_example_keeps_the_retention_bar():
     fc = R.forecast(_plan())
-    assert 35 <= fc["length"] <= 60
+    assert 30 <= fc["length"] <= 60
     assert fc["share"] >= R.bar_for(fc["length"])
 
 
