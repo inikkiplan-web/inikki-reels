@@ -50,6 +50,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   The plan check refuses a plan whose forecast is below the bar for its length (config/retention.yaml, lower for longer
   reels): fix the seconds it names.
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
+- **Value layer test, 14-20 Dec (Boss, 13 Dec):** the 11:00 and 15:30 breakdowns add our own research and end on one
+  lesson for life. Read AGENT.md 5.17 and copy plans/reference/breakdown-value-arikomban.json.
 
 ## The work
 Wear the hats in order (the cards in `team/`): Researcher → Script Writer → Content Specialist → Marketing Expert →
