@@ -428,7 +428,7 @@ This is the one way every reel is made, in every series, every day, Lab pilots i
 A new series (wizard or Lab) must set its title screen, look, motion graphics, music, voice default and worth-it questions before its first pilot. A niche switch keeps this standard; only the topic changes.
 
 ### 5.11 Pictures: where they come from
-Pictures must show what the line says. Who uses what:
+Pictures must show what the line says. **Checked by code from 15 Dec (Boss, 14 Dec: "pictures were side characters and random moments"; the MGR-Sivaji hook showed a couple at a doorway):** on a breakdown every film frame says what it shows (`"shows"`) and the words of its line it shows (`"for"`, found in that screen's line); a frame of a side character or a random moment is refused anywhere; a line that names a person shows that person (wide or medium; the cover rules of 5.10 #21-22 stay), else its screen is drawn with no film frame (`engine/framecheck.py line_match`, `picture_originality.match_since`). To give the planner frames that fit, the YouTube step also reads each film's official scene, climax, comedy and full-movie uploads, at most 3 videos a search, 18 videos, 3 frames each (`yt_stills`). Who uses what:
 
 | Series | Pictures | Never |
 | --- | --- | --- |

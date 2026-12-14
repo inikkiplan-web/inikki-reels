@@ -52,6 +52,7 @@ search (Wikipedia production section, IMDb trivia, interviews) and give each scr
 "tail": 0.12 on every screen but the title. Before saving, read the script aloud in your head: if a screen does not
 serve lead.point, cut it.
 Pictures: the YouTube frames grid for the film (brief: Official stills, source youtube) or {"fetch": {"youtube": id, "frame": f}}.
+Each frame shows its line (5.11): "for" = the line's words it shows; the person a line names, else draw it; no side characters.
 Validate with: python -m engine.plancheck <plan file>. Fix what it reports, then save.
 Another series (updates, reviews, Watch This Next, the older looks) is planned only when the brief gives it a slot:
 its form notes are in niches/tamil-cinema/other-series.md.

@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 14 Dec — Pictures that show what each line says
+Boss: the 14 Dec pictures were side characters and random moments (the MGR-Sivaji hook opened on a couple at a doorway).
+Causes: each official YouTube video gives only 3 frames and the step read trailers, teasers and songs (few videos for an
+older film, mostly dances); nothing checked a frame against its line, and the planner itself had marked 11 of the day's
+24 frames "side character" or "side scene". Fixes: `yt_stills` now also reads scene, climax, comedy and full-movie uploads,
+at most 3 per search, 18 videos (54 frames), never the designed thumbnail, and the grid tile says what kind of video
+each frame is from; engine/framecheck.py `line_match` (plan check, from 15 Dec): every film frame names the words of its
+line it shows (`for`), no side character or random moment, and a line that names a person shows that person or its
+screen is drawn. The cover rules (no close-up on the cover, logos trimmed) are unchanged. AGENT.md 5.11, plan-reel skill,
+tests/test_picture_match.py.
+
 ## 14 Dec — Reels Boss can follow: loved films, a clear hook, every word said
 Boss on the 14 Dec reels: English words in the voice cut off, topics he did not care about (Navoria), hooks he could not
 follow, no real takeaway, all at 70-73. Causes: our own voice (IndicF5) reads Tamil letters only and skips A-Z words;
