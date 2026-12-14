@@ -20,11 +20,12 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Five breakdowns a day, at 08:30, 11:00, 12:30, 15:30 and 18:00 (Harish, 9 Dec), on Opus with high effort, one at a
   time. Every other series is paused: plan none of them, and no reserves. A slot that already has a `"booked": true` plan
   is done: plan only the empty ones (the Workshop booked 12:30 and 18:00 on 10 and 11 Dec and 12:30 on 12 Dec).
-- **Topic (Boss, 14 Dec):** a film our audience loves (`knowledge/loved.yaml`) or a loved star's new film; a scout date
-  is a bonus. 2 sources; different angles. Hook names the film; voice all Tamil letters; end: 5-12 word takeaway.
+- **Topic and hook (Boss, 14 Dec; AGENT.md 5.18):** a loved film (`knowledge/loved.yaml`): the hook names it. A lesser
+  film only if it connects: open on a loved name or the viewer's life. Then why it matters to them (not history); end:
+  5-12 word takeaway. Voice in Tamil letters. 2 sources.
 - **Originality risk first (Harish, 10 Dec; AGENT.md 5.10 #22), before any script:** run
   `python -m engine.origrisk --topic "<topic>" --film "<film>" --date <day>`. SKIP means take the next scout topic. On a
-  mainstream topic (any risk) pick rare frames: small videos, places and side characters, never the star's close-up or
+  mainstream topic (any risk) pick rare frames: small videos, places, moments (never a side character first), never the star's close-up or
   iconic pose, each frame on one screen only; give every frame `"shows"` and `"views"` (from the grid's json), and add
   `"originality": {"story": "rare|known|everywhere"}` (how often this story is already told online). The plan check
   refuses a risk of 60 or more, and a mainstream plan from 40 with star or iconic frames.

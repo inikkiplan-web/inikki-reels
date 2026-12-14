@@ -400,7 +400,7 @@ def value_form(plan, V):
     val = v3.get("value")
     in_test = str(V.get("since", "9999")) <= rid[:10] <= str(V.get("until", "0000")) and slot in (V.get("slots") or [])
     if not val:
-        return ["Value layer (AGENT.md 5.17): the " + slot + " slot is in the test; add v3.value with context, history and lesson."] if in_test else []
+        return ["Value layer (AGENT.md 5.17): the " + slot + " slot is in the test; add v3.value with context, connect (what it means for the viewer's own day) and lesson."] if in_test else []
     E = [f"Value layer: v3.value has no '{k}'." for k in V.get("need") or [] if not val.get(k)]
     if (v3.get("labels") or {}).get("story_shape") != "value_layer":
         E.append("Value layer: label story_shape 'value_layer' (the Weekly run compares it with the plain breakdowns).")

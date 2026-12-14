@@ -89,8 +89,8 @@
    "type": "HE WASN'T A THIEF",
    "fy": 0.4,
    "slam_at": 0.1,
-   "voice": "ஊரே திருடன்னு சொன்ன யானை. இப்போ படம்.",
-   "voice_tg": "Oore thirudan-nu sonna yaanai. Ippo padam.",
+   "voice": "ஊரே திருடன்னு சொன்ன யானைய, நீங்க செய்தியில பார்த்திருப்பீங்க. இப்போ படம்.",
+   "voice_tg": "Oore thirudan-nu sonna yaanaiya, neenga seidhiyila paarthiruppeenga. Ippo padam.",
    "sfx": [
     {
      "at": 0.1,
@@ -308,8 +308,8 @@
    "now_cue": {
     "word": "வழியில"
    },
-   "voice": "அவன் திருடல. அவனோட பழைய வழியில நடந்தான்.",
-   "voice_tg": "Avan thirudala. Avanoda pazhaya vazhiyila nadandhaan.",
+   "voice": "அவன் திருடல. அவனோட பழைய வழியில நடந்தான். நாமளும் இடத்த குறை சொல்லுவோம், பழக்கத்த இல்ல.",
+   "voice_tg": "Avan thirudala. Avanoda pazhaya vazhiyila nadandhaan. Naamalum idatha kurai solluvom, pazhakkatha illa.",
    "sfx": [
     {
      "at": {
@@ -325,8 +325,8 @@
    "kind": "end",
    "in": "zoom",
    "bg": "a5",
-   "voice": "இடம் இல்ல. வழிய மாத்தணும்.",
-   "voice_tg": "Idam illa. Vazhiya maathanum.",
+   "voice": "இடத்த மாத்தினா போதாது. பழைய வழிய மாத்தணும்.",
+   "voice_tg": "Idatha maathinaa podhaadhu. Pazhaya vazhiya maathanum.",
    "echo": "ARIKOMBAN · HE WASN'T A THIEF",
    "question": [
     {
@@ -435,7 +435,8 @@
   "value": {
    "context": "The film: Arikomban, out 11 Dec, written, directed and led by Mithun Maheshwaran, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests; named after the real Kerala tusker. 1987: a calf whose mother died (locals' account).",
    "history": "2002: about 300 families housed on his route (301 Colony); 2023: moved twice, to Periyar and then Kalakkad; an expert committee found the conflict in Chinnakanal did not fall.",
-   "lesson": "Moving a problem does not end it; change the road that leads to it."
+   "lesson": "Changing the place is not enough; change the old road.",
+   "connect": "We all blame the place for a problem that comes from an old habit: the same road at home, at work, on our street."
   }
  },
  "virality": {

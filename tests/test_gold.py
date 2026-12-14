@@ -133,18 +133,27 @@ def test_evergreen_calendar():
 
 
 def test_the_musts_from_15_dec():
-    """Boss, 14 Dec: a loved film, a hook that names it, no English letters in the voice, a full-line takeaway."""
+    """Boss, 14 Dec: a hook that fits the film, a first picture that shows it, no English letters in the voice, the
+    story connected to the viewer's own day, a full-line takeaway."""
     ok = _plan(day="2026-12-15")
     assert gold.musts(ok) == [] and gold.gate(ok)[0] == [] and gold.floor_ok(ok)[0]
     assert gold.musts(_plan(day="2026-12-14")) == []         # 14 Dec plans are judged by the old rules
-    p = copy.deepcopy(ok)
-    p["gold"]["film"] = p["lead"]["film"] = "Navoria"         # not on loved.yaml, no loved star leads it
-    for s in p["screens"]:
-        s["film"] = "NAVORIA" if "film" in s else s.get("film")
-    assert any("loved" in e for e in gold.musts(p)), gold.musts(p)
-    p = copy.deepcopy(ok)
+    p = copy.deepcopy(ok)                                     # a loved film: the hook names it
     p["screens"][0]["voice"], p["screens"][0]["voice_tg"] = "சோழ குடும்பம்.", "Chola kudumbam."
-    assert any("hook must name" in e for e in gold.musts(p)), gold.musts(p)
+    assert any("name it or its star" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)                                     # a less-known film: open on what the viewer knows
+    p["gold"]["film"] = p["lead"]["film"] = "Navoria"
+    p["screens"][0]["voice"], p["screens"][0]["voice_tg"] = "நவோரியா டீசர்ல மூணு எழுத்து.", "Navoria teaser-la moonu ezhuthu."
+    assert any("not on the loved list" in e for e in gold.musts(p)), gold.musts(p)
+    p["screens"][0]["voice_tg"] = "Game-la neenga player-a, illa NPC-a?"
+    assert not any("loved list" in e for e in gold.musts(p))
+    p["screens"][0]["voice_tg"] = "Imsai Arasan director-oda pudhu padam."
+    assert not any("loved list" in e for e in gold.musts(p))
+    p = copy.deepcopy(ok)                                     # the first picture shows what the hook says
+    key = p["screens"][0]["image"] if isinstance(p["screens"][0].get("image"), str) else "x"
+    p.setdefault("assets", {}).setdefault(key, {})["shows"] = "a woman on a verandah (side character)"
+    p["screens"][0]["image"] = key
+    assert any("first picture" in e for e in gold.musts(p)), gold.musts(p)
     p = copy.deepcopy(ok)
     p["screens"][1]["voice"] += " script flop."
     E = gold.musts(p)
@@ -152,10 +161,16 @@ def test_the_musts_from_15_dec():
     p = copy.deepcopy(ok)
     p["screens"][-1]["voice"] = "விட்டுக்கொடுக்கறது தோல்வி இல்ல."
     assert any("takeaway" in e for e in gold.musts(p)), gold.musts(p)
-    p = copy.deepcopy(ok)                                     # the research is in v3.value but never said
+    p = copy.deepcopy(ok)                                     # facts alone, never turned to the viewer's own day
     for s in p["screens"][1:-1]:
         s["voice"] = s["voice_tg"] = "அருள்மொழி விட்டுக்கொடுத்தார்."
-    assert any("Say our research" in e for e in gold.musts(p)), gold.musts(p)
+    assert any("Connect the story" in e for e in gold.musts(p)), gold.musts(p)
+
+
+def test_talks_to_viewer():
+    assert gold.talks_to_viewer({"voice_tg": "Nammaala ivvalavu kaathirukka mudiyumaa?"})
+    assert gold.talks_to_viewer({"voice": "நீங்க பார்த்திருப்பீங்க."})
+    assert not gold.talks_to_viewer({"voice_tg": "Neeraa kaalam aandaar.", "voice": "நீளமான கதை."})
 
 
 def test_scout_puts_loved_films_first():

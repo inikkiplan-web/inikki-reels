@@ -53,10 +53,10 @@ def test_voice_time_cap():
 
 def test_missing_parts_and_label():
     p = _plan()
-    p["v3"]["value"].pop("history")
+    p["v3"]["value"].pop("connect")
     p["v3"]["labels"]["story_shape"] = "reveal_at_end"
     E = R.value_form(p, V)
-    assert any("'history'" in e for e in E) and any("story_shape" in e for e in E)
+    assert any("'connect'" in e for e in E) and any("story_shape" in e for e in E)
 
 
 def test_the_example_keeps_the_retention_bar():

@@ -233,8 +233,8 @@
      }
     }
    ],
-   "voice": "பதினாலு வருஷம் காத்திருந்தார். இருபத்தொன்பது வருஷம் ஆண்டார். அந்த கோயில்.",
-   "voice_tg": "Padhinaalu varusham kaathirundhaar. Irubathonbadhu varusham aandaar. Andha kovil.",
+   "voice": "பதினாலு வருஷம் காத்திருந்தார். இருபத்தொன்பது வருஷம் ஆண்டார். அந்த கோயில். நம்மால இவ்வளவு காத்திருக்க முடியுமா?",
+   "voice_tg": "Padhinaalu varusham kaathirundhaar. Irubathonbadhu varusham aandaar. Andha kovil. Nammaala ivvalavu kaathirukka mudiyumaa?",
    "sfx": [
     {
      "at": {
@@ -360,7 +360,8 @@
   "value": {
    "context": "The films: Mani Ratnam's Ponniyin Selvan I and II, from Kalki's novel about who gets the Chola throne.",
    "history": "971: Aditha Karikalan killed, Arulmozhi steps aside for his uncle Uttama; 985: crowned Raja Raja I; 1010: the Big Temple.",
-   "lesson": "Stepping aside isn't losing."
+   "lesson": "Stepping aside isn't losing; sometimes it's where the big win begins.",
+   "connect": "Most of us can't wait a year for what we want; he gave up a throne and waited fourteen."
   }
  },
  "value": {
