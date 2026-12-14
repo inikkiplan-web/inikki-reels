@@ -594,7 +594,7 @@ follows). The slot label is the real posting hour.
 
 ---
 
-### 5.17 Value layer: our own research and a lesson for life (Boss, 13 Dec; a test from 14 to 20 Dec)
+### 5.17 Value layer: what the viewer takes away (Boss, 13-14 Dec; a test from 14 to 20 Dec)
 **Why.** Boss: give each breakdown more value from our own research (context, history), then something relevant to the
 viewer's own life, so the reel is more original and worth watching to the end. Today's Arikomban reel is the example.
 **Boss, 14 Dec: it is not history.** "It's really about ... how Mahabharata works and why it's being told ... not because
@@ -613,15 +613,10 @@ viewer's own day) and `lesson`; `history` is optional.
 | An unanswered question does not by itself stick in memory | Ghibellini and Meier 2025, a meta-analysis: "no memory advantage for unfinished tasks" (the Zeigarnik effect). So we never leave a question open: every loop we open, we close |
 | Useful and awe-inspiring content is shared more | Berger and Milkman 2012, "What makes online content viral" |
 
-**The shape (the Plan run copies `plans/reference/breakdown-value-arikomban.json`).**
-1. Hook (by second 3): a thing everyone knows, and the open question.
-2. The film fact (the breakdown, as before).
-3. A second question, opened before the first is answered (a re-hook at about a quarter of the reel).
-4. Connect (Boss, 14 Dec): 1-2 screens that turn the story to the viewer's own day, at least one spoken line to them
-   (neenga, namma). Facts in 2 sources (5.10 #8), only those the point needs; no history for its own sake.
-5. The payoff, late (55-92%), which answers both questions.
-6. The end card says the lesson in one full sentence of 5 to 12 words (14 Dec; 6 made slogans): drawn from the facts, about the viewer's own life, never a sermon
-   and never an ask. Nothing after the payoff but the end card (5.16 rule 6).
+**The shape, the notes and the writing: `rules/value-layer.md`** (Boss, 14 Dec). Hook that fits the film, the moment,
+the turn, one fact as proof only if it sharpens the takeaway, one spoken line turned to the viewer, the payoff, then the
+lesson on the end card (5-12 words). Samples: `plans/reference/breakdown-value-arikomban.json` (a less-known film) and
+`plans/reference/evergreen-ponniyin-selvan-family.json` (a loved film).
 
 **Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (Boss, 13 Dec: all
 five breakdowns, 08:30, 11:00, 12:30, 15:30 and 18:00; a reel the Workshop books in those slots needs the layer too),
@@ -659,7 +654,7 @@ A grade the writer gives himself can always say 80. So the gold mark is worked o
 2. Hold (30): the retention forecast against the bar for the reel's length (5.16): 15 at the bar, 30 at 8 points above.
 3. Keep (30): one screen worth a screenshot, with 4 or more items (a family tree, ranked list, timeline, map) (10); one
    line a viewer repeats to a friend, `gold.tell`, 20 words or fewer with a name or a number (8); an ending about the
-   viewer's own life (6); our own research with dates (6).
+   viewer's own life (6); what it means for the viewer's own day (6: v3.value context and connect, and a spoken line to them).
 4. Trust (15): 2 or more sources and every screen sourced (5); our own angle (5); one hero visual drawn for the film (5).
 Back-test on the 40 measured breakdowns: the gold score ranks them at r 0.40, three times the old grade (0.13). It is a
 guide, not a promise: the slot, the cover and the day move results too. The Weekly run re-checks it (`python -m engine.gold

@@ -4,7 +4,7 @@ A breakdown plan gets a mark out of 100 before it is made, in four parts that fo
   stop  25  will they stop scrolling?   a film they know and love, a dated reason today, a short hook that names it
   hold  30  will they stay?             the retention forecast (engine/retention.py) against the bar for its length
   keep  30  will they save, send, follow?   a screen worth a screenshot, one line to repeat, an ending about their life,
-                                        our own research
+                                        what it means for the viewer's own day
   trust 15  is it true and is it ours?  sources on every screen, our own angle, one visual idea drawn for this film
 A plan takes a slot only at `gate` (80); nothing posts under `floor` (70). The mark is checked by code from what is in
 the plan, so it cannot be talked up; the self-graded "virality" lines stay in the plan as notes only (they bunched at
@@ -199,17 +199,16 @@ def part_keep(plan, C):
         why.append("an ending about the viewer's own life")
     else:
         fix.append("End on the viewer's own life (ending_type relatable, or the value layer's lesson)")
-    # our own research
+    # what the viewer takes away (Boss, 14 Dec: not history; rules/value-layer.md)
     val = v3.get("value") or {}
-    years = set(re.findall(r"\b(1[89]\d\d|20\d\d)\b", " ".join(str(s.get("voice_tg") or s.get("voice") or "") for s in screens)))
-    if (val.get("context") and val.get("history")) or len(years) >= 3:
+    if val.get("context") and val.get("connect") and any(talks_to_viewer(s) for s in screens[1:-1]):
         pts += K.get("research", 6)
-        why.append("our own research (context and history)")
-    elif val or years:
+        why.append("what it means for the viewer's own day (context, connect, a line to them)")
+    elif val:
         pts += K.get("research", 6) * .5
-        fix.append("Add context and history with dates (v3.value), so the reel teaches something beyond the film")
+        fix.append("Turn the story to the viewer: v3.value context and connect, and one spoken line to them (neenga, namma)")
     else:
-        fix.append("Add our own research: context and history with dates (v3.value)")
+        fix.append("Add what it means for the viewer's own day (v3.value context, connect, lesson; rules/value-layer.md)")
     return round(pts, 1), why, fix
 
 

@@ -35,7 +35,7 @@ keep:                        # will they save, send or follow? Our weakest part:
   tell_words: 20
   ending: 6                  # an ending about the viewer's own life (ending_type relatable or lesson, or v3.value.lesson)
   good_endings: [relatable, lesson, reveal_line]
-  research: 6                # our own research: context and history (v3.value), or 3 dated facts in the voice
+  research: 6                # what the viewer takes away (Boss, 14 Dec): v3.value context + connect, and a spoken line to them
 
 trust:                       # is it true and is it ours? (Instagram's originality test, AGENT.md 5.10 #11)
   sources: 5                 # 2 or more sources, and every screen but the end names one

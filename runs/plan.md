@@ -50,8 +50,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   The plan check refuses a plan whose forecast is below the bar for its length (config/retention.yaml, lower for longer
   reels): fix the seconds it names.
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
-- **Value layer, 14-20 Dec (Boss):** the film, then why it matters in the viewer's day (not history), then the
-  lesson. Read AGENT.md 5.17; copy plans/reference/breakdown-value-arikomban.json.
+- **Value layer (14-20 Dec):** why the story matters to the viewer's own day, not history. Read
+  rules/value-layer.md; copy plans/reference/breakdown-value-arikomban.json.
 - **Gold 80+ (14 Dec on):** `python -m engine.gold <plan>`; under 80, 5.18's loop; `python -m engine.evergreen`; 3 new ideas daily.
 
 ## The work
