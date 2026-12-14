@@ -36,6 +36,8 @@ jobs:
   make:
     name: Make the reels (nothing is posted here)
     runs-on: ubuntu-latest
+    outputs:
+      sheets: ${{ steps.sh.outputs.up }}
     # 150 minutes (13 Dec, was 90): our own voice is made on this computer when the Space cannot, about 3 minutes a line,
     # and a flat 20 minutes a reel sent reels to ElevenLabs. MAKE_DEADLINE below stops the clone in time to finish the reels.
     # The repository is public, so the extra time costs no runner minutes.
@@ -102,3 +104,34 @@ jobs:
       - name: Status (always, CLAUDE.md rule 6)
         if: always() && steps.c.outputs.todo == 'true'
         run: python -m engine.status make "${{ job.status }}"
+      # Boss, 14 Dec: while Claude Duet makes the plans (config duet, until Wed 08:30) it cannot open YouTube, so each made
+      # reel's picture sheet (engine/render.py _line_sheet) goes to the 'sheets' branch, where Duet checks every picture
+      # against its line before the slot. Stops by itself with the duet setting.
+      - name: Picture sheets for Claude Duet
+        id: sh
+        if: always() && steps.c.outputs.todo == 'true'
+        run: |
+          python -c "import sys,datetime as d,tools.run_due as r; sys.exit(0 if any(d.datetime.now(r.IST)<u for u in r.settings()['duet'].values()) else 1)" || exit 0
+          mkdir -p out/sheets; for f in out/reels/*/sheet.jpg; do [ -f "$f" ] && cp "$f" "out/sheets/$(basename "$(dirname "$f")").jpg"; done
+          ls out/sheets/*.jpg >/dev/null 2>&1 && echo up=true >> "$GITHUB_OUTPUT" || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.sh.outputs.up == 'true'
+        with: { name: sheets, path: out/sheets/, retention-days: 2 }
+
+  sheets:
+    name: Picture sheets to the 'sheets' branch (only this job may write; Make stays read-only)
+    needs: make
+    if: always() && needs.make.outputs.sheets == 'true'
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: read }
+    steps:
+      - env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          mkdir s && cd s && git init -q
+          U="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 "$U" sheets && git checkout -q FETCH_HEAD -- . || true
+          old=$(date -u -d '3 days ago' +%F); for f in 20*.jpg; do [ -f "$f" ] && [[ "${f:0:10}" < "$old" ]] && rm -f "$f"; done
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n sheets -D .
+          git checkout -q -b sheets && git add -A
+          git -c user.name=engine -c "user.email=41898283+github-actions[bot]@users.noreply.github.com" commit -q -m "picture sheets $(date -u +%FT%TZ)" || exit 0
+          git push -q -f "$U" sheets:sheets

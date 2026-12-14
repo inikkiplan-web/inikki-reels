@@ -185,6 +185,10 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
         fixed.append(f"The cover moved to {cover_t} s of the title screen (the usual moment: {', '.join(crep.get('why') or ['not the best'])}).")
     if crep and not crep.get("ok"):
         report["warnings"].append("cover: " + "; ".join(crep.get("why") or []))
+    try:
+        _line_sheet(final, tl, outdir)
+    except Exception as e:
+        print("picture sheet skipped:", str(e)[:120])
     if not (os.path.exists(outdir / "cover.jpg") and os.path.getsize(outdir / "cover.jpg") > 5000):
         report["problems"].append("the cover is missing")
         report["pass"] = False
@@ -238,6 +242,24 @@ def render_look(plan_path, plan, to_drive=None, drive=None, snap=None, local=Fal
     return {"ok": report["pass"], "reel": str(final), "qc": report, "total_s": total, "reel_id": rid, "link": link, "ids": ids,
             "cover_t": cover_t, "music": music, "images_made": 0, "notes": notes, "fixed": fixed, "ig_audio": plan.get("ig_audio"),
             "hook": (plan.get("package") or {}).get("cover") or first.get("film"), "voice": tl.get("voice_provider")}
+
+
+def _line_sheet(final, tl, outdir):
+    """sheet.jpg: one small numbered picture per screen of the made reel, so Claude Duet can check that each picture shows
+    its line (Boss, 14 Dec; make.yml puts the sheets on the 'sheets' branch while Duet makes the plans)."""
+    from PIL import Image, ImageDraw, ImageFont
+    import io
+    tw, th, cols, font = 216, 384, 6, ImageFont.load_default(size=30)
+    screens = tl.get("screens") or []
+    im = Image.new("RGB", (cols * tw, -(-len(screens) // cols) * th), (0, 0, 0))
+    for k, sc in enumerate(screens):
+        t = sc["start"] + (sc["end"] - sc["start"]) * 0.6
+        png = subprocess.run([_ffmpeg(), "-v", "error", "-ss", f"{t:.2f}", "-i", str(final), "-frames:v", "1", "-vf", f"scale={tw}:{th}",
+                              "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True, check=True).stdout
+        tile = Image.open(io.BytesIO(png)).convert("RGB")
+        ImageDraw.Draw(tile).text((8, 4), str(sc.get("i", k) + 1), fill=(255, 230, 0), font=font, stroke_width=3, stroke_fill=(0, 0, 0))
+        im.paste(tile, ((k % cols) * tw, (k // cols) * th))
+    im.save(outdir / "sheet.jpg", quality=80)
 
 
 def _ig_on(plan):
