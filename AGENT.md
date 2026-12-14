@@ -575,9 +575,13 @@ the breakdown bank, reads Harish's feedback, scouts covers and writes the digest
 The run cards, the skills and the brief carry only the live series' rules; the paused series' rules wait in
 `niches/tamil-cinema/other-series.md` (11 Dec). The **breakdown scout** (`engine/scout.py`, by code, no AI) replaces the news watch: each
 morning it lists birthdays and anniversaries, films turning 10, 20, 25 ... this year, releases, OTT drops, new trailers, and old
-films trending again (Wikipedia's free daily page views, last 3 days against the month before), ranked, without films that
-already have a breakdown, in the brief ("## Breakdown scout", with the next BREAKDOWN number counted from the plans) and the
-Control Room. `data/out/scout.json`.
+films trending again (Wikipedia's free daily page views, last 3 days against the month before), and 8 loved films with no
+breakdown yet (a different few each day), ranked, without films that already have a breakdown, in the brief ("## Breakdown
+scout", with the next BREAKDOWN number counted from the plans) and the Control Room. `data/out/scout.json`. **Who it is for
+comes before the date (Boss, 14 Dec):** a film on `knowledge/loved.yaml` ranks above any dated reason; a less-known film
+stays only when a loved star or maker is in it or people are looking it up again, marked so the hook opens on that name;
+one with nothing our audience knows is left out (`left_out`, never picked). The evergreen pitches fill their "any day"
+formats with those loved films.
 The Plan run writes all five on Opus, high effort, one at a time; each passes the forecast and the visual check. Cost per reel stays
 on the panel; no reruns without a reason; the cost guards stay on.
 
