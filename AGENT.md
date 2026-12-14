@@ -644,7 +644,7 @@ A grade the writer gives himself can always say 80. So the gold mark is worked o
 | What worked for us | hooks with a contrast or a number, a reveal at the end, an ending about the viewer's own life; screenplay and real-story topics, late slots and the paper design did worst |
 
 **The score (`engine/gold.py`, settings `config/gold.yaml`), out of 100.**
-1. Stop (25): a dated reason to watch today, within 14 days (10); a film our audience knows (8); a hook of 9 words or
+1. Stop (25): a dated reason to watch today, within 14 days (6, was 10); a film our audience loves (12, was 8; see the musts); a hook of 9 words or
    fewer that names the film, in a style that works for us (7).
 2. Hold (30): the retention forecast against the bar for the reel's length (5.16): 15 at the bar, 30 at 8 points above.
 3. Keep (30): one screen worth a screenshot, with 4 or more items (a family tree, ranked list, timeline, map) (10); one
@@ -683,6 +683,21 @@ one that did not.
 
 At post time a breakdown under 70 never goes out, bank and reserve reels included (`engine/post.py` below_floor): an
 empty slot is better than a weak reel. In the value-layer test (5.17) an evergreen reel still carries the value form.
+
+**The musts (Boss, 14 Dec, after five reels at 70-73 with hooks he could not follow; from 15 Dec).** The 14 Dec reels
+scored 94-100 by code while the Control Room showed the planner's 73, because the checklist trusted the plan's own
+`gold.known` and trailer views, and the scout ranked any dated film above one people love. No score can buy these;
+the plan check refuses a breakdown that breaks one, and post never sends it (`gold.musts`):
+1. **A loved film.** The film is on `niches/tamil-cinema/knowledge/loved.yaml` (Boss may add or remove names), or it is
+   a loved star's new release, OTT drop, trailer, re-release or sequel news. The "known" point (12) counts only this;
+   the dated reason drops to 6. The scout puts loved films first and drops films not on the list.
+2. **The hook names it.** The first screen says the film's name or its star's name, in either subtitle.
+3. **Every spoken word in Tamil letters.** Our own voice skips English letters ("flop", "NPC" and "tattoo" were missing
+   on 14 Dec), so `voice` lines carry no A-Z; `engine/tamil_english.py` also turns any that slip through into Tamil
+   letters before the voice speaks.
+4. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the life lesson in a sentence, not a
+   4-word slogan (`musts.lesson_words`).
+The Control Room's score now shows the gold mark the Make job records (`gold` in the ledger), not the planner's grade.
 
 ## 6. Series system
 

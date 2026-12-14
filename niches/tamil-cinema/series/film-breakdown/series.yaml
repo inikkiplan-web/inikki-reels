@@ -130,4 +130,4 @@ v3:
     length_s: [30, 60]           # 13 Dec: the Arikomban sample, forecast 38 s, ran 31.6 s spoken; Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
     max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
     need: [context, history, lesson]
-    lesson_words: 6              # the lesson, spoken on the end card, in at most this many Tanglish words
+    lesson_words: 12             # the lesson, spoken on the end card, in at most this many Tanglish words (14 Dec: 6 made slogans; config/gold.yaml musts asks 5 to 12)

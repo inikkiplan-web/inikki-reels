@@ -46,8 +46,8 @@
    "film": "PONNIYIN SELVAN",
    "type": "WHO GAVE AWAY THE THRONE?",
    "slam_at": 0.1,
-   "voice": "சோழ குடும்பம். முப்பது நொடியில.",
-   "voice_tg": "Chola kudumbam. Muppadhu nodiyila.",
+   "voice": "பொன்னியின் செல்வன் குடும்பம். முப்பது நொடியில.",
+   "voice_tg": "Ponniyin Selvan kudumbam. Muppadhu nodiyila.",
    "sfx": [
     {
      "at": 0.1,
@@ -143,8 +143,8 @@
      "word": "யாரு?"
     }
    },
-   "voice": "சுந்தர சோழருக்கு மூணு பிள்ளைங்க. ஆதித்த கரிகாலன். குந்தவை. அருள்மொழி. கூடவே cousin உத்தம சோழர். ராஜா யாரு?",
-   "voice_tg": "Sundara Chola-ku moonu pillainga. Aditha Karikalan. Kundavai. Arulmozhi. Koodave cousin Uttama Chola. Raja yaaru?",
+   "voice": "சுந்தர சோழருக்கு மூணு பிள்ளைங்க. ஆதித்த கரிகாலன். குந்தவை. அருள்மொழி. கூடவே சித்தப்பா முறை உத்தம சோழர். ராஜா யாரு?",
+   "voice_tg": "Sundara Chola-ku moonu pillainga. Aditha Karikalan. Kundavai. Arulmozhi. Koodave chithappa murai Uttama Chola. Raja yaaru?",
    "sfx": [
     {
      "at": {
@@ -249,8 +249,8 @@
   {
    "kind": "end",
    "in": "zoom",
-   "voice": "விட்டுக்கொடுக்கறது தோல்வி இல்ல.",
-   "voice_tg": "Vittukodukkaradhu tholvi illa.",
+   "voice": "விட்டுக்கொடுக்கறது தோல்வி இல்ல. சில நேரம் அதுதான் பெரிய வெற்றியோட ஆரம்பம்.",
+   "voice_tg": "Vittukodukkaradhu tholvi illa. Sila neram adhudhaan periya vetriyoda aarambam.",
    "echo": "PONNIYIN SELVAN · THE CHOLA HOUSE",
    "question": [
     {

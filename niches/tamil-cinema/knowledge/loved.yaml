@@ -1,0 +1,222 @@
+# Films our Tamil audience knows and loves (Boss, 14 Dec: Madras Pattinam worked because "as a Tamil audience, I liked
+# watching that movie, and I remember that movie"; Navoria, Koondukkili and the rest felt irrelevant).
+# A breakdown dated 15 Dec or later must be about one of these films, or a new film of one of these stars
+# (engine/gold.py, config/gold.yaml `musts`). Edit freely: add a film people still talk about, remove one nobody remembers.
+# One name per film, as the plan's gold.film writes it; spelling variants after a "|" (case and punctuation are ignored).
+stars: [MGR, Sivaji Ganesan, Rajinikanth, Kamal Haasan, Vijay, Ajith Kumar, Suriya, Vikram, Dhanush, Sivakarthikeyan, Vijay Sethupathi,
+        Karthi, Silambarasan, Simbu, Jayam Ravi, Ravi Mohan, Nayanthara, Trisha, Fahadh Faasil, Lokesh Kanagaraj,
+        Mani Ratnam, Shankar, Vetrimaaran, Nelson, A. R. Rahman, Anirudh, Ilaiyaraaja]
+films:
+  # classics everyone's family has watched
+  - Parasakthi
+  - Thillana Mohanambal
+  - Veerapandiya Kattabomman
+  - Karnan
+  - Pasamalar
+  - Thiruvilaiyadal
+  - Kadhalikka Neramillai
+  - Aayirathil Oruvan
+  - Enga Veettu Pillai
+  - Ulagam Sutrum Valiban
+  - Adimai Penn
+  - Moondram Pirai
+  - Mullum Malarum
+  - 16 Vayathinile | Pathinaaru Vayathinile
+  - Sigappu Rojakkal
+  - Mouna Ragam
+  - Nayakan | Nayagan
+  - Agni Natchathiram
+  - Punnagai Mannan
+  - Sindhu Bhairavi
+  - Varumayin Niram Sivappu
+  - Thillu Mullu
+  - Murattu Kaalai
+  - Billa
+  - Padikkadavan
+  - Mr. Bharath
+  - Velaikkaran
+  - Apoorva Sagodharargal
+  - Michael Madana Kama Rajan
+  - Guna
+  - Thevar Magan
+  - Mahanadhi
+  - Sathi Leelavathi
+  - Avvai Shanmughi
+  - Indian
+  - Anbe Sivam
+  - Panchathanthiram
+  - Virumaandi
+  - Vettaiyaadu Vilaiyaadu
+  - Dasavathaaram
+  - Unnaipol Oruvan
+  - Vishwaroopam
+  - Papanasam
+  - Vikram
+  # Rajinikanth
+  - Thalapathi
+  - Mannan
+  - Annamalai
+  - Baashha | Basha
+  - Muthu
+  - Arunachalam
+  - Padayappa
+  - Chandramukhi
+  - Sivaji
+  - Enthiran
+  - Kabali
+  - Petta
+  - Jailer
+  - Vettaiyan
+  - Coolie
+  # Mani Ratnam, Shankar, Rahman years
+  - Roja
+  - Bombay
+  - Thiruda Thiruda
+  - Iruvar
+  - Alaipayuthey
+  - Kannathil Muthamittal
+  - Aayutha Ezhuthu
+  - Ponniyin Selvan
+  - Gentleman
+  - Kadhalan
+  - Jeans
+  - Mudhalvan
+  - Anniyan
+  - Nanban
+  - Minsara Kanavu
+  - Kadhal Desam
+  - Kaadhalukku Mariyadhai
+  # Vijay
+  - Poove Unakkaga
+  - Thullatha Manamum Thullum
+  - Kushi
+  - Ghilli
+  - Pokkiri
+  - Thuppakki
+  - Kaththi
+  - Theri
+  - Mersal
+  - Sarkar
+  - Bigil
+  - Master
+  - Leo
+  - Beast
+  - Varisu
+  - The Greatest of All Time | GOAT
+  - Jana Nayagan
+  # Ajith
+  - Kadhal Kottai
+  - Vaali
+  - Amarkalam
+  - Dheena
+  - Citizen
+  - Varalaru
+  - Mankatha
+  - Veeram
+  - Vedalam
+  - Viswasam
+  - Thunivu
+  - Vidaamuyarchi
+  - Good Bad Ugly
+  # Suriya, Vikram, Karthi
+  - Kaakha Kaakha
+  - Pithamagan
+  - Ghajini
+  - Vaaranam Aayiram
+  - Ayan
+  - Singam
+  - Soorarai Pottru
+  - Jai Bhim
+  - Kanguva
+  - Retro
+  - Sethu
+  - Dhill
+  - Dhool
+  - Saamy
+  - Kasi
+  - Paruthiveeran
+  - Paiyaa
+  - Madras
+  - Kaithi
+  - Theeran Adhigaaram Ondru
+  - Sardar
+  # Dhanush, Vetrimaaran, Selvaraghavan
+  - Kaadhal Kondein
+  - Pudhupettai
+  - 7G Rainbow Colony
+  - Polladhavan
+  - Aadukalam
+  - Mayakkam Enna
+  - 3
+  - Velaiilla Pattadhari | VIP
+  - Maari
+  - Vada Chennai
+  - Asuran
+  - Karnan
+  - Thiruchitrambalam
+  - Captain Miller
+  - Raayan
+  - Viduthalai
+  - Visaranai
+  # the 2000s and 2010s favourites
+  - Minnale
+  - Vinnaithaandi Varuvaayaa
+  - Subramaniapuram | Subramaniyapuram
+  - Naadodigal
+  - Madrasapattinam | Madharasapattinam
+  - Mynaa
+  - Angadi Theru
+  - Boss Engira Bhaskaran
+  - Siva Manasula Sakthi
+  - Aaranya Kaandam
+  - Engeyum Eppodhum
+  - Vazhakku Enn 18/9
+  - Kumki
+  - Pizza
+  - Soodhu Kavvum
+  - Jigarthanda
+  - Mundasupatti
+  - Kaaka Muttai | Kaakka Muttai
+  - Thani Oruvan
+  - Naanum Rowdy Dhaan
+  - Remo
+  - Kanaa
+  - Ratsasan
+  - 96
+  - Pariyerum Perumal
+  - Super Deluxe
+  - Vikram Vedha
+  - Kolamaavu Kokila
+  - Doctor
+  - Don
+  - Maaveeran
+  - Amaran
+  - Maharaja
+  - Lubber Pandhu
+  - Mandela
+  - Kadaisi Vivasayi
+  - Love Today
+  - Dragon
+  - Tourist Family
+  - Good Night
+  - Parking
+  - Maamannan
+  - Sarpatta Parambarai
+  - Vettaiyan
+  - Varisu
+  - Mahaan
+  - Ponniyin Selvan I
+  - Ponniyin Selvan II
+  - Jailer 2
+  # comedy everyone quotes
+  - Michael Madana Kama Rajan
+  - Ullathai Allitha
+  - Winner
+  - Friends
+  - Pammal K. Sambandam
+  - Vasool Raja MBBS
+  - Imsai Arasan 23am Pulikesi
+  - Kalakalappu
+  - Siva Manasula Sakthi
+  - Oru Kal Oru Kannadi
+  - Thamizh Padam

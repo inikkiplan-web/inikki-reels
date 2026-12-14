@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 14 Dec — Reels Boss can follow: loved films, a clear hook, every word said
+Boss on the 14 Dec reels: English words in the voice cut off, topics he did not care about (Navoria), hooks he could not
+follow, no real takeaway, all at 70-73. Causes: our own voice (IndicF5) reads Tamil letters only and skips A-Z words;
+the gold checklist scored them 94-100 because it trusted the plan's own "known" flag and trailer views; the scout ranked
+a dated obscure film above a loved one; lessons were 4-6 word slogans. Fixes: engine/tamil_english.py writes English
+words in Tamil letters before the voice speaks (engine/render/audio.py); niches/tamil-cinema/knowledge/loved.yaml lists
+the films and stars our audience loves; gold "known" counts only those (12), the dated reason 6; gold.musts from 15 Dec:
+a loved film, a hook naming it, no English letters in `voice`, a 5-12 word takeaway; the scout ranks loved films +25 and
+others -10; the ledger records the gold mark and the Control Room shows it. runs/plan.md topic rule, AGENT.md 5.18,
+config/gold.yaml, series value_layer lesson_words 12, tests/test_gold.py, tests/test_tamil_english.py.
+
 ## 13 Dec — Gold score: only breakdowns that score 80 or more
 Boss: every reel at "gold reel standard", above 80, and a way to make good reels when the news is thin (a Ponniyin
 Selvan family tree). The old 65-76 marks were the planner's own grade and did not track results (r 0.13 on 40 measured

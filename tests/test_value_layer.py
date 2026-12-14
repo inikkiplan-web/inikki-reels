@@ -40,7 +40,8 @@ def test_outside_the_test_days_nothing_is_asked():
 
 def test_the_lesson_is_short_and_on_the_end_card():
     p = _plan()
-    p["screens"][-1]["voice_tg"] = "Idatha maathinaa pogaadhu, vazhiya maathanum, namma pazhakkamum appadithaan."
+    p["screens"][-1]["voice_tg"] = ("Idatha maathinaa pogaadhu, vazhiya maathanum, namma pazhakkamum appadithaan, "
+                                    "naalaikku kooda idhe maadhiri dhaan irukkum.")
     assert any("end card says the lesson" in e for e in R.value_form(p, V))
 
 

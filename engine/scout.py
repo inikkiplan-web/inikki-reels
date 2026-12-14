@@ -184,6 +184,11 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
     if not offline:
         found += trending(day, titles, fetch)
     block = taken(day.isoformat())
+    try:
+        from .gold import _known_films
+        loved = _known_films()
+    except Exception:   # noqa: BLE001  fail soft: no list, no change in rank
+        loved = set()
     out, seen, skipped = [], set(), []
     for t in found:
         k = _key(t.get("film") or t["topic"])
@@ -193,6 +198,10 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
             continue
         seen.add((t["type"], k))
         rank = WEIGHT.get(t["type"], 50) - 4 * max(0, t.get("in_days", 0) or 0) - (15 if t.get("confirmed") is False else 0)
+        if t.get("film"):                      # Boss, 14 Dec: a film our audience loves first; a date alone found obscure films
+            lv = _key(t["film"]) in loved
+            rank += 25 if lv else -10
+            t = {**t, "why": t["why"] + ("; a loved film" if lv else "; not on the loved list: only if a loved star leads it")}
         risk, why = _risk(t, day)              # Harish, 10 Dec: mainstream topics get flagged as unoriginal (AGENT.md 5.10 #22)
         if risk >= int(RISK.get("scout_skip_at", 45)):
             skipped.append(f"{t['topic']} (risk {risk}: {'; '.join(why)})")

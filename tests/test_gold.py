@@ -72,7 +72,7 @@ def test_a_dated_reason_counts_only_near_its_date():
     near = gold.score(p)["parts"]["stop"]
     p["gold"]["now"] = {"type": "round_year", "on": "2026-09-30"}      # a round year counts on its own date only
     far = gold.score(p)["parts"]["stop"]
-    assert near == far + 10
+    assert near == far + gold.cfg()["stop"]["now"]
 
 
 def test_the_family_tree_is_a_hero_and_a_keepable_screen():
@@ -130,6 +130,33 @@ def test_evergreen_calendar():
     assert {"christmas", "year_end", "holiday"} <= set(EV.calendar_tags(dt.date(2026, 12, 25)))
     assert "holiday" in EV.calendar_tags(dt.date(2027, 1, 1)) and "new_year" in EV.calendar_tags(dt.date(2027, 1, 1))
     assert "pongal" in EV.calendar_tags(dt.date(2027, 1, 14))
+
+
+def test_the_musts_from_15_dec():
+    """Boss, 14 Dec: a loved film, a hook that names it, no English letters in the voice, a full-line takeaway."""
+    ok = _plan(day="2026-12-15")
+    assert gold.musts(ok) == [] and gold.gate(ok)[0] == [] and gold.floor_ok(ok)[0]
+    assert gold.musts(_plan(day="2026-12-14")) == []         # 14 Dec plans are judged by the old rules
+    p = copy.deepcopy(ok)
+    p["gold"]["film"] = p["lead"]["film"] = "Navoria"         # not on loved.yaml, no loved star leads it
+    for s in p["screens"]:
+        s["film"] = "NAVORIA" if "film" in s else s.get("film")
+    assert any("loved" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)
+    p["screens"][0]["voice"], p["screens"][0]["voice_tg"] = "சோழ குடும்பம்.", "Chola kudumbam."
+    assert any("hook must name" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)
+    p["screens"][1]["voice"] += " script flop."
+    E = gold.musts(p)
+    assert any("English letters" in e for e in E) and not gold.floor_ok(p)[0] and gold.gate(p)[0], E
+    p = copy.deepcopy(ok)
+    p["screens"][-1]["voice"] = "விட்டுக்கொடுக்கறது தோல்வி இல்ல."
+    assert any("takeaway" in e for e in gold.musts(p)), gold.musts(p)
+
+
+def test_scout_puts_loved_films_first():
+    films, stars = gold._loved()
+    assert "madrasapattinam" in films and "mannan" in films and "navoria" not in films and "Rajinikanth" in stars
 
 
 if __name__ == "__main__":

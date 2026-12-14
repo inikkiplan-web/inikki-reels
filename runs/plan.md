@@ -20,8 +20,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Five breakdowns a day, at 08:30, 11:00, 12:30, 15:30 and 18:00 (Harish, 9 Dec), on Opus with high effort, one at a
   time. Every other series is paused: plan none of them, and no reserves. A slot that already has a `"booked": true` plan
   is done: plan only the empty ones (the Workshop booked 12:30 and 18:00 on 10 and 11 Dec and 12:30 on 12 Dec).
-- Topic: the first pick of the brief's "Breakdown scout" (birthdays, anniversaries, releases, OTT drops, new trailers,
-  old films trending again), checked in 2 sources. The five of a day take different angles; a topic type at most twice.
+- **Topic (Boss, 14 Dec):** a film our audience loves (`knowledge/loved.yaml`) or a loved star's new film; a scout date
+  is a bonus. 2 sources; different angles. Hook names the film; voice all Tamil letters; end: 5-12 word takeaway.
 - **Originality risk first (Harish, 10 Dec; AGENT.md 5.10 #22), before any script:** run
   `python -m engine.origrisk --topic "<topic>" --film "<film>" --date <day>`. SKIP means take the next scout topic. On a
   mainstream topic (any risk) pick rare frames: small videos, places and side characters, never the star's close-up or
