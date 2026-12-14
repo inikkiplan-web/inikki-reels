@@ -1,0 +1,576 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-14-breakdown-navoria-three-letters",
+ "design": "noir",
+ "finish": "bold",
+ "lead": {
+  "topic": "Navoria: the three letters on an old man's arm in the teaser",
+  "film": "Navoria",
+  "angle": "hidden_detail",
+  "point": "Navoria's teaser hides NPC, a gamer's word for a character nobody plays, on an old man's arm; its tagline: The Game for Life.",
+  "insight": "In Saregama's official Navoria teaser an old man with long white hair has the letters NPC on his arm. In video games an NPC is a non-player character: nobody controls it, it follows the script. The film's first-look poster carried the tagline 'The Game for Life'. Navoria opens on 18 Dec, Vemal's biggest-budget film, directed by Chimbu Deven, who began as a cartoonist at Ananda Vikatan and made a new world each time: a comic king (2006), cowboys (2010), a fantasy kingdom (Puli, 2015).",
+  "why_now": "Navoria opens in theatres on 18 Dec; its teaser has 5.8 million views.",
+  "analysis": "Our own reading: the NPC tag fits the poster's 'The Game for Life'; we do not claim the plot, only what the teaser and poster show.",
+  "sources": [
+   "https://www.dtnext.in/entertainment/cinema/vemals-navoria-to-hit-screens-on-december-18 (release 18 Dec, after the teaser)",
+   "https://www.dtnext.in/entertainment/cinema/vemal-starrer-navoria-directed-by-chimbudeven-to-release-in-december (comedy-action-fantasy; first-look tagline 'The Game for Life'; Vemal, Ann Sheetal, Aari; biggest budget of Vemal's career; D Imman)",
+   "https://www.youtube.com/watch?v=IMMVeOImVk0 (Saregama Tamil: Navoria official teaser; the old man's arm reads NPC)",
+   "https://en.wikipedia.org/wiki/Chimbu_Deven (cartoonist; Imsai Arasan 23am Pulikesi 2006, Irumbu Kottai Murattu Singam 2010, Puli 2015, Boat 2024)",
+   "https://filmibeat.com/celebs/chimbu-deven/biography.html (won Ananda Vikatan's top prize, recruited as sub-editor and cartoonist for three years)",
+   "https://en.wikipedia.org/wiki/Non-player_character (NPC: a game character not controlled by a player)"
+  ],
+  "inspired_by": "own idea (teaser frame, DT Next, Wikipedia, Filmibeat)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Navoria",
+  "known": true,
+  "now": {
+   "type": "new_release",
+   "on": "2026-12-18"
+  },
+  "tell": "Navoria's teaser hides NPC on an old man's arm: a game character with no player."
+ },
+ "assets": {
+  "a1": {
+   "src": "engine/.cache/stills/navoria/-0v430POtH4_maxres2.jpg",
+   "fetch": {
+    "youtube": "-0v430POtH4",
+    "frame": "maxres2"
+   },
+   "views": 772255,
+   "shows": "Vemal dancing in a village crowd at a festival (wide group shot)"
+  },
+  "a2": {
+   "src": "engine/.cache/stills/navoria/IMMVeOImVk0_maxres1.jpg",
+   "fetch": {
+    "youtube": "IMMVeOImVk0",
+    "frame": "maxres1"
+   },
+   "views": 5799157,
+   "shows": "an old man with long white hair in a cave; the letters NPC on his arm (side character)"
+  },
+  "a3": {
+   "src": "engine/.cache/stills/navoria/IMMVeOImVk0_maxres3.jpg",
+   "fetch": {
+    "youtube": "IMMVeOImVk0",
+    "frame": "maxres3"
+   },
+   "views": 5799157,
+   "shows": "a man rides a motorbike across an open field, a jeep behind him (wide)"
+  },
+  "a4": {
+   "src": "engine/.cache/stills/navoria/Wjcger1vfFg_maxres1.jpg",
+   "fetch": {
+    "youtube": "Wjcger1vfFg",
+    "frame": "maxres1"
+   },
+   "views": 43357,
+   "shows": "a dancer dressed as a many-armed goddess at a village festival (side character)"
+  },
+  "a5": {
+   "src": "engine/.cache/stills/navoria/-0v430POtH4_maxres3.jpg",
+   "fetch": {
+    "youtube": "-0v430POtH4",
+    "frame": "maxres3"
+   },
+   "views": 772255,
+   "shows": "a man in a blond wig and printed shirt dancing with villagers (side character, wide)"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "a1",
+   "film": "NAVORIA",
+   "type": "3 LETTERS ON HIS ARM",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "நவோரியா டீசர்ல, தாத்தா கையில மூணு எழுத்து.",
+   "voice_tg": "Navoria teaser-la, thaatha kaiyila moonu ezhuthu.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    2
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "zoom",
+   "src": [
+    2
+   ],
+   "image": "a2",
+   "heading": "LOOK AT HIS ARM",
+   "spot": {
+    "x": 0.59,
+    "y": 0.8
+   },
+   "zoom": 2.2,
+   "cue": {
+    "word": "N."
+   },
+   "label": "N · P · C",
+   "label_cue": {
+    "word": "C."
+   },
+   "count": [
+    3,
+    3
+   ],
+   "voice": "N. P. C. வெறும் tattoo இல்ல. அர்த்தம் கடைசியில.",
+   "voice_tg": "N. P. C. Verum tattoo illa. Artham kadaisiyila.",
+   "sfx": [
+    {
+     "at": {
+      "word": "C."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "pins",
+   "in": "push",
+   "src": [
+    0,
+    1
+   ],
+   "image": "a3",
+   "pins": [
+    {
+     "x": 0.63,
+     "y": 0.3,
+     "lx": 140,
+     "ly": 300,
+     "text": "VEMAL · DEC 18",
+     "cue": {
+      "word": "டிசம்பர்"
+     }
+    },
+    {
+     "x": 0.9,
+     "y": 0.55,
+     "lx": 560,
+     "ly": 520,
+     "text": "HIS BIGGEST BUDGET",
+     "cue": {
+      "word": "பட்ஜெட்."
+     }
+    }
+   ],
+   "slam": {
+    "cue": {
+     "word": "Life."
+    },
+    "lines": [
+     {
+      "text": "THE GAME",
+      "size": 150,
+      "color": "#ffffff"
+     },
+     {
+      "text": "FOR LIFE",
+      "size": 130,
+      "color": "#F8C868"
+     }
+    ]
+   },
+   "voice": "டிசம்பர் 18. விமலோட பெரிய பட்ஜெட். போஸ்டர்ல: The Game for Life.",
+   "voice_tg": "December 18. Vimal-oda periya budget. Poster-la: The Game for Life.",
+   "sfx": [
+    {
+     "at": {
+      "word": "Life."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    3,
+    4
+   ],
+   "heading": "WHO DREW THIS WORLD?",
+   "ground": "none",
+   "backdrop": "a4",
+   "props": [
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.22,
+     "y": 0.4,
+     "size": 0.8,
+     "color": "red",
+     "cue": {
+      "word": "யாரு?"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "person",
+       "cue": {
+        "word": "சிம்புதேவன்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "icon": "note",
+     "x": 0.55,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "accent",
+     "label": "VIKATAN",
+     "label_at": "below",
+     "cue": {
+      "word": "முதல்ல"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "e",
+     "icon": "eye",
+     "x": 0.82,
+     "y": 0.4,
+     "size": 0.75,
+     "color": "second",
+     "label": "CARTOONIST",
+     "label_at": "below",
+     "cue": {
+      "word": "கார்ட்டூனிஸ்ட்."
+     },
+     "enter": "pop"
+    }
+   ],
+   "slam_text": "CHIMBU DEVEN",
+   "slam_cue": {
+    "word": "சிம்புதேவன்."
+   },
+   "voice": "இந்த உலகத்த வரைஞ்சது யாரு? சிம்புதேவன். முதல்ல அவர் ஒரு கார்ட்டூனிஸ்ட்.",
+   "voice_tg": "Indha ulagatha varainjadhu yaaru? Chimbudevan. Mudhalla avar oru cartoonist.",
+   "sfx": [
+    {
+     "at": {
+      "word": "சிம்புதேவன்."
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "timeline",
+   "in": "push",
+   "src": [
+    3,
+    4
+   ],
+   "heading": "A NEW WORLD EACH TIME",
+   "events": [
+    {
+     "label": "VIKATAN",
+     "sub": "the cartoonist",
+     "cue": {
+      "word": "விகடன்ல"
+     }
+    },
+    {
+     "label": "2006",
+     "sub": "a comic king",
+     "cue": {
+      "word": "2006ல"
+     }
+    },
+    {
+     "label": "2010",
+     "sub": "cowboys",
+     "cue": {
+      "word": "2010ல"
+     }
+    },
+    {
+     "label": "2015",
+     "sub": "a fantasy kingdom",
+     "cue": {
+      "word": "2015ல"
+     }
+    },
+    {
+     "label": "2026",
+     "sub": "a game",
+     "cue": {
+      "word": "கேம்."
+     }
+    }
+   ],
+   "links": [
+    [
+     0,
+     4
+    ]
+   ],
+   "footer": "CHIMBU DEVEN",
+   "voice": "ஆனந்த விகடன்ல கார்ட்டூன். 2006ல புலிகேசி ராஜா. 2010ல cowboy. 2015ல புலி. இப்போ ஒரு கேம்.",
+   "voice_tg": "Ananda Vikatan-la cartoon. 2006-la Pulikesi raja. 2010-la cowboy. 2015-la Puli. Ippo oru game.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கேம்."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "src": [
+    5,
+    1
+   ],
+   "heading": "NPC = NON-PLAYER CHARACTER",
+   "ground": "floor",
+   "backdrop": "a2",
+   "props": [
+    {
+     "id": "g",
+     "icon": "person",
+     "x": 0.3,
+     "y": 0.62,
+     "size": 1.0,
+     "color": "white",
+     "label": "NPC",
+     "label_at": "below",
+     "cue": {
+      "word": "கேம்ல"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "x",
+     "icon": "cross",
+     "x": 0.55,
+     "y": 0.35,
+     "size": 0.7,
+     "color": "red",
+     "label": "NO PLAYER",
+     "label_at": "below",
+     "cue": {
+      "word": "இல்லாத"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "k",
+     "icon": "book",
+     "x": 0.78,
+     "y": 0.62,
+     "size": 0.85,
+     "color": "accent",
+     "label": "THE SCRIPT",
+     "label_at": "below",
+     "cue": {
+      "word": "script"
+     },
+     "enter": "slide"
+    }
+   ],
+   "links": [
+    {
+     "from": "k",
+     "to": "g",
+     "cue": {
+      "word": "நடக்கும்."
+     },
+     "style": "string"
+    }
+   ],
+   "focus": {
+    "on": "g",
+    "to": 1.3,
+    "cue": {
+     "word": "நடக்கும்."
+    }
+   },
+   "slam_text": "SCRIPTED",
+   "slam_cue": {
+    "word": "நடக்கும்."
+   },
+   "voice": "NPC-ன்னா, கேம்ல ப்ளேயர் இல்லாத கேரக்டர். யாரோ எழுதின script படி நடக்கும்.",
+   "voice_tg": "NPC-nna, game-la player illaadha character. Yaaro ezhudhina script padi nadakkum.",
+   "sfx": [
+    {
+     "at": {
+      "word": "இல்லாத"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "a5",
+   "voice": "வேற ஒருத்தர் script-ல வாழாத.",
+   "voice_tg": "Vera oruthar script-la vaazhaadha.",
+   "echo": "NAVORIA · 3 LETTERS ON HIS ARM",
+   "question": [
+    {
+     "text": "DON'T LIVE BY",
+     "size": 110
+    },
+    {
+     "text": "SOMEONE ELSE'S SCRIPT",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE ONLY MGR-SIVAJI FILM · 11 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_noir_case",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 5,
+    "track": "own_noir_case",
+    "from": 34,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 6,
+    "track": "own_noir_case",
+    "from": 65,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "NPC on the old man's arm is a gamer's word for a character with no player; Navoria's tagline is The Game for Life, from a director who started as a cartoonist.",
+  "stop": "Three letters on an old man's arm in a 5.8-million-view teaser.",
+  "why_now": "Navoria opens on 18 Dec.",
+  "send_to": "The gamer friend who will spot NPC in one second.",
+  "best_angle": "Yes: a small detail everyone missed, the director's history as value, and a lesson anyone can use."
+ },
+ "package": {
+  "caption": [
+   "Navoria, Chimbu Deven's comedy-action-fantasy with Vemal, opens in theatres on 18 Dec. Pause the teaser on the old man in the cave: his arm reads NPC.",
+   "In video games an NPC is a non-player character: nobody plays it, it only follows the script. The film's first-look poster says 'The Game for Life'.",
+   "Chimbu Deven began as a cartoonist at Ananda Vikatan, then made a new world for each film: a comic king in 2006, cowboys in 2010, a fantasy kingdom in Puli (2015). Now, it seems, a game.",
+   "Don't live by someone else's script.",
+   "Where in your day do you feel like an NPC?",
+   "Sources: Saregama Tamil (official teaser), DT Next, Wikipedia, Filmibeat."
+  ],
+  "hashtags": [
+   "#Navoria",
+   "#Vemal",
+   "#Chimbudeven",
+   "#DImman",
+   "#TamilCinema"
+  ],
+  "cover": "NAVORIA: 3 LETTERS ON HIS ARM",
+  "slot": "08:30",
+  "first_comment": "NPC stands for non-player character: in a game, the one nobody controls."
+ },
+ "slot_reason": "08:30 value-layer slot: Navoria opens this Friday (18 Dec); the morning reel sets up THIS WEEK's release.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A detective lens finds three letters on an old man's arm, and the reel only decodes them at the end: NON-PLAYER.",
+  "question": {
+   "screen": 1,
+   "text": "What do the three letters NPC on the old man's arm mean?"
+  },
+  "payoff": {
+   "screen": 6,
+   "at": 3.6
+  },
+  "next": "THE ONLY MGR-SIVAJI FILM · 11 AM",
+  "comment_q": "Where in your day do you feel like an NPC?",
+  "loop": true,
+  "test": "topic type hidden_detail (change #44): one small detail inside a film's teaser, decoded at the end",
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "hidden_detail",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "lens_on_detail"
+  },
+  "value": {
+   "context": "The film: Navoria, Chimbu Deven's comedy-action-fantasy with Vemal, Ann Sheetal and Aari, out 18 Dec; first-look tagline 'The Game for Life'; Vemal's biggest budget.",
+   "history": "Chimbu Deven began as an Ananda Vikatan cartoonist; 2006 Imsai Arasan 23am Pulikesi, 2010 Irumbu Kottai Murattu Singam, 2015 Puli, 2026 Navoria.",
+   "lesson": "Don't live by someone else's script."
+  }
+ },
+ "value": {
+  "context": "Navoria out 18 Dec; tagline The Game for Life; the NPC tag in the teaser",
+  "history": "cartoonist at Ananda Vikatan; 2006, 2010, 2015 films each a new world",
+  "lesson": "Don't live by someone else's script.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer test: the teaser detail, the film, the director's history, then the decode and one lesson; about 35 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 8,
+  "original": 9,
+  "total_100": 73
+ }
+}

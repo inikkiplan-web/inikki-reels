@@ -1,0 +1,577 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-14-breakdown-bharathi-borrowed-voice",
+ "design": "blueprint",
+ "finish": "glass",
+ "lead": {
+  "topic": "Bharathi (2000): the Tamil poet played by a Marathi actor with a dubbed Tamil voice; his birthday is now Indian Languages Day",
+  "film": "Bharathi",
+  "angle": "casting",
+  "point": "In Bharathi, the Tamil poet has a Marathi actor's face and a dubbed Tamil voice; Bharathi himself wrote of eighteen languages sharing one thought.",
+  "insight": "Gnana Rajasekaran's Bharathi (2000) cast Marathi actor Sayaji Shinde, in his first Tamil film, as Subramania Bharati; his Tamil voice was dubbed (Wikipedia credits actor Rajeev). It won the National Award for Best Tamil Feature. Bharati was born on 11 Dec 1882, died in 1921 at 38, and only 14 people attended his funeral; in 1949 his works were the first to be nationalised. Since 2022 India marks his birthday, 11 Dec, as Bharatiya Bhasha Divas, Indian Languages Day. He wrote of Mother India speaking eighteen languages with one thought.",
+  "why_now": "Bharathi's birthday was 11 Dec, observed as Bharatiya Bhasha Divas.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bharathi_(2000_film) (Gnana Rajasekaran; Sayaji Shinde, Marathi actor, Tamil debut; voice dubbed by Rajeev; National Award, Best Tamil Feature 2000; Rediff: Tamil 'an alien tongue' to him)",
+   "https://en.wikipedia.org/wiki/48th_National_Film_Awards (Bharathi: Best Feature Film in Tamil)",
+   "https://en.wikipedia.org/wiki/Subramania_Bharati (born 11 Dec 1882; died 11 Sep 1921; only 14 people at his funeral; first poet whose works were nationalised, 1949)",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2202948 (Ministry of Education: Bharatiya Bhasha Divas on 11 Dec, Bharati's birthday)",
+   "https://indiatvnews.com/amp/education/news/ugc-instructs-colleges-to-observe-december-11-as-bharatiya-bhasha-divas-2022-10-31-820248 (UGC, 2022: observe 11 Dec as Bharatiya Bhasha Divas, for language harmony)",
+   "https://www.dtnext.in/news/chennai/bharatiya-bhasha-diwas-poet-patriots-pitch-for-linguistic-harmony (Bharati's line: in 18 languages she may converse, but one thought is hers)",
+   "https://filmibeat.com/celebs/sayaji-shinde/biography.html (Sayaji Shinde played Subramanya Bharathi; Tamil Nadu State Award)"
+  ],
+  "inspired_by": "own idea (Wikipedia, PIB, DT Next, Filmibeat)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Bharathi",
+  "known": true,
+  "now": {
+   "type": "birthday",
+   "on": "2026-12-11"
+  },
+  "tell": "In the film Bharathi, the Tamil poet is a Marathi actor with a dubbed voice. Bharathi would approve."
+ },
+ "assets": {
+  "c1": {
+   "src": "engine/.cache/stills/bharathi/YKlAybft0Jk_maxres2.jpg",
+   "fetch": {
+    "youtube": "YKlAybft0Jk",
+    "frame": "maxres2"
+   },
+   "views": 87683,
+   "shows": "the poet in a turban and black coat walks among villagers (wide group)",
+   "crop": [
+    0.08,
+    0.1,
+    0.9,
+    0.85
+   ]
+  },
+  "c2": {
+   "src": "engine/.cache/stills/bharathi/YKlAybft0Jk_maxres3.jpg",
+   "fetch": {
+    "youtube": "YKlAybft0Jk",
+    "frame": "maxres3"
+   },
+   "views": 87683,
+   "shows": "the poet in a turban stands with villagers in turbans (wide group)",
+   "crop": [
+    0.08,
+    0.1,
+    0.9,
+    0.85
+   ]
+  },
+  "c3": {
+   "src": "engine/.cache/stills/bharathi/ywA-bIKKrUg_maxres2.jpg",
+   "fetch": {
+    "youtube": "ywA-bIKKrUg",
+    "frame": "maxres2"
+   },
+   "views": 1007353,
+   "shows": "two boys in a garden, one with a shaved head: the young poet and a friend (side scene)",
+   "crop": [
+    0.06,
+    0.1,
+    0.8,
+    0.78
+   ]
+  },
+  "c4": {
+   "src": "engine/.cache/stills/bharathi/OLePZtChkPE_maxres3.jpg",
+   "fetch": {
+    "youtube": "OLePZtChkPE",
+    "frame": "maxres3"
+   },
+   "views": 45729,
+   "shows": "a young girl holds out cupped hands in a garden (side character)",
+   "crop": [
+    0.06,
+    0.1,
+    0.88,
+    0.85
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "c1",
+   "film": "BHARATHI",
+   "type": "WHOSE VOICE IS IT?",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "பாரதி படத்துல, பாரதியோட குரல் அவரோடது இல்ல.",
+   "voice_tg": "Bharathi padathula, Bharathiyoda kural avarodadhu illa.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "layers",
+   "in": "push",
+   "src": [
+    0,
+    6
+   ],
+   "heading": "ONE POET, THREE PEOPLE",
+   "layers": [
+    {
+     "label": "THE FACE",
+     "sub": "Sayaji Shinde, Marathi",
+     "cue": {
+      "word": "முகம்,"
+     }
+    },
+    {
+     "label": "THE VOICE",
+     "sub": "dubbed in Tamil",
+     "cue": {
+      "word": "குரல்,"
+     }
+    },
+    {
+     "label": "THE WORDS",
+     "sub": "Bharathi, 1882",
+     "cue": {
+      "word": "வார்த்தை"
+     }
+    }
+   ],
+   "split_cue": {
+    "word": "பாரதியோடது."
+   },
+   "slam_text": "ONE BHARATHI",
+   "voice": "முகம், மராத்தி நடிகர் சாயாஜி ஷிண்டே. குரல், வேற ஒருத்தர் டப்பிங். வார்த்தை மட்டும் பாரதியோடது.",
+   "voice_tg": "Mugam, Marathi nadigar Sayaji Shinde. Kural, vera oruthar dubbing. Vaarthai mattum Bharathiyodadhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பாரதியோடது."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    3,
+    4
+   ],
+   "heading": "DEC 11 · HIS BIRTHDAY",
+   "ground": "floor",
+   "backdrop": "c2",
+   "props": [
+    {
+     "id": "s",
+     "icon": "star",
+     "x": 0.2,
+     "y": 0.5,
+     "size": 0.85,
+     "color": "accent",
+     "label": "BIRTHDAY",
+     "label_at": "below",
+     "cue": {
+      "word": "பிறந்தநாள்."
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "f",
+     "icon": "flag",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "second",
+     "label": "LANGUAGES DAY",
+     "label_at": "below",
+     "cue": {
+      "word": "மொழிகள்"
+     },
+     "enter": "rise",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "தினம்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.8,
+     "y": 0.5,
+     "size": 0.85,
+     "color": "red",
+     "label": "WHY HIM?",
+     "label_at": "below",
+     "cue": {
+      "word": "ஏன்?"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "ஏன்?"
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "s",
+     "to": "f",
+     "cue": {
+      "word": "அதே"
+     },
+     "style": "arrow"
+    }
+   ],
+   "slam_text": "INDIAN LANGUAGES DAY",
+   "slam_cue": {
+    "word": "தினம்."
+   },
+   "voice": "டிசம்பர் 11, பாரதி பிறந்தநாள். அதே நாள், இந்திய மொழிகள் தினம். ஏன்?",
+   "voice_tg": "December 11, Bharathi pirandhanaal. Adhe naal, Indhiya mozhigal dhinam. Yen?",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஏன்?"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "stat_grid",
+   "in": "push",
+   "src": [
+    2,
+    0,
+    1
+   ],
+   "heading": "BHARATHI IN 4 NUMBERS",
+   "stats": [
+    {
+     "value": "38",
+     "label": "years he lived",
+     "cue": {
+      "word": "38"
+     }
+    },
+    {
+     "value": "14",
+     "label": "at his funeral",
+     "cue": {
+      "word": "14"
+     }
+    },
+    {
+     "value": "1949",
+     "label": "works made public",
+     "cue": {
+      "word": "1949ல"
+     }
+    },
+    {
+     "value": "2000",
+     "label": "National Award",
+     "cue": {
+      "word": "2000ல"
+     }
+    }
+   ],
+   "voice": "வாழ்ந்தது 38 வருஷம். இறுதி ஊர்வலத்துல 14 பேர். 1949ல அவர் எழுத்து நாட்டுடைமை. 2000ல இந்த படத்துக்கு தேசிய விருது.",
+   "voice_tg": "Vaazhndhadhu 38 varusham. Irudhi oorvalathula 14 per. 1949-la avar ezhuthu naattudaimai. 2000-la indha padathukku dhesiya virudhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "2000ல"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "src": [
+    5,
+    0
+   ],
+   "heading": "HE WROTE IT FIRST",
+   "ground": "floor",
+   "backdrop": "c3",
+   "props": [
+    {
+     "id": "b",
+     "icon": "book",
+     "x": 0.2,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "accent",
+     "label": "18 TONGUES",
+     "label_at": "below",
+     "cue": {
+      "word": "பதினெட்டு"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "h",
+     "icon": "heart",
+     "x": 0.5,
+     "y": 0.35,
+     "size": 0.8,
+     "color": "red",
+     "label": "ONE THOUGHT",
+     "label_at": "below",
+     "cue": {
+      "word": "ஒன்று."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "பாரதி."
+       }
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "icon": "person",
+     "x": 0.7,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "white",
+     "label": "MARATHI FACE",
+     "label_at": "below",
+     "cue": {
+      "word": "மராத்தி"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "m",
+     "icon": "mic",
+     "x": 0.88,
+     "y": 0.55,
+     "size": 0.75,
+     "color": "second",
+     "label": "TAMIL VOICE",
+     "label_at": "below",
+     "cue": {
+      "word": "தமிழ்"
+     },
+     "enter": "slide"
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "h",
+     "cue": {
+      "word": "ஒன்று."
+     },
+     "style": "line"
+    },
+    {
+     "from": "m",
+     "to": "p",
+     "cue": {
+      "word": "குரல்:"
+     },
+     "style": "beam"
+    }
+   ],
+   "focus": {
+    "on": "h",
+    "to": 1.3,
+    "cue": {
+     "word": "பாரதி."
+    }
+   },
+   "slam_text": "18 TONGUES, ONE THOUGHT",
+   "slam_cue": {
+    "word": "பாரதி."
+   },
+   "voice": "பாரதியே எழுதினார்: பதினெட்டு மொழி பேசினாலும், சிந்தனை ஒன்று. மராத்தி முகம், தமிழ் குரல்: அதுதான் பாரதி.",
+   "voice_tg": "Bharathiye ezhudhinaar: padhinettu mozhi pesinaalum, sindhanai ondru. Marathi mugam, Tamil kural: adhudhaan Bharathi.",
+   "sfx": [
+    {
+     "at": {
+      "word": "பாரதி."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "c4",
+   "voice": "மொழி வேற, நெருப்பு ஒண்ணு.",
+   "voice_tg": "Mozhi vera, neruppu onnu.",
+   "echo": "BHARATHI · WHOSE VOICE IS IT?",
+   "question": [
+    {
+     "text": "DIFFERENT TONGUE",
+     "size": 120
+    },
+    {
+     "text": "SAME FIRE",
+     "size": 150,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: MADRAS, REBUILT FROM PHOTOS · 3:30 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_grand_desert",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_grand_desert",
+    "from": 34,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_grand_desert",
+    "from": 65,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "The film Bharathi gave the Tamil poet a Marathi actor's face and a dubbed voice, and Bharathi himself wrote of eighteen languages, one thought; his birthday is now Indian Languages Day.",
+  "stop": "Bharathi's voice in Bharathi was not his.",
+  "why_now": "Bharathi's birthday, 11 Dec, is Bharatiya Bhasha Divas.",
+  "send_to": "The colleague from another state who is learning Tamil.",
+  "best_angle": "Yes: a casting detail opens it, his life in four numbers is the value, his own line is the payoff."
+ },
+ "package": {
+  "caption": [
+   "In Gnana Rajasekaran's Bharathi (2000), the Tamil poet is played by Marathi actor Sayaji Shinde in his first Tamil film, and his Tamil voice is dubbed. The film won the National Award for Best Tamil Feature.",
+   "Bharathi was born on 11 Dec 1882. He lived 38 years; only 14 people came to his funeral in 1921. In 1949 his works became the first to be nationalised.",
+   "Today his birthday, 11 Dec, is observed as Bharatiya Bhasha Divas, Indian Languages Day. He wrote of a mother who speaks eighteen languages with one thought.",
+   "Different tongue, same fire.",
+   "Which Bharathi line do you still know by heart?",
+   "Sources: Wikipedia, Ministry of Education (PIB), DT Next, Filmibeat."
+  ],
+  "hashtags": [
+   "#Bharathi",
+   "#Bharathiyar",
+   "#SayajiShinde",
+   "#BharatiyaBhashaDivas",
+   "#TamilCinema"
+  ],
+  "cover": "BHARATHI: WHOSE VOICE IS IT?",
+  "slot": "12:30",
+  "first_comment": "Gnana Rajasekaran, who directed Bharathi, was an IAS officer."
+ },
+ "slot_reason": "12:30 value-layer slot: Bharathi's birthday week, the afternoon reel.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "Three slabs stack into one poet (the face, the voice, the words) and lift apart; the payoff ties them with his own line.",
+  "question": {
+   "screen": 1,
+   "text": "In the film Bharathi, whose voice is Bharathi's?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 4.0
+  },
+  "next": "MADRAS, REBUILT FROM PHOTOS · 3:30 PM",
+  "comment_q": "Which Bharathi line do you still know by heart?",
+  "loop": true,
+  "labels": {
+   "topic_type": "birthday",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "layers_face_voice_words"
+  },
+  "value": {
+   "context": "The film: Bharathi (2000), Gnana Rajasekaran, Marathi actor Sayaji Shinde as the poet with a dubbed Tamil voice; National Award for Best Tamil Feature.",
+   "history": "Born 11 Dec 1882; died 1921 at 38 with 14 people at his funeral; 1949 the first works nationalised; 11 Dec now Bharatiya Bhasha Divas.",
+   "lesson": "Different tongue, same fire: judge the thought, not the accent."
+  }
+ },
+ "value": {
+  "context": "Bharathi (2000): Marathi face, dubbed Tamil voice, National Award",
+  "history": "1882 born; 1921, 14 at his funeral; 1949 nationalised; 11 Dec Indian Languages Day",
+  "lesson": "Different tongue, same fire.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer test: the casting detail, the Languages Day question, his life in four numbers, his own line as payoff; about 38 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 7,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 9,
+  "total_100": 74
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-14-breakdown-madrasapattinam-built-from-memory",
+ "design": "spotlight",
+ "finish": "line",
+ "lead": {
+  "topic": "Madrasapattinam: no film footage of 1940s Madras existed, so the film rebuilt it from photos and memories",
+  "film": "Madrasapattinam",
+  "angle": "set_production_design",
+  "point": "With no film footage of 1940s Madras, Madrasapattinam rebuilt Central station and Mount Road as sets from old photographs and elders' memories.",
+  "insight": "For Madrasapattinam (2010), set in 1945-47, director A.L. Vijay found only black-and-white photographs and no film footage of the city. His team collected pictures from The Hindu's 'Memories of Madras' column, Kalki and Ananda Vikatan, and met historian S. Muthiah, painter-writer Manohar Devadoss and Ramasamy, C. Rajagopalachari's assistant, to learn how the city looked. Art director V. Selvakumar rebuilt Chennai Central, Mount Road, Vannarapettai and a stretch of the Buckingham Canal as sets. Arya, who led the film, turned a year older on 11 Dec; it was Amy Jackson's first film.",
+  "why_now": "Arya's birthday was 11 Dec; Madrasapattinam is one of his best-known films.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Madrasapattinam (no film footage of 1945-47 Madras, only black-and-white photos; The Hindu 'Memories of Madras', Kalki, Ananda Vikatan; S. Muthiah, Manohar Devadoss, Rajaji's assistant Ramasamy; sets of Central station, Mount Road, Vannarapettai; Amy Jackson's debut)",
+   "https://www.deccanchronicle.com/amp/entertainment/kollywood/270819/when-madras-cast-a-spell-on-tamil-movies.html (art director Selva Kumar recreated Mount Road and the Madras Central building)",
+   "https://indiaglitz.com/madaraspattinam-sure-to-stun-tamil-news-48998 (Selvakumar's Buckingham Canal set)",
+   "https://en.wikipedia.org/wiki/Arya_(actor) (born 11 December 1980)",
+   "https://newstodaynet.com/2026/10/13/aryas-40th-film-titled-hello-kadhal/ (Hello Kadhal, Arya's 40th film)",
+   "https://www.youtube.com/watch?v=BgquRVu1i-w (Sony Music South: Vaamma Duraiyamma official video)"
+  ],
+  "inspired_by": "own idea (Wikipedia, Deccan Chronicle, IndiaGlitz)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Madrasapattinam",
+  "known": true,
+  "now": {
+   "type": "birthday",
+   "on": "2026-12-11"
+  },
+  "tell": "No video of 1940s Madras existed, so Madrasapattinam rebuilt Central station from old photos and elders' memories."
+ },
+ "assets": {
+  "d1": {
+   "src": "engine/.cache/stills/madrasapattinam/BgquRVu1i-w_maxres3.jpg",
+   "fetch": {
+    "youtube": "BgquRVu1i-w",
+    "frame": "maxres3"
+   },
+   "views": 5621229,
+   "shows": "a British woman with a box camera and a man with an umbrella by a stone wall (wide two-shot, side character)"
+  },
+  "d2": {
+   "src": "engine/.cache/stills/madrasapattinam/wtFN7d4vx14_maxres3.jpg",
+   "fetch": {
+    "youtube": "wtFN7d4vx14",
+    "frame": "maxres3"
+   },
+   "views": 527510,
+   "shows": "a couple in the dark beside a train at night (wide)"
+  },
+  "d3": {
+   "src": "engine/.cache/stills/madrasapattinam/wtFN7d4vx14_maxres1.jpg",
+   "fetch": {
+    "youtube": "wtFN7d4vx14",
+    "frame": "maxres1"
+   },
+   "views": 527510,
+   "shows": "a crowded 1940s street, a man in a white cap in front (side characters)"
+  },
+  "d4": {
+   "src": "engine/.cache/stills/madrasapattinam/MRqfJJF_AMs_maxres3.jpg",
+   "fetch": {
+    "youtube": "MRqfJJF_AMs",
+    "frame": "maxres3"
+   },
+   "views": 7513163,
+   "shows": "a smiling village girl beside a woman in a hat (side character)"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "d1",
+   "film": "MADRASAPATTINAM",
+   "type": "NO FOOTAGE EXISTED",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "1947 மெட்ராஸுக்கு, ஒரு வீடியோ கூட இல்ல.",
+   "voice_tg": "1947 Madras-ukku, oru video kooda illa.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "spotlight_reveal",
+   "in": "push",
+   "src": [
+    0,
+    3
+   ],
+   "image": "d2",
+   "spot": {
+    "x": 0.55,
+    "y": 0.5
+   },
+   "label": "MADRAS · 1947",
+   "kicker": "Arya, and Amy Jackson's debut",
+   "cue": {
+    "word": "ஆர்யா."
+   },
+   "voice": "மதராசபட்டினம், 2010. டிசம்பர் 11 பிறந்தநாள் கண்ட ஆர்யா. எமி ஜாக்சனுக்கு முதல் படம்.",
+   "voice_tg": "Madharasapattinam, 2010. December 11 pirandhanaal kanda Arya. Amy Jackson-ukku mudhal padam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஆர்யா."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "NO FILM OF 1947 MADRAS",
+   "ground": "city",
+   "backdrop": "d3",
+   "props": [
+    {
+     "id": "c",
+     "icon": "camera",
+     "x": 0.22,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "white",
+     "label": "NO VIDEO",
+     "label_at": "below",
+     "cue": {
+      "word": "வீடியோ"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "cross",
+       "cue": {
+        "word": "இல்லாத"
+       }
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "icon": "clock",
+     "x": 0.52,
+     "y": 0.5,
+     "size": 0.85,
+     "color": "accent",
+     "label": "1947",
+     "label_at": "below",
+     "cue": {
+      "word": "1947"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.8,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "red",
+     "label": "HOW?",
+     "label_at": "below",
+     "cue": {
+      "word": "எப்படி"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "கட்டினாங்க?"
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "HOW DO YOU BUILD IT?",
+   "slam_cue": {
+    "word": "கட்டினாங்க?"
+   },
+   "voice": "அப்போ வீடியோ இல்லாத 1947 மெட்ராஸ, எப்படி கட்டினாங்க?",
+   "voice_tg": "Appo video illaadha 1947 Madras-a, eppadi kattinaanga?",
+   "sfx": [
+    {
+     "at": {
+      "word": "கட்டினாங்க?"
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "map_route",
+   "in": "push",
+   "src": [
+    0,
+    1,
+    2
+   ],
+   "heading": "REBUILT AS SETS",
+   "stops": [
+    {
+     "label": "CENTRAL STATION",
+     "x": 0.3,
+     "y": 0.3,
+     "cue": {
+      "word": "சென்ட்ரல்"
+     }
+    },
+    {
+     "label": "MOUNT ROAD",
+     "x": 0.55,
+     "y": 0.55,
+     "cue": {
+      "word": "மவுண்ட்"
+     }
+    },
+    {
+     "label": "VANNARAPETTAI",
+     "x": 0.72,
+     "y": 0.25,
+     "cue": {
+      "word": "வண்ணாரப்பேட்டை,"
+     }
+    },
+    {
+     "label": "BUCKINGHAM CANAL",
+     "x": 0.4,
+     "y": 0.78,
+     "cue": {
+      "word": "பக்கிங்ஹாம்"
+     }
+    }
+   ],
+   "voice": "சென்ட்ரல் ஸ்டேஷன், மவுண்ட் ரோடு, வண்ணாரப்பேட்டை, பக்கிங்ஹாம் கால்வாய். எல்லாமே செட்.",
+   "voice_tg": "Central station, Mount Road, Vannarapettai, Buckingham kaalvaai. Ellaame set.",
+   "sfx": [
+    {
+     "at": {
+      "word": "செட்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "checklist",
+   "in": "zoom",
+   "src": [
+    0
+   ],
+   "heading": "HOW THEY FOUND 1947",
+   "items": [
+    {
+     "label": "OLD NEWSPAPER PHOTOS",
+     "cue": {
+      "word": "போட்டோக்கள்,"
+     }
+    },
+    {
+     "label": "MAGAZINE ARCHIVES",
+     "cue": {
+      "word": "காப்பகம்."
+     }
+    },
+    {
+     "label": "HISTORIAN S. MUTHIAH",
+     "cue": {
+      "word": "முத்தையா."
+     }
+    },
+    {
+     "label": "RAJAJI'S ASSISTANT",
+     "cue": {
+      "word": "ராஜாஜியோட"
+     }
+    }
+   ],
+   "voice": "பழைய போட்டோக்கள், பத்திரிகை காப்பகம். வரலாற்றாளர் முத்தையா. ராஜாஜியோட உதவியாளர். அந்த காலத்துல வாழ்ந்தவங்க ஞாபகம்.",
+   "voice_tg": "Pazhaya photo-kkal, pathirikai kaappagam. Varalaatraalar Muthiah. Rajaji-yoda udhaviyaalar. Andha kaalathula vaazhndhavanga nyaabagam.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ஞாபகம்."
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "d4",
+   "voice": "பெரியவங்க கிட்ட, இப்பவே கேளுங்க.",
+   "voice_tg": "Periyavanga kitta, ippave kelunga.",
+   "echo": "MADRASAPATTINAM · NO FOOTAGE EXISTED",
+   "question": [
+    {
+     "text": "ASK YOUR ELDERS",
+     "size": 120
+    },
+    {
+     "text": "WHILE YOU CAN",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: ONE STORY, FOUR SUPERSTARS · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_grand_rain",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_grand_rain",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_grand_rain",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "No film footage of 1940s Madras existed; Madrasapattinam rebuilt Central station, Mount Road and Vannarapettai as sets from old photos and the memories of people who lived then.",
+  "stop": "Not one video of 1947 Madras existed.",
+  "why_now": "Arya's birthday was 11 Dec.",
+  "send_to": "The Chennai friend who loves old Madras photos.",
+  "best_angle": "Yes: a surprising gap opens it, the sets as a map are the value, the memories are the payoff."
+ },
+ "package": {
+  "caption": [
+   "Madrasapattinam (2010), Arya and Amy Jackson's 1947 love story, had a problem: there was no film footage of 1940s Madras, only black-and-white photographs.",
+   "Art director V. Selvakumar rebuilt Chennai Central, Mount Road, Vannarapettai and the Buckingham Canal as sets.",
+   "Director A.L. Vijay's team gathered old photos from The Hindu's 'Memories of Madras', Kalki and Ananda Vikatan, and asked historian S. Muthiah, painter Manohar Devadoss and Rajaji's assistant Ramasamy how the city looked.",
+   "Ask your elders while you can.",
+   "What is the oldest Chennai story someone in your family told you?",
+   "Sources: Wikipedia, Deccan Chronicle, IndiaGlitz."
+  ],
+  "hashtags": [
+   "#Madrasapattinam",
+   "#Arya",
+   "#AmyJackson",
+   "#OldMadras",
+   "#TamilCinema"
+  ],
+  "cover": "MADRASAPATTINAM: BUILT FROM MEMORY",
+  "slot": "15:30",
+  "first_comment": "In the film's story, Arya's Parithi is a washerman from Vannarapettai, the area named after the washermen."
+ },
+ "slot_reason": "15:30 value-layer slot: Arya's birthday week, a Chennai story for a rainy December afternoon.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A drawn map of 1947 Madras: each landmark pins down as the voice names it, and every pin says SET.",
+  "question": {
+   "screen": 1,
+   "text": "With no video of 1947 Madras, how did they rebuild it?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 5.5
+  },
+  "next": "ONE STORY, FOUR SUPERSTARS · 6 PM",
+  "comment_q": "What is the oldest Chennai story someone in your family told you?",
+  "loop": true,
+  "labels": {
+   "topic_type": "birthday",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "map_of_sets"
+  },
+  "value": {
+   "context": "The film: Madrasapattinam (2010), A.L. Vijay, Arya and Amy Jackson (her debut), set in 1945-47 Madras; Central station, Mount Road, Vannarapettai and the Buckingham Canal rebuilt as sets.",
+   "history": "No film footage of 1940s Madras: only black-and-white photographs (The Hindu, Kalki, Ananda Vikatan) and the memories of historian S. Muthiah, Manohar Devadoss and Rajaji's assistant Ramasamy.",
+   "lesson": "Ask your elders while you can: their memory is the only footage."
+  }
+ },
+ "value": {
+  "context": "Madrasapattinam 2010: 1947 Madras rebuilt as sets",
+  "history": "no footage of 1940s Madras; photos and elders' memories (Muthiah, Rajaji's assistant)",
+  "lesson": "Ask your elders while you can.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer test: the missing footage, the film, the sets on a map, how they found 1947, one lesson; about 35 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 7,
+  "pacing": 8,
+  "loop": 7,
+  "timely": 6,
+  "original": 8,
+  "total_100": 73
+ }
+}
