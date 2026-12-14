@@ -19,7 +19,7 @@ stop:                        # will people stop scrolling? (our data: a dated re
   known: 12                  # a film on niches/tamil-cinema/knowledge/loved.yaml, or a loved star's new film (a teaser's views no longer count)
   hook: 7                    # first spoken line short (3), the cover names the film (2), a hook style that works for us (2)
   hook_words: 9
-  good_hooks: [contrast, number, real_person, myth_bust]
+  good_hooks: [contrast, number, real_person, myth_bust, known_bridge, your_life]   # last two: less-known films (Boss, 14 Dec; hooks.md)
 
 hold:                        # will they stay? the retention forecast (engine/retention.py), against the bar for its length
   points_at_bar: 15          # a forecast right on the bar earns half
