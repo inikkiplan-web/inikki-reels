@@ -122,7 +122,7 @@ v3:
   hook_styles: [shock_claim, hidden_detail, real_person, number, contrast, myth_bust, known_bridge, your_life]   # last two: less-known films (hooks.md, 14 Dec)
   story_shapes: [reveal_at_end, countdown, then_vs_now, chain, one_detail_deep, value_layer]
   ending_types: [relatable, callback_loop, reveal_line, next_tease, life_lesson]
-  value_layer:          # Boss, 13 Dec: the film fact, then our own research (context, history) and one lesson for life (AGENT.md 5.17)
+  value_layer:          # Boss, 13-14 Dec: the film, then what it means for the viewer's own day (not history), then one lesson (AGENT.md 5.17)
     since: "2026-12-14"   # a 7-day test: the Weekly run compares these slots with the plain breakdowns, then Boss decides
     until: "2026-12-20"
     slots: ["08:30", "11:00", "12:30", "15:30", "18:00"]    # Boss, 13 Dec: all five; the Weekly run compares them with the plain breakdowns of 7-13 Dec

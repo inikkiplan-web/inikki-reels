@@ -715,6 +715,8 @@ never sends it (`gold.musts`):
    hook and the takeaway.
 5. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the lesson in a sentence, not a 4-word
    slogan (`musts.lesson_words`).
+Hooks and writing: `niches/tamil-cinema/series/film-breakdown/hooks.md`. A loved film opens on its name or star; a
+less-known one on a loved name it touches or the viewer's life, named on line 2 (hook styles `known_bridge`, `your_life`).
 The Control Room's score now shows the gold mark the Make job records (`gold` in the ledger), not the planner's grade.
 
 ## 6. Series system
