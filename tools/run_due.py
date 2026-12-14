@@ -21,6 +21,7 @@ also counts. Settings: config/agent.yaml (thinking_runs, slots, catch_up)."""
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -78,7 +79,7 @@ def settings():
             return {k: v.strip().strip('"') for k, v in re.findall(r'(\w+):\s*("[^"]*"|[^,}]+)', body[1:-1])}
         s = {"thinking_runs": flow("thinking_runs"), "slots": flow("slots"), "flex_slots": flow("flex_slots"),
              "catch_up": flow("catch_up"), "thinking_models": flow("thinking_models"),
-             "paused_jobs": flow("paused_jobs"), "breaking": flow("breaking")}
+             "paused_jobs": flow("paused_jobs"), "breaking": flow("breaking"), "duet": flow("duet")}
     c = s.get("catch_up") or {}
     over = (ROOT / "data" / "control" / "overrides.yaml")          # the Control Room's copy wins (brief mirrors it)
     try:
@@ -87,7 +88,7 @@ def settings():
     except Exception:
         ov = {}
     models = {**(s.get("thinking_models") or {}), **(ov.get("thinking_models") or {})}
-    return {"models": models, "paused": paused_runs(s, ov), "runs": s.get("thinking_runs") or {}, "slots": s.get("slots") or [], "flex": s.get("flex_slots") or [],
+    return {"models": models, "paused": paused_runs(s, ov), "duet": duet_runs(s), "runs": s.get("thinking_runs") or {}, "slots": s.get("slots") or [], "flex": s.get("flex_slots") or [],
             "make_minutes": int(c.get("make_minutes", 75)), "refresh_until": c.get("refresh_until", "22:45"),
             "weekly_days": int(c.get("weekly_days", 2)), "monthly_days": int(c.get("monthly_days", 2))}
 
@@ -108,6 +109,18 @@ def paused_runs(s, ov=None):
     if on(jobs.get("news_watch")) or ("enabled" in brk and not on(brk["enabled"])):
         out.add("breaking")
     return out
+
+
+def duet_runs(s):
+    """Runs Claude Duet makes for now (Boss, 14 Dec: this account's plan credit is used up until Wednesday), so the
+    dispatcher starts none of them; after `until` (IST) they run here again by themselves. The Duet session that makes
+    the run sets INIKKI_DUET=1, so its own check still answers due / late start. config/agent.yaml duet."""
+    d = s.get("duet") or {}
+    try:
+        until = dt.datetime.fromisoformat(str(d.get("until", "")).strip()).replace(tzinfo=IST)
+    except ValueError:
+        return {}
+    return {r: until for r in str(d.get("runs", "")).split()}
 
 
 def hm(text):
@@ -190,6 +203,9 @@ def check(run, now, s):
     today = now.date()
     if run in s.get("paused", ()):
         return "paused", "switched off in the settings; nothing to start"
+    until = s.get("duet", {}).get(run)
+    if until and now < until and not os.environ.get("INIKKI_DUET"):
+        return "duet", f"Claude Duet makes this run until {until:%d %b %H:%M} IST; nothing to start"
     if run == "breaking":
         return breaking_state(breaking_leads(), last_breaking_done(), now, branch_waiting("breaking", today))
     if run == "plan":
