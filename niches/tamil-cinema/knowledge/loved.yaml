@@ -11,7 +11,7 @@ films:
   - Parasakthi
   - Thillana Mohanambal
   - Veerapandiya Kattabomman
-  - Karnan
+  - Karnan                 # two films: Sivaji (1964) and Dhanush (2021); say which in the plan
   - Pasamalar
   - Thiruvilaiyadal
   - Kadhalikka Neramillai
@@ -31,10 +31,10 @@ films:
   - Varumayin Niram Sivappu
   - Thillu Mullu
   - Murattu Kaalai
-  - Billa
+  - Billa                  # two films: Rajinikanth (1980) and Ajith (2007)
   - Padikkadavan
-  - Mr. Bharath
-  - Velaikkaran
+  - Mr. Bharath            # Rajinikanth (1986), not the 2026 Mr. Bhaarath
+  - Velaikkaran            # two films: Rajinikanth (1987) and Sivakarthikeyan (2017)
   - Apoorva Sagodharargal
   - Michael Madana Kama Rajan
   - Guna
@@ -51,7 +51,7 @@ films:
   - Unnaipol Oruvan
   - Vishwaroopam
   - Papanasam
-  - Vikram
+  - Vikram                 # two films: Kamal (1986) and Kamal-Lokesh (2022); also a star's name
   # Rajinikanth
   - Thalapathi
   - Mannan
@@ -152,7 +152,6 @@ films:
   - Maari
   - Vada Chennai
   - Asuran
-  - Karnan
   - Thiruchitrambalam
   - Captain Miller
   - Raayan
@@ -202,14 +201,11 @@ films:
   - Parking
   - Maamannan
   - Sarpatta Parambarai
-  - Vettaiyan
-  - Varisu
   - Mahaan
   - Ponniyin Selvan I
   - Ponniyin Selvan II
   - Jailer 2
   # comedy everyone quotes
-  - Michael Madana Kama Rajan
   - Ullathai Allitha
   - Winner
   - Friends
@@ -217,6 +213,5 @@ films:
   - Vasool Raja MBBS
   - Imsai Arasan 23am Pulikesi | Imsai Arasan | Pulikesi
   - Kalakalappu
-  - Siva Manasula Sakthi
   - Oru Kal Oru Kannadi
   - Thamizh Padam
