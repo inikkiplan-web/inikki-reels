@@ -180,7 +180,7 @@ def reels_today(day, plans_dir):
     for n, r in enumerate(day.reels(), 1):
         row = {"n": n, "id": r["reel_id"], "series": r.get("series"), "state": r.get("state"), "slot": r.get("slot"),
                "post_at": r.get("post_at"), "reserve": bool(r.get("reserve")), "manual": bool(r.get("manual")), "hook": r.get("hook"),
-               "why": r.get("reason"), "seconds": r.get("seconds"), "score": r.get("virality"), "folder": r.get("link"),
+               "why": r.get("reason"), "seconds": r.get("seconds"), "score": r.get("gold") or r.get("virality"), "folder": r.get("link"),
                "video": f"https://drive.google.com/file/d/{r['drive_reel']}/view" if r.get("drive_reel") else None,
                "posted": r.get("permalink"), "posted_at": r.get("posted_at"), "caption": (r.get("caption") or "")[:240],
                "youtube": r.get("yt_url"), "youtube_note": r.get("yt_reason") if not r.get("yt_url") else None}

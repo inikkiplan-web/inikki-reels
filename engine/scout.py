@@ -8,12 +8,20 @@ Where topics come from (all settings or data already in the repository, plus one
 - new trailers                                     data/trailers.json (a film not seen by the last scout is new)
 - old films trending again                         Wikipedia's free daily page views (the last 3 days against the
                                                    month before), for the film bank's films; fails soft offline
+- loved films not yet broken down                   knowledge/loved.yaml, a few each day, turned by the date
 A film that already has a breakdown (engine/history.py) or is booked in a dated plan is left out.
+
+Who it is for comes before the date (Boss, 14 Dec: today's topics were "quite irrelevant" apart from Madras Pattinam, a
+film he loved and remembers). A loved film ranks first. A less-known film stays only when it connects: a loved star or
+maker is in it (a release's note names them) or people are looking it up again; it is marked so the hook opens on that
+name. A less-known film with nothing our audience knows is left out (listed under left_out, never picked).
 
     python -m engine.scout [--date YYYY-MM-DD] [--offline]   prints the list and writes data/out/scout.json"""
 import argparse
 import datetime as dt
 import json
+import random
+import re
 import statistics
 import urllib.parse
 import urllib.request
@@ -28,7 +36,9 @@ OUT = ROOT / "data" / "out" / "scout.json"
 ROUND = (5, 10, 15, 20, 25, 30, 35, 40, 50)
 # The rank of each topic type: the rarer and the more dated the reason, the higher (a birthday beats a weekly release).
 WEIGHT = {"birthday": 90, "anniversary": 85, "new_trailer": 80, "ott_drop": 75, "new_release": 70,
-          "trending_again": 65, "round_year": 55}
+          "trending_again": 65, "round_year": 55, "loved_pick": 45}
+LOVED_BONUS, STAR_BONUS, NO_STAR = 40, 20, -10   # a loved film +40 (it beats any date); a loved star's birthday +20
+LOVED_PICKS = 8                                    # loved films with no date, offered each day so the list never runs dry
 RISK = ENGINE.get("originality_risk") or {}
 UA = "inikki-reels-scout/1.0 (breakdown topics; no personal data)"
 
@@ -55,6 +65,41 @@ def _risk(t, day):
         return origrisk.topic_risk(t.get("topic", ""), t.get("film", ""), day.isoformat())
     except Exception:   # noqa: BLE001  fail soft
         return 0, []
+
+
+def _loved():
+    """(film keys, star names) from knowledge/loved.yaml (the same list the Gold check reads)."""
+    try:
+        from .gold import _loved as gl
+        return gl()
+    except Exception:   # noqa: BLE001  fail soft: no list, no change in rank
+        return set(), []
+
+
+def _stars_in(text, stars):
+    """The loved names in a text, the longest first ("Vijay Sethupathi" is not "Vijay")."""
+    low, out = str(text or "").lower(), []
+    for s in sorted(stars, key=len, reverse=True):
+        pat = r"(?<![a-z])" + re.escape(s.lower()) + r"(?![a-z])"
+        if re.search(pat, low):
+            out.append(s)
+            low = re.sub(pat, " ", low)
+    return out
+
+
+def loved_picks(day, block, n=LOVED_PICKS):
+    """Loved films with no breakdown yet, a different few each day (turned by the date, so the same day gives the same few)."""
+    y = _yaml(niche_dir() / "knowledge" / "loved.yaml")
+    names, seen = [], set()
+    for x in y.get("films") or []:
+        name = str(x).split("|")[0].strip()
+        k = _key(name)
+        if k and k not in seen and k not in block:
+            seen.add(k)
+            names.append(name)
+    rng = random.Random(day.toordinal())
+    return [{"type": "loved_pick", "topic": f, "film": f, "why": "a loved film with no breakdown yet"}
+            for f in rng.sample(names, min(n, len(names)))]
 
 
 def taken(today):
@@ -114,7 +159,7 @@ def releases(day, back=3, ahead=7):
             when = "today" if gap == 0 else "tomorrow" if gap == 1 else "yesterday" if gap == -1 else f"in {gap} days" if gap > 0 else f"{-gap} days ago"
             out.append({"type": "ott_drop" if ott else "new_release", "topic": r["film"], "film": r["film"], "on": d.isoformat(),
                         "why": f"{'on ' + str(r.get('where')) if ott else 'in theatres'} {when}" + ("" if sure else " (date not confirmed)"),
-                        "confirmed": sure, "in_days": gap})
+                        "confirmed": sure, "in_days": gap, "note": str(r.get("note") or "")})
     return out
 
 
@@ -184,7 +229,9 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
     if not offline:
         found += trending(day, titles, fetch)
     block = taken(day.isoformat())
-    out, seen, skipped = [], set(), []
+    found += loved_picks(day, block | {_key(t.get("film")) for t in found if t.get("film")})
+    loved, stars = _loved()
+    out, seen, skipped, left = [], set(), [], []
     for t in found:
         k = _key(t.get("film") or t["topic"])
         if t.get("film") and k in block:
@@ -193,6 +240,25 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
             continue
         seen.add((t["type"], k))
         rank = WEIGHT.get(t["type"], 50) - 4 * max(0, t.get("in_days", 0) or 0) - (15 if t.get("confirmed") is False else 0)
+        named = _stars_in(f"{t['topic']} {t.get('note', '')}", stars)
+        if t.get("film") and k in loved:       # Boss, 14 Dec: a film our audience loves first; a date alone found obscure films
+            rank += LOVED_BONUS
+            if t["type"] != "loved_pick":
+                t = {**t, "why": t["why"] + "; a loved film"}
+        elif t.get("film") and named:          # a less-known film that connects: a loved star or maker is in it
+            t = {**t, "less_known": True, "why": t["why"] + f"; less-known, connects through {named[0]}: open the hook on {named[0]}"}
+        elif t.get("film") and t["type"] == "trending_again":
+            rank += NO_STAR
+            t = {**t, "less_known": True, "why": t["why"] + "; less-known: open the hook on why people are looking it up"}
+        elif t.get("film"):                    # nothing our audience knows: never picked (Navoria, 14 Dec)
+            left.append(t["topic"])
+            continue
+        elif named:                            # a loved star's birthday or anniversary
+            rank += STAR_BONUS
+            t = {**t, "why": t["why"] + f"; pick a loved film of {named[0]} with no breakdown yet"}
+        else:
+            rank += NO_STAR
+        t = {k2: v for k2, v in t.items() if k2 != "note"}
         risk, why = _risk(t, day)              # Harish, 10 Dec: mainstream topics get flagged as unoriginal (AGENT.md 5.10 #22)
         if risk >= int(RISK.get("scout_skip_at", 45)):
             skipped.append(f"{t['topic']} (risk {risk}: {'; '.join(why)})")
@@ -203,21 +269,24 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
         out.append({**t, "rank": rank})
     out.sort(key=lambda t: -t["rank"])
     res = {"date": day.isoformat(), "topics": out[:12], "trailers_seen": sorted(set(prev.get("trailers_seen") or []) | set(films_now)),
-           "skipped_risk": skipped, "wiki_titles": titles, "made": dt.datetime.now().strftime("%Y-%m-%d %H:%M")}
+           "skipped_risk": skipped, "left_out": left, "wiki_titles": titles, "made": dt.datetime.now().strftime("%Y-%m-%d %H:%M")}
     if save:
         OUT.parent.mkdir(parents=True, exist_ok=True)
         OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     return res
 
 
-def brief_lines(date=None, n=8):
+def brief_lines(date=None, n=10):
     """The brief's section: the day's topics, best first (read from the last scout; empty when there is none)."""
     res = _json(OUT, {})
     if not res.get("topics"):
         return []
-    L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, each topic type at most twice a day)"]
+    L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, best first. Loved films lead; a less-known "
+              "film only as marked, its hook opening on the loved name)"]
     for t in res["topics"][:n]:
         L.append(f"- [{t['type']}] {t['topic']}: {t['why']}")
+    if res.get("left_out"):
+        L.append("- Left out, nothing our audience knows in them (never pick): " + ", ".join(res["left_out"][:8]))
     if res.get("skipped_risk"):
         L.append("- Skipped, too mainstream to stay original (AGENT.md 5.10 #22): " + "; ".join(res["skipped_risk"][:4]))
     return L

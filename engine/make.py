@@ -144,6 +144,15 @@ def need_trailers(drive, plan, visuals=None):
     return missing
 
 
+def gold_mark(plan, rid):
+    """The Gold score the Control Room shows (Boss, 14 Dec: the number he saw, 70-73, was the planner's own grade)."""
+    try:
+        from . import gold
+        return gold.score({**plan, "id": rid})["total"] if gold.applies({**plan, "id": rid}) else None
+    except Exception:   # noqa: BLE001  fail soft: no mark shown
+        return None
+
+
 def plan_hash(path):
     return hashlib.md5(path.read_bytes()).hexdigest()[:12]
 
@@ -341,7 +350,8 @@ def main():
                     slot=when.strftime("%H:%M") if when and not is_bank else None, reserve=bool(plan.get("reserve")),
                     for_slot=plan.get("for_slot"), trial=plan.get("trial"), tribute=bool(plan.get("tribute")) or None,
                     manual=bool(plan.get("manual")), remake_of=plan.get("remake_of"),
-                    hash=plan_hash(path), hook=first.get("headline") or first.get("line") or (plan.get("package") or {}).get("cover"), virality=(plan.get("virality") or {}).get("total_100"))
+                    hash=plan_hash(path), hook=first.get("headline") or first.get("line") or (plan.get("package") or {}).get("cover"), virality=(plan.get("virality") or {}).get("total_100"),
+                    gold=gold_mark(plan, rid))
         why = "The series is paused." if ctl.series_paused(series) else dayplan.off(ctl, series)
         cap = dayplan.chosen(ctl.overrides, series) if dayplan.roles(ctl.settings).get(series, ("",))[0] == "extra" else None
         if not why and cap and not is_bank and len([r for r in day.reels("ready", "posted", "rendering") if r.get("series") == series and r["reel_id"] != rid]) >= cap:

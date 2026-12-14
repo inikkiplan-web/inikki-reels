@@ -28,13 +28,12 @@ story_shape: [title_screen_sound_on, hook_the_detail, setup, the_detail_shown, t
 story_shapes:            # per angle (AGENT.md 5.7)
   hidden_details: [title_screen_sound_on, hook_the_best_detail_teased, detail_1, detail_2, detail_3_the_best, what_they_add_up_to, end_recap]
   behind_the_scenes: [title_screen_sound_on, hook_the_surprise, who_told_it_and_where, the_story, the_trick_named, why_it_mattered_on_screen, end_recap]
-hook_style: "A short Tanglish line that points at one specific detail or true story the viewer never noticed (from the channel study, AGENT.md 10.3)."
-hook_examples:
-  - "Phone-a thoda vidala. Yen?"
-  - "Yaaru yaarai iyakkuraanga?"
-  - "Saadhaarana satham. Bayam yen?"
-  - "Jail scene-la oru detail. 100 per-la 99 per miss pannirupaanga."
-  - "Indha song last minute-la maathunaanga. Yen theriyuma?"
+hook_style: "Boss, 14 Dec: hooks.md in this folder. A loved film: name it or its star first, then the surprise. A less-known film: open on a loved name it touches or the viewer's own life, name the film on line 2. Never a riddle about an unknown name."
+hook_examples:   # shapes only (hooks.md); every fact is checked in 2 sources
+  - "Kaithi padathula heroine illa, paattu illa. Aanaalum hit."
+  - "Asuran, Vetrimaaran ezhudhina kadhai illa. Oru novel."
+  - "MGR-um Sivaji-yum serndhu nadicha ore padam."
+  - "Unga ooroda pazhaya photo paathirukeengala?"
 # ONE CLEAR POINT (Harish, 22 Nov; replaces the 19 Nov spine, AGENT.md 5.7). No fixed beats: a strong hook, one point told in
 # the order that lands best for this film, the loop ending. The plan check refuses a plan from `since` on with no lead.point,
 # a screen without 'src', a formula phrase below, no hero visual, or a stock graphic that is still cooling down.
@@ -81,7 +80,7 @@ rules:
   - "Motion graphics show the idea on the word it is said: labels of 3 words or fewer, no graphic repeated in a reel, one hero moment."
   - "If no clip fits a beat, the motion graphic goes full-screen for that beat."
   - "Never retell the plot; explain why a scene works."
-  - "Lead with the detail: the hook names one specific thing on screen or one true story, never a lesson (Harish, 19 Nov)."
+  - "Lead with the detail: the hook says one specific thing or one true story, never a lesson (Harish, 19 Nov), through a name the viewer already knows (Boss, 14 Dec: hooks.md)."
   - "Behind the scenes: name who said it and where (interview, year) on a quote screen; 2 trusted sources in the plan; never use another channel's video or wording."
   - "Hidden details: 1 to 3, each on its own frame with the detail lens, best one last; counted 1/3, 2/3, 3/3 only when there are several."
   - "Film week: up to 3 parts on one film in 7 days (part: [n, 3] in the plan); each part a different angle or detail set and complete on its own; the end card names the next part."
@@ -120,14 +119,14 @@ v3:
   need: [signature, question, payoff, next, comment_q, labels]   # no series number on the reel (Harish, 9 Dec): the look is the identity
   labels: [topic_type, hook_style, story_shape, ending_type, visual_idea]
   topic_types: [birthday, anniversary, new_release, ott_drop, new_trailer, trending_again, true_story, hidden_detail]
-  hook_styles: [shock_claim, hidden_detail, real_person, number, contrast, myth_bust]
+  hook_styles: [shock_claim, hidden_detail, real_person, number, contrast, myth_bust, known_bridge, your_life]   # last two: less-known films (hooks.md, 14 Dec)
   story_shapes: [reveal_at_end, countdown, then_vs_now, chain, one_detail_deep, value_layer]
   ending_types: [relatable, callback_loop, reveal_line, next_tease, life_lesson]
-  value_layer:          # Boss, 13 Dec: the film fact, then our own research (context, history) and one lesson for life (AGENT.md 5.17)
+  value_layer:          # Boss, 13-14 Dec: the film, then what it means for the viewer's own day (not history), then one lesson (AGENT.md 5.17)
     since: "2026-12-14"   # a 7-day test: the Weekly run compares these slots with the plain breakdowns, then Boss decides
     until: "2026-12-20"
     slots: ["08:30", "11:00", "12:30", "15:30", "18:00"]    # Boss, 13 Dec: all five; the Weekly run compares them with the plain breakdowns of 7-13 Dec
     length_s: [30, 60]           # 13 Dec: the Arikomban sample, forecast 38 s, ran 31.6 s spoken; Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
     max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
-    need: [context, history, lesson]
-    lesson_words: 6              # the lesson, spoken on the end card, in at most this many Tanglish words
+    need: [context, connect, lesson]   # Boss, 14 Dec: what the viewer takes away, not history; proof optional (rules/value-layer.md)
+    lesson_words: 12             # the lesson, spoken on the end card, in at most this many Tanglish words (14 Dec: 6 made slogans; config/gold.yaml musts asks 5 to 12)

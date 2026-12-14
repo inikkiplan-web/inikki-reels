@@ -17,8 +17,8 @@
  "finish": "bold",
  "lead": {
   "topic": "Arikomban: the film is named after a real rice-raiding tusker",
-  "angle": "set_production_design",
-  "point": "Arikomban is named after a real Kerala tusker that broke into ration shops for rice; the film built two tribal villages inside a forest.",
+  "angle": "takeaway",
+  "point": "The town called Arikomban a rice thief, but the shop sat on his old road: moving a problem does not end it.",
   "insight": "Arikomban is a real wild tusker from Chinnakanal near Munnar, Kerala. The name joins the Malayalam words ari (rice) and komban (tusker): he broke into ration shops and kitchens for rice, and one ration shop on Panniyar Estate was broken into nine times in a year. In 2023 Kerala moved him to Periyar; he wandered into Cumbum in Tamil Nadu and was finally released in the Kalakkad forest near Upper Kodayar. Mithun Maheshwaran's Tamil film Arikomban, inspired by the tusker, opened on 11 Dec; two tribal settlements were built in the forests of Pachaimalai and Kolli Hills to shoot it.",
   "why_now": "Arikomban opened in theatres on 11 Dec.",
   "sources": [
@@ -89,8 +89,8 @@
    "type": "HE WASN'T A THIEF",
    "fy": 0.4,
    "slam_at": 0.1,
-   "voice": "ஊரே திருடன்னு சொன்ன யானை. இப்போ படம்.",
-   "voice_tg": "Oore thirudan-nu sonna yaanai. Ippo padam.",
+   "voice": "ஊரே திருடன்னு சொன்ன யானைய, நீங்க செய்தியில பார்த்திருப்பீங்க. இப்போ படம்.",
+   "voice_tg": "Oore thirudan-nu sonna yaanaiya, neenga seidhiyila paarthiruppeenga. Ippo padam.",
    "sfx": [
     {
      "at": 0.1,
@@ -100,86 +100,6 @@
    "src": [
     0
    ]
-  },
-  {
-   "kind": "scene",
-   "in": "push",
-   "src": [
-    0
-   ],
-   "heading": "THE FILM · OUT DEC 11",
-   "ground": "floor",
-   "backdrop": "a2",
-   "props": [
-    {
-     "id": "m1",
-     "icon": "mountain",
-     "x": 0.25,
-     "y": 0.35,
-     "size": 0.9,
-     "color": "second",
-     "cue": {
-      "word": "பச்சமலை,"
-     },
-     "enter": "rise",
-     "label": "PACHAMALAI",
-     "label_at": "below"
-    },
-    {
-     "id": "m2",
-     "icon": "mountain",
-     "x": 0.75,
-     "y": 0.35,
-     "size": 0.9,
-     "color": "second",
-     "cue": {
-      "word": "கொல்லிமலை"
-     },
-     "enter": "rise",
-     "label": "KOLLI HILLS",
-     "label_at": "below"
-    },
-    {
-     "id": "h1",
-     "icon": "house",
-     "x": 0.3,
-     "y": 0.68,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "ரெண்டு"
-     },
-     "enter": "pop"
-    },
-    {
-     "id": "h2",
-     "icon": "house",
-     "x": 0.7,
-     "y": 0.68,
-     "size": 0.8,
-     "color": "accent",
-     "cue": {
-      "word": "கிராமம்"
-     },
-     "enter": "pop"
-    }
-   ],
-   "slam_text": "BY MITHUN MAHESHWARAN",
-   "slam_cue": {
-    "word": "படம்."
-   },
-   "voice": "அரிக்கொம்பன். மிதுன் மகேஸ்வரன் படம். பச்சமலை, கொல்லிமலை காட்டுல ரெண்டு கிராமம் கட்டினாங்க.",
-   "voice_tg": "Arikomban. Mithun Maheshwaran padam. Pachamalai, Kollimalai kaattula rendu giraamam kattinaanga.",
-   "sfx": [
-    {
-     "at": {
-      "word": "படம்."
-     },
-     "type": "stamp"
-    }
-   ],
-   "tail": 0.12,
-   "lead": 0.05
   },
   {
    "kind": "spotlight_reveal",
@@ -205,6 +125,77 @@
       "word": "ஒன்பது"
      },
      "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "src": [
+    0,
+    5
+   ],
+   "heading": "THE REAL TUSKER · 2023",
+   "ground": "floor",
+   "backdrop": "a2",
+   "props": [
+    {
+     "id": "m1",
+     "icon": "mountain",
+     "x": 0.25,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "rise",
+     "label": "PERIYAR",
+     "label_at": "below"
+    },
+    {
+     "id": "m2",
+     "icon": "mountain",
+     "x": 0.75,
+     "y": 0.35,
+     "size": 0.9,
+     "color": "second",
+     "cue": {
+      "word": "காட்டுக்கு"
+     },
+     "enter": "rise",
+     "label": "KALAKKAD",
+     "label_at": "below"
+    },
+    {
+     "id": "h1",
+     "icon": "house",
+     "x": 0.5,
+     "y": 0.7,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "பிரச்சனை"
+     },
+     "enter": "pop",
+     "label": "SAME TROUBLE",
+     "label_at": "below"
+    }
+   ],
+   "slam_text": "MOVED TWICE",
+   "slam_cue": {
+    "word": "அனுப்பினாங்க."
+   },
+   "voice": "அதனால ரெண்டு தடவை வேற காட்டுக்கு அனுப்பினாங்க. பிரச்சனை முடியல.",
+   "voice_tg": "Adhanaala rendu thadavai vera kaattukku anuppinaanga. Prachanai mudiyala.",
+   "sfx": [
+    {
+     "at": {
+      "word": "முடியல."
+     },
+     "type": "stamp"
     }
    ],
    "tail": 0.12,
@@ -240,43 +231,25 @@
    "lead": 0.05
   },
   {
-   "kind": "year_scrub",
+   "kind": "big_number",
    "in": "push",
    "src": [
-    0
+    4
    ],
-   "heading": "HIS ROAD, THEN OURS",
-   "from": 1984,
-   "to": 2026,
-   "stops": [
-    {
-     "year": 1987,
-     "label": "Calf, mother dies",
-     "cue": {
-      "word": "1987ல"
-     }
-    },
-    {
-     "year": 2002,
-     "label": "300 homes",
-     "cue": {
-      "word": "2002ல"
-     }
-    },
-    {
-     "year": 2023,
-     "label": "Moved twice",
-     "cue": {
-      "word": "2023ல"
-     }
-    }
-   ],
-   "voice": "1987ல அம்மாவ இழந்த குட்டி. 2002ல அவன் வழியில முன்னூறு வீடு. 2023ல ரெண்டு தடவை இடமாற்றம்.",
-   "voice_tg": "1987-la ammava izhandha kutti. 2002-la avan vazhiyila munnooru veedu. 2023-la rendu thadavai idamaatram.",
+   "heading": "HOMES ON HIS ROAD",
+   "value": 300,
+   "ring": 0.8,
+   "label": "THE SHOP CAME TO HIM",
+   "sub": "built on his old route, 2002",
+   "cue": {
+    "word": "முன்னூறு"
+   },
+   "voice": "அவன் நடந்த வழியிலதான் முன்னூறு வீடு கட்டினாங்க. கடை அவன் வழிக்கு வந்துச்சு.",
+   "voice_tg": "Avan nadandha vazhiyiladhaan munnooru veedu kattinaanga. Kadai avan vazhikku vandhuchu.",
    "sfx": [
     {
      "at": {
-      "word": "இடமாற்றம்."
+      "word": "வந்துச்சு."
      },
      "type": "whoosh"
     }
@@ -308,8 +281,8 @@
    "now_cue": {
     "word": "வழியில"
    },
-   "voice": "அவன் திருடல. அவனோட பழைய வழியில நடந்தான்.",
-   "voice_tg": "Avan thirudala. Avanoda pazhaya vazhiyila nadandhaan.",
+   "voice": "அவன் திருடல. பழைய வழியில நடந்தான். நாமளும் அப்படிதான். வேலை சரியில்லன்னா ஊர மாத்துவோம், பழக்கத்த மாத்த மாட்டோம்.",
+   "voice_tg": "Avan thirudala. Pazhaya vazhiyila nadandhaan. Naamalum appadithaan. Velai sariyilla-nna oora maathuvom, pazhakkatha maatha maattom.",
    "sfx": [
     {
      "at": {
@@ -325,8 +298,8 @@
    "kind": "end",
    "in": "zoom",
    "bg": "a5",
-   "voice": "இடம் இல்ல. வழிய மாத்தணும்.",
-   "voice_tg": "Idam illa. Vazhiya maathanum.",
+   "voice": "இடத்த மாத்தினா போதாது. பழைய வழிய மாத்தணும்.",
+   "voice_tg": "Idatha maathinaa podhaadhu. Pazhaya vazhiya maathanum.",
    "echo": "ARIKOMBAN · HE WASN'T A THIEF",
    "question": [
     {
@@ -433,9 +406,10 @@
    "visual_idea": "road_then_now"
   },
   "value": {
-   "context": "The film: Arikomban, out 11 Dec, written, directed and led by Mithun Maheshwaran, shot in two tribal villages built inside the Pachamalai and Kolli Hills forests; named after the real Kerala tusker. 1987: a calf whose mother died (locals' account).",
-   "history": "2002: about 300 families housed on his route (301 Colony); 2023: moved twice, to Periyar and then Kalakkad; an expert committee found the conflict in Chinnakanal did not fall.",
-   "lesson": "Moving a problem does not end it; change the road that leads to it."
+   "context": "A town calls an elephant a thief for walking the road he always walked: the real Arikomban behind Mithun Maheshwaran's film (out 11 Dec).",
+   "connect": "When something keeps going wrong we change the place (a new job, a new town) and keep the habit that caused it.",
+   "proof": "About 300 families were housed on his old route in 2002 (301 Colony); moving him twice in 2023 did not end the conflict (expert committee).",
+   "lesson": "Changing the place is not enough; change the old road."
   }
  },
  "virality": {
@@ -451,12 +425,12 @@
   "total_100": 68
  },
  "value": {
-  "context": "1987 calf; 2002 resettlement on an elephant corridor (301 Colony)",
-  "history": "moved twice in 2023, conflict did not fall (expert committee)",
-  "lesson": "Moving a problem does not end it; change the road that leads to it.",
+  "context": "an elephant blamed for walking his old road",
+  "proof": "300 homes built on his route; moved twice, conflict stayed",
+  "lesson": "Changing the place is not enough; change the old road.",
   "lesson_in_payoff": true
  },
  "length_reason": "Value layer test: the film up front (title, director, where shot), then the real history (1987, 2002, 2023) and one life lesson; about 40-45 s.",
  "reference": true,
- "reference_note": "Value layer example (Boss, 13 Dec; AGENT.md 5.17): today's Arikomban breakdown rebuilt in the new shape. Copy the shape, not the words."
+ "reference_note": "Value layer example (Boss, 14 Dec; rules/value-layer.md): a less-known film, told for what the viewer takes away, not for its history. Copy the shape, not the words."
 }

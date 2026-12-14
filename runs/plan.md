@@ -20,12 +20,12 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Five breakdowns a day, at 08:30, 11:00, 12:30, 15:30 and 18:00 (Harish, 9 Dec), on Opus with high effort, one at a
   time. Every other series is paused: plan none of them, and no reserves. A slot that already has a `"booked": true` plan
   is done: plan only the empty ones (the Workshop booked 12:30 and 18:00 on 10 and 11 Dec and 12:30 on 12 Dec).
-- Topic: the first pick of the brief's "Breakdown scout" (birthdays, anniversaries, releases, OTT drops, new trailers,
-  old films trending again), checked in 2 sources. The five of a day take different angles; a topic type at most twice.
+- **Topic and hook (Boss, 14 Dec; 5.18):** a loved film (`knowledge/loved.yaml`), a lesser one only if it connects.
+  Hook and lines: `series/film-breakdown/hooks.md`. 5-12 word takeaway. Voice in Tamil letters. 2 sources.
 - **Originality risk first (Harish, 10 Dec; AGENT.md 5.10 #22), before any script:** run
   `python -m engine.origrisk --topic "<topic>" --film "<film>" --date <day>`. SKIP means take the next scout topic. On a
-  mainstream topic (any risk) pick rare frames: small videos, places and side characters, never the star's close-up or
-  iconic pose, each frame on one screen only; give every frame `"shows"` and `"views"` (from the grid's json), and add
+  mainstream topic (any risk) pick rare frames: small videos, places, moments (never a side character), never the star's close-up or
+  iconic pose, each frame on one screen only; give every frame `"shows"`, `"views"` and `"for"` (from the grid's json), and add
   `"originality": {"story": "rare|known|everywhere"}` (how often this story is already told online). The plan check
   refuses a risk of 60 or more, and a mainstream plan from 40 with star or iconic frames.
 - No series number anywhere: not on the reel, the cover or the caption (Harish, 9 Dec). The look is the identity.
@@ -50,8 +50,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   The plan check refuses a plan whose forecast is below the bar for its length (config/retention.yaml, lower for longer
   reels): fix the seconds it names.
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
-- **Value layer test, 14-20 Dec (Boss, 13 Dec):** all five breakdowns add our own research and end on one
-  lesson for life. Read AGENT.md 5.17 and copy plans/reference/breakdown-value-arikomban.json.
+- **Value layer (14-20 Dec):** why the story matters to the viewer's own day, not history. Read
+  rules/value-layer.md; copy plans/reference/breakdown-value-arikomban.json.
 - **Gold 80+ (14 Dec on):** `python -m engine.gold <plan>`; under 80, 5.18's loop; `python -m engine.evergreen`; 3 new ideas daily.
 
 ## The work

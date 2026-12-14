@@ -1,10 +1,10 @@
 """The Gold score (Boss, 13 Dec; AGENT.md 5.18). Plain code, no AI cost.
 
 A breakdown plan gets a mark out of 100 before it is made, in four parts that follow what a viewer does:
-  stop  25  will they stop scrolling?   a dated reason today, a film they know, a short hook that names it
+  stop  25  will they stop scrolling?   a film they know and love, a dated reason today, a short hook that names it
   hold  30  will they stay?             the retention forecast (engine/retention.py) against the bar for its length
   keep  30  will they save, send, follow?   a screen worth a screenshot, one line to repeat, an ending about their life,
-                                        our own research
+                                        what it means for the viewer's own day
   trust 15  is it true and is it ours?  sources on every screen, our own angle, one visual idea drawn for this film
 A plan takes a slot only at `gate` (80); nothing posts under `floor` (70). The mark is checked by code from what is in
 the plan, so it cannot be talked up; the self-graded "virality" lines stay in the plan as notes only (they bunched at
@@ -53,20 +53,34 @@ def applies(plan, C=None):
         and not plan.get("reference") and not plan.get("dropped")
 
 
+def _key(name):
+    k = re.sub(r"[^a-z0-9]+", " ", str(name or "").lower()).strip()
+    return re.sub(r"^the ", "", k)
+
+
+def _loved():
+    """(film keys, star names): the films our audience knows and loves (Boss, 14 Dec), niches/tamil-cinema/knowledge/loved.yaml."""
+    y = load_yaml("niches/tamil-cinema/knowledge/loved.yaml") if (ROOT / "niches/tamil-cinema/knowledge/loved.yaml").exists() else {}
+    films = {_key(v) for x in y.get("films") or [] for v in str(x).split("|")}
+    return {f for f in films if f}, [str(x) for x in y.get("stars") or []]
+
+
 def _known_films():
-    """Films most of our audience knows: the scout's cult list, the mainstream list and the film bank's names."""
-    names = set()
-    try:
-        sc = json.loads((ROOT / "data" / "out" / "scout.json").read_text(encoding="utf-8"))
-        names |= {k.lower() for k in (sc.get("wiki_titles") or {})}
-    except (OSError, ValueError):
-        pass
-    for rel in ("niches/tamil-cinema/knowledge/mainstream.yaml", "niches/tamil-cinema/evergreen.yaml"):
-        y = load_yaml(rel) if (ROOT / rel).exists() else {}
-        for key in ("films", "known_films", "mainstream"):
-            for x in y.get(key) or []:
-                names.add(str(x.get("film") if isinstance(x, dict) else x).lower())
-    return {n for n in names if n and n != "none"}
+    """Films most of our audience knows and loves (14 Dec: this list only; a teaser's views made Navoria count as known)."""
+    return _loved()[0]
+
+
+def loved(plan, known=None):
+    """True when the reel is about a loved film, or a new film of a loved star (a release, OTT drop or new trailer)."""
+    films, stars = _loved()
+    known = films if known is None else known
+    if _key(_film(plan)) in known:
+        return True
+    g, lead = plan.get("gold") or {}, plan.get("lead") or {}
+    now = g.get("now") if isinstance(g.get("now"), dict) else {}
+    fresh = now.get("type") in ("new_release", "ott_drop", "new_trailer", "re_release", "sequel_news")
+    text = " ".join(str(lead.get(k) or "") for k in ("topic", "point", "film")).lower()
+    return bool(fresh and any(re.search(r"\b" + re.escape(st.lower()) + r"\b", text) for st in stars))
 
 
 def _film(plan):
@@ -102,17 +116,11 @@ def part_stop(plan, C, known=None):
                    "trailer or trend from the scout, within 14 days)")
     # a film people know
     film = _film(plan).lower()
-    known = _known_films() if known is None else known
-    views = max([int(a.get("views") or 0) for a in (plan.get("assets") or {}).values() if isinstance(a, dict)] or [0])
-    if film and (film in known or any(film == k.split(" (")[0] for k in known)) or g.get("known") is True and views >= int(S.get("known_trailer_views", 10 ** 6)):
-        pts += S.get("known", 8)
-        why.append("a film our audience knows")
-    elif views >= int(S.get("known_trailer_views", 10 ** 6)):
-        pts += S.get("known", 8)
-        why.append(f"a film people know ({views:,} views on its official video)")
+    if loved(plan, known):
+        pts += S.get("known", 12)
+        why.append("a film our audience knows and loves")
     else:
-        pts += S.get("known", 8) * .25
-        fix.append("Pick a film most of our audience knows (on the scout's list, or an official video over 1M views)")
+        fix.append("Pick a film our audience knows and loves (niches/tamil-cinema/knowledge/loved.yaml), or a loved star's new film")
     # the hook: short, names the film, a style that works for us
     first = next((s for s in plan.get("screens") or [] if isinstance(s, dict) and (s.get("voice_tg") or s.get("voice"))), {})
     n = len(_words(first.get("voice_tg") or first.get("voice")))
@@ -191,17 +199,16 @@ def part_keep(plan, C):
         why.append("an ending about the viewer's own life")
     else:
         fix.append("End on the viewer's own life (ending_type relatable, or the value layer's lesson)")
-    # our own research
+    # what the viewer takes away (Boss, 14 Dec: not history; rules/value-layer.md)
     val = v3.get("value") or {}
-    years = set(re.findall(r"\b(1[89]\d\d|20\d\d)\b", " ".join(str(s.get("voice_tg") or s.get("voice") or "") for s in screens)))
-    if (val.get("context") and val.get("history")) or len(years) >= 3:
+    if val.get("context") and val.get("connect") and any(talks_to_viewer(s) for s in screens[1:-1]):
         pts += K.get("research", 6)
-        why.append("our own research (context and history)")
-    elif val or years:
+        why.append("what it means for the viewer's own day (context, connect, a line to them)")
+    elif val:
         pts += K.get("research", 6) * .5
-        fix.append("Add context and history with dates (v3.value), so the reel teaches something beyond the film")
+        fix.append("Turn the story to the viewer: v3.value context and connect, and one spoken line to them (neenga, namma)")
     else:
-        fix.append("Add our own research: context and history with dates (v3.value)")
+        fix.append("Add what it means for the viewer's own day (v3.value context, connect, lesson; rules/value-layer.md)")
     return round(pts, 1), why, fix
 
 
@@ -256,14 +263,104 @@ def score(plan, C=None, known=None):
             "fixes": fixes[:5], "weakest": short[0], "verdict": verdict}
 
 
+def names_subject(plan, screen):
+    """True when a hook screen names the reel's film (any spelling on loved.yaml, in either subtitle) or a loved star."""
+    y = load_yaml("niches/tamil-cinema/knowledge/loved.yaml") if (ROOT / "niches/tamil-cinema/knowledge/loved.yaml").exists() else {}
+    fk = _key(_film(plan))
+    names = {fk} | {_key(v) for x in y.get("films") or [] if fk in {_key(v) for v in str(x).split("|")} for v in str(x).split("|")}
+    names.add(str((plan.get("gold") or {}).get("film_ta") or "").strip())
+    words = _key(screen.get("voice_tg")).split()
+    said = "".join(words) + " " + str(screen.get("voice") or "")
+    return any(n and n.replace(" ", "") in said for n in names) or says_star(words, [str(x) for x in y.get("stars") or []])
+
+
+TO_YOU = ("neeng", "unga", "ungal", "unakk", "unna", "namma", "naama", "namak", "நீங்க", "உங்க", "உனக்", "உன்ன", "நம்ம", "நாம",
+          "நமக்")
+
+
+def talks_to_viewer(screen):
+    """True when a spoken line talks to the viewer (you, we, us), in either subtitle: the moment the story becomes theirs."""
+    toks = [t.strip(".,!?:;'\"-") for t in f"{_key(screen.get('voice_tg'))} {screen.get('voice') or ''}".split()]
+    return any(t in ("nee", "un", "நீ") or t.startswith(TO_YOU) for t in toks)
+
+
+def opens_on_known(screen):
+    """A less-known film's hook (Boss, 14 Dec): it opens on what the viewer already knows (a loved film or star) or on their
+    own life, never on a name or a riddle they have not heard of."""
+    films, stars = _loved()
+    words = _key(screen.get("voice_tg")).split()
+    said = "".join(words)
+    return (any(len(k) >= 5 and k.replace(" ", "") in said for k in films) or says_star(words, stars)
+            or talks_to_viewer(screen))
+
+
+def says_star(words, stars):
+    """True when a spoken word starts with a loved star's name (MGR-um, Sivaji-yum, Rajini-yoda)."""
+    star = {w for n in stars for w in _key(n).replace("-", " ").split() if len(w) >= 3} - {"kumar", "mani", "ravi", "mohan"}
+    return any(w.startswith(tuple(star)) for w in words)
+
+
+def musts(plan, C=None):
+    """The rules no score can buy (Boss, 14 Dec): a hook that fits the film (a loved film named; a less-known one opened on
+    what the viewer knows), a first picture that shows what the hook says, every spoken word in Tamil letters (our own
+    voice skips English letters), the story connected to the viewer's own life, and a takeaway said in a full line."""
+    C = C or cfg()
+    M = C.get("musts") or {}
+    if not applies(plan, C) or _rid(plan)[:10] < str(M.get("since", "9999")):
+        return []
+    E = []
+    voiced = [(i, s) for i, s in enumerate(plan.get("screens") or [], 1) if isinstance(s, dict) and s.get("voice")]
+    if voiced and loved(plan) and not names_subject(plan, voiced[0][1]):
+        E.append(f"{_film(plan)} is a film people love: name it or its star in the hook, so the subject is clear from the "
+                 "first line. Say the surprising fact plainly.")
+    elif voiced and not loved(plan) and not opens_on_known(voiced[0][1]):
+        E.append(f"{_film(plan) or 'This film'} is not on the loved list, so its name means nothing in the first second. "
+                 "Open on what the viewer knows: a loved star or film (knowledge/loved.yaml) or their own life (neenga, "
+                 "namma), then bring in the film. Never a riddle about a name or a code they have not heard of.")
+    first = next((s for s in plan.get("screens") or [] if isinstance(s, dict)), {})
+    assets = plan.get("assets") or {}
+    for k in ("image", "backdrop", "bg"):
+        shows = str((assets.get(first.get(k)) or {}).get("shows") or "") if isinstance(first.get(k), str) else ""
+        if re.search(str(M.get("side_words") or r"side (character|scene)"), shows, re.I):
+            E.append(f"The first picture shows a side character ({shows[:60]}). It must show what the hook says: the place, "
+                     "the moment or the person named (wide or medium, never the star's famous close-up, 5.10 #21-22), or "
+                     "open on a screen we draw.")
+    from .tamil_english import english_words
+    try:
+        says = set(load_yaml("niches/tamil-cinema/knowledge/pronunciations.yaml") or {})
+    except Exception:   # noqa: BLE001
+        says = set()
+    for i, sc in voiced:
+        t = str(sc["voice"])
+        for k in says:
+            t = t.replace(str(k), "")
+        eng = english_words(t)
+        if eng:
+            E.append(f"Screen {i}: '{' '.join(eng[:4])}' is in English letters, and our voice skips English letters. "
+                     "Write every spoken word in Tamil letters (flop -> ஃப்ளாப், NPC -> என்பிசி).")
+    if (plan.get("v3") or {}).get("value") and not any(talks_to_viewer(s) for _, s in voiced[1:-1]):
+        E.append("Connect the story to the viewer before the takeaway: one spoken line, between the hook and the end, that "
+                 "says what this means for their own day (neenga, namma). Not history for its own sake: why it is told to "
+                 "them, as an epic is told for what people take from it (Boss, 14 Dec).")
+    end = voiced[-1][1]["voice"] if voiced else ""
+    lo, hi = M.get("lesson_words") or [5, 12]
+    if voiced and not lo <= len(_words(end)) <= hi:
+        E.append(f"The last line is the takeaway for the viewer's own life: one plain, full sentence of {lo} to {hi} words "
+                 "that follows from the story (not a slogan).")
+    return E
+
+
 def gate(plan, C=None):
     """The plan check's refusal (engine/plancheck.py): a breakdown dated from `since` under the gate. Returns (E, W)."""
     C = C or cfg()
     if not applies(plan, C):
         return [], []
     r = score(plan, C)
+    must = musts(plan, C)
     line = (f"Gold score {r['total']}/100 (stop {r['parts']['stop']}/{r['max']['stop']}, hold {r['parts']['hold']}/{r['max']['hold']}, "
             f"keep {r['parts']['keep']}/{r['max']['keep']}, trust {r['parts']['trust']}/{r['max']['trust']})")
+    if must:
+        return must, [f"{line}, but the rules above come first."]
     if r["total"] < int(C.get("gate", 80)):
         return [f"{line} is under {C.get('gate', 80)} (AGENT.md 5.18). Rewrite the {r['weakest']} part first: "
                 + "; ".join(r["fixes"][:3]) + "."], []
@@ -276,7 +373,7 @@ def floor_ok(plan, C=None):
     if plan.get("series") not in (C.get("series") or []) or plan.get("reference"):
         return True, None
     r = score(plan, C)
-    return r["total"] >= int(C.get("floor", 70)), r["total"]
+    return r["total"] >= int(C.get("floor", 70)) and not musts(plan, C), r["total"]
 
 
 # ---------------------------------------------------------------- the back-test (Weekly run)
@@ -336,6 +433,8 @@ def main(argv=None):
         P = r["max"]
         print(f"{r['total']:>3}/100  {r['verdict'].upper():<16} {Path(f).name}")
         print("       " + "  ".join(f"{k} {r['parts'][k]}/{P[k]}" for k in P))
+        for w in musts(plan, C):
+            print("       must: " + w)
         for w in r["fixes"][:3]:
             print("       fix: " + w)
     return 0

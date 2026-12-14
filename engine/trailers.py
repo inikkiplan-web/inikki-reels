@@ -421,7 +421,7 @@ def stills_grid(items, folder, out_jpg):
         x, y = 6 + (k % cols) * (tw + 6), 6 + (k // cols) * (th + 6)
         im = ImageOps.fit(Image.open(os.path.join(folder, it["file"])).convert("RGB"), (tw, th))
         sheet.paste(im, (x, y))
-        label = f"#{it['n']} {it['date'][5:]}"
+        label = f"#{it['n']} {it.get('tag') or it['date'][5:]}"
         dr.rectangle([x, y, x + 11 * len(label) + 8, y + 26], fill=(0, 0, 0))
         dr.text((x + 5, y + 3), label, fill=(255, 214, 64), font=font)
     os.makedirs(os.path.dirname(out_jpg), exist_ok=True)

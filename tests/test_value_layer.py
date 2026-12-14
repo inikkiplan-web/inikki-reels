@@ -40,7 +40,8 @@ def test_outside_the_test_days_nothing_is_asked():
 
 def test_the_lesson_is_short_and_on_the_end_card():
     p = _plan()
-    p["screens"][-1]["voice_tg"] = "Idatha maathinaa pogaadhu, vazhiya maathanum, namma pazhakkamum appadithaan."
+    p["screens"][-1]["voice_tg"] = ("Idatha maathinaa pogaadhu, vazhiya maathanum, namma pazhakkamum appadithaan, "
+                                    "naalaikku kooda idhe maadhiri dhaan irukkum.")
     assert any("end card says the lesson" in e for e in R.value_form(p, V))
 
 
@@ -52,16 +53,28 @@ def test_voice_time_cap():
 
 def test_missing_parts_and_label():
     p = _plan()
-    p["v3"]["value"].pop("history")
+    p["v3"]["value"].pop("connect")
     p["v3"]["labels"]["story_shape"] = "reveal_at_end"
     E = R.value_form(p, V)
-    assert any("'history'" in e for e in E) and any("story_shape" in e for e in E)
+    assert any("'connect'" in e for e in E) and any("story_shape" in e for e in E)
 
 
 def test_the_example_keeps_the_retention_bar():
     fc = R.forecast(_plan())
     assert 30 <= fc["length"] <= 60
     assert fc["share"] >= R.bar_for(fc["length"])
+
+
+def test_the_samples_tell_what_the_viewer_takes_away():
+    """Boss, 14 Dec (rules/value-layer.md): not history telling; the story is turned to the viewer and the musts pass."""
+    from engine import gold
+    for rel in ("plans/reference/breakdown-value-arikomban.json", "plans/reference/evergreen-ponniyin-selvan-family.json"):
+        p = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+        p.pop("reference", None)
+        p["id"] = "2026-12-15-" + p["id"].split("-", 3)[-1]
+        val = p["v3"]["value"]
+        assert "history" not in val and val["connect"] and val["proof"], rel
+        assert gold.musts(p) == [], rel
 
 
 if __name__ == "__main__":

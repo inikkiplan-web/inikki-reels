@@ -290,7 +290,7 @@ def match_word(words, key):
 
 def said_lines(spoken):
     """The words each voice line is spoken as: names as the pronunciation list says (niche knowledge), years, dates and
-    amounts as Tamil words (30 Nov 2026; engine/tamil_numbers.py). → (TN or None, [(said text, join info), ...]).
+    amounts as Tamil words (30 Nov 2026; engine/tamil_numbers.py), English words in Tamil letters (14 Dec; engine/tamil_english.py). → (TN or None, [(said text, join info), ...]).
     The reel and the voice-ahead job (engine/voice_ahead.py) both use this, so a line made ahead is found by the reel."""
     sys.path.insert(0, ROOT)
     try:                                                       # names said the way the pronunciation list says (niche knowledge)
@@ -303,7 +303,12 @@ def said_lines(spoken):
     def said(t):
         for k in sorted(says, key=len, reverse=True):
             t = t.replace(str(k), str(says[k]))
-        return t
+        try:                                                   # our own voice reads Tamil letters only (Boss, 14 Dec)
+            from engine.tamil_english import to_tamil
+            return to_tamil(t)
+        except Exception as e:                                 # fail soft: said as written
+            print("voice: English words left as written:", str(e)[:120], file=sys.stderr)
+            return t
     # The plan keeps its digits; the word timings are joined back to one per written word, so subtitles and word cues still match.
     try:
         from engine import tamil_numbers as TN

@@ -5,7 +5,9 @@ Pairs every format in niches/tamil-cinema/evergreen.yaml (and any new_formats th
 scout topics (data/out/scout.json), today's calendar moments and the idea queue, then drops what we have used too
 recently: the same format within format_gap_days, the same film within film_gap_days, and any film and format pair
 ever planned before. It ranks what is left: a dated topic first (it also earns the Gold score's "now" points), then a
-format we have used least, then the idea queue. No network, no keys.
+format we have used least, then the idea queue. Loved films lead here too (Boss, 14 Dec): the scout's loved films with no
+date fill the "any day" formats, a pitch with no film asks for a loved one, and an idea on a film our audience does not
+know drops down the list. No network, no keys.
 
     python -m engine.evergreen                 # today's pitches
     python -m engine.evergreen --date 2026-12-25
@@ -106,6 +108,11 @@ def pitches(day=None, C=None, hist=None, tops=None):
         if x:
             count_fmt[x] = count_fmt.get(x, 0) + 1
     tags = calendar_tags(day, C)
+    try:
+        from .gold import _key, _loved
+        loved = _loved()[0]
+    except Exception:   # noqa: BLE001  fail soft: no list, no change in rank
+        loved, _key = set(), _norm
     out = []
 
     def add(fmt, film, trigger, now, why, base, subject=""):
@@ -116,6 +123,11 @@ def pitches(day=None, C=None, hist=None, tops=None):
             return
         spec = F[fmt]
         score = base - 3 * count_fmt.get(fmt, 0) + (4 if spec.get("new") else 0)
+        if film and loved and _key(film) not in loved and trigger == "idea":   # an idea on a film our audience does not know
+            score -= 15
+            why += "; not on the loved list: only if it connects through a loved name"
+        elif not film:
+            why += "; pick a loved film (knowledge/loved.yaml)"
         out.append({"format": fmt, "film": film, "subject": subject or film or trigger, "trigger": trigger, "now": now, "graphic": spec.get("graphic"),
                     "hook": spec.get("hook"), "payoff": spec.get("payoff"), "what": spec.get("what"),
                     "why": why, "score": round(score, 1)})
@@ -124,10 +136,11 @@ def pitches(day=None, C=None, hist=None, tops=None):
     for t in tops:
         film = t.get("film") or ""                            # a birthday names a person, not a film
         now = {"type": t.get("type"), "on": t.get("on")} if t.get("on") else None
+        pick = t["type"] == "loved_pick"                       # a loved film with no date: it fits the "any day" formats
         for fmt, spec in F.items():
-            if t["type"] in (spec.get("fits") or []):
+            if t["type"] in (spec.get("fits") or []) or (pick and "any" in (spec.get("fits") or [])):
                 add(fmt, film, t["type"], now, f"{t.get('topic')}: {t.get('why') or t['type']}",
-                    60 + float(t.get("rank") or 0) / 5, subject=t.get("topic") or film)
+                    (30 if pick else 60) + float(t.get("rank") or 0) / 5, subject=t.get("topic") or film)
     # 2. today's calendar moments (no film yet: the planner picks one that fits)
     for tag in tags:
         for fmt, spec in F.items():
