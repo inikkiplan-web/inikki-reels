@@ -14,7 +14,8 @@ graphics from niches/tamil-cinema/motion_library.md → pictures last → music 
   "analysis"); at least 2 sources, checked by web search. No formula phrases ("3 secrets", "secret 1"): the series
   card's avoid_phrases. A named technique only when it makes the point clearer (then name, definition of 6 words or
   fewer, recap on the end card).
-- Read the brief first: "Today" (day, hour, season: use it in hooks and titles), "Series settings changed in the
+- Breakdown hooks and lines (Boss, 14 Dec): follow niches/tamil-cinema/series/film-breakdown/hooks.md.
+- Read the brief first: "Today" (day, hour, season: a reason to pick, never the hook's opening words), "Series settings changed in the
   Control Room" (they win over the series file) and "Breakdown designs used lately".
 - Breakdowns: name a design kit in "design" that the last 3 breakdowns did not use (the brief lists them). Draw the
   film's idea: one hero visual made for THIS film, best a "scene" (the scene builder: drawn props that move and act on

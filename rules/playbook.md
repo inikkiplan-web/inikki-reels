@@ -12,7 +12,7 @@ Harish's hard rules are never undone by numbers (AGENT.md 8.4). Soft rules are t
 ## Every series
 **The standard (AGENT.md 5.10):** worth it → script first → clear title screen → music from frame 1 that follows the story → lots of animation → the series' own look → length set by the content → honest facts, no spoilers. Ask before every reel: what will they learn, why stop, why now, who would they send it to?
 - Screen 1 is a big, clear title: the film and what the reel is ("COOLIE · WEEK 1 BOX OFFICE"), the film's title logo over its most striking shot when there is one. Never open in silence.
-- Hooks: a question or a surprise in 7 words or fewer; money, numbers and years feel concrete. Tanglish for breakdowns.
+- Hooks (#45, Boss 14 Dec): a surprise in 9 words or fewer, through a name the viewer already knows: a loved film or star, or their own life. Never a riddle about an unknown name. Breakdowns: `niches/tamil-cinema/series/film-breakdown/hooks.md`.
 - Motion graphics show what the voice says, on the word. Labels of 3 words or fewer, no sentences on screen, no graphic twice in one reel, one hero moment. Use the whole frame; cover title inside the middle 3:4; nothing near the top edge or under the right-side buttons.
 - Voiced reels open with "TURN SOUND ON". Every reel ends with @inikki_reels.
 - **Hard rule (#34, Harish 1 Dec): legible at reading pace.** Every text line, number and scoreboard is big and simple enough to read at a glance on a phone; each screen stays up about 1.2 s plus 3.5 words a second; one idea per screen; few things moving at once; no fast flashing or busy motion behind text.
