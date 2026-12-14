@@ -28,6 +28,11 @@ def main():
     check(R.breaking_state([a], None, dt.datetime(2026, 12, 1, 8, 37, tzinfo=IST), False)[0] == "none", "yesterday's lead is never started")
     check(R.breaking_state([a], None, t("10:37"), True)[0] == "done", "a Breaking run's work waiting for Sync is not started again")
     check(R.breaking_state([], None, t("10:37"), False)[0] == "none", "no lead: nothing to start")
+    s = {"paused": set(), "runs": {"plan": "23:59"}, "duet": R.duet_runs({"duet": {"until": "2026-12-16T08:30", "runs": "plan refresh"}})}
+    check(R.check("plan", dt.datetime(2026, 12, 15, 5, 37, tzinfo=IST), s)[0] == "duet", "while Duet makes the Plan run, the dispatcher starts none")
+    check(R.check("refresh", dt.datetime(2026, 12, 15, 16, 37, tzinfo=IST), s)[0] == "duet", "and no Refresh run either")
+    check(R.check("plan", dt.datetime(2026, 12, 16, 8, 31, tzinfo=IST), s)[0] == "not yet", "after the Duet time it runs here again by itself")
+    check(R.duet_runs({}) == {} and R.duet_runs({"duet": {"until": ""}}) == {}, "no Duet setting: nothing changes")
     check(R.model_of("opus medium") == "claude-opus-5-5 effort=medium", "the models line names the model and effort")
 
     # the news watch saves the lead where the check reads it (no key needed); nothing is pushed from a test
