@@ -593,6 +593,11 @@ follows). The slot label is the real posting hour.
 ### 5.17 Value layer: our own research and a lesson for life (Boss, 13 Dec; a test from 14 to 20 Dec)
 **Why.** Boss: give each breakdown more value from our own research (context, history), then something relevant to the
 viewer's own life, so the reel is more original and worth watching to the end. Today's Arikomban reel is the example.
+**Boss, 14 Dec: it is not history.** "It's really about ... how Mahabharata works and why it's being told ... not because
+the story is nice, but it's what's in it for them to take away." The middle of the reel says why this story matters in
+the viewer's own day; that is also what lets a less-known film connect. A date or a fact earns its place only when it
+serves that. `v3.value` holds `context` (the one thing to know about the film), `connect` (what it means for the
+viewer's own day) and `lesson`; `history` is optional.
 
 **What the evidence says.**
 | Finding | Evidence |
@@ -608,9 +613,10 @@ viewer's own life, so the reel is more original and worth watching to the end. T
 1. Hook (by second 3): a thing everyone knows, and the open question.
 2. The film fact (the breakdown, as before).
 3. A second question, opened before the first is answered (a re-hook at about a quarter of the reel).
-4. Context and history: 2-3 screens, each with a date, number or place, each fact in 2 sources (5.10 #8).
+4. Connect (Boss, 14 Dec): 1-2 screens that turn the story to the viewer's own day, at least one spoken line to them
+   (neenga, namma). Facts in 2 sources (5.10 #8), only those the point needs; no history for its own sake.
 5. The payoff, late (55-92%), which answers both questions.
-6. The end card says the lesson in 6 words or fewer: drawn from the facts, about the viewer's own life, never a sermon
+6. The end card says the lesson in one full sentence of 5 to 12 words (14 Dec; 6 made slogans): drawn from the facts, about the viewer's own life, never a sermon
    and never an ask. Nothing after the payoff but the end card (5.16 rule 6).
 
 **Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (Boss, 13 Dec: all
@@ -618,8 +624,8 @@ five breakdowns, 08:30, 11:00, 12:30, 15:30 and 18:00; a reel the Workshop books
 30-60 s, at most 8 spoken screens. Our own voice keeps up: on 13 Dec the voice-ahead job made the 40 lines of five
 8-screen reels (about 65-70 s each, longer than the cap) on 12 free computers in 18 minutes, with no help from the Space
 (the slowest computer used 860 s of its 5,000); rendering is not a limit (a 26 s reel drew in 51 s). The plan check
-refuses a plan in a test slot without `v3.value` (context, history, lesson), without the label story_shape
-`value_layer`, with more than 8 spoken screens, or with an end-card line over 6 words (`engine/retention.py`
+refuses a plan in a test slot without `v3.value` (context, connect, lesson), without the label story_shape
+`value_layer`, with more than 8 spoken screens, or with an end-card line over 12 words (`engine/retention.py`
 `value_form`; test `tests/test_value_layer.py`). Every other rule (originality, faces, the forecast's bar) is unchanged.
 
 **How it is judged (Weekly run, 21 Dec).** Value reels against the plain breakdowns of 7-13 Dec, slot by slot: average
@@ -685,21 +691,26 @@ At post time a breakdown under 70 never goes out, bank and reserve reels include
 empty slot is better than a weak reel. In the value-layer test (5.17) an evergreen reel still carries the value form.
 
 **The musts (Boss, 14 Dec, after five reels at 70-73 with hooks he could not follow; from 15 Dec).** The 14 Dec reels
-scored 94-100 by code while the Control Room showed the planner's 73, because the checklist trusted the plan's own
-`gold.known` and trailer views, and the scout ranked any dated film above one people love. No score can buy these;
-the plan check refuses a breakdown that breaks one, and post never sends it (`gold.musts`):
-1. **A loved film.** The film is on `niches/tamil-cinema/knowledge/loved.yaml` (Boss may add or remove names), or it is
-   a loved star's new release, OTT drop, trailer, re-release or sequel news. The "known" point (12) counts only this;
-   the dated reason drops to 6. The scout puts loved films first and drops films not on the list.
-2. **The hook names it.** The first screen says the film's name or its star's name, in either subtitle.
-3. **Every spoken word in Tamil letters.** Our own voice skips English letters ("flop", "NPC" and "tattoo" were missing
-   on 14 Dec), so `voice` lines carry no A-Z; `engine/tamil_english.py` also turns any that slip through into Tamil
-   letters before the voice speaks.
-4. **Our research said aloud.** A plan with `v3.value` (5.17) says it between the hook and the takeaway, on 2 or more
-   spoken screens, at least one with a year. On 14 Dec the notes were there and mostly spoken, but the words that carried
-   them were English and were skipped (Navoria lost "NPC" and "script", its subject and its lesson).
-5. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the life lesson in a sentence, not a
-   4-word slogan (`musts.lesson_words`).
+scored 94-100 by code while the Control Room showed the planner's 73 (it gives almost every line 7 or 8 out of 10, so 73
+is its default), because the checklist trusted the plan's own `gold.known` and trailer views, and the scout ranked any
+dated film above one people love. No score can buy these; the plan check refuses a breakdown that breaks one, and post
+never sends it (`gold.musts`):
+1. **A hook that fits the film (Boss: "you can't apply the same hooks to unpopular topics").** A loved film (on
+   `niches/tamil-cinema/knowledge/loved.yaml`, which Boss may edit) is named in the hook, or its star is. A less-known
+   film's name means nothing in the first second, so its hook opens on what the viewer already knows: a loved film or
+   star, or their own life (neenga, namma), then brings in the film. Never a riddle about a name or a code. The "known"
+   point (12) counts only loved films and a loved star's new film; the dated reason drops to 6; the scout ranks loved
+   films +25 and others -10.
+2. **The first picture shows what the hook says.** A frame marked as a side character or side scene never opens the
+   reel (14 Dec: the MGR and Sivaji hook opened on a couple at a doorway). The originality rules still hold (#21-22): a
+   wide or medium frame, a place or a moment, or a screen we draw.
+3. **Every spoken word in Tamil letters.** Our own voice skips English letters ("NPC", "script", "flop" were missing on
+   14 Dec, and with them Navoria's subject and lesson), so `voice` lines carry no A-Z; `engine/tamil_english.py` also
+   turns any that slip through into Tamil letters before the voice speaks.
+4. **The story connected to the viewer.** A plan with `v3.value` (5.17) says at least one line to the viewer between the
+   hook and the takeaway.
+5. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the lesson in a sentence, not a 4-word
+   slogan (`musts.lesson_words`).
 The Control Room's score now shows the gold mark the Make job records (`gold` in the ledger), not the planner's grade.
 
 ## 6. Series system

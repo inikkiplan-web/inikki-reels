@@ -20,9 +20,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Five breakdowns a day, at 08:30, 11:00, 12:30, 15:30 and 18:00 (Harish, 9 Dec), on Opus with high effort, one at a
   time. Every other series is paused: plan none of them, and no reserves. A slot that already has a `"booked": true` plan
   is done: plan only the empty ones (the Workshop booked 12:30 and 18:00 on 10 and 11 Dec and 12:30 on 12 Dec).
-- **Topic and hook (Boss, 14 Dec; AGENT.md 5.18):** a loved film (`knowledge/loved.yaml`): the hook names it. A lesser
-  film only if it connects: open on a loved name or the viewer's life. Then why it matters to them (not history); end:
-  5-12 word takeaway. Voice in Tamil letters. 2 sources.
+- **Topic and hook (Boss, 14 Dec; 5.18):** a loved film (`knowledge/loved.yaml`), hook names it; a lesser film only if it
+  connects: open on a loved name or the viewer's life. End: 5-12 word takeaway. Voice in Tamil letters. 2 sources.
 - **Originality risk first (Harish, 10 Dec; AGENT.md 5.10 #22), before any script:** run
   `python -m engine.origrisk --topic "<topic>" --film "<film>" --date <day>`. SKIP means take the next scout topic. On a
   mainstream topic (any risk) pick rare frames: small videos, places, moments (never a side character first), never the star's close-up or
@@ -51,8 +50,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   The plan check refuses a plan whose forecast is below the bar for its length (config/retention.yaml, lower for longer
   reels): fix the seconds it names.
 - No asks (Harish, 3 Dec, still in force): the follow reason is the promise on the end card's `sub`, never "follow for".
-- **Value layer test, 14-20 Dec (Boss, 13 Dec):** all five breakdowns add our own research and end on one
-  lesson for life. Read AGENT.md 5.17 and copy plans/reference/breakdown-value-arikomban.json.
+- **Value layer, 14-20 Dec (Boss):** the film, then why it matters in the viewer's day (not history), then the
+  lesson. Read AGENT.md 5.17; copy plans/reference/breakdown-value-arikomban.json.
 - **Gold 80+ (14 Dec on):** `python -m engine.gold <plan>`; under 80, 5.18's loop; `python -m engine.evergreen`; 3 new ideas daily.
 
 ## The work
