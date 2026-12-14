@@ -65,6 +65,18 @@ def test_the_example_keeps_the_retention_bar():
     assert fc["share"] >= R.bar_for(fc["length"])
 
 
+def test_the_samples_tell_what_the_viewer_takes_away():
+    """Boss, 14 Dec (rules/value-layer.md): not history telling; the story is turned to the viewer and the musts pass."""
+    from engine import gold
+    for rel in ("plans/reference/breakdown-value-arikomban.json", "plans/reference/evergreen-ponniyin-selvan-family.json"):
+        p = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+        p.pop("reference", None)
+        p["id"] = "2026-12-15-" + p["id"].split("-", 3)[-1]
+        val = p["v3"]["value"]
+        assert "history" not in val and val["connect"] and val["proof"], rel
+        assert gold.musts(p) == [], rel
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

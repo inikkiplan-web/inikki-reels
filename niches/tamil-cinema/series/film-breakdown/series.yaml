@@ -128,5 +128,5 @@ v3:
     slots: ["08:30", "11:00", "12:30", "15:30", "18:00"]    # Boss, 13 Dec: all five; the Weekly run compares them with the plain breakdowns of 7-13 Dec
     length_s: [30, 60]           # 13 Dec: the Arikomban sample, forecast 38 s, ran 31.6 s spoken; Instagram: over 90 s hurts reach; our longer daylight breakdowns kept 13 s watched against 8 s
     max_voiced_screens: 8        # our own voice makes about one line in 3 minutes when the free Space is busy: 8 lines fit its cap
-    need: [context, connect, lesson]   # Boss, 14 Dec: not history for its own sake; connect = what the story means for the viewer's own day
+    need: [context, connect, lesson]   # Boss, 14 Dec: what the viewer takes away, not history; proof optional (rules/value-layer.md)
     lesson_words: 12             # the lesson, spoken on the end card, in at most this many Tanglish words (14 Dec: 6 made slogans; config/gold.yaml musts asks 5 to 12)

@@ -233,8 +233,8 @@
      }
     }
    ],
-   "voice": "பதினாலு வருஷம் காத்திருந்தார். இருபத்தொன்பது வருஷம் ஆண்டார். அந்த கோயில். நம்மால இவ்வளவு காத்திருக்க முடியுமா?",
-   "voice_tg": "Padhinaalu varusham kaathirundhaar. Irubathonbadhu varusham aandaar. Andha kovil. Nammaala ivvalavu kaathirukka mudiyumaa?",
+   "voice": "பதினாலு வருஷம் காத்திருந்தார். இருபத்தொன்பது வருஷம் ஆண்டார். அந்த கோயில். நாம ஒரு வாய்ப்ப விட்டாலே, எல்லாம் போச்சுன்னு நினைப்போம்.",
+   "voice_tg": "Padhinaalu varusham kaathirundhaar. Irubathonbadhu varusham aandaar. Andha kovil. Naama oru vaaippa vittaale, ellaam pochu-nu ninaippom.",
    "sfx": [
     {
      "at": {
@@ -358,15 +358,15 @@
    "visual_idea": "family_tree"
   },
   "value": {
-   "context": "The films: Mani Ratnam's Ponniyin Selvan I and II, from Kalki's novel about who gets the Chola throne.",
-   "history": "971: Aditha Karikalan killed, Arulmozhi steps aside for his uncle Uttama; 985: crowned Raja Raja I; 1010: the Big Temple.",
-   "lesson": "Stepping aside isn't losing; sometimes it's where the big win begins.",
-   "connect": "Most of us can't wait a year for what we want; he gave up a throne and waited fourteen."
+   "context": "The prince the people wanted gives the throne to his uncle: Ponniyin Selvan's question, answered by what came after.",
+   "connect": "We give up one chance and think it is all over; he gave up a throne and waited fourteen years.",
+   "proof": "971: he steps aside for his uncle Uttama; 985: crowned Raja Raja I; 1010: the Big Temple.",
+   "lesson": "Stepping aside isn't losing; sometimes it's where the big win begins."
   }
  },
  "value": {
-  "context": "Ponniyin Selvan's question: who gets the throne",
-  "history": "971 step aside, 985 crowned, 1010 Big Temple",
+  "context": "giving up the throne, and what came after",
+  "proof": "971 step aside, 985 crowned, 1010 Big Temple",
   "lesson": "Stepping aside isn't losing.",
   "lesson_in_payoff": true
  },
