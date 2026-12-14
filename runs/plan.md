@@ -24,8 +24,8 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
   Hook and lines: `series/film-breakdown/hooks.md`. 5-12 word takeaway. Voice in Tamil letters. 2 sources.
 - **Originality risk first (Harish, 10 Dec; AGENT.md 5.10 #22), before any script:** run
   `python -m engine.origrisk --topic "<topic>" --film "<film>" --date <day>`. SKIP means take the next scout topic. On a
-  mainstream topic (any risk) pick rare frames: small videos, places, moments (never a side character first), never the star's close-up or
-  iconic pose, each frame on one screen only; give every frame `"shows"` and `"views"` (from the grid's json), and add
+  mainstream topic (any risk) pick rare frames: small videos, places, moments (never a side character), never the star's close-up or
+  iconic pose, each frame on one screen only; give every frame `"shows"`, `"views"` and `"for"` (from the grid's json), and add
   `"originality": {"story": "rare|known|everywhere"}` (how often this story is already told online). The plan check
   refuses a risk of 60 or more, and a mainstream plan from 40 with star or iconic frames.
 - No series number anywhere: not on the reel, the cover or the caption (Harish, 9 Dec). The look is the identity.

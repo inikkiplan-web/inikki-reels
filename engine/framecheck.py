@@ -137,6 +137,99 @@ def fix(plan, faces_by):
     return notes
 
 
+# ---------------------------------------------------------------- every picture shows what its line says (Boss, 14 Dec)
+# The 14 Dec pictures were side characters and random moments: the hook "the only film with MGR and Sivaji" opened on a
+# couple at a doorway. The plan check now asks three things of every film frame on a breakdown (config picture_originality
+# match_since): it names the words of its line it shows ("for"); it is never a side character or a random moment; and when
+# the line names a person, the frame shows that person ("shows" names them) or the screen is drawn, with no film frame.
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", str(t or "").lower()).strip()
+
+
+def _text(o, skip=("image", "backdrop", "bg", "src", "kind", "in", "fetch", "cue", "slam_cue", "sfx", "acts", "icon", "color")):
+    """Every word a screen says or shows: its voice lines and its labels."""
+    if isinstance(o, str):
+        return o
+    if isinstance(o, dict):
+        return " ".join(_text(v) for k, v in o.items() if k not in skip)
+    if isinstance(o, list):
+        return " ".join(_text(v) for v in o)
+    return ""
+
+
+def is_frame(a):
+    """A film frame (an official still or video frame), not our own drawing or a free photo."""
+    f = a.get("fetch") if isinstance(a.get("fetch"), dict) else {}
+    return bool(f.get("youtube") or f.get("clip")) or "stills" in str(a.get("src") or "") or "clip-library" in str(a.get("src") or "")
+
+
+def _name_keys(plan):
+    """The people a breakdown may name: the loved and mainstream stars and everyone in the plan's own cast lists."""
+    import yaml
+    from .settings import niche_dir
+    names = []
+    for f in ("loved.yaml", "mainstream.yaml"):
+        try:
+            y = yaml.safe_load((niche_dir() / "knowledge" / f).read_text(encoding="utf-8")) or {}
+        except Exception:   # noqa: BLE001  fail soft: no list, fewer names
+            y = {}
+        st = y.get("stars") or []
+        names += list(st) if isinstance(st, (list, dict)) else []
+    for s in plan.get("screens") or []:
+        if isinstance(s, dict) and s.get("kind") == "cast_lineup":
+            names += [x["name"] for x in s.get("people") or [] if isinstance(x, dict) and x.get("name")]
+    film = _norm(f"{(plan.get('gold') or {}).get('film') or ''} {((plan.get('screens') or [{}])[0] or {}).get('film') or ''}").split()
+    common = set(cfg().get("name_skip") or ["kumar", "mani", "ravi", "mohan", "the"]) | set(film)
+    return {w for n in names for w in _norm(n).split() if len(w) >= 3 and w not in common}
+
+
+def _named(text, keys):
+    """The name keys a text says (Rajini-yoda says rajinikanth, MGR-um says mgr)."""
+    out = set()
+    for t in _norm(text).split():
+        for k in keys:
+            if t == k or (len(t) >= 6 and k.startswith(t)) or (len(k) >= 5 and t.startswith(k)):
+                out.add(k)
+    return out
+
+
+def line_match(plan, rid=None):
+    """Plan-check errors: a film frame that does not show what its line says (plain sentences)."""
+    c = cfg()
+    rid = str(rid or plan.get("id") or plan.get("reel_id") or "")
+    if plan.get("reference") or plan.get("series") not in (c.get("series") or []) or rid[:10] < str(c.get("match_since", "9999")):
+        return []
+    assets, screens = plan.get("assets") or {}, plan.get("screens") or []
+    side = re.compile(str(c.get("side_words") or r"$^"), re.I)
+    keys, E = _name_keys(plan), []
+    for i, h, f, k in uses(plan):
+        a = assets.get(k) if isinstance(assets.get(k), dict) else {}
+        if not is_frame(a):
+            continue
+        shows, n = str(a.get("shows") or ""), f"Screen {i + 1}"
+        if side.search(shows):
+            E.append(f"{n}: '{k}' shows a side character or a random moment ({shows[:60]}). Every picture shows what its "
+                     "line says: the person, place or moment it names. Pick another frame or draw the screen.")
+            continue
+        if f == "bg":
+            continue                          # the end card's blurred background: no line of its own
+        said = _text(screens[i])
+        want = _norm(a.get("for"))
+        if not shows.strip() or not want:
+            E.append(f"{n}: give '{k}' \"shows\" (what is in the frame) and \"for\" (the words of this screen's line it "
+                     "shows, copied from voice_tg or a label), so each picture is picked for its line.")
+        elif f" {want} " not in f" {_norm(said)} ":
+            E.append(f"{n}: '{k}' is \"for\" '{a.get('for')}', which this screen does not say. Pick the frame for this "
+                     "line, or one frame per line.")
+        who = _named(said, keys)
+        if who and not (who & _named(shows, keys)):
+            E.append(f"{n} names {', '.join(sorted(who))}, but '{k}' shows {shows[:60] or 'someone else'}. Show the person "
+                     "the line names (wide or medium; never a close-up on the title, 5.10 #21), or draw this screen with "
+                     "no film frame (on a mainstream topic a drawn screen also keeps the risk low, 5.10 #22).")
+    return list(dict.fromkeys(E))
+
+
 def _fetch_title(plan, dst):
     """The title picture on disk: the plan's own file if here, else its YouTube frame (https, i.ytimg.com only)."""
     t = _title(plan)

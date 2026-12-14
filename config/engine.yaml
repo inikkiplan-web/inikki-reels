@@ -485,6 +485,15 @@ images:
   # Where a picture is looked for, cheapest first (AGENT.md 5.11). An AI image is made only when these find nothing.
   ladder: [library, trailer, pexels, pixabay, openverse]
 
+yt_stills:                      # frames from the film's official YouTube uploads (engine/ytstills.py, AGENT.md 5.11 step 5)
+                                # Boss, 14 Dec: pictures were side characters and random moments. Each video gives only 3 frames, so
+                                # look wider: scene, climax and comedy clips (their titles name the moment and the star), a few per search
+  queries: ["{film} {year} official trailer", "{film} teaser", "{film} movie scenes", "{film} climax scene", "{film} comedy scene",
+            "{film} full movie", "{film} video song", "{film} sneak peek", "{film} promo"]
+  per_query: 8                  # results read per search
+  keep_per_query: 3             # at most this many videos from one search, so one kind of video never fills the grid
+  max_videos: 18                # 3 frames each (maxres1-3; maxresdefault is the designed thumbnail, refused since 4 Dec)
+
 picture_originality:            # Boss, 11 Dec: Pudhupettai (and Padayappa on 10 Dec) flagged "may not be original"; engine/framecheck.py
   since: "2026-12-11"           # reels for this day on; a bank reel made earlier is checked at post time (engine/post.py stale_bank)
   series: [film-breakdown, trailer-breakdown]
@@ -495,3 +504,8 @@ picture_originality:            # Boss, 11 Dec: Pudhupettai (and Padayappa on 10
   logo_since: "2026-12-14"      # Make fixes reels for this day on; Post judges every cover posting from this day, bank included
   logo_keep_w: 0.4              # a trim keeps at least this part of the picture's width (the tall reel shows about a third)
   logo_keep_h: 0.6              # and of its height (height is what keeps the tall reel sharp)
+  match_since: "2026-12-15"     # Boss, 14 Dec ("pictures were side characters and random moments"): every film frame on a breakdown
+                                # names the words of its line it shows ("for"), is never a side character, and shows the person
+                                # its line names, else the screen is drawn (engine/framecheck.py line_match, run by the plan check)
+  side_words: '\bside[- ](character|scene|actor|role)s?\b|\brandom\b|\bextras\b|\bbackground (people|character|crowd)s?\b|\bpasser'
+  name_skip: [kumar, mani, ravi, mohan, the, raja]   # name words too common to mean one person

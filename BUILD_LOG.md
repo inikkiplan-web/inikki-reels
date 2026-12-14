@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 14 Dec — Pictures that show what each line says
+Boss: the 14 Dec pictures were side characters and random moments (the MGR-Sivaji hook opened on a couple at a doorway).
+Causes: each official YouTube video gives only 3 frames and the step read trailers, teasers and songs (few videos for an
+older film, mostly dances); nothing checked a frame against its line, and the planner itself had marked 11 of the day's
+24 frames "side character" or "side scene". Fixes: `yt_stills` now also reads scene, climax, comedy and full-movie uploads,
+at most 3 per search, 18 videos (54 frames), never the designed thumbnail, and the grid tile says what kind of video
+each frame is from; engine/framecheck.py `line_match` (plan check, from 15 Dec): every film frame names the words of its
+line it shows (`for`), no side character or random moment, and a line that names a person shows that person or its
+screen is drawn. The cover rules (no close-up on the cover, logos trimmed) are unchanged. AGENT.md 5.11, plan-reel skill,
+tests/test_picture_match.py.
+
 ## 14 Dec — Reels Boss can follow: hooks that fit the film, every word said, the story turned to the viewer
 Boss on the 14 Dec reels: English words cut off in the voice, topics he did not care about (Navoria), hooks he could not
 follow, poor pictures, no real takeaway, all at 70-73. Causes: our own voice (IndicF5) reads Tamil letters only and skips
@@ -10,8 +21,9 @@ the voice speaks (engine/render/audio.py); niches/tamil-cinema/knowledge/loved.y
 "known" counts only those (12), the dated reason 6; gold.musts from 15 Dec: a loved film named in the hook, a less-known
 film's hook opened on a loved name or the viewer's life, no side character on the first picture, no English letters in
 `voice`, one line to the viewer (Boss: the value is what the viewer takes away, not history; v3.value needs context,
-connect, lesson), a 5-12 word takeaway; the scout ranks loved films +25 and others -10; the ledger records the gold
-mark and the Control Room shows it. Samples updated. runs/plan.md, AGENT.md 5.17 and 5.18, config/gold.yaml,
+connect, lesson), a 5-12 word takeaway; the scout ranks loved films +40 and marks a less-known film, used only if it connects; the ledger records the gold
+mark and the Control Room shows it. Hook playbook: series/film-breakdown/hooks.md (loved films, less-known films).
+Value layer guide: rules/value-layer.md. Samples updated. runs/plan.md, AGENT.md 5.17 and 5.18, config/gold.yaml,
 tests/test_gold.py, tests/test_value_layer.py, tests/test_tamil_english.py.
 
 ## 13 Dec — Gold score: only breakdowns that score 80 or more

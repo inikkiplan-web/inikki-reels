@@ -1492,6 +1492,9 @@ def check_look(plan, series):
         E += origrisk.check(plan, rid)
     except Exception as e:   # noqa: BLE001
         W.append(f"The originality risk check was skipped: {str(e)[:80]}")
+    # every picture shows what its line says (Boss, 14 Dec: side characters and random moments; engine/framecheck.py)
+    from . import framecheck
+    E += framecheck.line_match(plan, rid)
 
     # the breakdown graphics added on 19 Nov (AGENT.md 5.8) and the film-week badge (5.7)
     E += check_new_graphics(plan, screens)

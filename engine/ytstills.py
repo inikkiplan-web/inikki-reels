@@ -20,7 +20,8 @@ from .settings import ENGINE, OUT, niche_dir
 from . import status
 
 CFG = {"queries": ["{film} {year} official trailer", "{film} teaser", "{film} video song", "{film} sneak peek", "{film} promo"],
-       "per_query": 8, "max_videos": 10, "frames": ["maxresdefault", "maxres1", "maxres2", "maxres3"], **(ENGINE.get("yt_stills") or {})}
+       "per_query": 8, "keep_per_query": 99, "max_videos": 10, "frames": ["maxres1", "maxres2", "maxres3"], **(ENGINE.get("yt_stills") or {})}
+TAGS = re.compile(r"trailer|teaser|climax|comedy|scene|full movie|song|promo|sneak peek|glimpse")
 
 
 def official_names():
@@ -52,15 +53,18 @@ def find(film, year=""):
         except Exception as e:
             print(f"{film}: search '{q}' failed ({str(e)[:80]})", file=sys.stderr)
             continue
+        kept = 0
         for e in es:
             vid, t, ch = e.get("id"), norm(e.get("title")), norm(e.get("channel") or e.get("uploader"))
-            if not vid or vid in seen or f not in t or any(b in t for b in bad):
+            if not vid or vid in seen or f not in t or any(b in t for b in bad) or kept >= int(CFG["keep_per_query"]):
                 continue
             if off and not any(o in ch or o.replace(" ", "") in ch.replace(" ", "") for o in off):
                 continue
             seen.add(vid)
+            kept += 1
             out.append({"id": vid, "title": e.get("title", ""), "channel": e.get("channel") or e.get("uploader") or "",
-                        "views": int(e.get("view_count") or 0)})   # the plan copies it to the asset (originality risk, AGENT.md 5.10 #22)
+                        "views": int(e.get("view_count") or 0),   # the plan copies it to the asset (originality risk, AGENT.md 5.10 #22)
+                        "tag": (TAGS.findall(t) or [""])[0]})      # scene, song, trailer: shown on the grid tile
         if len(out) >= int(CFG["max_videos"]):
             break
     return out[:int(CFG["max_videos"])]
@@ -82,7 +86,7 @@ def stills(drive, film, year=""):
             except Exception:
                 continue                                  # older videos have no maxres frames
             items.append({"n": len(items) + 1, "file": name, "account": v["channel"], "post": f"https://www.youtube.com/watch?v={v['id']}",
-                          "date": "", "kind": "youtube frame", "caption": v["title"][:90], "youtube": v["id"], "frame": fr,
+                          "date": "", "kind": "youtube frame", "caption": v["title"][:90], "tag": v.get("tag", ""), "youtube": v["id"], "frame": fr,
                           "views": v.get("views", 0)})
     if not items:
         raise RuntimeError(f"no frames for {film}")
@@ -91,7 +95,7 @@ def stills(drive, film, year=""):
     entry = {"film": film, "kind": "stills", "source": "youtube", "folder": f"clip-library/stills/{_safe(film)} - youtube", "sheet": sheet,
              "stills": items, "fetched": status.stamp(),
              "use": 'a frame as {"src": "engine/.cache/stills/<film>/<youtube>_<frame>.jpg", "fetch": {"youtube": <youtube>, "frame": <frame>}, '
-                    '"views": <views>, "shows": "<what is in it>"}'}
+                    '"views": <views>, "shows": "<what is in it>", "for": "<the words of its line it shows>"}'}
     if drive is not None:
         for it in items:
             drive.upload(str(folder / it["file"]), entry["folder"], name=it["file"])
