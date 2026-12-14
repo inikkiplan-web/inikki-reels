@@ -152,6 +152,10 @@ def test_the_musts_from_15_dec():
     p = copy.deepcopy(ok)
     p["screens"][-1]["voice"] = "விட்டுக்கொடுக்கறது தோல்வி இல்ல."
     assert any("takeaway" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)                                     # the research is in v3.value but never said
+    for s in p["screens"][1:-1]:
+        s["voice"] = s["voice_tg"] = "அருள்மொழி விட்டுக்கொடுத்தார்."
+    assert any("Say our research" in e for e in gold.musts(p)), gold.musts(p)
 
 
 def test_scout_puts_loved_films_first():

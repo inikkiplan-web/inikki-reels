@@ -278,7 +278,7 @@ def names_subject(plan, screen):
 
 def musts(plan, C=None):
     """The rules no score can buy (Boss, 14 Dec): a film our audience loves, a hook that names it, every spoken word in Tamil
-    letters (our own voice skips English letters), and a takeaway said in a full line. → errors (plain sentences)."""
+    letters (our own voice skips English letters), our research said aloud, and a takeaway said in a full line. → errors (plain sentences)."""
     C = C or cfg()
     M = C.get("musts") or {}
     if not applies(plan, C) or _rid(plan)[:10] < str(M.get("since", "9999")):
@@ -304,6 +304,12 @@ def musts(plan, C=None):
         if eng:
             E.append(f"Screen {i}: '{' '.join(eng[:4])}' is in English letters, and our voice skips English letters. "
                      "Write every spoken word in Tamil letters (flop -> ஃப்ளாப், NPC -> என்பிசி).")
+    if (plan.get("v3") or {}).get("value"):     # the value layer (5.17): the notes must be said, not only written
+        mid = [s for _, s in voiced[1:-1]]
+        year = re.compile(r"(?<!\d)\d{3,4}(?!\d)")
+        if len(mid) < 2 or not any(year.search(f"{s.get('voice', '')} {s.get('voice_tg', '')}") for s in mid):
+            E.append("Say our research between the hook and the takeaway: the film's context, then its history with at "
+                     "least one year, on 2 or more spoken screens (v3.value is our note; only what is said reaches the viewer).")
     end = voiced[-1][1]["voice"] if voiced else ""
     lo, hi = M.get("lesson_words") or [5, 12]
     if voiced and not lo <= len(_words(end)) <= hi:

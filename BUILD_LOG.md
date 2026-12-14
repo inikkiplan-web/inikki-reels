@@ -7,7 +7,8 @@ the gold checklist scored them 94-100 because it trusted the plan's own "known" 
 a dated obscure film above a loved one; lessons were 4-6 word slogans. Fixes: engine/tamil_english.py writes English
 words in Tamil letters before the voice speaks (engine/render/audio.py); niches/tamil-cinema/knowledge/loved.yaml lists
 the films and stars our audience loves; gold "known" counts only those (12), the dated reason 6; gold.musts from 15 Dec:
-a loved film, a hook naming it, no English letters in `voice`, a 5-12 word takeaway; the scout ranks loved films +25 and
+a loved film, a hook naming it, no English letters in `voice`, the research (v3.value) said aloud with a year, a 5-12
+word takeaway; the scout ranks loved films +25 and
 others -10; the ledger records the gold mark and the Control Room shows it. runs/plan.md topic rule, AGENT.md 5.18,
 config/gold.yaml, series value_layer lesson_words 12, tests/test_gold.py, tests/test_tamil_english.py.
 

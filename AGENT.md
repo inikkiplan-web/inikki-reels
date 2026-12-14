@@ -695,7 +695,10 @@ the plan check refuses a breakdown that breaks one, and post never sends it (`go
 3. **Every spoken word in Tamil letters.** Our own voice skips English letters ("flop", "NPC" and "tattoo" were missing
    on 14 Dec), so `voice` lines carry no A-Z; `engine/tamil_english.py` also turns any that slip through into Tamil
    letters before the voice speaks.
-4. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the life lesson in a sentence, not a
+4. **Our research said aloud.** A plan with `v3.value` (5.17) says it between the hook and the takeaway, on 2 or more
+   spoken screens, at least one with a year. On 14 Dec the notes were there and mostly spoken, but the words that carried
+   them were English and were skipped (Navoria lost "NPC" and "script", its subject and its lesson).
+5. **A takeaway said in a full line.** The last spoken line is 5 to 12 words, the life lesson in a sentence, not a
    4-word slogan (`musts.lesson_words`).
 The Control Room's score now shows the gold mark the Make job records (`gold` in the ledger), not the planner's grade.
 
