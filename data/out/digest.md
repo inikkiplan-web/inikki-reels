@@ -1,6 +1,6 @@
-**Sun 13 Dec** · 4 breakdowns posted, Raawadi breakdown at 18:00
-**Best:** Kadaisi Vivasayi breakdown: 1,381 views, green on skip and watch
-**Weak:** Soorarai Pottru breakdown: 23% watched, lowest of yesterday's three
-**Tomorrow:** Iravin Nizhal one-take breakdown added to the bank
-**Changed:** Two new covers: Vikram Vedha theme, Ennodu Nee Irundhaal
-**Needs you:** 21 covers to hear, see Drive requests
+**Mon 14 Dec** · 3 breakdowns posted, Mannan breakdown ready for 18:00
+**Best:** Thagappan breakdown: 1,292 views, 36% watched, green
+**Weak:** Arikomban breakdown: 22% watched, red, lowest of yesterday
+**Tomorrow:** Kumki breakdown added to the bank, gold score 99
+**Changed:** Two new covers to hear: Leo's Badass, Thani Oruvan theme
+**Needs you:** Koondukkili's 11:00 post failed; 23 covers wait for you

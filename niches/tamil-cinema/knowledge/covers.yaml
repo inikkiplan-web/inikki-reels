@@ -197,3 +197,21 @@ covers:
     status: to_hear
     added: "2026-12-13"
     note: Violin cover by Binesh Babu (240k views; A.R. Rahman song). Emotional has few covers.
+  - key: cover_badass_piano
+    song: Badass
+    film: Leo
+    star: Vijay
+    moods: [action, mass, villain]
+    link: "https://www.youtube.com/watch?v=sDHN40BJVoI"
+    status: to_hear
+    added: "2026-12-14"
+    note: Piano cover ("LEO Badass Piano", found by web search; YouTube itself was out of reach this run, so views and no singing are not checked yet). Action has the fewest covers.
+  - key: cover_thani_oruvan_villain_band
+    song: Thani Oruvan Villain Theme (BGM)
+    film: Thani Oruvan
+    star: Jayam Ravi
+    moods: [villain, rivalry, tense]
+    link: "https://www.youtube.com/watch?v=WHooDUr3BX0"
+    status: to_hear
+    added: "2026-12-14"
+    note: Walk band (brass) cover of Hiphop Tamizha's villain theme, found by web search; views not checked (YouTube out of reach this run). Rivalry has the fewest covers.
