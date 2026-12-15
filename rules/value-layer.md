@@ -16,16 +16,18 @@ If not, leave it out.
   if the year matters. 2 sources, as every fact.
 - `lesson`: the takeaway, 5-12 words, said in full on the end card. A thought they keep, not an order.
 
-## The shape (5-8 spoken screens, 30-60 s)
+## The shape (5-8 spoken screens, 30-60 s; shape changed 15 Dec)
 1. **Hook.** A loved film: name it or its star, with the surprising moment. A less-known film: open on what the viewer
    knows or feels (a loved star, the news, their own life), then bring in the film.
 2. **The moment.** The film's story, one idea a screen.
 3. **The turn.** The question under it ("why did he...?"), opened before the first is answered.
 4. **The proof**, if there is one: one fact.
-5. **The mirror.** One spoken line turns to the viewer (neenga, namma): the story becomes theirs. For a less-known film,
-   bring it in early (by screen 3), since it is why they stay.
-6. **The payoff** answers the question, and the takeaway lands with it.
-7. **The end card** says the lesson. Nothing after it.
+5. **The payoff** answers the question, and the line to the viewer (neenga, namma) lands with it: the story becomes
+   theirs. It is the last screen before the end card (at most one short screen after it).
+6. **The end card** says the lesson. Nothing after it.
+
+Until the payoff the story stays on the film: no screen in the middle turns to the viewer (15 Dec: every reel that did
+lost viewers there). A less-known film reaches the viewer in the hook instead. Checked by `gold.story` from 16 Dec.
 
 ## Writing
 - Talk to one person about their day, not to the world about life.

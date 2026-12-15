@@ -40,6 +40,24 @@ Less-known films:
 | 1947 Madras-ukku, oru video kooda illa. | names nothing; the film comes 2 lines late | Madharasapattinam-oda Madras, video illaama katti mudichaanga. |
 | MGR-um Sivaji-yum serndhu nadicha ore padam. | the hook was right (a bridge); the topic and first picture were not | keep the shape |
 
+## 15 Dec: the hook asks, the reel answers
+Boss liked the topics, but most viewers left in the first seconds and mid-way. Line 1 either gave the answer away
+or said what every fan already knows, and the story stopped for lines to the viewer. From 16 Dec the plan check refuses it:
+- Write the answer first, in `v3.answer` (1-3 words). Line 1, the title and the cover never say those words.
+- The surprise must be news to a fan of the film. A film's known premise or an award they heard of is not a hook.
+- "Nija case" (a real case) alone is not a surprise: say what in the real case nobody expects.
+- The payoff comes last, at most one short screen before the end card. Nothing new after the answer.
+- A line to the viewer (neenga, namma) only in the hook, on the payoff screen or on the end card, never mid-story.
+- Label `hook_style` for what line 1 really does, not the style you meant.
+
+| Went out | What went wrong | Now (asks, does not tell) |
+| --- | --- | --- |
+| Theeran Adhigaaram Ondru, nija case. Oru kairegaiyila udainjudhu. | gave the answer (one fingerprint) | Theeran-oda nija case-ai mudichadhu, oru chinna thadayam. |
+| Velaikkaran audio launch-la, Sivakarthikeyan sonnaaru: inime vilambaram illa. | gave the answer (no more ads) | Velaikkaran-ukku apparam, Sivakarthikeyan oru vishayatha niruthinaaru. |
+| Velaiilla Pattadhari hero-vukku, naalu varushamaa velaiye illa. | the premise every fan knows | VIP-ku pinnaala, Dhanush-oda yaarum paakkadha oru mudivu. |
+| Thiruchitrambalam Shobana-vukku dhesiya virudhu. Periya drama-ve illa. | an award fans heard of 2 years ago | Thiruchitrambalam-la Shobana, oru periya scene kooda illaama virudhu vaanginaanga. |
+| Kabali mudhal scene-la, hero kaiyila oru puthagam. | the one open question of the day | keep the shape; put the answer last |
+
 ## Never in line 1
 - A riddle about a name, code, letter or number the viewer has not heard of ("moonu ezhuthu", "yaaru?").
 - A date first ("December 11 ..."): a date is a reason we picked it, not a reason they stay. Only a film out today may open on "today".
@@ -55,6 +73,7 @@ Write 5 hooks in at least 2 of the styles above. Strike any that fails one check
 4. 9 words or fewer, said in one breath; every word in Tamil letters.
 5. If line 1 did not name the film, line 2 does, and pays a first piece of the promise.
 6. The first picture shows what line 1 says (the place, the moment or the person named; never a side character).
+7. Line 1 does not say `v3.answer`, and a fan of the film does not already know it.
 The cover title says the same promise in 6 words or fewer, never a different one.
 
 ## How the lines are written

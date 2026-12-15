@@ -338,7 +338,9 @@ def musts(plan, C=None):
         if eng:
             E.append(f"Screen {i}: '{' '.join(eng[:4])}' is in English letters, and our voice skips English letters. "
                      "Write every spoken word in Tamil letters (flop -> ஃப்ளாப், NPC -> என்பிசி).")
-    if (plan.get("v3") or {}).get("value") and not any(talks_to_viewer(s) for _, s in voiced[1:-1]):
+    if _rid(plan)[:10] >= str(M.get("story_since", "9999")):
+        E += story(plan, voiced, M)
+    elif (plan.get("v3") or {}).get("value") and not any(talks_to_viewer(s) for _, s in voiced[1:-1]):
         E.append("Connect the story to the viewer before the takeaway: one spoken line, between the hook and the end, that "
                  "says what this means for their own day (neenga, namma). Not history for its own sake: why it is told to "
                  "them, as an epic is told for what people take from it (Boss, 14 Dec).")
@@ -347,6 +349,50 @@ def musts(plan, C=None):
     if voiced and not lo <= len(_words(end)) <= hi:
         E.append(f"The last line is the takeaway for the viewer's own life: one plain, full sentence of {lo} to {hi} words "
                  "that follows from the story (not a slogan).")
+    return E
+
+
+def _stems(text, drop=()):
+    """Word starts (5 letters) of the longer words in a text, film-name words left out: enough to see one word inside another."""
+    return {w[:5] for w in re.findall(r"[a-z]{4,}", str(text or "").lower()) if w[:5] not in drop}
+
+
+def story(plan, voiced, M=None):
+    M = M or {}
+    """Boss, 15 Dec (the 15 Dec reels lost most viewers by the middle): the hook asks and only the payoff answers, so the
+    hook never says the answer (v3.answer); nothing comes after the answer but the end card; and the story stays on the
+    film until then: a line to the viewer only in the hook, on the payoff screen or on the end card."""
+    v3, E = plan.get("v3") or {}, []
+    screens = [s for s in plan.get("screens") or [] if isinstance(s, dict)]
+    film = _stems(_film(plan)) | _stems((plan.get("gold") or {}).get("film"))
+    ans = _stems(v3.get("answer"), film)
+    if not ans:
+        E.append("Name the answer in v3.answer: the 1-3 words the payoff reveals (Tanglish and English), so the check can "
+                 "keep them out of the hook (hooks.md: the hook asks, the payoff answers).")
+    else:
+        from .retention import _texts
+        first, on = (screens[0] if screens else {}), []
+        _texts({k: v for k, v in first.items() if k not in ("voice", "sfx", "src")}, on)
+        hook = f"{' '.join(on)} {first.get('voice_tg') or ''} {(plan.get('package') or {}).get('cover') or ''}".lower()
+        said = sorted(a for a in ans if a in hook)
+        if said:
+            E.append(f"The hook already says the answer ({', '.join(said)}): a viewer who has it swipes away. Line 1 and the "
+                     "title ask; only the payoff screen answers (hooks.md, 15 Dec).")
+    pay = v3.get("payoff") if isinstance(v3.get("payoff"), dict) else {}
+    pay_i = pay.get("screen") if isinstance(pay.get("screen"), int) else None
+    end_i = next((i for i, s in enumerate(screens, 1) if s.get("kind") == "end"), len(screens) + 1)
+    after = int(M.get("after_payoff", 1))
+    if pay_i and end_i - 1 - pay_i > after:
+        E.append(f"The payoff is screen {pay_i}, but {end_i - 1 - pay_i} screens follow it before the end card: people "
+                 f"leave once they have the answer. Put the payoff last before the end card (at most {after} short screen "
+                 "after it), and say the takeaway with it (rules/value-layer.md).")
+    for i, s in voiced:
+        if talks_to_viewer(s) and i not in (1, pay_i, end_i):
+            E.append(f"Screen {i} turns to the viewer (neenga, namma) in the middle of the story: the film stops and people "
+                     "leave. Keep the story on the film; a line to the viewer goes in the hook, on the payoff screen or on the end card.")
+    if v3.get("value") and not any(talks_to_viewer(s) for i, s in voiced if i in (pay_i, end_i)):
+        E.append("Say what it means for the viewer's own day on the payoff screen or the end card (neenga, namma): the "
+                 "takeaway lands with the answer (Boss, 14 Dec).")
     return E
 
 

@@ -614,8 +614,11 @@ viewer's own day) and `lesson`; `history` is optional.
 | Useful and awe-inspiring content is shared more | Berger and Milkman 2012, "What makes online content viral" |
 
 **The shape, the notes and the writing: `rules/value-layer.md`** (Boss, 14 Dec). Hook that fits the film, the moment,
-the turn, one fact as proof only if it sharpens the takeaway, one spoken line turned to the viewer, the payoff, then the
-lesson on the end card (5-12 words). Samples: `plans/reference/breakdown-value-arikomban.json` (a less-known film) and
+the turn, one fact as proof only if it sharpens the takeaway, the payoff with its one spoken line turned to the viewer,
+then the lesson on the end card (5-12 words). **Boss, 15 Dec:** the day's reels lost viewers early and mid-way: hooks
+gave the answer away or said what fans already know, and the story stopped for lines to the viewer with 2-3 screens
+after the answer. From 16 Dec `gold.story` refuses a hook that says `v3.answer`, more than one screen between the payoff
+and the end card, and a line to the viewer anywhere but the hook, the payoff or the end card (hooks.md, 15 Dec). Samples: `plans/reference/breakdown-value-arikomban.json` (a less-known film) and
 `plans/reference/evergreen-ponniyin-selvan-family.json` (a loved film).
 
 **Settings and checks.** `v3.value_layer` in the breakdown series card: the test days, the slots (Boss, 13 Dec: all

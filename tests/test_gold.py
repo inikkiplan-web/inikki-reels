@@ -167,6 +167,30 @@ def test_the_musts_from_15_dec():
     assert any("Connect the story" in e for e in gold.musts(p)), gold.musts(p)
 
 
+def test_the_story_rules_from_16_dec():
+    """Boss, 15 Dec: the day's reels lost viewers early and mid-way. From 16 Dec the hook asks and only the payoff answers,
+    nothing but one short screen follows the payoff, and a line to the viewer is only in the hook, payoff or end card."""
+    ok = _plan(day="2026-12-16")
+    assert gold.musts(ok) == [] and gold.gate(ok)[0] == []
+    old = _plan(day="2026-12-15")                            # 15 Dec plans keep the 15 Dec rules
+    old["v3"].pop("answer")
+    assert gold.musts(old) == []
+    p = copy.deepcopy(ok)
+    p["v3"].pop("answer")
+    assert any("v3.answer" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)                                     # the hook gives the answer away
+    p["screens"][0]["voice_tg"] += " Arulmozhi vittukoduthaar."
+    assert any("already says the answer" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)                                     # two screens after the payoff
+    p["v3"]["payoff"]["screen"] = 2
+    assert any("screens follow it" in e for e in gold.musts(p)), gold.musts(p)
+    p["v3"]["payoff"]["screen"] = 3                           # one short screen after it is fine
+    assert not any("screens follow it" in e for e in gold.musts(p)), gold.musts(p)
+    p = copy.deepcopy(ok)                                     # the film stops mid-story for a line to the viewer
+    p["screens"][1]["voice_tg"] += " Neenga yosichu paarunga."
+    assert any("Screen 2 turns to the viewer" in e for e in gold.musts(p)), gold.musts(p)
+
+
 def test_talks_to_viewer():
     assert gold.talks_to_viewer({"voice_tg": "Nammaala ivvalavu kaathirukka mudiyumaa?"})
     assert gold.talks_to_viewer({"voice": "நீங்க பார்த்திருப்பீங்க."})
