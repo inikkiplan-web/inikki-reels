@@ -1,5 +1,14 @@
 # Build log (plain words, newest first)
 
+## 16 Dec — This week's films are back in the topics
+Boss: "the topic finder can also put very current reels, like trending movies ... it's really about giving hit reels."
+Since 14 Dec the scout left out every less-known film, this week's releases included. Yet all five breakdowns on a film
+out that week (Scene, Train, Mr. Bhaarath, Love Bite, Thagappan, 10-13 Dec) reached about 1,000 people, while most
+less-known films without that news reached 150-450. Now a film out this week with a confirmed date (7 days back to 3
+ahead) or a new trailer is kept, +25, the best 2 a day, so loved films still fill most of the list; the hook names it
+like a loved film, and the Gold score counts it as known (`gold.current`, `stop.current`). A tentative date stays left
+out (Navoria, 14 Dec). Test `test_this_weeks_film_counts_as_known`.
+
 ## 15 Dec — The hook asks, the reel answers
 Boss: the topics were good, but most of the day's reels lost viewers early and mid-way. Early numbers (2.5-3 h): 48-61%
 swiped away in the first seconds and 16-27% watched through, against 49-51% and 30-38% for 14 Dec at the same age.

@@ -38,6 +38,8 @@ ROUND = (5, 10, 15, 20, 25, 30, 35, 40, 50)
 WEIGHT = {"birthday": 90, "anniversary": 85, "new_trailer": 80, "ott_drop": 75, "new_release": 70,
           "trending_again": 65, "round_year": 55, "loved_pick": 45}
 LOVED_BONUS, STAR_BONUS, NO_STAR = 40, 20, -10   # a loved film +40 (it beats any date); a loved star's birthday +20
+CURRENT_BONUS, CURRENT, CURRENT_MAX = 25, ("new_release", "ott_drop", "new_trailer"), 2   # Boss, 16 Dec: this week's films
+                                                   # make hit reels; a confirmed date only, the best 2 a day (loved films stay)
 LOVED_PICKS = 8                                    # loved films with no date, offered each day so the list never runs dry
 RISK = ENGINE.get("originality_risk") or {}
 UA = "inikki-reels-scout/1.0 (breakdown topics; no personal data)"
@@ -144,7 +146,7 @@ def round_years(day):
     return out
 
 
-def releases(day, back=3, ahead=7):
+def releases(day, back=7, ahead=7):
     rel = (_yaml(niche_dir() / "knowledge" / "releases.yaml").get("releases")) or []
     out = []
     for r in rel:
@@ -247,6 +249,12 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
                 t = {**t, "why": t["why"] + "; a loved film"}
         elif t.get("film") and named:          # a less-known film that connects: a loved star or maker is in it
             t = {**t, "less_known": True, "why": t["why"] + f"; less-known, connects through {named[0]}: open the hook on {named[0]}"}
+        elif (t.get("film") and t["type"] in CURRENT and -7 <= (t.get("in_days") or 0) <= 3
+              and (t.get("confirmed") is True or t["type"] == "new_trailer")   # a tentative date found Navoria (14 Dec)
+              and sum(1 for o in out if o.get("current")) < CURRENT_MAX):
+            rank += CURRENT_BONUS              # this week's film: people are talking about it (gold.current)
+            t = {**t, "current": True, "why": t["why"] + "; this week's film: name it in the hook with one plain surprise "
+                 "(Train padathula, oru nija train-e illa); set gold.now to this date"}
         elif t.get("film") and t["type"] == "trending_again":
             rank += NO_STAR
             t = {**t, "less_known": True, "why": t["why"] + "; less-known: open the hook on why people are looking it up"}
@@ -282,7 +290,7 @@ def brief_lines(date=None, n=10):
     if not res.get("topics"):
         return []
     L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, best first. Loved films lead; a less-known "
-              "film only as marked, its hook opening on the loved name)"]
+              "film only as marked, its hook opening on the loved name; this week's films lead with their own name)"]
     for t in res["topics"][:n]:
         L.append(f"- [{t['type']}] {t['topic']}: {t['why']}")
     if res.get("left_out"):

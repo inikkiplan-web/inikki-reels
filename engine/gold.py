@@ -79,8 +79,28 @@ def loved(plan, known=None):
     g, lead = plan.get("gold") or {}, plan.get("lead") or {}
     now = g.get("now") if isinstance(g.get("now"), dict) else {}
     fresh = now.get("type") in ("new_release", "ott_drop", "new_trailer", "re_release", "sequel_news")
+    if current(plan, now):
+        return True
     text = " ".join(str(lead.get(k) or "") for k in ("topic", "point", "film")).lower()
     return bool(fresh and any(re.search(r"\b" + re.escape(st.lower()) + r"\b", text) for st in stars))
+
+
+def current(plan, now=None):
+    """Boss, 16 Dec ("very current reels, like trending movies ... it's really about giving hit reels"): a film out in
+    theatres or on OTT this week, or with a trailer out now, is one people are talking about, so it counts as known: the
+    hook names it, like a loved film. Our data: all five such breakdowns of 10-13 Dec (Scene, Train, Mr. Bhaarath, Love
+    Bite, Thagappan) reached about 1,000 people; less-known films with no such news mostly reached 150-450."""
+    c = (cfg().get("stop") or {}).get("current") or {}
+    now = now if isinstance(now, dict) else ((plan.get("gold") or {}).get("now") or {})
+    day = _day(plan)
+    if not isinstance(now, dict) or now.get("type") not in (c.get("types") or []) or day is None:
+        return False
+    try:
+        gap = (dt.date.fromisoformat(str(now.get("on"))[:10]) - day).days
+    except ValueError:
+        return False
+    lo, hi = c.get("days") or [0, 0]
+    return lo <= gap <= hi
 
 
 def _film(plan):

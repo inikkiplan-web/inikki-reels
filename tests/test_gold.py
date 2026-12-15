@@ -191,6 +191,24 @@ def test_the_story_rules_from_16_dec():
     assert any("Screen 2 turns to the viewer" in e for e in gold.musts(p)), gold.musts(p)
 
 
+def test_this_weeks_film_counts_as_known():
+    """Boss, 16 Dec: very current films make hit reels. A confirmed release of this week is named in the hook like a loved
+    film, scores as known, and the scout keeps it (the best 2 a day) instead of leaving it out."""
+    p = _plan(day="2026-12-16")
+    p["gold"]["film"] = p["lead"]["film"] = "Train"
+    p["gold"]["now"] = {"type": "new_release", "on": "2026-12-12"}
+    p["screens"][0]["voice_tg"] = "Train padathula, oru nija train-e illa."
+    assert gold.current(p) and gold.loved(p)
+    assert not any("loved list" in e or "name it or its star" in e for e in gold.musts(p)), gold.musts(p)
+    p["gold"]["now"]["on"] = "2026-11-20"                    # three weeks old: not current any more
+    assert not gold.current(p) and any("loved list" in e for e in gold.musts(p))
+    p["gold"]["now"] = {"type": "birthday", "on": "2026-12-16"}
+    assert not gold.current(p)
+    from engine import scout
+    kept = [t for t in scout.scout("2026-12-11", offline=True, save=False)["topics"] if t.get("current")]
+    assert 0 < len(kept) <= scout.CURRENT_MAX and all(t.get("confirmed") is True for t in kept), kept
+
+
 def test_talks_to_viewer():
     assert gold.talks_to_viewer({"voice_tg": "Nammaala ivvalavu kaathirukka mudiyumaa?"})
     assert gold.talks_to_viewer({"voice": "நீங்க பார்த்திருப்பீங்க."})
