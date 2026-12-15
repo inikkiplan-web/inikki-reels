@@ -164,16 +164,33 @@ export function radial(ctx, x, y, r, stops, rect = [0, 0, W, H]) {
   ctx.fillStyle = g; ctx.fillRect(...rect);
 }
 // image covering a box, with focus point, zoom and pan (Ken Burns)
-export function cover(ctx, img, x, y, w, h, o = {}) {
-  if (!img) return;
+function place(img, x, y, w, h, o) {
   const iw = img.width, ih = img.height, s = Math.max(w / iw, h / ih) * (o.zoom || 1);
   const dw = iw * s, dh = ih * s, fx = o.fx ?? .5, fy = o.fy ?? .5;
   let dx = x + w / 2 - fx * dw + (o.px || 0) * w, dy = y + h / 2 - fy * dh + (o.py || 0) * h;
   if (img.faces && o.faces !== false) [dx, dy] = keepFaces(img.faces, dx, dy, dw, dh, x, y, w, h);
-  dx = Math.min(x, Math.max(x + w - dw, dx)); dy = Math.min(y, Math.max(y + h - dh, dy));
+  return [Math.min(x, Math.max(x + w - dw, dx)), Math.min(y, Math.max(y + h - dh, dy)), dw, dh];
+}
+export function cover(ctx, img, x, y, w, h, o = {}) {
+  if (!img) return;
+  const [dx, dy, dw, dh] = place(img, x, y, w, h, o);
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
   ctx.drawImage(img, dx, dy, dw, dh);
   ctx.restore();
+}
+// Lens on the face (Boss, 15 Dec: the Kabali magnifying glass stopped beside the face): where a lens or spotlight lands on a
+// picture drawn by cover() with the same box and options. It is the centre of the main face nearest the planned point
+// [px, py], so a guessed spot still ends on the face; the planned point itself when the picture has no face in view, or
+// when the plan points at a thing on purpose (spot.on: "thing").
+export function lensOn(img, x, y, w, h, o, px, py, thing = false) {
+  if (!img || !img.faces || !img.faces.length || thing || o.faces === false) return [px, py];
+  const [dx, dy, dw, dh] = place(img, x, y, w, h, o);
+  let best = [px, py], bd = Infinity;
+  for (const f of img.faces) {
+    const cx = dx + (f[0] + f[2] / 2) * dw, cy = dy + (f[1] + f[3] / 2) * dh, d = (cx - px) ** 2 + (cy - py) ** 2;
+    if (cx > x && cx < x + w && cy > y && cy < y + h && d < bd) [best, bd] = [[cx, cy], d];
+  }
+  return best;
 }
 // Face-safe crop (Harish, 29 Nov): move the picture the least needed so the main faces (engine/faces.py: [x, y, w, h, score]
 // as parts of the picture) sit inside the window with a small margin. If they cannot all fit, the biggest face is centred.

@@ -5,6 +5,7 @@ import random
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from engine import framecheck as FC
 from engine import logocheck as LC
 
 ok = True
@@ -110,6 +111,41 @@ try:
         FC.plan_of = real_plan
 finally:
     LC.logos, LC._faces = real
+
+# --- the empty-frame guard (Boss, 15 Dec): a studio, music or title card, or a black frame, is not the film
+card = Image.new("RGB", (1280, 720), (8, 12, 30))
+ImageDraw.Draw(card).rectangle([520, 300, 760, 420], fill=(230, 30, 40))
+ImageDraw.Draw(card).text((540, 340), "MUSIC", font=ImageFont.load_default(size=60), fill=(255, 255, 255))
+t("a music label's end card is a card", LC.blank(card) is True)
+t("a black frame between shots is a card", LC.blank(Image.new("RGB", (1280, 720), (3, 3, 3))) is True)
+t("a film frame is not", LC.blank(F[0]) is False and LC.blank(bars(F[1])) is False)
+
+real = LC.faced, LC.card, FC.plan_of
+try:
+    kab = json.load(open("plans/2026-12-15/2026-12-15-breakdown-kabali-the-book-in-his-hand.json", encoding="utf-8"))
+    the = json.load(open("plans/2026-12-15/2026-12-15-breakdown-theeran-one-fingerprint.json", encoding="utf-8"))
+    LC.faced = lambda a: {"yrI0cqiNkyQ_maxres1": False, "t3a4gmUfi1c_maxres3": False, "t3a4gmUfi1c_maxres2": False,
+                          "uLuGOOFORAs_maxres1": False}.get("_".join(LC.video_of(a)), True)
+    LC.card = lambda a: "_".join(LC.video_of(a)) in ("t3a4gmUfi1c_maxres3", "uLuGOOFORAs_maxres1")
+    p = copy.deepcopy(kab)
+    p["id"] = "2026-12-16" + p["id"][10:]
+    notes, held = LC.empties(p)
+    t("a lens picked blind on a frame with no face moves to a picture with a face (Kabali, 15 Dec)",
+      p["screens"][1]["image"] in ("k1", "k3", "k4") and "lens" in notes[0] and not held)
+    p = copy.deepcopy(the)
+    p["id"] = "2026-12-16" + p["id"][10:]
+    notes, held = LC.empties(p)
+    used = [k for *_, k in FC.uses(p)]
+    t("the music label card in a then/now gives way to a film frame (Theeran, 15 Dec)",
+      "th5" not in used and "th1" not in used and not held and any("card" in n for n in notes))
+    p = copy.deepcopy(the)
+    t("reels before the guard's first day are left as made at Make", LC.empties(p) == ([], []))
+    FC.plan_of = lambda rid: copy.deepcopy(the)
+    t("an older reel showing a card is held at posting", LC.empty_held({"reel_id": the["id"]}, "2026-12-16") is True)
+    t("not before the guard's first day", LC.empty_held({"reel_id": the["id"]}, "2026-12-15") is False)
+    t("a reel made after it was fixed at Make posts", LC.empty_held({"reel_id": "2026-12-16" + the["id"][10:]}, "2026-12-16") is False)
+finally:
+    LC.faced, LC.card, FC.plan_of = real
 
 if not ok:
     raise SystemExit(1)
