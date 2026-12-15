@@ -19,7 +19,15 @@ jobs:
           sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
           pip install -q -r requirements.txt
           cd engine && npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium >/dev/null
-      - run: python -m tools.pic_render plans/2026-12-15/*kabali*.json plans/2026-12-15/*theeran*.json plans/2026-12-15/*vip*.json plans/2026-12-15/*velaikkaran*.json plans/2026-12-14/*madrasapattinam*.json plans/2026-12-14/*navoria*.json
+      - run: |
+          python - <<'PY'
+          import glob, json
+          from engine import logocheck as LC
+          for f in sorted(glob.glob("plans/bank/*.json")):
+              p = json.load(open(f, encoding="utf-8"))
+              print("BANK", f[11:], LC.empties(p, test=True)[1], flush=True)
+          PY
+      - run: python -m tools.pic_render plans/2026-12-15/*theeran*.json
       - if: always()
         run: |
           cd out/render && git init -q && git checkout -q -b pic-audit && git add -A
