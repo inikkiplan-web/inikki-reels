@@ -86,10 +86,11 @@ def loved(plan, known=None):
 
 
 def current(plan, now=None):
-    """Boss, 16 Dec ("very current reels, like trending movies ... it's really about giving hit reels"): a film out in
-    theatres or on OTT this week, or with a trailer out now, is one people are talking about, so it counts as known: the
-    hook names it, like a loved film. Our data: all five such breakdowns of 10-13 Dec (Scene, Train, Mr. Bhaarath, Love
-    Bite, Thagappan) reached about 1,000 people; less-known films with no such news mostly reached 150-450."""
+    """Boss, 16 Dec: "it's really about making hit reels", so loved films fill most days, but "once in a while" a newer
+    film or a trending one ("up to 3 to 6 months") comes in "to stay relevant", "provided that they are also of great
+    quality". Such a film is one people are talking about, so it counts as known (the hook names it, like a loved film),
+    and `gate` asks it for `stop.current.gate` (90). Our data: all five breakdowns on that week's films of 10-13 Dec
+    (Scene, Train, Mr. Bhaarath, Love Bite, Thagappan) reached about 1,000 people."""
     c = (cfg().get("stop") or {}).get("current") or {}
     now = now if isinstance(now, dict) else ((plan.get("gold") or {}).get("now") or {})
     day = _day(plan)
@@ -427,6 +428,10 @@ def gate(plan, C=None):
             f"keep {r['parts']['keep']}/{r['max']['keep']}, trust {r['parts']['trust']}/{r['max']['trust']})")
     if must:
         return must, [f"{line}, but the rules above come first."]
+    bar = int(((C.get("stop") or {}).get("current") or {}).get("gate", 90))
+    if current(plan) and _key(_film(plan)) not in _loved()[0] and r["total"] < bar:
+        return [f"{line} is under {bar}: a newer film comes in only at great quality (Boss, 16 Dec), otherwise take a "
+                f"loved film. Rewrite the {r['weakest']} part first: " + "; ".join(r["fixes"][:3]) + "."], []
     if r["total"] < int(C.get("gate", 80)):
         return [f"{line} is under {C.get('gate', 80)} (AGENT.md 5.18). Rewrite the {r['weakest']} part first: "
                 + "; ".join(r["fixes"][:3]) + "."], []

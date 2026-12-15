@@ -17,9 +17,10 @@ stop:                        # will people stop scrolling? (our data: a dated re
   now_window_days: [-14, 7]  # the reason's date may be up to 14 days before the plan's day and 7 after
   now_types: [new_release, ott_drop, birthday, anniversary, round_year, new_trailer, trending_again, re_release, sequel_news, news]
   known: 12                  # a film on niches/tamil-cinema/knowledge/loved.yaml, or a loved star's new film (a teaser's views no longer count)
-  current:                   # Boss, 16 Dec: "very current reels, like trending movies": this week's film counts as known
-    types: [new_release, ott_drop, new_trailer]
-    days: [-7, 3]            # out up to 7 days before the plan's day, or due within 3 (gold.now.on)
+  current:                   # Boss, 16 Dec: hit reels first (loved films can fill whole days); "once in a while" a newer film
+    types: [new_release, ott_drop, new_trailer, trending_again]   # or a trending one, "up to 3 to 6 months", only at great quality
+    days: [-90, 3]           # out up to 90 days before the plan's day, or due within 3 (gold.now.on); counts as known
+    gate: 90                 # a newer film not on loved.yaml is made only at 90 or more (loved films: the usual 80)
   hook: 7                    # first spoken line short (3), the cover names the film (2), a hook style that works for us (2)
   hook_words: 9
   good_hooks: [contrast, number, real_person, myth_bust, known_bridge, your_life]   # last two: less-known films (Boss, 14 Dec; hooks.md)

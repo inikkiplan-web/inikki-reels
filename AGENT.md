@@ -580,11 +580,11 @@ breakdown yet (a different few each day), ranked, without films that already hav
 scout", with the next BREAKDOWN number counted from the plans) and the Control Room. `data/out/scout.json`. **Who it is for
 comes before the date (Boss, 14 Dec):** a film on `knowledge/loved.yaml` ranks above any dated reason; a less-known film
 stays only when a loved star or maker is in it or people are looking it up again, marked so the hook opens on that name;
-one with nothing our audience knows is left out (`left_out`, never picked). **Boss, 16 Dec: "very current reels, like
-trending movies ... it's really about giving hit reels."** A film out this week with a confirmed date (up to 7 days back,
-3 ahead) or a new trailer counts as known: the scout keeps the best 2 a day (+25), the hook names the film like a loved
-one, and the Gold score counts it as known (`gold.current`, `stop.current` in config/gold.yaml). All five such reels of
-10-13 Dec reached about 1,000 people. The evergreen pitches fill their "any day" formats with the loved films.
+one with nothing our audience knows is left out (`left_out`, never picked). **Boss, 16 Dec: "it's really about making hit reels"**, so loved films fill most days (even
+days running), but "once in a while" a newer film, out in the last 3 months, with a new trailer or trending, comes in "to
+stay relevant", "provided that they are also of great quality". The scout offers at most one a day, the most recent,
+under the loved picks; the hook names it like a loved film, the Gold score counts it as known, and it is made only at
+90 or more (`gold.current`, `stop.current` in config/gold.yaml). The evergreen pitches fill their "any day" formats with the loved films.
 The Plan run writes all five on Opus, high effort, one at a time; each passes the forecast and the visual check. Cost per reel stays
 on the panel; no reruns without a reason; the cost guards stay on.
 
