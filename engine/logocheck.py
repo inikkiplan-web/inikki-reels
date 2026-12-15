@@ -171,8 +171,14 @@ def guard(plan):
                     if kk == k and isinstance(h.get(ax), (int, float)):
                         h[ax] = round(min(1, max(0, (old[i] + h[ax] * old[i + 2] - new[i]) / new[i + 2])), 4)
             a["crop"] = new
-    if not bad:
-        return notes, []
+    problems = []
+    if bad:
+        notes, problems = _swap_logos(plan, assets, bad, notes)
+    more, held = empties(plan, bad)
+    return notes + more, problems + held
+
+
+def _swap_logos(plan, assets, bad, notes):
     clean = [k for k in assets if k not in bad and str((assets[k] or {}).get("src") or "").lower().endswith(FC.PICS)
              and not re.search(r"poster|first.?look|title.?card", k + str((assets[k] or {}).get("src") or ""), re.I)]
     problems = []
@@ -186,6 +192,109 @@ def guard(plan):
             problems.append(f"screen {i + 1} shows '{k}', a picture with a channel or studio logo that cannot be trimmed off, "
                             "and no clean picture can take its place")
     return notes, problems
+
+
+# Empty-frame guard (Boss, 15 Dec: "the Thiran Adhikaram then now frame had a music logo on it which felt random"; "the
+# magnifying glass ... does not stop at the face"). A frame picked by its place in the video can land on a card: the
+# studio's "presents", a music label's end card, a song's title card, or a black frame between shots. Such a card is not
+# a logo printed on the film (find() above sees only what stays put in all three frames), so it is judged on its own:
+# no face, and mostly dark and flat. And a lens or spotlight picked on a frame nobody looked at, that has no face, lands
+# on nothing. At Make both give way to another picture of the plan (one with a face first), else the reel is held.
+DARK, FLAT, FLAT_ANY = 0.6, 0.45, 0.85
+LENS = ("detail", "spotlight_reveal")
+
+
+def blank(img):
+    """True when a picture (PIL) is mostly dark and flat (a card or a black frame); the film's own black bars left out."""
+    import numpy as np
+    g = np.asarray(img.convert("L").resize((320, 180)), dtype=np.int16)
+    rows = [r for r in range(len(g)) if not (g[r].mean() < 18 and g[r].std() < 8)]
+    if len(rows) < 20:
+        return True
+    g = g[rows[0]:rows[-1] + 1]
+    g = g[:len(g) - len(g) % 10]
+    flat = float((g.reshape(len(g) // 10, 10, 32, 10).std(axis=(1, 3)) < 6).mean())
+    return bool(((g < 50).mean() >= DARK and flat >= FLAT) or flat >= FLAT_ANY)
+
+
+def faced(a):
+    """True: the asset's frame shows a main face; False: none; None: not judged (no face finder, not a YouTube frame)."""
+    try:
+        from . import faces
+        if not video_of(a)[0] or faces.detector() is None:
+            return None
+        return bool(faces.main_faces(faces.find(_frame(*video_of(a)))))
+    except Exception as e:
+        print(f"empty-frame guard: not judged: {str(e)[:100]}", file=sys.stderr)
+        return None
+
+
+def closeup(a):
+    """True when the asset's frame is a film close-up (engine/framecheck.py), which never goes on the title screen."""
+    try:
+        from . import faces
+        return bool(FC.is_closeup(faces.find(_frame(*video_of(a)))))
+    except Exception:
+        return False
+
+
+def card(a):
+    """True: the asset's frame is a card or a black frame; False: a film frame; None: not judged."""
+    f = faced(a)
+    if f is not False:
+        return False if f else None
+    try:
+        from PIL import Image
+        return blank(Image.open(_frame(*video_of(a))))
+    except Exception:
+        return None
+
+
+def empties(plan, skip=(), test=False):
+    """Swap out card frames and blind lens frames with no face, in place. Returns (notes, problems that hold the reel).
+    test: only say whether any is shown (post time, a reel as it was drawn)."""
+    if str(plan.get("id") or plan.get("reel_id") or "")[:10] < str(cfg().get("card_since", "9999")) and not test:
+        return [], []
+    assets, sc = plan.get("assets") or {}, plan.get("screens") or []
+    face = {k: faced(a) for k, a in assets.items()}
+    cards = {k for k, a in assets.items() if face[k] is False and card(a)}
+    ok = [k for k in assets if face[k] is not None and k not in cards and k not in skip]
+    used = {}
+    for *_, k in FC.uses(plan):
+        used[k] = used.get(k, 0) + 1
+    notes, problems = [], []
+    for i, h, f, k in FC.uses(plan):
+        s = sc[i]
+        lens = h is s and f == "image" and s.get("kind") in LENS and (s.get("spot") or {}).get("on") != "thing" \
+            and face.get(k) is False and "not looked at" in str(assets[k].get("shows") or "not looked at")
+        if k not in cards and not lens:
+            continue
+        if test:
+            return ["shows an empty or card frame"], ["shows an empty or card frame"]
+        here = {x[3] for x in FC.uses(plan) if x[0] == i}
+        title = i == FC._title(plan)                          # the cover: a face, never a close-up (5.10 #21)
+        pool = sorted((c for c in ok if c not in here and (face[c] or not (lens or title)) and not (title and closeup(assets[c]))),
+                      key=lambda c: (not face[c], used.get(c, 0)))
+        what = "a card or an empty frame" if k in cards else "a frame with no face for the lens, picked without looking"
+        if not pool:
+            problems.append(f"screen {i + 1} shows '{k}', {what}, and no other picture can take its place")
+            continue
+        h[f], used[pool[0]] = pool[0], used.get(pool[0], 0) + 1
+        for ax in (("fx", "fy") if f == "image" else (f + "_fx", f + "_fy")):
+            h.pop(ax, None)
+        notes.append(f"screen {i + 1}: '{k}' is {what}; '{pool[0]}' took its place (empty-frame guard)")
+    return notes, problems
+
+
+def empty_held(rec, date):
+    """The last look before a reel posts (Boss, 15 Dec). True: a reel made before Make fixed this shows a card or empty
+    frame, so it must not post. False: clean, fixed at Make, or not a series this covers. None: not judged."""
+    rid = str(rec.get("reel_id") or "")
+    plan = FC.plan_of(rid)
+    since = str(cfg().get("card_since", "9999"))
+    if plan is None or str(date) < since or rid[:10] >= since or not FC.applies(plan, str(date) + rid[10:]):
+        return False
+    return bool(empties(FC.as_made(plan, rec.get("fixed")), test=True)[1])
 
 
 def cover_logo(rec, date):

@@ -26,14 +26,16 @@ def _fake(found):
 
 def test_loved_first_unknown_left_out_less_known_marked():
     res = _fake([
-        {"type": "new_release", "topic": "Navoria", "film": "Navoria", "why": "in theatres today", "in_days": 0, "note": "debut cast"},
+        # an unknown film with a debut cast, like Navoria on 14 Dec (a made-up name: Navoria itself is now a done film,
+        # so the scout skips it before judging it)
+        {"type": "new_release", "topic": "Velliyani", "film": "Velliyani", "why": "in theatres today", "in_days": 0, "note": "debut cast"},
         {"type": "new_release", "topic": "Kaatru Veli", "film": "Kaatru Veli", "why": "in theatres today", "in_days": 0,
          "note": "Mysskin, Vijay Sethupathi"},
         {"type": "birthday", "topic": "Rajinikanth's birthday", "on": "2026-12-15", "why": "today", "in_days": 0},
     ])
     tops = res["topics"]
     names = [t["topic"] for t in tops]
-    assert "Navoria" not in names and "Navoria" in res["left_out"], res["left_out"]
+    assert "Velliyani" not in names and "Velliyani" in res["left_out"], res["left_out"]
     train = next(t for t in tops if t["topic"] == "Kaatru Veli")
     assert train["less_known"] and "Vijay Sethupathi" in train["why"], train
     assert "note" not in train

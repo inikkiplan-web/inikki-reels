@@ -375,6 +375,17 @@ def publish(drive, day, r, ctl, dry=False, forced=False):
         status.alert(drive, "A reel with a logo on its cover was not posted", f"{r['reel_id']}: {LOGO_HELD}",
                      "It was held; the next slot carries on.", "Nothing.", level="warn")
         return False
+    try:                                      # Boss, 15 Dec: no card or empty frame in a reel made before Make fixed it
+        empty = logocheck.empty_held(r, day.date)
+    except Exception as e:
+        empty = None
+        print(f"empty-frame guard: {r.get('reel_id')}: not judged: {str(e)[:120]}", file=sys.stderr)
+    if empty is True:
+        if not dry:
+            day.upsert(r["reel_id"], state="held", reason=EMPTY_HELD)
+        status.alert(drive, "A reel showing a card or empty frame was not posted", f"{r['reel_id']}: {EMPTY_HELD}",
+                     "It was held; the next slot carries on.", "Nothing.", level="warn")
+        return False
     from .own_mix import guard
     r, why = guard(drive, day, r, ctl)
     if why:
@@ -623,6 +634,8 @@ CLOSEUP_HELD = ("Its cover is one film star's face filling the picture, the kind
                 "(Pudhupettai, 11 Dec). Held at posting time by the close-up guard; a stand-in takes the slot.")
 
 
+EMPTY_HELD = ("One of its pictures is a studio, music or title card or an empty frame, not the film (made before Make swapped "
+              "these out). Held at posting time by the empty-frame guard; a stand-in takes the slot.")
 LOGO_HELD = ("Its cover picture carries a channel or studio logo (a watermark), which marks the frame as someone else's. "
              "Held at posting time by the watermark guard; a stand-in takes the slot.")
 
@@ -633,7 +646,8 @@ def cover_held(x, date=None):
     and reels made before the guards (Boss, 12 Dec). Fail soft: None when the picture cannot be judged; publish() then
     raises an alert."""
     from . import framecheck, logocheck
-    for judge, why in ((framecheck.cover_closeup, CLOSEUP_HELD), (logocheck.cover_logo, LOGO_HELD)):
+    for judge, why in ((framecheck.cover_closeup, CLOSEUP_HELD), (logocheck.cover_logo, LOGO_HELD),
+                        (logocheck.empty_held, EMPTY_HELD)):
         try:
             if judge(x, date or today()) is True:
                 return why

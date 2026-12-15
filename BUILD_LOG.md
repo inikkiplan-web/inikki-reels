@@ -1,5 +1,17 @@
 # Build log (plain words, newest first)
 
+## 15 Dec — The lens lands on the face; no cards in place of film frames
+Boss: the Kabali magnifying glass stopped beside the face; the Theeran then/now picture carried a music label's logo.
+Causes: on 15 Dec the plans were made on Claude Duet, whose computer cannot open YouTube frames, so every picture was
+picked by its place in the video without looking ("frame not looked at"): the Theeran picture was Aditya Music's end
+card, VIP used a song's title card and a black frame, and the Kabali lens frame had no face. The lens itself went to
+the plan's `spot`, a guess (14 Dec, planned by looking, it also missed: Navoria, Madras Pattinam). The watermark guard
+sees only a logo printed on every frame, not a whole card. Fixes: `lensOn` (shared runtime) aims the lens of `detail`
+and the light of `spotlight_reveal` at the main face nearest the spot (`"on": "thing"` keeps a point on an object);
+`logocheck.empties` at Make swaps a card or black frame, and a blind lens frame with no face, for another picture of
+the plan (a face first), else holds the reel; Post holds an older reel that shows a card (from 16 Dec). AGENT.md 5.10
+#21, tests/test_logocheck.py.
+
 ## 14 Dec — Pictures that show what each line says
 Boss: the 14 Dec pictures were side characters and random moments (the MGR-Sivaji hook opened on a couple at a doorway).
 Causes: each official YouTube video gives only 3 frames and the step read trailers, teasers and songs (few videos for an

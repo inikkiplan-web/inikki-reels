@@ -1,6 +1,6 @@
 // STAGE — Film Breakdown look (AGENT.md 6.6): deep black stage, spotlight, haze and dust;
 // motion graphics lead and can take the whole screen. Gold accents, Anton titles, Tamil voice.
-import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, framed as framed0, rrect,
+import { W, H, clamp, lerp, prog, ep, E, life, rng, cue, beatPulse, shake, fill, grad, radial, cover, lensOn, framed as framed0, rrect,
   txt as txt0, setFont as setFont0, fitSize as fitSize0, slam as slam0, wordsIn as wordsIn0, pill as pill0, textBox as textBox0,
   dust, tint, sweep, ring, streak, flash, vignette, grain, rgba, filtered } from '../_shared/runtime.js';
 import { endCard, labelPin, shapePoints, assemble, subtitles, soundOn, handle } from '../_shared/motion.js';
@@ -533,7 +533,7 @@ const KINDS = {
   detail(env, s, i, T) {
     const img = env.img[s.image], cl = cue(env, i, s.cue, .9) - T.start, cb = s.label_cue ? cue(env, i, s.label_cue) - T.start : cl + .6;
     const fx0 = 70, fy0 = 360, fw = 840, fh = 820, sp = s.spot || { x: .5, y: .5 }, Z = s.zoom || 2.6;
-    const tx = fx0 + sp.x * fw, ty = fy0 + sp.y * fh, cnt = s.count;
+    const cnt = s.count, look = z => ({ zoom: z, fx: s.fx ?? .5, fy: s.fy ?? .5 });
     // the heading and the count share one row, the heading sized to the room the count leaves (Mouna Ragam, 10 Dec: a long
     // heading ran under "2/2" and held the reel)
     const countRow = ctx => {
@@ -552,7 +552,8 @@ const KINDS = {
       const [sx, sy] = shake(lt, [cl + .55], 9);
       ctx.save(); ctx.translate(sx, sy);
       const ent = ep(lt, 0, .6, E.outBack), push = 1.04 + .05 * ep(lt, 0, 8, E.linear);
-      const still = () => cover(ctx, img, fx0, fy0, fw, fh, { zoom: push, fx: s.fx ?? .5, fy: s.fy ?? .5 });
+      const still = () => cover(ctx, img, fx0, fy0, fw, fh, look(push));
+      const [tx, ty] = lensOn(img, fx0, fy0, fw, fh, look(push), fx0 + sp.x * fw, fy0 + sp.y * fh, sp.on === 'thing');
       ctx.save(); ctx.globalAlpha = ep(lt, 0, .4); ctx.translate(CX, fy0 + fh / 2 + (1 - ent) * 140); ctx.scale(.9 + .1 * ent, .9 + .1 * ent); ctx.translate(-CX, -(fy0 + fh / 2));
       ctx.save(); rrect(ctx, fx0, fy0, fw, fh, 30); ctx.clip(); still(); ctx.restore();
       rrect(ctx, fx0, fy0, fw, fh, 30); ctx.lineWidth = 3; ctx.strokeStyle = rgba(GOLD, .5); ctx.stroke(); ctx.restore(); ctx.globalAlpha = 1;

@@ -9,7 +9,7 @@
 // override it with its own "finish". The catalogue (names, purposes, fields, limits) is templates/stage/library.json; the
 // plan check (engine/mograph.py) reads the same file. Every word is drawn with txt/wordsIn/pill, so the overlap check
 // sees it; nothing sits under the subtitle band (y 1331 and down) or past the safe column.
-import { W, H, clamp, lerp, ep, E, cue, shake, rrect, cover, txt as rtxt, setFont, fitSize as rfit, slam, wordsIn, pill,
+import { W, H, clamp, lerp, ep, E, cue, shake, rrect, cover, lensOn, txt as rtxt, setFont, fitSize as rfit, slam, wordsIn, pill,
   ring, streak, flash, sweep, rgba, hash, filtered, makeCanvas, rng } from '../_shared/runtime.js';
 
 // words inside a panel fade with the panel: txt sets its own alpha, so the panel's fade is carried in FADE
@@ -742,12 +742,13 @@ export function makeLibrary(K) {
       return (ctx, lt, t) => {
         K.stage(env, ctx, t); fade(1); const L = Lk(env, s);
         if (s.kicker) { const ks = fitSize(env, ctx, s.kicker, L.lab[0], L.lab[1], MAXW - 60, 46, 26, .2); wordsIn(ctx, s.kicker.toUpperCase(), CX, 330, lt, { size: ks, family: L.lab[0], weight: L.lab[1], ls: .2, color: L.A, stagger: .07 }); }
-        const tx = img ? box.x + spot.x * box.w : CX, ty = img ? box.y + spot.y * box.h : 830;
+        const ib = [box.x + 10, box.y + 10, box.w - 20, box.h - 20], look = { fx: s.fx, fy: s.fy, zoom: 1.08 + .03 * Math.sin(lt * .5) };
+        const [tx, ty] = img ? lensOn(img, ...ib, look, box.x + spot.x * box.w, box.y + spot.y * box.h, spot.on === 'thing') : [CX, 830];
         const find = ep(lt, c0 - .5, c0, E.inOutCubic);
         const wx = CX + Math.sin(lt * 1.6) * 260, wy = 830 + Math.cos(lt * 1.1) * 240;
         const lx = lerp(wx, tx, find), ly = lerp(wy, ty, find), r = lerp(150, img ? 190 : 330, ep(lt, c0, c0 + .4, E.outBack));
         if (img) { ctx.save(); const e = enter(L, lt + .3); panel(ctx, L, box.x, box.y, box.w, box.h, { r: 24, p: e ? e.p : 1 }); rrect(ctx, box.x + 10, box.y + 10, box.w - 20, box.h - 20, 18); ctx.clip();
-          cover(ctx, img, box.x + 10, box.y + 10, box.w - 20, box.h - 20, { fx: s.fx, fy: s.fy, zoom: 1.08 + .03 * Math.sin(lt * .5) }); ctx.restore(); }
+          cover(ctx, img, ...ib, look); ctx.restore(); }
         else if (s.label) {
           const [fam, wt, ls] = L.fin === 'glass' ? ['Inter', 900, -.01] : ['Anton', 400, .01];
           const { lines, size } = words2(env, ctx, String(s.label).toUpperCase(), fam, wt, MAXW - 40, 170, 60, ls);
