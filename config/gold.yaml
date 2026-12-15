@@ -48,5 +48,11 @@ evergreen: niches/tamil-cinema/evergreen.yaml   # formats that need no news: use
 # no takeaway heard). A breakdown dated from `since` that breaks one is refused by the plan check, and never posts.
 musts:
   since: "2026-12-15"
+  # Boss, 15 Dec: most of the day's reels lost viewers early and in the middle, though Boss liked the topics. Each hook said
+  # its own answer or what fans already know, and 2-3 screens came after the answer (a line to the viewer, then more).
+  # From this day the hook asks and only the payoff answers (v3.answer kept out of the hook and the cover), the payoff comes
+  # last before the end card, and a line to the viewer is only in the hook, the payoff or the end card.
+  story_since: "2026-12-16"
+  after_payoff: 1            # screens allowed between the payoff and the end card (good reels before 15 Dec: 0 or 1)
   lesson_words: [5, 12]      # the last spoken line: the takeaway for the viewer's life, one full plain sentence
   # also: a loved film (loved.yaml), gold.film_ta said in the hook, and every spoken word in Tamil letters (engine/gold.py musts)

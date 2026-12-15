@@ -1,5 +1,18 @@
 # Build log (plain words, newest first)
 
+## 15 Dec — The hook asks, the reel answers
+Boss: the topics were good, but most of the day's reels lost viewers early and mid-way. Early numbers (2.5-3 h): 48-61%
+swiped away in the first seconds and 16-27% watched through, against 49-51% and 30-38% for 14 Dec at the same age.
+Causes: three hooks gave the answer away (Theeran's fingerprint, Velaikkaran's "no more ads") or said what every fan
+knows (VIP's premise, Thiruchitrambalam's award); the 15 Dec rule that the story must reach the viewer put a "neenga"
+screen in the middle of every reel; and the payoff came at screen 3-5 with 2-3 screens after it (before 15 Dec it was
+last, or one before last). The gold score gave these 90-96, since it checks the hook's form, not what it gives away.
+Fixes (from the 16 Dec plans): `v3.answer` must stay out of line 1, the title and the cover; at most one screen
+between the payoff and the end card; a line to the viewer only in the hook, the payoff or the end card
+(`engine/gold.py` `story`, `config/gold.yaml` `story_since`, `after_payoff`). Back-tested: all five 15 Dec plans are
+refused; all 20 breakdowns of 10-13 Dec pass. hooks.md and rules/value-layer.md say the same; test
+`test_the_story_rules_from_16_dec`.
+
 ## 15 Dec — The lens lands on the face; no cards in place of film frames
 Boss: the Kabali magnifying glass stopped beside the face; the Theeran then/now picture carried a music label's logo.
 Causes: on 15 Dec the plans were made on Claude Duet, whose computer cannot open YouTube frames, so every picture was

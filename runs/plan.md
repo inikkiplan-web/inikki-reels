@@ -31,11 +31,11 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - No series number anywhere: not on the reel, the cover or the caption (Harish, 9 Dec). The look is the identity.
   The example plans' captions still open their third paragraph with "Breakdown #1:" (posted fixed): never copy it.
 - The plan form adds `v3` (copy plans/2026-12-10/2026-12-10-breakdown-scene-three-debuts.json): `signature` (one visual idea that carries the reel),
-  `question` (the screen that opens it, by second 3) and `payoff` (the screen that answers it, late: 55-90% of the reel),
+  `question` (the screen that opens it, by second 3) and `payoff` (the screen that answers it, last before the end card), `answer` (1-3 words, never in the hook),
   `next` (the next breakdown, also on the end card's `note`), `comment_q` (a plain question, in the caption), `loop`
   (the last line flows into the hook) and `labels` (topic_type, hook_style, story_shape, ending_type, visual_idea).
   About 1 plan in 5 tries one new thing: mark it `"test": "<what>"` (AGENT.md 9.5).
-- Retention rules (AGENT.md 5.16): the hook line is 9 words or fewer and sets the question; a new visual beat every 2-3 s
+- Retention rules (AGENT.md 5.16): the hook is 9 words or fewer and asks; a new visual beat every 2-3 s
   (a screen, or a graphic on a word); a new fact at least every 6 s; at most 6 words in one text block; the end card under
   3 s; our own music only, cut on the track's sections (hook on frame 1, turn under the payoff, loop under the end card).
 - **Spend the effort on what people see** (Harish, 9 Dec: "I don't see Opus high effort in the visuals"). Every screen
