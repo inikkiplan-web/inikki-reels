@@ -229,6 +229,15 @@ def faced(a):
         return None
 
 
+def closeup(a):
+    """True when the asset's frame is a film close-up (engine/framecheck.py), which never goes on the title screen."""
+    try:
+        from . import faces
+        return bool(FC.is_closeup(faces.find(_frame(*video_of(a)))))
+    except Exception:
+        return False
+
+
 def card(a):
     """True: the asset's frame is a card or a black frame; False: a film frame; None: not judged."""
     f = faced(a)
@@ -263,7 +272,9 @@ def empties(plan, skip=(), test=False):
         if test:
             return ["shows an empty or card frame"], ["shows an empty or card frame"]
         here = {x[3] for x in FC.uses(plan) if x[0] == i}
-        pool = sorted((c for c in ok if c not in here and (face[c] or not lens)), key=lambda c: (not face[c], used.get(c, 0)))
+        title = i == FC._title(plan)                          # the cover: a face, never a close-up (5.10 #21)
+        pool = sorted((c for c in ok if c not in here and (face[c] or not (lens or title)) and not (title and closeup(assets[c]))),
+                      key=lambda c: (not face[c], used.get(c, 0)))
         what = "a card or an empty frame" if k in cards else "a frame with no face for the lens, picked without looking"
         if not pool:
             problems.append(f"screen {i + 1} shows '{k}', {what}, and no other picture can take its place")
