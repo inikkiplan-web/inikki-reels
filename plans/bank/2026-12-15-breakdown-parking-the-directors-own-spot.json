@@ -1,0 +1,489 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  30,
+  60
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-15-breakdown-parking-the-directors-own-spot",
+ "design": "noir",
+ "finish": "line",
+ "lead": {
+  "topic": "Parking (2023): the story came from the director's own neighbour and a parking spot, and it won three National Awards",
+  "film": "Parking",
+  "angle": "screenplay",
+  "point": "Parking began with the director's own neighbour, who guarded one parking spot; that small fight became a film that won three National Awards.",
+  "insight": "Director Ramkumar Balakrishnan told Film Companion he had faced parking issues himself; the main spark was a neighbour who first offered to look after his car, then told him never to move it, so nobody else could take the spot. In the film a tenant, Eshwar (Harish Kalyan), and his house owner Ilamparuthi (M.S. Bhaskar) fight over one spot: Eshwar buys a car, and Ilamparuthi, who had a bike, gets a car too. At the 71st National Film Awards it won Best Tamil Film, Best Screenplay and Best Supporting Actor for M.S. Bhaskar.",
+  "analysis": "Our angle: the space was never the point. The same fight plays out over a bus window seat, an office chair or the TV remote; ego turns a small space into a big war.",
+  "why_now": "Evergreen: a loved recent film; Parking released on 1 Dec 2023 (its third anniversary was two weeks ago).",
+  "sources": [
+   "https://www.filmcompanion.in/interviews/tamil-interview/we-looked-at-more-than-150-houses-to-find-the-house-in-parking-director-ramkumar-harish-kalyan-ms-bhaskar-disney-hotstar (Ramkumar: 'I too have faced a few issues about parking'; a neighbour offered to look after his car, then told him never to move it; 150-180 houses looked at)",
+   "https://www.dtnext.in/entertainment/cinema/parking-bags-three-national-awards-gv-prakash-ms-bhaskar-win-big-for-tamil-cinema-841910 (71st National Film Awards: Best Tamil Film, Best Screenplay, Best Supporting Actor M.S. Bhaskar)",
+   "https://scroll.in/reel/1085384/start-the-week-with-a-film-parking-is-an-engaging-game-of-one-upmanship (Eshwar, a software professional, buys a car; Ilamparuthi has a bike, then gets a car too)",
+   "https://www.dtnext.in/entertainment/cinema/parking-will-connect-with-audience-beyond-city-as-well-ramkumar-749655 (Harish Kalyan plays a man from Trichy who moves to Chennai; M.S. Bhaskar a house owner who denies his tenant a parking space; 'fight for parking space is something that is relatable')",
+   "https://www.youtube.com/watch?v=ugJ7TETZnn0 (official trailer, as embedded by MyKollywood)"
+  ],
+  "inspired_by": "own idea (Film Companion, DT Next, Scroll)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Parking",
+  "film_ta": "பார்க்கிங்",
+  "known": true,
+  "tell": "Parking's story came from the director's own neighbour, and that one parking spot won three National Awards."
+ },
+ "assets": {
+  "f1": {
+   "src": "engine/.cache/stills/parking/ugJ7TETZnn0_maxres1.jpg",
+   "fetch": {
+    "youtube": "ugJ7TETZnn0",
+    "frame": "maxres1"
+   },
+   "shows": "a wide moment early in the trailer: the house, its gate and the narrow parking space in front (expected from that trailer moment; frame not looked at, YouTube is out of reach here)",
+   "for": "Parking padathoda kadhai"
+  },
+  "f2": {
+   "src": "engine/.cache/stills/parking/ugJ7TETZnn0_maxres2.jpg",
+   "fetch": {
+    "youtube": "ugJ7TETZnn0",
+    "frame": "maxres2"
+   },
+   "shows": "a wide moment mid-trailer: two vehicles squeezed into the one spot by the house (expected from that trailer moment; frame not looked at, YouTube is out of reach here)",
+   "for": "kaarai edukkave koodaadhu"
+  },
+  "f3": {
+   "src": "engine/.cache/stills/parking/ugJ7TETZnn0_maxres3.jpg",
+   "fetch": {
+    "youtube": "ugJ7TETZnn0",
+    "frame": "maxres3"
+   },
+   "shows": "a tense wide moment late in the trailer: the two men and their cars at the gate (expected from that trailer moment; frame not looked at, YouTube is out of reach here)",
+   "for": "neengalum paathiruppeenga"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "f1",
+   "film": "PARKING",
+   "type": "THE DIRECTOR'S OWN FIGHT",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "பார்க்கிங் படத்தோட கதை, டைரக்டர் வாழ்க்கையில நடந்தது.",
+   "voice_tg": "Parking padathoda kadhai, director vaazhkaiyila nadandhadhu.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    0
+   ],
+   "heading": "THE NEIGHBOUR'S OFFER",
+   "ground": "city",
+   "backdrop": "f2",
+   "props": [
+    {
+     "id": "n",
+     "icon": "person",
+     "x": 0.22,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "second",
+     "label": "NEIGHBOUR",
+     "label_at": "below",
+     "cue": {
+      "word": "வீட்டுக்காரர்,"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "c",
+     "icon": "car",
+     "x": 0.55,
+     "y": 0.58,
+     "size": 1.0,
+     "color": "accent",
+     "label": "HIS CAR",
+     "label_at": "below",
+     "cue": {
+      "word": "கார"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "l",
+     "icon": "lock",
+     "x": 0.82,
+     "y": 0.45,
+     "size": 0.8,
+     "color": "red",
+     "label": "NEVER MOVE",
+     "label_at": "below",
+     "cue": {
+      "word": "கூடாது."
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "கூடாது."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "n",
+     "to": "c",
+     "cue": {
+      "word": "பாத்துக்கறேன்னார்."
+     },
+     "style": "arrow"
+    }
+   ],
+   "slam_text": "THE SPOT IS HIS",
+   "slam_cue": {
+    "word": "கூடாது."
+   },
+   "voice": "ஒரு பக்கத்து வீட்டுக்காரர், உங்க கார நான் பாத்துக்கறேன்னார். அப்புறம் சொன்னார், காரை எடுக்கவே கூடாது.",
+   "voice_tg": "Oru pakkathu veettukkaarar, unga kaara naan paathukkarennaar. Appuram sonnaar, kaarai edukkave koodaadhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "கூடாது."
+     },
+     "type": "stamp"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spec_compare",
+   "in": "push",
+   "src": [
+    2,
+    3
+   ],
+   "heading": "ONE SPOT, TWO MEN",
+   "left": "ESHWAR",
+   "right": "ILAMPARUTHI",
+   "rows": [
+    {
+     "label": "PLAYED BY",
+     "left": "HARISH KALYAN",
+     "right": "M.S. BHASKAR",
+     "cue": {
+      "word": "ஈஸ்வர்"
+     }
+    },
+    {
+     "label": "IN THE HOUSE",
+     "left": "TENANT",
+     "right": "OWNER",
+     "cue": {
+      "word": "ஓனர்"
+     }
+    },
+    {
+     "label": "FIRST RIDE",
+     "left": "CAR",
+     "right": "BIKE",
+     "cue": {
+      "word": "பைக்"
+     }
+    },
+    {
+     "label": "THEN",
+     "left": "CAR",
+     "right": "A CAR TOO",
+     "cue": {
+      "word": "அவரும்"
+     }
+    }
+   ],
+   "voice": "படத்துல, குடித்தனக்காரர் ஈஸ்வர் கார் வாங்குறார். ஹவுஸ் ஓனர் இளம்பருதி கிட்ட பைக். அவரும் கார் வாங்குறார்.",
+   "voice_tg": "Padathula, kudithanakkaarar Eshwar car vaanguraar. House owner Ilamparuthi kitta bike. Avarum car vaanguraar.",
+   "sfx": [
+    {
+     "at": {
+      "word": "அவரும்"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": "analysis",
+   "heading": "YOUR OWN SPOT",
+   "ground": "city",
+   "backdrop": "f3",
+   "props": [
+    {
+     "id": "b",
+     "icon": "coach",
+     "x": 0.2,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "accent",
+     "label": "WINDOW SEAT",
+     "label_at": "below",
+     "cue": {
+      "word": "சீட்,"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "o",
+     "icon": "building",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "second",
+     "label": "OFFICE CHAIR",
+     "label_at": "below",
+     "cue": {
+      "word": "சேர்,"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "h",
+     "icon": "house",
+     "x": 0.8,
+     "y": 0.55,
+     "size": 0.9,
+     "color": "white",
+     "label": "THE REMOTE",
+     "label_at": "below",
+     "cue": {
+      "word": "ரிமோட்."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "ரிமோட்."
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "SMALL SPACE, BIG FIGHT",
+   "slam_cue": {
+    "word": "ரிமோட்."
+   },
+   "voice": "நீங்களும் பாத்திருப்பீங்க. பஸ்ல ஜன்னல் சீட், ஆபீஸ்ல ஒரு சேர், வீட்டுல ரிமோட்.",
+   "voice_tg": "Neengalum paathiruppeenga. Bus-la jannal seat, office-la oru chair, veettula remote.",
+   "sfx": [
+    {
+     "at": {
+      "word": "ரிமோட்."
+     },
+     "type": "tick"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "stat_grid",
+   "in": "zoom",
+   "src": [
+    1,
+    0
+   ],
+   "heading": "WHAT ONE SPOT BECAME",
+   "stats": [
+    {
+     "value": "1",
+     "label": "parking spot",
+     "cue": {
+      "word": "இடம்."
+     }
+    },
+    {
+     "value": "150+",
+     "label": "houses seen",
+     "cue": {
+      "word": "நூத்தம்பது"
+     }
+    },
+    {
+     "value": "3",
+     "label": "National Awards",
+     "cue": {
+      "word": "மூணு"
+     }
+    }
+   ],
+   "voice": "வெறும் ஒரு பார்க்கிங் இடம். நூத்தம்பது வீடு பாத்து ஷூட்டிங். கடைசியில, மூணு தேசிய விருது.",
+   "voice_tg": "Verum oru parking idam. Noothambadhu veedu paathu shooting. Kadaisiyila, moonu dhesiya virudhu.",
+   "sfx": [
+    {
+     "at": {
+      "word": "மூணு"
+     },
+     "type": "impact"
+    }
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "f1",
+   "voice": "இடம் சின்னது தான். ஈகோ வந்தா, சண்டை பெருசாகும்.",
+   "voice_tg": "Idam chinnadhu dhaan. Ego vandhaa, sandai perusaagum.",
+   "echo": "PARKING · THE DIRECTOR'S OWN FIGHT",
+   "question": [
+    {
+     "text": "SMALL SPACE",
+     "size": 130
+    },
+    {
+     "text": "BIG EGO",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: A NEW DETAIL · 8:30 AM",
+   "tail": 0.15,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_mass_villain",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_mass_villain",
+    "from": 34,
+    "mood": "the payoff: three National Awards"
+   },
+   {
+    "screen": 5,
+    "track": "own_mass_villain",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); a tension track for a fight between two egos."
+ },
+ "worth_it": {
+  "learn": "Parking's story came from the director's own neighbour guarding a parking spot, and that small fight won three National Awards.",
+  "stop": "A loved film's story, from the director's own street.",
+  "why_now": "Evergreen; a film people still talk about, released 1 Dec 2023.",
+  "send_to": "The neighbour or flatmate you have fought with over a parking spot.",
+  "best_angle": "Yes: the real neighbour is the surprise, the tenant-against-owner table is the screen worth keeping, and every viewer has a spot they fought over."
+ },
+ "package": {
+  "caption": [
+   "Parking (2023) began in director Ramkumar Balakrishnan's own life: a neighbour offered to look after his car, then told him never to move it, so nobody else could take the spot.",
+   "In the film, tenant Eshwar (Harish Kalyan) and house owner Ilamparuthi (M.S. Bhaskar) fight over one parking spot.",
+   "It won three National Awards: Best Tamil Film, Best Screenplay and Best Supporting Actor for M.S. Bhaskar.",
+   "Sources: Film Companion (Ramkumar's interview), DT Next, Scroll.",
+   "The space is small. Ego makes the fight big."
+  ],
+  "hashtags": [
+   "#Parking",
+   "#HarishKalyan",
+   "#MSBhaskar",
+   "#NationalAwards",
+   "#TamilCinema"
+  ],
+  "cover": "PARKING: THE DIRECTOR'S OWN FIGHT",
+  "slot": "any",
+  "first_comment": "Ramkumar says his team looked at about 150 to 180 houses before they found the one with the outdoor stairs."
+ },
+ "slot_reason": "Bank reel: an evergreen story about a loved film; takes the next open slot, best in the evening when people are home.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "One parking spot at a gate, locked by a neighbour, counts up to three National Awards.",
+  "question": {
+   "screen": 1,
+   "text": "The neighbour who would not let the car move: what did that spot become?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 3.0
+  },
+  "next": "A NEW DETAIL · 8:30 AM",
+  "comment_q": "What small spot have you fought over at home or at work?",
+  "loop": true,
+  "labels": {
+   "topic_type": "true_story",
+   "hook_style": "real_person",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "one_locked_spot"
+  },
+  "value": {
+   "context": "Parking grew from the director's own neighbour, who guarded one parking spot; the film turned that small fight into three National Awards.",
+   "connect": "The same fight happens over a bus window seat, an office chair or the TV remote at home: the space is small, the ego is not.",
+   "proof": "Ramkumar's own neighbour story (Film Companion); three National Awards (DT Next).",
+   "lesson": "The space is small; ego makes the fight big."
+  }
+ },
+ "value": {
+  "context": "Parking 2023, from the director's own street",
+  "lesson": "The space is small; ego makes the fight big.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the neighbour, the two men, the viewer's own spot, then the payoff (three National Awards), one lesson; about 38 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 4,
+  "original": 8,
+  "total_100": 70
+ }
+}
