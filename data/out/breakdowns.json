@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14 18:11",
+ "made": "2026-12-15 18:11",
  "weights": {
   "hook": 35,
   "retention": 40,
@@ -7,15 +7,190 @@
  },
  "reels": [
   {
-   "reel_id": "2026-12-14-breakdown-mannan-one-story-six-languages",
-   "posted": "2026-12-14T18:01",
-   "views": 163,
+   "reel_id": "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+   "posted": "2026-12-15T18:01",
+   "views": 160,
    "reach": 132,
-   "seconds": 30.4,
-   "share": 0.371,
-   "skip": 0.496,
+   "seconds": 33.4,
+   "share": 0.226,
+   "skip": 0.566,
    "shares_k": 0.0,
    "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.314,
+   "v3": true,
+   "number": null,
+   "hook": "THIRUCHITRAMBALAM: AN AWARD, NO DRAMA",
+   "labels": {
+    "topic_type": "hidden_detail",
+    "hook_style": "contrast",
+    "story_shape": "value_layer",
+    "ending_type": "relatable",
+    "visual_idea": "trophy_question_string",
+    "design": "spotlight",
+    "music_track": "own_classic_romance",
+    "music_family": "classic_strings",
+    "length": "mid",
+    "slot": "18:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 43,
+    "retention": 29,
+    "payoff": 0
+   },
+   "score": 27
+  },
+  {
+   "reel_id": "2026-12-15-breakdown-theeran-one-fingerprint",
+   "posted": "2026-12-15T15:30",
+   "views": 129,
+   "reach": 111,
+   "seconds": 34.3,
+   "share": 0.199,
+   "skip": 0.682,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.305,
+   "v3": true,
+   "number": null,
+   "hook": "THEERAN: ONE FINGERPRINT",
+   "labels": {
+    "topic_type": "real story",
+    "hook_style": "real_person",
+    "story_shape": "value_layer",
+    "ending_type": "life_lesson",
+    "visual_idea": "lock_to_key_fingerprint",
+    "design": "forest",
+    "music_track": "own_folk_gang",
+    "music_family": "folk_noir",
+    "length": "mid",
+    "slot": "15:00"
+   },
+   "test": "real-case story told for a workday lesson (topic type real story has scored low; this tests the value layer on it)",
+   "parts": {
+    "hook": 32,
+    "retention": 19,
+    "payoff": 0
+   },
+   "score": 19
+  },
+  {
+   "reel_id": "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+   "posted": "2026-12-15T12:31",
+   "views": 480,
+   "reach": 431,
+   "seconds": 34.1,
+   "share": 0.222,
+   "skip": 0.501,
+   "shares_k": 2.3,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.303,
+   "v3": true,
+   "number": null,
+   "hook": "KABALI: THE BOOK IN HIS HAND",
+   "labels": {
+    "topic_type": "hidden_detail",
+    "hook_style": "contrast",
+    "story_shape": "value_layer",
+    "ending_type": "life_lesson",
+    "visual_idea": "book_staircase",
+    "design": "paper",
+    "music_track": "own_folk_revenge",
+    "music_family": "folk_noir",
+    "length": "mid",
+    "slot": "12:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 50,
+    "retention": 27,
+    "payoff": 1
+   },
+   "score": 29
+  },
+  {
+   "reel_id": "2026-12-15-breakdown-velaikkaran-no-more-ads",
+   "posted": "2026-12-15T11:02",
+   "views": 1250,
+   "reach": 1102,
+   "seconds": 32.0,
+   "share": 0.312,
+   "skip": 0.396,
+   "shares_k": 24.5,
+   "saves_k": 3.6,
+   "follows_k": 0.0,
+   "predicted": 0.338,
+   "v3": true,
+   "number": null,
+   "hook": "VELAIKKARAN: THE ADS HE GAVE UP",
+   "labels": {
+    "topic_type": "hidden_detail",
+    "hook_style": "contrast",
+    "story_shape": "value_layer",
+    "ending_type": "life_lesson",
+    "visual_idea": "ad_packet_flip",
+    "design": "royal",
+    "music_track": "own_grand_pulse",
+    "music_family": "grand_orchestral",
+    "length": "mid",
+    "slot": "11:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 60,
+    "retention": 62,
+    "payoff": 16
+   },
+   "score": 50
+  },
+  {
+   "reel_id": "2026-12-15-breakdown-vip-twenty-fifth-film",
+   "posted": "2026-12-15T08:31",
+   "views": 136,
+   "reach": 112,
+   "seconds": 35.5,
+   "share": 0.178,
+   "skip": 0.561,
+   "shares_k": 0.0,
+   "saves_k": 0.0,
+   "follows_k": 0.0,
+   "predicted": 0.328,
+   "v3": true,
+   "number": null,
+   "hook": "VIP: 4 YEARS, NO JOB",
+   "labels": {
+    "topic_type": "hidden_detail",
+    "hook_style": "contrast",
+    "story_shape": "value_layer",
+    "ending_type": "life_lesson",
+    "visual_idea": "jobless_counter_lift",
+    "design": "blueprint",
+    "music_track": "own_epic_short",
+    "music_family": "epic_hybrid",
+    "length": "mid",
+    "slot": "08:00"
+   },
+   "test": null,
+   "parts": {
+    "hook": 44,
+    "retention": 11,
+    "payoff": 0
+   },
+   "score": 20
+  },
+  {
+   "reel_id": "2026-12-14-breakdown-mannan-one-story-six-languages",
+   "posted": "2026-12-14T18:01",
+   "views": 463,
+   "reach": 374,
+   "seconds": 30.4,
+   "share": 0.389,
+   "skip": 0.426,
+   "shares_k": 0.0,
+   "saves_k": 2.7,
    "follows_k": 0.0,
    "predicted": 0.37,
    "v3": true,
@@ -35,22 +210,22 @@
    },
    "test": null,
    "parts": {
-    "hook": 50,
-    "retention": 81,
-    "payoff": 0
+    "hook": 57,
+    "retention": 91,
+    "payoff": 2
    },
-   "score": 50
+   "score": 57
   },
   {
    "reel_id": "2026-12-14-breakdown-madrasapattinam-built-from-memory",
    "posted": "2026-12-14T15:32",
-   "views": 157,
-   "reach": 131,
+   "views": 205,
+   "reach": 170,
    "seconds": 34.6,
-   "share": 0.276,
-   "skip": 0.568,
+   "share": 0.312,
+   "skip": 0.556,
    "shares_k": 0.0,
-   "saves_k": 7.6,
+   "saves_k": 5.9,
    "follows_k": 0.0,
    "predicted": 0.385,
    "v3": true,
@@ -70,22 +245,22 @@
    },
    "test": null,
    "parts": {
-    "hook": 43,
-    "retention": 48,
-    "payoff": 4
+    "hook": 44,
+    "retention": 62,
+    "payoff": 3
    },
-   "score": 35
+   "score": 41
   },
   {
    "reel_id": "2026-12-14-breakdown-navoria-three-letters",
    "posted": "2026-12-14T08:31",
-   "views": 183,
-   "reach": 155,
+   "views": 187,
+   "reach": 157,
    "seconds": 32.8,
-   "share": 0.286,
-   "skip": 0.433,
+   "share": 0.292,
+   "skip": 0.434,
    "shares_k": 0.0,
-   "saves_k": 0.0,
+   "saves_k": 6.4,
    "follows_k": 0.0,
    "predicted": 0.346,
    "v3": true,
@@ -106,19 +281,19 @@
    "test": "topic type hidden_detail (change #44): one small detail inside a film's teaser, decoded at the end",
    "parts": {
     "hook": 57,
-    "retention": 51,
-    "payoff": 0
+    "retention": 54,
+    "payoff": 4
    },
-   "score": 40
+   "score": 43
   },
   {
    "reel_id": "2026-12-13-breakdown-raawadi-engineer-to-hero",
    "posted": "2026-12-13T18:01",
-   "views": 295,
-   "reach": 240,
+   "views": 298,
+   "reach": 242,
    "seconds": 17.9,
-   "share": 0.331,
-   "skip": 0.474,
+   "share": 0.329,
+   "skip": 0.477,
    "shares_k": 0.0,
    "saves_k": 0.0,
    "follows_k": 1.2,
@@ -140,8 +315,8 @@
    },
    "test": null,
    "parts": {
-    "hook": 53,
-    "retention": 67,
+    "hook": 52,
+    "retention": 68,
     "payoff": 1
    },
    "score": 46
@@ -149,8 +324,8 @@
   {
    "reel_id": "2026-12-13-breakdown-thagappan-seventeen-year-wait",
    "posted": "2026-12-13T15:31",
-   "views": 1324,
-   "reach": 1042,
+   "views": 1333,
+   "reach": 1045,
    "seconds": 19.2,
    "share": 0.361,
    "skip": 0.546,
@@ -176,19 +351,19 @@
    "test": null,
    "parts": {
     "hook": 45,
-    "retention": 77,
+    "retention": 80,
     "payoff": 2
    },
-   "score": 47
+   "score": 48
   },
   {
    "reel_id": "2026-12-13-breakdown-john-doe-voice-held-back",
    "posted": "2026-12-13T11:01",
-   "views": 180,
-   "reach": 148,
+   "views": 191,
+   "reach": 154,
    "seconds": 18.8,
-   "share": 0.348,
-   "skip": 0.516,
+   "share": 0.349,
+   "skip": 0.53,
    "shares_k": 0.0,
    "saves_k": 0.0,
    "follows_k": 1.2,
@@ -210,20 +385,20 @@
    },
    "test": null,
    "parts": {
-    "hook": 48,
-    "retention": 73,
+    "hook": 47,
+    "retention": 76,
     "payoff": 1
    },
-   "score": 46
+   "score": 47
   },
   {
    "reel_id": "2026-12-13-breakdown-arikomban-rice-tusker",
    "posted": "2026-12-13T08:31",
-   "views": 239,
-   "reach": 207,
+   "views": 240,
+   "reach": 208,
    "seconds": 26.4,
    "share": 0.209,
-   "skip": 0.546,
+   "skip": 0.544,
    "shares_k": 0.0,
    "saves_k": 0.0,
    "follows_k": 1.2,
@@ -245,8 +420,8 @@
    },
    "test": "hook style 'hidden_detail' (untried, brief: Try next)",
    "parts": {
-    "hook": 45,
-    "retention": 24,
+    "hook": 46,
+    "retention": 23,
     "payoff": 1
    },
    "score": 26
@@ -281,7 +456,7 @@
    "test": null,
    "parts": {
     "hook": 46,
-    "retention": 35,
+    "retention": 34,
     "payoff": 0
    },
    "score": 30
@@ -289,11 +464,11 @@
   {
    "reel_id": "2026-12-12-breakdown-love-bite-zombies-return",
    "posted": "2026-12-12T15:31",
-   "views": 1306,
-   "reach": 1036,
+   "views": 1312,
+   "reach": 1041,
    "seconds": 17.6,
-   "share": 0.485,
-   "skip": 0.503,
+   "share": 0.483,
+   "skip": 0.505,
    "shares_k": 0.0,
    "saves_k": 0.0,
    "follows_k": 0.4,
@@ -324,11 +499,11 @@
   {
    "reel_id": "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer",
    "posted": "2026-12-12T14:04",
-   "views": 1387,
-   "reach": 1065,
+   "views": 1390,
+   "reach": 1066,
    "seconds": 17.7,
    "share": 0.438,
-   "skip": 0.485,
+   "skip": 0.484,
    "shares_k": 7.5,
    "saves_k": 2.8,
    "follows_k": 0.4,
@@ -382,14 +557,14 @@
    "parts": {
     "hook": 51,
     "retention": 100,
-    "payoff": 0
+    "payoff": 1
    },
    "score": 58
   },
   {
    "reel_id": "2026-12-11-breakdown-chandramukhi-rajini-promise",
    "posted": "2026-12-11T18:01",
-   "views": 1396,
+   "views": 1397,
    "reach": 1049,
    "seconds": 26.6,
    "share": 0.378,
@@ -416,10 +591,10 @@
    "test": null,
    "parts": {
     "hook": 51,
-    "retention": 83,
+    "retention": 87,
     "payoff": 7
    },
-   "score": 53
+   "score": 54
   },
   {
    "reel_id": "2026-12-11-breakdown-moonwalk-rahman-acts",
@@ -459,10 +634,10 @@
   {
    "reel_id": "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
    "posted": "2026-12-11T11:01",
-   "views": 697,
+   "views": 698,
    "reach": 553,
    "seconds": 23.5,
-   "share": 0.287,
+   "share": 0.286,
    "skip": 0.515,
    "shares_k": 0.0,
    "saves_k": 1.8,
@@ -482,18 +657,18 @@
    "parts": {
     "hook": 48,
     "retention": 52,
-    "payoff": 1
+    "payoff": 2
    },
    "score": 38
   },
   {
    "reel_id": "2026-12-11-breakdown-mr-bhaarath-rajini-title",
    "posted": "2026-12-11T08:31",
-   "views": 1425,
-   "reach": 1068,
+   "views": 1428,
+   "reach": 1071,
    "seconds": 20.4,
    "share": 0.438,
-   "skip": 0.443,
+   "skip": 0.444,
    "shares_k": 0.0,
    "saves_k": 0.9,
    "follows_k": 0.9,
@@ -524,11 +699,11 @@
   {
    "reel_id": "2026-12-10-breakdown-train-never-a-train",
    "posted": "2026-12-10T18:01",
-   "views": 1388,
-   "reach": 1078,
+   "views": 1393,
+   "reach": 1081,
    "seconds": 12.6,
    "share": 0.436,
-   "skip": 0.569,
+   "skip": 0.568,
    "shares_k": 0.9,
    "saves_k": 1.9,
    "follows_k": 0.9,
@@ -587,9 +762,9 @@
    "parts": {
     "hook": 43,
     "retention": 100,
-    "payoff": 1
+    "payoff": 2
    },
-   "score": 55
+   "score": 56
   },
   {
    "reel_id": "2026-12-10-breakdown-mandela-tv-to-national-award",
@@ -621,10 +796,10 @@
    "test": null,
    "parts": {
     "hook": 57,
-    "retention": 79,
-    "payoff": 0
+    "retention": 82,
+    "payoff": 1
    },
-   "score": 52
+   "score": 53
   },
   {
    "reel_id": "2026-12-09-breakdown-vada-chennai-dhanush-was-rajan",
@@ -652,7 +827,7 @@
    "parts": {
     "hook": 57,
     "retention": 100,
-    "payoff": 1
+    "payoff": 2
    },
    "score": 60
   },
@@ -681,10 +856,10 @@
    "test": null,
    "parts": {
     "hook": 49,
-    "retention": 93,
+    "retention": 97,
     "payoff": 6
    },
-   "score": 56
+   "score": 57
   },
   {
    "reel_id": "2026-12-08-breakdown-muthu-found-in-singapore",
@@ -711,7 +886,7 @@
    "test": null,
    "parts": {
     "hook": 57,
-    "retention": 64,
+    "retention": 66,
     "payoff": 8
    },
    "score": 48
@@ -771,10 +946,10 @@
    "test": null,
    "parts": {
     "hook": 52,
-    "retention": 95,
+    "retention": 99,
     "payoff": 3
    },
-   "score": 57
+   "score": 59
   },
   {
    "reel_id": "2026-12-07-breakdown-demonte-colony-the-street-is-real",
@@ -801,15 +976,15 @@
    "test": null,
    "parts": {
     "hook": 43,
-    "retention": 34,
+    "retention": 33,
     "payoff": 0
    },
-   "score": 29
+   "score": 28
   },
   {
    "reel_id": "2026-12-03-breakdown-lubber-pandhu-village-rivals",
    "posted": "2026-12-07T11:02",
-   "views": 1273,
+   "views": 1277,
    "reach": 1071,
    "seconds": 35.3,
    "share": 0.27,
@@ -832,18 +1007,18 @@
    "parts": {
     "hook": 56,
     "retention": 46,
-    "payoff": 0
+    "payoff": 1
    },
    "score": 38
   },
   {
    "reel_id": "2026-12-02-breakdown-nayakan-real-don",
    "posted": "2026-12-07T08:31",
-   "views": 1596,
+   "views": 1597,
    "reach": 1318,
    "seconds": 50.5,
    "share": 0.263,
-   "skip": 0.45,
+   "skip": 0.449,
    "shares_k": 0.0,
    "saves_k": 0.8,
    "follows_k": 0.0,
@@ -891,10 +1066,10 @@
    "test": null,
    "parts": {
     "hook": 60,
-    "retention": 53,
+    "retention": 54,
     "payoff": 0
    },
-   "score": 42
+   "score": 43
   },
   {
    "reel_id": "2026-12-05-breakdown-visaranai-the-lockup-was-real",
@@ -921,19 +1096,19 @@
    "test": null,
    "parts": {
     "hook": 41,
-    "retention": 28,
+    "retention": 26,
     "payoff": 0
    },
-   "score": 26
+   "score": 25
   },
   {
    "reel_id": "2026-12-02-breakdown-asuran-novel-first",
    "posted": "2026-12-05T18:01",
-   "views": 1355,
-   "reach": 1078,
+   "views": 1356,
+   "reach": 1079,
    "seconds": 29.8,
-   "share": 0.313,
-   "skip": 0.546,
+   "share": 0.312,
+   "skip": 0.547,
    "shares_k": 1.9,
    "saves_k": 2.8,
    "follows_k": 0.0,
@@ -951,8 +1126,8 @@
    "test": null,
    "parts": {
     "hook": 45,
-    "retention": 61,
-    "payoff": 2
+    "retention": 62,
+    "payoff": 3
    },
    "score": 41
   },
@@ -981,18 +1156,18 @@
    "test": null,
    "parts": {
     "hook": 48,
-    "retention": 30,
-    "payoff": 3
+    "retention": 28,
+    "payoff": 4
    },
-   "score": 30
+   "score": 29
   },
   {
    "reel_id": "2026-12-04-breakdown-madras-the-wall",
    "posted": "2026-12-04T20:00",
-   "views": 1237,
-   "reach": 1026,
+   "views": 1238,
+   "reach": 1028,
    "seconds": 32.9,
-   "share": 0.268,
+   "share": 0.267,
    "skip": 0.458,
    "shares_k": 3.9,
    "saves_k": 4.9,
@@ -1041,10 +1216,10 @@
    "test": null,
    "parts": {
     "hook": 44,
-    "retention": 58,
+    "retention": 59,
     "payoff": 2
    },
-   "score": 39
+   "score": 40
   },
   {
    "reel_id": "2026-11-25-breakdown-whiplash-short-first",
@@ -1071,10 +1246,10 @@
    "test": null,
    "parts": {
     "hook": 40,
-    "retention": 19,
-    "payoff": 13
+    "retention": 16,
+    "payoff": 14
    },
-   "score": 25
+   "score": 24
   },
   {
    "reel_id": "2026-12-02-breakdown-sarpatta-real-clans",
@@ -1101,10 +1276,10 @@
    "test": null,
    "parts": {
     "hook": 33,
-    "retention": 5,
-    "payoff": 45
+    "retention": 1,
+    "payoff": 48
    },
-   "score": 25
+   "score": 24
   },
   {
    "reel_id": "2026-12-01-breakdown-super-deluxe-four-writers",
@@ -1131,160 +1306,10 @@
    "test": null,
    "parts": {
     "hook": 45,
-    "retention": 54,
-    "payoff": 51
+    "retention": 55,
+    "payoff": 54
    },
-   "score": 50
-  },
-  {
-   "reel_id": "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
-   "posted": "2026-12-01T14:50",
-   "views": 1991,
-   "reach": 1595,
-   "seconds": 47.9,
-   "share": 0.321,
-   "skip": 0.47,
-   "shares_k": 8.2,
-   "saves_k": 5.0,
-   "follows_k": 183.1,
-   "predicted": 0.219,
-   "v3": false,
-   "number": null,
-   "hook": "AARANYA KAANDAM · REFUSED, THEN AWARDED",
-   "labels": {
-    "topic_type": "making",
-    "design": "forest",
-    "music_track": "the_story",
-    "length": "long",
-    "slot": "14:00"
-   },
-   "test": null,
-   "parts": {
-    "hook": 53,
-    "retention": 64,
-    "payoff": 100
-   },
-   "score": 69
-  },
-  {
-   "reel_id": "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
-   "posted": "2026-11-30T21:31",
-   "views": 389,
-   "reach": 313,
-   "seconds": 52.3,
-   "share": 0.22,
-   "skip": 0.506,
-   "shares_k": 6.4,
-   "saves_k": 0.0,
-   "follows_k": null,
-   "predicted": 0.148,
-   "v3": false,
-   "number": null,
-   "hook": "PARIYERUM PERUMAL · KARUPPI WAS REAL",
-   "labels": {
-    "topic_type": "true_story",
-    "design": "paper",
-    "music_track": "lone_wolf",
-    "length": "long",
-    "slot": "21:00"
-   },
-   "test": null,
-   "parts": {
-    "hook": 49,
-    "retention": 28,
-    "payoff": 3
-   },
-   "score": 29
-  },
-  {
-   "reel_id": "2026-11-29-breakdown-taxi-driver-unwritten-line",
-   "posted": "2026-11-30T08:31",
-   "views": 369,
-   "reach": 303,
-   "seconds": 46.6,
-   "share": 0.217,
-   "skip": 0.608,
-   "shares_k": 0.0,
-   "saves_k": 13.2,
-   "follows_k": null,
-   "predicted": 0.208,
-   "v3": false,
-   "number": null,
-   "hook": "TAXI DRIVER · THE LINE NOBODY WROTE",
-   "labels": {
-    "topic_type": "making",
-    "design": "neon",
-    "music_track": "the_story",
-    "length": "long",
-    "slot": "08:00"
-   },
-   "test": null,
-   "parts": {
-    "hook": 39,
-    "retention": 27,
-    "payoff": 7
-   },
-   "score": 26
-  },
-  {
-   "reel_id": "2026-11-28-breakdown-memento-road-trip",
-   "posted": "2026-11-29T21:31",
-   "views": 32,
-   "reach": 29,
-   "seconds": 49.1,
-   "share": 0.11,
-   "skip": 0.655,
-   "shares_k": 0.0,
-   "saves_k": 34.5,
-   "follows_k": null,
-   "predicted": 0.209,
-   "v3": false,
-   "number": null,
-   "hook": "MEMENTO · BORN ON A ROAD TRIP",
-   "labels": {
-    "topic_type": "making",
-    "design": "noir",
-    "music_track": "the_story",
-    "length": "long",
-    "slot": "21:00"
-   },
-   "test": null,
-   "parts": {
-    "hook": 34,
-    "retention": 0,
-    "payoff": 18
-   },
-   "score": 16
-  },
-  {
-   "reel_id": "2026-11-27-breakdown-parasite-house-set",
-   "posted": "2026-11-29T20:01",
-   "views": 26,
-   "reach": 26,
-   "seconds": 51.0,
-   "share": 0.168,
-   "skip": 0.56,
-   "shares_k": 0.0,
-   "saves_k": 0.0,
-   "follows_k": null,
-   "predicted": 0.187,
-   "v3": false,
-   "number": null,
-   "hook": "PARASITE · THE HOUSE THAT WASN'T",
-   "labels": {
-    "topic_type": "making",
-    "design": "blueprint",
-    "music_track": "the_story",
-    "length": "long",
-    "slot": "20:00"
-   },
-   "test": null,
-   "parts": {
-    "hook": 44,
-    "retention": 10,
-    "payoff": 0
-   },
-   "score": 19
+   "score": 51
   }
  ],
  "compare": {
@@ -1293,11 +1318,11 @@
     "value": "casting",
     "n": 1,
     "share": 0.438,
-    "skip": 0.485,
+    "skip": 0.484,
     "shares_k": 7.5,
     "saves_k": 2.8,
     "follows_k": 0.4,
-    "views": 1387,
+    "views": 1390,
     "score": 60,
     "reels": [
      "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer"
@@ -1318,6 +1343,21 @@
     ]
    },
    {
+    "value": "trending_again",
+    "n": 2,
+    "share": 0.45,
+    "skip": 0.456,
+    "shares_k": 0.0,
+    "saves_k": 1.35,
+    "follows_k": 0.45,
+    "views": 330.5,
+    "score": 57.5,
+    "reels": [
+     "2026-12-14-breakdown-mannan-one-story-six-languages",
+     "2026-12-11-breakdown-dhruva-natchathiram-since-2017"
+    ]
+   },
+   {
     "value": "hidden_source",
     "n": 1,
     "share": 0.405,
@@ -1326,24 +1366,9 @@
     "saves_k": 5.5,
     "follows_k": 0.0,
     "views": 733,
-    "score": 56,
+    "score": 57,
     "reels": [
      "2026-12-09-breakdown-thalapathi-rajini-was-karna"
-    ]
-   },
-   {
-    "value": "trending_again",
-    "n": 2,
-    "share": 0.441,
-    "skip": 0.491,
-    "shares_k": 0.0,
-    "saves_k": 0.0,
-    "follows_k": 0.45,
-    "views": 180.5,
-    "score": 54,
-    "reels": [
-     "2026-12-14-breakdown-mannan-one-story-six-languages",
-     "2026-12-11-breakdown-dhruva-natchathiram-since-2017"
     ]
    },
    {
@@ -1355,7 +1380,7 @@
     "saves_k": 0.0,
     "follows_k": 0.9,
     "views": 1372,
-    "score": 52,
+    "score": 53,
     "reels": [
      "2026-12-10-breakdown-mandela-tv-to-national-award"
     ]
@@ -1364,15 +1389,30 @@
     "value": "ott_drop",
     "n": 2,
     "share": 0.472,
-    "skip": 0.542,
+    "skip": 0.549,
     "shares_k": 0.0,
     "saves_k": 0.95,
     "follows_k": 1.05,
-    "views": 767.5,
-    "score": 50.5,
+    "views": 773,
+    "score": 51.5,
     "reels": [
      "2026-12-13-breakdown-john-doe-voice-held-back",
      "2026-12-10-breakdown-scene-three-debuts"
+    ]
+   },
+   {
+    "value": "birthday",
+    "n": 2,
+    "share": 0.345,
+    "skip": 0.524,
+    "shares_k": 4.75,
+    "saves_k": 3.9,
+    "follows_k": 0.45,
+    "views": 801,
+    "score": 47.5,
+    "reels": [
+     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
+     "2026-12-11-breakdown-chandramukhi-rajini-promise"
     ]
    },
    {
@@ -1383,7 +1423,7 @@
     "shares_k": 0.3,
     "saves_k": 0.933,
     "follows_k": 1.0,
-    "views": 1017.333,
+    "views": 1020.333,
     "score": 47.333,
     "reels": [
      "2026-12-13-breakdown-arikomban-rice-tusker",
@@ -1394,13 +1434,13 @@
    {
     "value": "new_trailer",
     "n": 3,
-    "share": 0.377,
+    "share": 0.376,
     "skip": 0.573,
     "shares_k": 0.333,
     "saves_k": 1.233,
     "follows_k": 0.833,
-    "views": 1027.333,
-    "score": 45.667,
+    "views": 1032.333,
+    "score": 46,
     "reels": [
      "2026-12-13-breakdown-thagappan-seventeen-year-wait",
      "2026-12-12-breakdown-love-bite-zombies-return",
@@ -1415,8 +1455,8 @@
     "shares_k": 10.75,
     "saves_k": 2.275,
     "follows_k": 777.137,
-    "views": 549.875,
-    "score": 45.125,
+    "views": 550,
+    "score": 45.5,
     "reels": [
      "2026-12-08-breakdown-muthu-found-in-singapore",
      "2026-12-07-breakdown-baashha-the-dropped-scene",
@@ -1426,45 +1466,15 @@
     ]
    },
    {
-    "value": "birthday",
-    "n": 2,
-    "share": 0.327,
-    "skip": 0.529,
-    "shares_k": 4.75,
-    "saves_k": 4.75,
-    "follows_k": 0.45,
-    "views": 776.5,
-    "score": 44,
-    "reels": [
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-11-breakdown-chandramukhi-rajini-promise"
-    ]
-   },
-   {
-    "value": "hidden_detail",
-    "n": 2,
-    "share": 0.308,
-    "skip": 0.454,
-    "shares_k": 0.0,
-    "saves_k": 0.0,
-    "follows_k": 0.6,
-    "views": 239,
-    "score": 43,
-    "reels": [
-     "2026-12-14-breakdown-navoria-three-letters",
-     "2026-12-13-breakdown-raawadi-engineer-to-hero"
-    ]
-   },
-   {
     "value": "true_story",
     "n": 6,
     "share": 0.22,
     "skip": 0.546,
     "shares_k": 4.0,
     "saves_k": 10.883,
-    "follows_k": 742.54,
-    "views": 551.667,
-    "score": 40.5,
+    "follows_k": 742.52,
+    "views": 551.833,
+    "score": 40.667,
     "reels": [
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
      "2026-12-08-breakdown-nkpk-it-really-happened",
@@ -1477,12 +1487,12 @@
     "value": "cinematography_camera",
     "n": 2,
     "share": 0.169,
-    "skip": 0.647,
+    "skip": 0.648,
     "shares_k": 5.9,
     "saves_k": 5.9,
     "follows_k": 831.1,
-    "views": 750.5,
-    "score": 39.5,
+    "views": 751,
+    "score": 39,
     "reels": [
      "2026-11-22-breakdown-viduthalai-long-take",
      "2026-11-20-breakdown-joker-stairs"
@@ -1491,12 +1501,12 @@
    {
     "value": "festival_journey",
     "n": 1,
-    "share": 0.287,
+    "share": 0.286,
     "skip": 0.515,
     "shares_k": 0.0,
     "saves_k": 1.8,
     "follows_k": 0.9,
-    "views": 697,
+    "views": 698,
     "score": 38,
     "reels": [
      "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards"
@@ -1510,7 +1520,7 @@
     "shares_k": 0.0,
     "saves_k": 0.9,
     "follows_k": 0.0,
-    "views": 1273,
+    "views": 1277,
     "score": 38,
     "reels": [
      "2026-12-03-breakdown-lubber-pandhu-village-rivals"
@@ -1524,10 +1534,28 @@
     "shares_k": 0.8,
     "saves_k": 14.9,
     "follows_k": 2.2,
-    "views": 1382,
+    "views": 1383,
     "score": 36,
     "reels": [
      "2026-11-17-breakdown-karnan"
+    ]
+   },
+   {
+    "value": "hidden_detail",
+    "n": 6,
+    "share": 0.26,
+    "skip": 0.489,
+    "shares_k": 4.467,
+    "saves_k": 1.667,
+    "follows_k": 0.2,
+    "views": 418.5,
+    "score": 35.833,
+    "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-14-breakdown-navoria-three-letters"
     ]
    },
    {
@@ -1535,10 +1563,10 @@
     "n": 6,
     "share": 0.209,
     "skip": 0.568,
-    "shares_k": 5.567,
+    "shares_k": 5.55,
     "saves_k": 15.217,
-    "follows_k": 113.033,
-    "views": 463.667,
+    "follows_k": 112.733,
+    "views": 464.167,
     "score": 35.333,
     "reels": [
      "2026-11-25-breakdown-whiplash-short-first",
@@ -1552,11 +1580,11 @@
     "value": "sound_music",
     "n": 1,
     "share": 0.209,
-    "skip": 0.555,
+    "skip": 0.554,
     "shares_k": 0.0,
     "saves_k": 3.9,
     "follows_k": 40.9,
-    "views": 1688,
+    "views": 1689,
     "score": 31,
     "reels": [
      "2026-11-20-breakdown-maaveeran-voice"
@@ -1571,7 +1599,7 @@
     "saves_k": 0.0,
     "follows_k": 0.0,
     "views": 177,
-    "score": 30,
+    "score": 29,
     "reels": [
      "2026-12-04-breakdown-thupparivaalan-chennai-sherlock"
     ]
@@ -1584,8 +1612,8 @@
     "shares_k": 0.975,
     "saves_k": 1.225,
     "follows_k": 21.15,
-    "views": 449.25,
-    "score": 29.5,
+    "views": 449.5,
+    "score": 28.75,
     "reels": [
      "2026-12-07-breakdown-demonte-colony-the-street-is-real",
      "2026-12-05-breakdown-visaranai-the-lockup-was-real",
@@ -1598,10 +1626,10 @@
     "n": 15,
     "share": 0.179,
     "skip": 0.643,
-    "shares_k": 3.907,
+    "shares_k": 3.933,
     "saves_k": 6.553,
     "follows_k": 42.721,
-    "views": 804.933,
+    "views": 805.467,
     "score": 26.867,
     "reels": [
      "2026-12-02-breakdown-asuran-novel-first",
@@ -1610,19 +1638,33 @@
      "2026-11-15-breakdown-virumaandi",
      "2026-11-21-breakdown-amaran-indhu-voice"
     ]
+   },
+   {
+    "value": "real story",
+    "n": 1,
+    "share": 0.199,
+    "skip": 0.682,
+    "shares_k": 0.0,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 129,
+    "score": 19,
+    "reels": [
+     "2026-12-15-breakdown-theeran-one-fingerprint"
+    ]
    }
   ],
   "hook_style": [
    {
     "value": "number",
     "n": 3,
-    "share": 0.42,
-    "skip": 0.491,
+    "share": 0.426,
+    "skip": 0.468,
     "shares_k": 3.167,
-    "saves_k": 0.633,
+    "saves_k": 1.533,
     "follows_k": 0.6,
-    "views": 585.667,
-    "score": 53.667,
+    "views": 686,
+    "score": 56.333,
     "reels": [
      "2026-12-14-breakdown-mannan-one-story-six-languages",
      "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
@@ -1630,47 +1672,14 @@
     ]
    },
    {
-    "value": "real_person",
-    "n": 2,
-    "share": 0.478,
-    "skip": 0.557,
-    "shares_k": 0.5,
-    "saves_k": 1.45,
-    "follows_k": 1.05,
-    "views": 1339.5,
-    "score": 51,
-    "reels": [
-     "2026-12-13-breakdown-thagappan-seventeen-year-wait",
-     "2026-12-10-breakdown-scene-three-debuts"
-    ]
-   },
-   {
-    "value": "contrast",
-    "n": 5,
-    "share": 0.379,
-    "skip": 0.483,
-    "shares_k": 0.0,
-    "saves_k": 1.7,
-    "follows_k": 0.68,
-    "views": 911,
-    "score": 50.2,
-    "reels": [
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-13-breakdown-raawadi-engineer-to-hero",
-     "2026-12-12-breakdown-love-bite-zombies-return",
-     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
-     "2026-12-10-breakdown-mandela-tv-to-national-award"
-    ]
-   },
-   {
     "value": "myth_bust",
     "n": 2,
     "share": 0.337,
-    "skip": 0.555,
+    "skip": 0.554,
     "shares_k": 0.45,
     "saves_k": 0.95,
     "follows_k": 0.65,
-    "views": 919,
+    "views": 921.5,
     "score": 43,
     "reels": [
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
@@ -1678,15 +1687,49 @@
     ]
    },
    {
+    "value": "contrast",
+    "n": 9,
+    "share": 0.318,
+    "skip": 0.493,
+    "shares_k": 2.978,
+    "saves_k": 1.156,
+    "follows_k": 0.378,
+    "views": 737.889,
+    "score": 42.667,
+    "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-14-breakdown-madrasapattinam-built-from-memory"
+    ]
+   },
+   {
+    "value": "real_person",
+    "n": 3,
+    "share": 0.385,
+    "skip": 0.599,
+    "shares_k": 0.333,
+    "saves_k": 0.967,
+    "follows_k": 0.7,
+    "views": 939,
+    "score": 41,
+    "reels": [
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-13-breakdown-thagappan-seventeen-year-wait",
+     "2026-12-10-breakdown-scene-three-debuts"
+    ]
+   },
+   {
     "value": "shock_claim",
     "n": 2,
-    "share": 0.316,
-    "skip": 0.593,
+    "share": 0.317,
+    "skip": 0.6,
     "shares_k": 0.0,
     "saves_k": 1.35,
     "follows_k": 1.05,
-    "views": 316,
-    "score": 39,
+    "views": 321.5,
+    "score": 39.5,
     "reels": [
      "2026-12-13-breakdown-john-doe-voice-held-back",
      "2026-12-11-breakdown-moonwalk-rahman-acts"
@@ -1695,13 +1738,13 @@
    {
     "value": "hidden_detail",
     "n": 2,
-    "share": 0.247,
-    "skip": 0.49,
+    "share": 0.251,
+    "skip": 0.489,
     "shares_k": 0.0,
-    "saves_k": 0.0,
+    "saves_k": 3.2,
     "follows_k": 0.6,
-    "views": 211,
-    "score": 33,
+    "views": 213.5,
+    "score": 34.5,
     "reels": [
      "2026-12-14-breakdown-navoria-three-letters",
      "2026-12-13-breakdown-arikomban-rice-tusker"
@@ -1726,13 +1769,13 @@
    {
     "value": "reveal_at_end",
     "n": 8,
-    "share": 0.405,
+    "share": 0.404,
     "skip": 0.503,
     "shares_k": 1.3,
     "saves_k": 0.825,
     "follows_k": 0.912,
-    "views": 1097,
-    "score": 50.75,
+    "views": 1099.375,
+    "score": 51.125,
     "reels": [
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
      "2026-12-13-breakdown-arikomban-rice-tusker",
@@ -1749,41 +1792,43 @@
     "shares_k": 1.0,
     "saves_k": 1.0,
     "follows_k": 1.2,
-    "views": 1324,
-    "score": 47,
+    "views": 1333,
+    "score": 48,
     "reels": [
      "2026-12-13-breakdown-thagappan-seventeen-year-wait"
-    ]
-   },
-   {
-    "value": "value_layer",
-    "n": 3,
-    "share": 0.311,
-    "skip": 0.499,
-    "shares_k": 0.0,
-    "saves_k": 2.533,
-    "follows_k": 0.0,
-    "views": 167.667,
-    "score": 41.667,
-    "reels": [
-     "2026-12-14-breakdown-mannan-one-story-six-languages",
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-14-breakdown-navoria-three-letters"
     ]
    },
    {
     "value": "one_detail_deep",
     "n": 2,
     "share": 0.293,
-    "skip": 0.528,
+    "skip": 0.536,
     "shares_k": 0.0,
     "saves_k": 0.0,
     "follows_k": 0.8,
-    "views": 315,
-    "score": 38,
+    "views": 320.5,
+    "score": 38.5,
     "reels": [
      "2026-12-13-breakdown-john-doe-voice-held-back",
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket"
+    ]
+   },
+   {
+    "value": "value_layer",
+    "n": 8,
+    "share": 0.266,
+    "skip": 0.515,
+    "shares_k": 3.35,
+    "saves_k": 2.325,
+    "follows_k": 0.0,
+    "views": 376.25,
+    "score": 35.75,
+    "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
+     "2026-12-15-breakdown-vip-twenty-fifth-film"
     ]
    },
    {
@@ -1803,24 +1848,6 @@
   ],
   "ending_type": [
    {
-    "value": "relatable",
-    "n": 6,
-    "share": 0.451,
-    "skip": 0.512,
-    "shares_k": 1.733,
-    "saves_k": 1.1,
-    "follows_k": 0.95,
-    "views": 990.333,
-    "score": 54.667,
-    "reels": [
-     "2026-12-13-breakdown-john-doe-voice-held-back",
-     "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
-     "2026-12-11-breakdown-chandramukhi-rajini-promise",
-     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
-     "2026-12-10-breakdown-train-never-a-train"
-    ]
-   },
-   {
     "value": "reveal_line",
     "n": 1,
     "share": 0.364,
@@ -1829,43 +1856,63 @@
     "saves_k": 0.0,
     "follows_k": 0.9,
     "views": 1372,
-    "score": 52,
+    "score": 53,
     "reels": [
      "2026-12-10-breakdown-mandela-tv-to-national-award"
     ]
    },
    {
-    "value": "life_lesson",
-    "n": 3,
-    "share": 0.311,
-    "skip": 0.499,
-    "shares_k": 0.0,
-    "saves_k": 2.533,
-    "follows_k": 0.0,
-    "views": 167.667,
-    "score": 41.667,
+    "value": "relatable",
+    "n": 7,
+    "share": 0.419,
+    "skip": 0.522,
+    "shares_k": 1.486,
+    "saves_k": 0.943,
+    "follows_k": 0.814,
+    "views": 874.571,
+    "score": 51.143,
     "reels": [
-     "2026-12-14-breakdown-mannan-one-story-six-languages",
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-14-breakdown-navoria-three-letters"
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-13-breakdown-john-doe-voice-held-back",
+     "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
+     "2026-12-11-breakdown-chandramukhi-rajini-promise",
+     "2026-12-11-breakdown-mr-bhaarath-rajini-title"
     ]
    },
    {
     "value": "callback_loop",
     "n": 5,
-    "share": 0.325,
-    "skip": 0.522,
+    "share": 0.324,
+    "skip": 0.523,
     "shares_k": 0.2,
     "saves_k": 0.2,
     "follows_k": 0.88,
-    "views": 722.8,
-    "score": 41.4,
+    "views": 726.6,
+    "score": 41.6,
     "reels": [
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
      "2026-12-13-breakdown-thagappan-seventeen-year-wait",
      "2026-12-13-breakdown-arikomban-rice-tusker",
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
      "2026-12-12-breakdown-love-bite-zombies-return"
+    ]
+   },
+   {
+    "value": "life_lesson",
+    "n": 7,
+    "share": 0.272,
+    "skip": 0.508,
+    "shares_k": 3.829,
+    "saves_k": 2.657,
+    "follows_k": 0.0,
+    "views": 407.143,
+    "score": 37,
+    "reels": [
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-14-breakdown-mannan-one-story-six-languages"
     ]
    },
    {
@@ -1888,11 +1935,11 @@
     "value": "father_younger_than_son",
     "n": 1,
     "share": 0.438,
-    "skip": 0.443,
+    "skip": 0.444,
     "shares_k": 0.0,
     "saves_k": 0.9,
     "follows_k": 0.9,
-    "views": 1425,
+    "views": 1428,
     "score": 60,
     "reels": [
      "2026-12-11-breakdown-mr-bhaarath-rajini-title"
@@ -1901,12 +1948,12 @@
    {
     "value": "mummy_wakes",
     "n": 1,
-    "share": 0.485,
-    "skip": 0.503,
+    "share": 0.483,
+    "skip": 0.505,
     "shares_k": 0.0,
     "saves_k": 0.0,
     "follows_k": 0.4,
-    "views": 1306,
+    "views": 1312,
     "score": 58,
     "reels": [
      "2026-12-12-breakdown-love-bite-zombies-return"
@@ -1927,14 +1974,28 @@
     ]
    },
    {
+    "value": "remake_family_tree",
+    "n": 1,
+    "share": 0.389,
+    "skip": 0.426,
+    "shares_k": 0.0,
+    "saves_k": 2.7,
+    "follows_k": 0.0,
+    "views": 463,
+    "score": 57,
+    "reels": [
+     "2026-12-14-breakdown-mannan-one-story-six-languages"
+    ]
+   },
+   {
     "value": "set_to_screen",
     "n": 1,
     "share": 0.436,
-    "skip": 0.569,
+    "skip": 0.568,
     "shares_k": 0.9,
     "saves_k": 1.9,
     "follows_k": 0.9,
-    "views": 1388,
+    "views": 1393,
     "score": 56,
     "reels": [
      "2026-12-10-breakdown-train-never-a-train"
@@ -1949,7 +2010,7 @@
     "saves_k": 1.9,
     "follows_k": 0.9,
     "views": 1355,
-    "score": 55,
+    "score": 56,
     "reels": [
      "2026-12-10-breakdown-scene-three-debuts"
     ]
@@ -1962,8 +2023,8 @@
     "shares_k": 9.5,
     "saves_k": 1.9,
     "follows_k": 0.9,
-    "views": 1396,
-    "score": 53,
+    "views": 1397,
+    "score": 54,
     "reels": [
      "2026-12-11-breakdown-chandramukhi-rajini-promise"
     ]
@@ -1977,23 +2038,23 @@
     "saves_k": 0.0,
     "follows_k": 0.9,
     "views": 1372,
-    "score": 52,
+    "score": 53,
     "reels": [
      "2026-12-10-breakdown-mandela-tv-to-national-award"
     ]
    },
    {
-    "value": "remake_family_tree",
+    "value": "ad_packet_flip",
     "n": 1,
-    "share": 0.371,
-    "skip": 0.496,
-    "shares_k": 0.0,
-    "saves_k": 0.0,
+    "share": 0.312,
+    "skip": 0.396,
+    "shares_k": 24.5,
+    "saves_k": 3.6,
     "follows_k": 0.0,
-    "views": 163,
+    "views": 1250,
     "score": 50,
     "reels": [
-     "2026-12-14-breakdown-mannan-one-story-six-languages"
+     "2026-12-15-breakdown-velaikkaran-no-more-ads"
     ]
    },
    {
@@ -2004,50 +2065,50 @@
     "shares_k": 1.0,
     "saves_k": 1.0,
     "follows_k": 1.2,
-    "views": 1324,
-    "score": 47,
+    "views": 1333,
+    "score": 48,
     "reels": [
      "2026-12-13-breakdown-thagappan-seventeen-year-wait"
     ]
    },
    {
-    "value": "office_to_camera",
+    "value": "voice_versus",
     "n": 1,
-    "share": 0.331,
-    "skip": 0.474,
+    "share": 0.349,
+    "skip": 0.53,
     "shares_k": 0.0,
     "saves_k": 0.0,
     "follows_k": 1.2,
-    "views": 295,
+    "views": 191,
+    "score": 47,
+    "reels": [
+     "2026-12-13-breakdown-john-doe-voice-held-back"
+    ]
+   },
+   {
+    "value": "office_to_camera",
+    "n": 1,
+    "share": 0.329,
+    "skip": 0.477,
+    "shares_k": 0.0,
+    "saves_k": 0.0,
+    "follows_k": 1.2,
+    "views": 298,
     "score": 46,
     "reels": [
      "2026-12-13-breakdown-raawadi-engineer-to-hero"
     ]
    },
    {
-    "value": "voice_versus",
-    "n": 1,
-    "share": 0.348,
-    "skip": 0.516,
-    "shares_k": 0.0,
-    "saves_k": 0.0,
-    "follows_k": 1.2,
-    "views": 180,
-    "score": 46,
-    "reels": [
-     "2026-12-13-breakdown-john-doe-voice-held-back"
-    ]
-   },
-   {
     "value": "lens_on_detail",
     "n": 1,
-    "share": 0.286,
-    "skip": 0.433,
+    "share": 0.292,
+    "skip": 0.434,
     "shares_k": 0.0,
-    "saves_k": 0.0,
+    "saves_k": 6.4,
     "follows_k": 0.0,
-    "views": 183,
-    "score": 40,
+    "views": 187,
+    "score": 43,
     "reels": [
      "2026-12-14-breakdown-navoria-three-letters"
     ]
@@ -2055,13 +2116,13 @@
    {
     "value": "map_of_sets",
     "n": 1,
-    "share": 0.276,
-    "skip": 0.568,
+    "share": 0.312,
+    "skip": 0.556,
     "shares_k": 0.0,
-    "saves_k": 7.6,
+    "saves_k": 5.9,
     "follows_k": 0.0,
-    "views": 157,
-    "score": 35,
+    "views": 205,
+    "score": 41,
     "reels": [
      "2026-12-14-breakdown-madrasapattinam-built-from-memory"
     ]
@@ -2095,45 +2156,87 @@
     ]
    },
    {
+    "value": "book_staircase",
+    "n": 1,
+    "share": 0.222,
+    "skip": 0.501,
+    "shares_k": 2.3,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 480,
+    "score": 29,
+    "reels": [
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand"
+    ]
+   },
+   {
+    "value": "trophy_question_string",
+    "n": 1,
+    "share": 0.226,
+    "skip": 0.566,
+    "shares_k": 0.0,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 160,
+    "score": 27,
+    "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won"
+    ]
+   },
+   {
     "value": "spotlight_on_name",
     "n": 1,
     "share": 0.209,
-    "skip": 0.546,
+    "skip": 0.544,
     "shares_k": 0.0,
     "saves_k": 0.0,
     "follows_k": 1.2,
-    "views": 239,
+    "views": 240,
     "score": 26,
     "reels": [
      "2026-12-13-breakdown-arikomban-rice-tusker"
+    ]
+   },
+   {
+    "value": "jobless_counter_lift",
+    "n": 1,
+    "share": 0.178,
+    "skip": 0.561,
+    "shares_k": 0.0,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 136,
+    "score": 20,
+    "reels": [
+     "2026-12-15-breakdown-vip-twenty-fifth-film"
+    ]
+   },
+   {
+    "value": "lock_to_key_fingerprint",
+    "n": 1,
+    "share": 0.199,
+    "skip": 0.682,
+    "shares_k": 0.0,
+    "saves_k": 0.0,
+    "follows_k": 0.0,
+    "views": 129,
+    "score": 19,
+    "reels": [
+     "2026-12-15-breakdown-theeran-one-fingerprint"
     ]
    }
   ],
   "music_family": [
    {
-    "value": "classic_strings",
-    "n": 1,
-    "share": 0.378,
-    "skip": 0.491,
-    "shares_k": 9.5,
-    "saves_k": 1.9,
-    "follows_k": 0.9,
-    "views": 1396,
-    "score": 53,
-    "reels": [
-     "2026-12-11-breakdown-chandramukhi-rajini-promise"
-    ]
-   },
-   {
     "value": "noir_electronic",
     "n": 5,
-    "share": 0.413,
-    "skip": 0.501,
+    "share": 0.414,
+    "skip": 0.505,
     "shares_k": 0.18,
-    "saves_k": 0.38,
+    "saves_k": 1.66,
     "follows_k": 0.68,
-    "views": 651,
-    "score": 51.6,
+    "views": 656.2,
+    "score": 52.4,
     "reels": [
      "2026-12-14-breakdown-navoria-three-letters",
      "2026-12-13-breakdown-john-doe-voice-held-back",
@@ -2145,13 +2248,13 @@
    {
     "value": "mass_fusion",
     "n": 5,
-    "share": 0.404,
-    "skip": 0.53,
+    "share": 0.407,
+    "skip": 0.517,
     "shares_k": 0.0,
-    "saves_k": 1.1,
+    "saves_k": 1.64,
     "follows_k": 0.78,
-    "views": 738,
-    "score": 48.6,
+    "views": 799.2,
+    "score": 50.2,
     "reels": [
      "2026-12-14-breakdown-mannan-one-story-six-languages",
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
@@ -2162,45 +2265,64 @@
    },
    {
     "value": "grand_orchestral",
-    "n": 2,
-    "share": 0.319,
-    "skip": 0.557,
-    "shares_k": 0.5,
-    "saves_k": 4.3,
-    "follows_k": 0.6,
-    "views": 740.5,
-    "score": 41,
+    "n": 3,
+    "share": 0.328,
+    "skip": 0.499,
+    "shares_k": 8.5,
+    "saves_k": 3.5,
+    "follows_k": 0.4,
+    "views": 929.333,
+    "score": 46.333,
     "reels": [
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
      "2026-12-14-breakdown-madrasapattinam-built-from-memory",
      "2026-12-13-breakdown-thagappan-seventeen-year-wait"
     ]
    },
    {
-    "value": "folk_noir",
+    "value": "classic_strings",
     "n": 2,
-    "share": 0.286,
-    "skip": 0.488,
-    "shares_k": 0.0,
-    "saves_k": 0.0,
-    "follows_k": 1.05,
-    "views": 805.5,
-    "score": 39,
+    "share": 0.302,
+    "skip": 0.528,
+    "shares_k": 4.75,
+    "saves_k": 0.95,
+    "follows_k": 0.45,
+    "views": 778.5,
+    "score": 40.5,
     "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-11-breakdown-chandramukhi-rajini-promise"
+    ]
+   },
+   {
+    "value": "folk_noir",
+    "n": 4,
+    "share": 0.248,
+    "skip": 0.539,
+    "shares_k": 0.575,
+    "saves_k": 0.0,
+    "follows_k": 0.525,
+    "views": 555.25,
+    "score": 31.75,
+    "reels": [
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
      "2026-12-13-breakdown-arikomban-rice-tusker",
      "2026-12-10-breakdown-mandela-tv-to-national-award"
     ]
    },
    {
     "value": "epic_hybrid",
-    "n": 1,
-    "share": 0.238,
-    "skip": 0.541,
+    "n": 2,
+    "share": 0.208,
+    "skip": 0.551,
     "shares_k": 0.0,
     "saves_k": 0.0,
-    "follows_k": 0.4,
-    "views": 450,
-    "score": 30,
+    "follows_k": 0.2,
+    "views": 293,
+    "score": 25,
     "reels": [
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket"
     ]
    }
@@ -2210,12 +2332,12 @@
     "value": "short",
     "n": 20,
     "share": 0.37,
-    "skip": 0.51,
+    "skip": 0.511,
     "shares_k": 1.635,
     "saves_k": 1.44,
     "follows_k": 0.705,
-    "views": 865.4,
-    "score": 47.6,
+    "views": 867.6,
+    "score": 48.05,
     "reels": [
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
      "2026-12-13-breakdown-thagappan-seventeen-year-wait",
@@ -2226,20 +2348,20 @@
    },
    {
     "value": "mid",
-    "n": 16,
-    "share": 0.286,
-    "skip": 0.541,
-    "shares_k": 2.888,
-    "saves_k": 2.975,
-    "follows_k": 11.319,
-    "views": 613.312,
-    "score": 35.875,
+    "n": 21,
+    "share": 0.275,
+    "skip": 0.537,
+    "shares_k": 3.476,
+    "saves_k": 2.79,
+    "follows_k": 8.624,
+    "views": 586.952,
+    "score": 34.81,
     "reels": [
-     "2026-12-14-breakdown-mannan-one-story-six-languages",
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-14-breakdown-navoria-three-letters",
-     "2026-12-09-breakdown-vada-chennai-dhanush-was-rajan",
-     "2026-12-08-breakdown-muthu-found-in-singapore"
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
+     "2026-12-15-breakdown-vip-twenty-fifth-film"
     ]
    },
    {
@@ -2247,10 +2369,10 @@
     "n": 28,
     "share": 0.19,
     "skip": 0.608,
-    "shares_k": 6.089,
+    "shares_k": 6.1,
     "saves_k": 9.421,
-    "follows_k": 542.37,
-    "views": 680.25,
+    "follows_k": 542.326,
+    "views": 680.75,
     "score": 34.036,
     "reels": [
      "2026-12-02-breakdown-nayakan-real-don",
@@ -2267,11 +2389,11 @@
     "n": 2,
     "share": 0.38,
     "skip": 0.477,
-    "shares_k": 7.85,
+    "shares_k": 7.8,
     "saves_k": 3.9,
-    "follows_k": 91.75,
-    "views": 1689,
-    "score": 64.5,
+    "follows_k": 91.4,
+    "views": 1692,
+    "score": 65,
     "reels": [
      "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer",
      "2026-11-30-breakdown-aaranya-kaandam-censor-to-award"
@@ -2279,88 +2401,54 @@
    },
    {
     "value": "18:00",
-    "n": 7,
-    "share": 0.368,
-    "skip": 0.515,
-    "shares_k": 1.757,
-    "saves_k": 0.943,
-    "follows_k": 0.614,
-    "views": 749.286,
-    "score": 47.714,
+    "n": 8,
+    "share": 0.352,
+    "skip": 0.513,
+    "shares_k": 1.538,
+    "saves_k": 1.163,
+    "follows_k": 0.537,
+    "views": 714.375,
+    "score": 46.125,
     "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
      "2026-12-14-breakdown-mannan-one-story-six-languages",
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
      "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
-     "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
-     "2026-12-11-breakdown-chandramukhi-rajini-promise"
-    ]
-   },
-   {
-    "value": "15:00",
-    "n": 3,
-    "share": 0.374,
-    "skip": 0.539,
-    "shares_k": 0.333,
-    "saves_k": 2.867,
-    "follows_k": 0.533,
-    "views": 929,
-    "score": 46.667,
-    "reels": [
-     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
-     "2026-12-13-breakdown-thagappan-seventeen-year-wait",
-     "2026-12-12-breakdown-love-bite-zombies-return"
+     "2026-12-11-breakdown-dhruva-natchathiram-since-2017"
     ]
    },
    {
     "value": "11:00",
-    "n": 3,
-    "share": 0.302,
-    "skip": 0.49,
-    "shares_k": 0.0,
-    "saves_k": 0.9,
-    "follows_k": 0.7,
-    "views": 716.667,
-    "score": 40.667,
+    "n": 4,
+    "share": 0.304,
+    "skip": 0.47,
+    "shares_k": 6.125,
+    "saves_k": 1.575,
+    "follows_k": 0.525,
+    "views": 854,
+    "score": 43.25,
     "reels": [
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
      "2026-12-13-breakdown-john-doe-voice-held-back",
      "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
      "2026-12-03-breakdown-lubber-pandhu-village-rivals"
     ]
    },
    {
-    "value": "08:00",
-    "n": 6,
-    "share": 0.296,
-    "skip": 0.485,
-    "shares_k": 0.0,
-    "saves_k": 2.483,
-    "follows_k": 0.6,
-    "views": 864,
-    "score": 40,
+    "value": "15:00",
+    "n": 4,
+    "share": 0.339,
+    "skip": 0.572,
+    "shares_k": 0.25,
+    "saves_k": 1.725,
+    "follows_k": 0.4,
+    "views": 744.75,
+    "score": 41.5,
     "reels": [
-     "2026-12-14-breakdown-navoria-three-letters",
-     "2026-12-13-breakdown-arikomban-rice-tusker",
-     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
-     "2026-12-10-breakdown-mandela-tv-to-national-award",
-     "2026-12-02-breakdown-nayakan-real-don"
-    ]
-   },
-   {
-    "value": "12:00",
-    "n": 6,
-    "share": 0.309,
-    "skip": 0.568,
-    "shares_k": 2.883,
-    "saves_k": 8.183,
-    "follows_k": 21.583,
-    "views": 1222.167,
-    "score": 39.167,
-    "reels": [
-     "2026-12-11-breakdown-moonwalk-rahman-acts",
-     "2026-12-10-breakdown-scene-three-debuts",
-     "2026-12-01-breakdown-super-deluxe-four-writers",
-     "2026-11-15-breakdown-virumaandi",
-     "2026-11-17-breakdown-karnan"
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-14-breakdown-madrasapattinam-built-from-memory",
+     "2026-12-13-breakdown-thagappan-seventeen-year-wait",
+     "2026-12-12-breakdown-love-bite-zombies-return"
     ]
    },
    {
@@ -2370,9 +2458,9 @@
     "skip": 0.563,
     "shares_k": 7.95,
     "saves_k": 9.05,
-    "follows_k": 638.577,
-    "views": 504.25,
-    "score": 38.875,
+    "follows_k": 638.562,
+    "views": 504.312,
+    "score": 39,
     "reels": [
      "2026-12-09-breakdown-vada-chennai-dhanush-was-rajan",
      "2026-12-08-breakdown-muthu-found-in-singapore",
@@ -2382,15 +2470,51 @@
     ]
    },
    {
+    "value": "12:00",
+    "n": 7,
+    "share": 0.297,
+    "skip": 0.558,
+    "shares_k": 2.857,
+    "saves_k": 7.014,
+    "follows_k": 18.5,
+    "views": 1116.714,
+    "score": 37.857,
+    "reels": [
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
+     "2026-12-11-breakdown-moonwalk-rahman-acts",
+     "2026-12-10-breakdown-scene-three-debuts",
+     "2026-12-01-breakdown-super-deluxe-four-writers",
+     "2026-11-15-breakdown-virumaandi"
+    ]
+   },
+   {
+    "value": "08:00",
+    "n": 7,
+    "share": 0.28,
+    "skip": 0.496,
+    "shares_k": 0.0,
+    "saves_k": 3.043,
+    "follows_k": 0.5,
+    "views": 761.286,
+    "score": 37.714,
+    "reels": [
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-14-breakdown-navoria-three-letters",
+     "2026-12-13-breakdown-arikomban-rice-tusker",
+     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
+     "2026-12-10-breakdown-mandela-tv-to-national-award"
+    ]
+   },
+   {
     "value": "20:00",
     "n": 20,
     "share": 0.199,
     "skip": 0.618,
     "shares_k": 3.795,
     "saves_k": 5.09,
-    "follows_k": 210.7,
-    "views": 516.75,
-    "score": 31.3,
+    "follows_k": 210.695,
+    "views": 517.05,
+    "score": 31.15,
     "reels": [
      "2026-12-09-breakdown-thalapathi-rajini-was-karna",
      "2026-12-08-breakdown-nkpk-it-really-happened",
@@ -2403,11 +2527,11 @@
     "value": "23:00",
     "n": 1,
     "share": 0.209,
-    "skip": 0.555,
+    "skip": 0.554,
     "shares_k": 0.0,
     "saves_k": 3.9,
     "follows_k": 40.9,
-    "views": 1688,
+    "views": 1689,
     "score": 31,
     "reels": [
      "2026-11-20-breakdown-maaveeran-voice"
@@ -2422,7 +2546,7 @@
     "saves_k": 9.9,
     "follows_k": 54.8,
     "views": 329,
-    "score": 23,
+    "score": 22,
     "reels": [
      "2026-11-18-breakdown-thani-oruvan"
     ]
@@ -2431,86 +2555,68 @@
   "design": [
    {
     "value": "spotlight",
-    "n": 12,
-    "share": 0.322,
-    "skip": 0.53,
-    "shares_k": 4.242,
-    "saves_k": 4.667,
-    "follows_k": 29.175,
-    "views": 1129,
-    "score": 46.083,
+    "n": 13,
+    "share": 0.317,
+    "skip": 0.532,
+    "shares_k": 3.946,
+    "saves_k": 4.177,
+    "follows_k": 26.923,
+    "views": 1059.846,
+    "score": 45.615,
     "reels": [
+     "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
      "2026-12-14-breakdown-madrasapattinam-built-from-memory",
      "2026-12-13-breakdown-thagappan-seventeen-year-wait",
      "2026-12-12-breakdown-love-bite-zombies-return",
-     "2026-12-11-breakdown-dhruva-natchathiram-since-2017",
-     "2026-12-09-breakdown-thalapathi-rajini-was-karna"
-    ]
-   },
-   {
-    "value": "forest",
-    "n": 7,
-    "share": 0.266,
-    "skip": 0.545,
-    "shares_k": 3.129,
-    "saves_k": 2.129,
-    "follows_k": 47.457,
-    "views": 1103.571,
-    "score": 41.143,
-    "reels": [
-     "2026-12-13-breakdown-arikomban-rice-tusker",
-     "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer",
-     "2026-12-10-breakdown-mandela-tv-to-national-award",
-     "2026-12-03-breakdown-lubber-pandhu-village-rivals",
-     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award"
+     "2026-12-11-breakdown-dhruva-natchathiram-since-2017"
     ]
    },
    {
     "value": "royal",
-    "n": 8,
-    "share": 0.229,
-    "skip": 0.563,
-    "shares_k": 5.625,
-    "saves_k": 11.475,
-    "follows_k": 272.3,
-    "views": 372.375,
-    "score": 40.25,
+    "n": 9,
+    "share": 0.238,
+    "skip": 0.545,
+    "shares_k": 7.722,
+    "saves_k": 10.6,
+    "follows_k": 242.022,
+    "views": 470.222,
+    "score": 41.444,
     "reels": [
+     "2026-12-15-breakdown-velaikkaran-no-more-ads",
      "2026-12-13-breakdown-raawadi-engineer-to-hero",
      "2026-12-08-breakdown-muthu-found-in-singapore",
      "2026-12-03-breakdown-jailer-cameo-map",
-     "2026-11-28-breakdown-vikram-vedha-vetal-tale",
-     "2026-11-26-breakdown-prestige-bowie-no"
+     "2026-11-28-breakdown-vikram-vedha-vetal-tale"
     ]
    },
    {
-    "value": "blueprint",
-    "n": 9,
-    "share": 0.295,
-    "skip": 0.528,
-    "shares_k": 2.011,
-    "saves_k": 2.844,
-    "follows_k": 18.112,
-    "views": 755.556,
-    "score": 38.222,
+    "value": "forest",
+    "n": 8,
+    "share": 0.258,
+    "skip": 0.562,
+    "shares_k": 2.725,
+    "saves_k": 1.863,
+    "follows_k": 41.438,
+    "views": 983.25,
+    "score": 38.625,
     "reels": [
-     "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
-     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
-     "2026-12-10-breakdown-scene-three-debuts",
-     "2026-12-02-breakdown-nayakan-real-don",
-     "2026-12-05-breakdown-endgame-iron-man-line"
+     "2026-12-15-breakdown-theeran-one-fingerprint",
+     "2026-12-13-breakdown-arikomban-rice-tusker",
+     "2026-12-08-breakdown-kadaisi-vivasayi-a-real-farmer",
+     "2026-12-10-breakdown-mandela-tv-to-national-award",
+     "2026-12-03-breakdown-lubber-pandhu-village-rivals"
     ]
    },
    {
     "value": "neon",
     "n": 9,
-    "share": 0.251,
-    "skip": 0.617,
+    "share": 0.253,
+    "skip": 0.61,
     "shares_k": 1.511,
-    "saves_k": 3.267,
+    "saves_k": 3.567,
     "follows_k": 892.575,
-    "views": 387.889,
-    "score": 37.667,
+    "views": 422.444,
+    "score": 38.444,
     "reels": [
      "2026-12-14-breakdown-mannan-one-story-six-languages",
      "2026-12-13-breakdown-john-doe-voice-held-back",
@@ -2522,13 +2628,13 @@
    {
     "value": "noir",
     "n": 8,
-    "share": 0.297,
+    "share": 0.298,
     "skip": 0.544,
     "shares_k": 10.713,
-    "saves_k": 6.138,
+    "saves_k": 6.938,
     "follows_k": 80.229,
-    "views": 500.875,
-    "score": 36.25,
+    "views": 501.5,
+    "score": 36.5,
     "reels": [
      "2026-12-14-breakdown-navoria-three-letters",
      "2026-12-11-breakdown-chandramukhi-rajini-promise",
@@ -2538,44 +2644,62 @@
     ]
    },
    {
-    "value": "paper",
+    "value": "blueprint",
     "n": 10,
-    "share": 0.231,
-    "skip": 0.588,
-    "shares_k": 1.42,
-    "saves_k": 7.03,
-    "follows_k": 217.989,
-    "views": 620.6,
-    "score": 33.1,
+    "share": 0.284,
+    "skip": 0.532,
+    "shares_k": 1.81,
+    "saves_k": 2.56,
+    "follows_k": 16.1,
+    "views": 694.3,
+    "score": 36.4,
     "reels": [
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
+     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
+     "2026-12-10-breakdown-scene-three-debuts",
+     "2026-12-02-breakdown-nayakan-real-don"
+    ]
+   },
+   {
+    "value": "paper",
+    "n": 11,
+    "share": 0.23,
+    "skip": 0.58,
+    "shares_k": 1.5,
+    "saves_k": 6.391,
+    "follows_k": 196.19,
+    "views": 608.545,
+    "score": 32.364,
+    "reels": [
+     "2026-12-15-breakdown-kabali-the-book-in-his-hand",
      "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
      "2026-12-10-breakdown-train-never-a-train",
      "2026-12-05-breakdown-visaranai-the-lockup-was-real",
-     "2026-12-02-breakdown-sarpatta-real-clans",
-     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi"
+     "2026-12-02-breakdown-sarpatta-real-clans"
     ]
    }
   ]
  },
- "forecast_error": 0.067,
- "forecast_n": 64,
+ "forecast_error": 0.068,
+ "forecast_n": 69,
  "where_people_leave": [],
  "working": [
-  "ending type 'relatable': score 55 against 38 on average, 45% watched, 6 reels (e.g. 2026-12-13-breakdown-john-doe-voice-held-back, 2026-12-11-breakdown-dhruva-natchathiram-since-2017)",
-  "hook style 'number': score 54 against 38 on average, 42% watched, 3 reels (e.g. 2026-12-14-breakdown-mannan-one-story-six-languages, 2026-12-11-breakdown-dhruva-natchathiram-since-2017)",
+  "hook style 'number': score 56 against 38 on average, 43% watched, 3 reels (e.g. 2026-12-14-breakdown-mannan-one-story-six-languages, 2026-12-11-breakdown-dhruva-natchathiram-since-2017)",
   "music family 'noir electronic': score 52 against 38 on average, 41% watched, 5 reels (e.g. 2026-12-14-breakdown-navoria-three-letters, 2026-12-13-breakdown-john-doe-voice-held-back)",
+  "ending type 'relatable': score 51 against 38 on average, 42% watched, 7 reels (e.g. 2026-12-15-breakdown-thiruchitrambalam-the-friend-won, 2026-12-13-breakdown-john-doe-voice-held-back)",
   "story shape 'reveal at end': score 51 against 38 on average, 40% watched, 8 reels (e.g. 2026-12-13-breakdown-raawadi-engineer-to-hero, 2026-12-13-breakdown-arikomban-rice-tusker)",
-  "hook style 'contrast': score 50 against 38 on average, 38% watched, 5 reels (e.g. 2026-12-14-breakdown-madrasapattinam-built-from-memory, 2026-12-13-breakdown-raawadi-engineer-to-hero)"
+  "music family 'mass fusion': score 50 against 38 on average, 41% watched, 5 reels (e.g. 2026-12-14-breakdown-mannan-one-story-six-languages, 2026-12-13-breakdown-raawadi-engineer-to-hero)"
  ],
  "not_working": [
   "topic type 'screenplay': score 27 against 38 on average, 18% watched, 15 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
-  "topic type 'real story': score 30 against 38 on average, 22% watched, 4 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-05-breakdown-visaranai-the-lockup-was-real)",
+  "topic type 'real story': score 29 against 38 on average, 22% watched, 4 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-05-breakdown-visaranai-the-lockup-was-real)",
   "slot '20:00': score 31 against 38 on average, 20% watched, 20 reels (e.g. 2026-12-09-breakdown-thalapathi-rajini-was-karna, 2026-12-08-breakdown-nkpk-it-really-happened)",
-  "design 'paper': score 33 against 38 on average, 23% watched, 10 reels (e.g. 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards, 2026-12-10-breakdown-train-never-a-train)",
-  "length 'long': score 34 against 38 on average, 19% watched, 28 reels (e.g. 2026-12-02-breakdown-nayakan-real-don, 2026-12-02-breakdown-sarpatta-real-clans)"
+  "music family 'folk noir': score 32 against 38 on average, 25% watched, 4 reels (e.g. 2026-12-15-breakdown-theeran-one-fingerprint, 2026-12-15-breakdown-kabali-the-book-in-his-hand)",
+  "design 'paper': score 32 against 38 on average, 23% watched, 11 reels (e.g. 2026-12-15-breakdown-kabali-the-book-in-his-hand, 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards)"
  ],
  "try_next": [
   "Untried hook style: 'known bridge' on 1 reel in 5 (v3.test).",
-  "Too early to say (under 3 reels): topic type 'casting', topic type 'what almost was', topic type 'hidden source', topic type 'trending again', topic type 'anniversary', topic type 'ott drop'."
+  "Too early to say (under 3 reels): topic type 'casting', topic type 'what almost was', topic type 'trending again', topic type 'hidden source', topic type 'anniversary', topic type 'ott drop'."
  ]
 }
