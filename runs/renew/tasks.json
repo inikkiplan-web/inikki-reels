@@ -89,10 +89,10 @@
    "prompt": "RUN monthly"
   },
   {
-   "name": "iNiKKi Brain · Catch-up (07:37, 09:37, 12:37, 17:37, 21:37 IST)",
-   "cron": "CRON_TZ=Asia/Kolkata 37 7,9,12,17,21 * * *",
+   "name": "iNiKKi Brain · Catch-up (07:37, 08:37, 09:37, 12:37, 17:37, 21:37 IST)",
+   "cron": "CRON_TZ=Asia/Kolkata 37 7,8,9,12,17,21 * * *",
    "prompt": "RUN catchup",
-   "_note": "11 Dec audit: hourly (16 a day) while Breaking news is paused only re-read the dispatcher chat. Five checks still catch a missed Plan (07:37), Refresh (17:37), Weekly or Monthly run. The metronome has its own hourly watchdog (metronome-watch.yml)."
+   "_note": "11 Dec audit: hourly (16 a day) while Breaking news is paused only re-read the dispatcher chat. Six checks still catch a missed Plan (07:37, and 08:37 just after the weekly Claude plan reset on Wednesday 08:30, Boss 15 Dec), Refresh (17:37), Weekly or Monthly run. The metronome has its own hourly watchdog (metronome-watch.yml)."
   },
   {
    "name": "iNiKKi Brain · Self-test (on demand)",
