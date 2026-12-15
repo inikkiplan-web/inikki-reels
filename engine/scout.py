@@ -38,6 +38,9 @@ ROUND = (5, 10, 15, 20, 25, 30, 35, 40, 50)
 WEIGHT = {"birthday": 90, "anniversary": 85, "new_trailer": 80, "ott_drop": 75, "new_release": 70,
           "trending_again": 65, "round_year": 55, "loved_pick": 45}
 LOVED_BONUS, STAR_BONUS, NO_STAR = 40, 20, -10   # a loved film +40 (it beats any date); a loved star's birthday +20
+CURRENT_BONUS, CURRENT, CURRENT_MAX = 10, ("new_release", "ott_drop", "new_trailer", "trending_again"), 1
+# Boss, 16 Dec: hit reels first, loved films fill most days; once in a while one newer film (out in the last 90 days, a
+# new trailer, or trending), the most recent first, ranked under the loved picks and made only at Gold 90 (gold.current)
 LOVED_PICKS = 8                                    # loved films with no date, offered each day so the list never runs dry
 RISK = ENGINE.get("originality_risk") or {}
 UA = "inikki-reels-scout/1.0 (breakdown topics; no personal data)"
@@ -144,7 +147,7 @@ def round_years(day):
     return out
 
 
-def releases(day, back=3, ahead=7):
+def releases(day, back=90, ahead=7):
     rel = (_yaml(niche_dir() / "knowledge" / "releases.yaml").get("releases")) or []
     out = []
     for r in rel:
@@ -232,7 +235,7 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
     found += loved_picks(day, block | {_key(t.get("film")) for t in found if t.get("film")})
     loved, stars = _loved()
     out, seen, skipped, left = [], set(), [], []
-    for t in found:
+    for t in sorted(found, key=lambda t: abs(t.get("in_days") or 0)):   # the most recent newer film first
         k = _key(t.get("film") or t["topic"])
         if t.get("film") and k in block:
             continue
@@ -247,6 +250,12 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
                 t = {**t, "why": t["why"] + "; a loved film"}
         elif t.get("film") and named:          # a less-known film that connects: a loved star or maker is in it
             t = {**t, "less_known": True, "why": t["why"] + f"; less-known, connects through {named[0]}: open the hook on {named[0]}"}
+        elif (t.get("film") and t["type"] in CURRENT and -90 <= (t.get("in_days") or 0) <= 3
+              and (t.get("confirmed") is True or t["type"] in ("new_trailer", "trending_again"))   # a tentative date: Navoria
+              and sum(1 for o in out if o.get("current")) < CURRENT_MAX):
+            rank += CURRENT_BONUS - abs(min(0, t.get("in_days") or 0)) // 10
+            t = {**t, "current": True, "why": t["why"] + "; a newer film: name it in the hook with one plain surprise "
+                 "(Train padathula, oru nija train-e illa); set gold.now to its date; made only at Gold 90"}
         elif t.get("film") and t["type"] == "trending_again":
             rank += NO_STAR
             t = {**t, "less_known": True, "why": t["why"] + "; less-known: open the hook on why people are looking it up"}
@@ -282,7 +291,7 @@ def brief_lines(date=None, n=10):
     if not res.get("topics"):
         return []
     L = ["", f"## Breakdown scout ({res.get('date')}; by code: pick from here, best first. Loved films lead; a less-known "
-              "film only as marked, its hook opening on the loved name)"]
+              "film only as marked, its hook opening on the loved name; a newer film, at most 1, names itself and needs Gold 90)"]
     for t in res["topics"][:n]:
         L.append(f"- [{t['type']}] {t['topic']}: {t['why']}")
     if res.get("left_out"):

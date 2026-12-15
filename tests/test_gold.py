@@ -191,6 +191,34 @@ def test_the_story_rules_from_16_dec():
     assert any("Screen 2 turns to the viewer" in e for e in gold.musts(p)), gold.musts(p)
 
 
+def test_a_newer_film_counts_as_known_at_great_quality():
+    """Boss, 16 Dec: hit reels first; once in a while a newer film (up to 3 months) or a trending one, only at great
+    quality. It is named in the hook like a loved film, scores as known, is made only at stop.current.gate, and the scout
+    offers at most one a day, under the loved picks."""
+    p = _plan(day="2026-12-16")
+    p["gold"]["film"] = p["lead"]["film"] = "Train"
+    p["gold"]["now"] = {"type": "new_release", "on": "2026-11-20"}
+    p["screens"][0]["voice_tg"] = "Train padathula, oru nija train-e illa."
+    assert gold.current(p) and gold.loved(p)
+    assert not any("loved list" in e or "name it or its star" in e for e in gold.musts(p)), gold.musts(p)
+    C = copy.deepcopy(gold.cfg())
+    total = gold.score(p, C)["total"]
+    C["stop"]["current"]["gate"] = total + 1
+    assert any("great quality" in e for e in gold.gate(p, C)[0]), gold.gate(p, C)
+    C["stop"]["current"]["gate"] = min(total, 100)
+    assert not any("great quality" in e for e in gold.gate(p, C)[0])
+    assert gold.gate(_plan(day="2026-12-16"), C)[0] == []    # a loved film keeps the usual gate
+    p["gold"]["now"]["on"] = "2026-08-01"                    # over 3 months old: not newer any more
+    assert not gold.current(p) and any("loved list" in e for e in gold.musts(p))
+    p["gold"]["now"] = {"type": "birthday", "on": "2026-12-16"}
+    assert not gold.current(p)
+    from engine import scout
+    res = scout.scout("2026-12-16", offline=True, save=False)
+    kept = [t for t in res["topics"] if t.get("current")]
+    loved_top = max(t["rank"] for t in res["topics"] if t["type"] == "loved_pick")
+    assert len(kept) <= scout.CURRENT_MAX and all(t["rank"] < loved_top for t in kept), kept
+
+
 def test_talks_to_viewer():
     assert gold.talks_to_viewer({"voice_tg": "Nammaala ivvalavu kaathirukka mudiyumaa?"})
     assert gold.talks_to_viewer({"voice": "நீங்க பார்த்திருப்பீங்க."})

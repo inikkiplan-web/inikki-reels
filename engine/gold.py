@@ -79,8 +79,29 @@ def loved(plan, known=None):
     g, lead = plan.get("gold") or {}, plan.get("lead") or {}
     now = g.get("now") if isinstance(g.get("now"), dict) else {}
     fresh = now.get("type") in ("new_release", "ott_drop", "new_trailer", "re_release", "sequel_news")
+    if current(plan, now):
+        return True
     text = " ".join(str(lead.get(k) or "") for k in ("topic", "point", "film")).lower()
     return bool(fresh and any(re.search(r"\b" + re.escape(st.lower()) + r"\b", text) for st in stars))
+
+
+def current(plan, now=None):
+    """Boss, 16 Dec: "it's really about making hit reels", so loved films fill most days, but "once in a while" a newer
+    film or a trending one ("up to 3 to 6 months") comes in "to stay relevant", "provided that they are also of great
+    quality". Such a film is one people are talking about, so it counts as known (the hook names it, like a loved film),
+    and `gate` asks it for `stop.current.gate` (90). Our data: all five breakdowns on that week's films of 10-13 Dec
+    (Scene, Train, Mr. Bhaarath, Love Bite, Thagappan) reached about 1,000 people."""
+    c = (cfg().get("stop") or {}).get("current") or {}
+    now = now if isinstance(now, dict) else ((plan.get("gold") or {}).get("now") or {})
+    day = _day(plan)
+    if not isinstance(now, dict) or now.get("type") not in (c.get("types") or []) or day is None:
+        return False
+    try:
+        gap = (dt.date.fromisoformat(str(now.get("on"))[:10]) - day).days
+    except ValueError:
+        return False
+    lo, hi = c.get("days") or [0, 0]
+    return lo <= gap <= hi
 
 
 def _film(plan):
@@ -407,6 +428,10 @@ def gate(plan, C=None):
             f"keep {r['parts']['keep']}/{r['max']['keep']}, trust {r['parts']['trust']}/{r['max']['trust']})")
     if must:
         return must, [f"{line}, but the rules above come first."]
+    bar = int(((C.get("stop") or {}).get("current") or {}).get("gate", 90))
+    if current(plan) and _key(_film(plan)) not in _loved()[0] and r["total"] < bar:
+        return [f"{line} is under {bar}: a newer film comes in only at great quality (Boss, 16 Dec), otherwise take a "
+                f"loved film. Rewrite the {r['weakest']} part first: " + "; ".join(r["fixes"][:3]) + "."], []
     if r["total"] < int(C.get("gate", 80)):
         return [f"{line} is under {C.get('gate', 80)} (AGENT.md 5.18). Rewrite the {r['weakest']} part first: "
                 + "; ".join(r["fixes"][:3]) + "."], []

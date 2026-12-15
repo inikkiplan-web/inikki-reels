@@ -1,5 +1,16 @@
 # Build log (plain words, newest first)
 
+## 16 Dec — Once in a while, a newer film, only at great quality
+Boss: "it's really about making hit reels", so loved films can fill whole days, but "once in a while" newer and
+trending films ("up to 3 to 6 months") come in "to stay relevant", "provided that they are also of great quality".
+Since 14 Dec the scout left every less-known film out, though all five breakdowns on that week's films (Scene, Train,
+Mr. Bhaarath, Love Bite, Thagappan, 10-13 Dec) reached about 1,000 people. Now the scout offers at most one newer film
+a day (out in the last 90 days with a confirmed date, a new trailer, or trending), the most recent, ranked under the
+loved picks. Its hook names it like a loved film, the Gold score counts it as known, and it is made only at 90 or more
+(`gold.current`, `stop.current`). A tentative date stays out (Navoria, 14 Dec). Test
+`test_a_newer_film_counts_as_known_at_great_quality`. Also: the plan check no longer compares a remake with its own
+original as "the post before" (tests.test_control_room failed after midnight IST).
+
 ## 15 Dec — The hook asks, the reel answers
 Boss: the topics were good, but most of the day's reels lost viewers early and mid-way. Early numbers (2.5-3 h): 48-61%
 swiped away in the first seconds and 16-27% watched through, against 49-51% and 30-38% for 14 Dec at the same age.

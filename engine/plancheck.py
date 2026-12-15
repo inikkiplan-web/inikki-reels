@@ -846,8 +846,9 @@ def day_plans(rid, days=1):
 def _before(plan, rid, plans):
     """The plans that post before this one (by date and slot)."""
     me = (rid[:10], _slot(plan))
+    own = re.sub(r"-v\d+$", "", rid)                  # a remake (-v2) replaces its original: that is not the post before
     return [p for p in plans if (str(p.get("id") or p.get("reel_id") or ""))[:10] + "|" + _slot(p) < me[0] + "|" + me[1]
-            and (p.get("id") or p.get("reel_id")) != rid]
+            and re.sub(r"-v\d+$", "", str(p.get("id") or p.get("reel_id") or "")) != own]
 
 
 def check_hashtags(plan, rid):

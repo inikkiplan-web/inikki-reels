@@ -11,6 +11,9 @@ and **why the next 30 seconds are worth it**. If either fails, it is not a hook.
 ## Step 1: which kind of film is it?
 - **Loved** (on `knowledge/loved.yaml`, or a loved star's new film): the name is the hook. Film or star in the first
   3 words, then the surprise. Labels: `contrast`, `number`, `real_person`, `myth_bust`, `hidden_detail`.
+- **A newer film** (out in the last 3 months, a new trailer, or trending; the scout marks it `current`, at most one a
+  day): people are talking about it, so treat it like a loved film. Name it first, then one plain surprise: "Train
+  padathula, oru nija train-e illa." It is made only at Gold 90 (16 Dec).
 - **Less-known** (everything else): its name means nothing in the first second, so never open on it. Open on a bridge,
   then say the film's name on line 2, as the answer:
   - `known_bridge`: a loved star, film or person it touches (MGR and Sivaji, the Pulikesi director, Rahman's music).
