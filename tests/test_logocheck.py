@@ -120,8 +120,9 @@ t("a music label's end card is a card", LC.blank(card) is True)
 t("a black frame between shots is a card", LC.blank(Image.new("RGB", (1280, 720), (3, 3, 3))) is True)
 t("a film frame is not", LC.blank(F[0]) is False and LC.blank(bars(F[1])) is False)
 
-real = LC.faced, LC.card, FC.plan_of
+real = LC.faced, LC.card, LC.closeup, FC.plan_of
 try:
+    LC.closeup = lambda a: "_".join(LC.video_of(a)) == "JY3z7xKORiU_maxres1"     # th6, the dancer's close-up
     kab = json.load(open("plans/2026-12-15/2026-12-15-breakdown-kabali-the-book-in-his-hand.json", encoding="utf-8"))
     the = json.load(open("plans/2026-12-15/2026-12-15-breakdown-theeran-one-fingerprint.json", encoding="utf-8"))
     LC.faced = lambda a: {"yrI0cqiNkyQ_maxres1": False, "t3a4gmUfi1c_maxres3": False, "t3a4gmUfi1c_maxres2": False,
@@ -138,6 +139,7 @@ try:
     used = [k for *_, k in FC.uses(p)]
     t("the music label card in a then/now gives way to a film frame (Theeran, 15 Dec)",
       "th5" not in used and "th1" not in used and not held and any("card" in n for n in notes))
+    t("the cover takes a film frame with a face that is not a close-up", p["screens"][0]["image"] in ("th3", "th4"))
     p = copy.deepcopy(the)
     t("reels before the guard's first day are left as made at Make", LC.empties(p) == ([], []))
     FC.plan_of = lambda rid: copy.deepcopy(the)
@@ -145,7 +147,7 @@ try:
     t("not before the guard's first day", LC.empty_held({"reel_id": the["id"]}, "2026-12-15") is False)
     t("a reel made after it was fixed at Make posts", LC.empty_held({"reel_id": "2026-12-16" + the["id"][10:]}, "2026-12-16") is False)
 finally:
-    LC.faced, LC.card, FC.plan_of = real
+    LC.faced, LC.card, LC.closeup, FC.plan_of = real
 
 if not ok:
     raise SystemExit(1)
