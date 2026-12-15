@@ -1,0 +1,460 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-15-breakdown-velaikkaran-no-more-ads",
+ "design": "royal",
+ "finish": "bold",
+ "lead": {
+  "topic": "Velaikkaran (2017): after the film, Sivakarthikeyan said he would stop endorsing products",
+  "angle": "behind_the_scenes",
+  "point": "At Velaikkaran's audio launch, Sivakarthikeyan said the film, about food adulteration, made him stop endorsing products, because viewers, especially children, trust what stars sell.",
+  "insight": "Mohan Raja's Velaikkaran (2017, Sivakarthikeyan, Nayanthara, Fahadh Faasil in his Tamil debut) is about the food adulteration business and an ordinary man who fights it. At its audio launch in December 2017, Sivakarthikeyan said he would no longer endorse any brand or act in ads: he had endorsed products before, but stars' endorsements are taken seriously, especially by children, and 'I want to follow what I speak on screen.'",
+  "why_now": "Evergreen: a loved Sivakarthikeyan film; the 11:00 slot, close to the day's first grocery run and lunch.",
+  "sources": [
+   "https://www.thenewsminute.com/flix/will-not-endorse-any-brand-or-act-ads-sivakarthikeyan-velaikkaran-audio-launch-72605 (at the Velaikkaran audio launch, Sivakarthikeyan said he would not endorse any brand or act in ads, because of the questions the film raised in him)",
+   "https://www.deccanchronicle.com/entertainment/kollywood/051217/ill-not-endorse-commercial-products-anymore-sivakarthikeyan.html (5 Dec 2017: 'I've endorsed products in the past. But not anymore!'; stars' endorsements are taken seriously, especially by children; 'I want to follow what I speak on screen')",
+   "https://www.thenewsminute.com/flix/sivakarthikeyan-s-velaikkaran-issue-food-adulteration-be-addressed-70672 (the film is about the food adulteration business and an ordinary man who fights it; Mohan Raja directs)",
+   "https://www.youtube.com/watch?v=XCFNH1Bo0eo (official Velaikkaran video, the one trailer listed for the film)"
+  ],
+  "inspired_by": "own idea (facts from The News Minute, Deccan Chronicle)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Velaikkaran",
+  "film_ta": "வேலைக்காரன்",
+  "known": true,
+  "tell": "After Velaikkaran, Sivakarthikeyan said he would stop endorsing products, because children trust what stars sell."
+ },
+ "assets": {
+  "v1": {
+   "src": "engine/.cache/stills/velaikkaran/XCFNH1Bo0eo_maxres1.jpg",
+   "fetch": {
+    "youtube": "XCFNH1Bo0eo",
+    "frame": "maxres1"
+   },
+   "shows": "Sivakarthikeyan as Arivu in a wide moment among people of his area (expected; frame not looked at)",
+   "for": "Sivakarthikeyan sonnaaru"
+  },
+  "v2": {
+   "src": "engine/.cache/stills/velaikkaran/XCFNH1Bo0eo_maxres2.jpg",
+   "fetch": {
+    "youtube": "XCFNH1Bo0eo",
+    "frame": "maxres2"
+   },
+   "shows": "a wide moment of the neighbourhood and its people from the trailer (expected; frame not looked at)",
+   "for": "kalappadam pathina kadhai"
+  },
+  "v3": {
+   "src": "engine/.cache/stills/velaikkaran/XCFNH1Bo0eo_maxres3.jpg",
+   "fetch": {
+    "youtube": "XCFNH1Bo0eo",
+    "frame": "maxres3"
+   },
+   "shows": "a wide moment of the city at night, late in the trailer (expected; frame not looked at)",
+   "for": "oru star sirichu vikkiraaru"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "v1",
+   "film": "VELAIKKARAN",
+   "type": "THE ADS HE GAVE UP",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "வேலைக்காரன் ஆடியோ லான்ச்ல, சிவகார்த்திகேயன் சொன்னாரு: இனிமே விளம்பரம் இல்ல.",
+   "voice_tg": "Velaikkaran audio launch-la, Sivakarthikeyan sonnaaru: inime vilambaram illa.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "image": "v2",
+   "heading": "WHAT THE FILM FIGHTS",
+   "spot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "zoom": 1.5,
+   "label": "ADULTERATED FOOD",
+   "cue": {
+    "word": "சாப்பாட்டுல"
+   },
+   "label_cue": {
+    "word": "கலப்படம்"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கலப்படம்"
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "ஏன்? அந்த படமே, நாம சாப்பிடுற சாப்பாட்டுல கலப்படம் பத்தின கதை.",
+   "voice_tg": "Yen? Andha padame, naama saappidura saappaattula kalappadam pathina kadhai.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "WHAT THE AD HIDES",
+   "ground": "floor",
+   "backdrop": "v3",
+   "props": [
+    {
+     "id": "tv",
+     "icon": "screen",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 1.0,
+     "color": "white",
+     "label": "THE AD",
+     "label_at": "below",
+     "cue": {
+      "word": "டிவியில"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "st",
+     "icon": "star",
+     "x": 0.3,
+     "y": 0.42,
+     "size": 0.45,
+     "color": "accent",
+     "cue": {
+      "word": "ஸ்டார்"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "சிரிச்சு"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pk",
+     "icon": "heart",
+     "x": 0.72,
+     "y": 0.55,
+     "size": 0.8,
+     "color": "red",
+     "label": "INSIDE?",
+     "label_at": "below",
+     "cue": {
+      "word": "உள்ள"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "skull",
+       "cue": {
+        "word": "தெரியாது."
+       }
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.72,
+     "y": 0.22,
+     "size": 0.5,
+     "color": "white",
+     "cue": {
+      "word": "என்ன"
+     },
+     "enter": "pop"
+    }
+   ],
+   "links": [
+    {
+     "from": "tv",
+     "to": "pk",
+     "cue": {
+      "word": "விக்கிறாரு."
+     },
+     "style": "arrow",
+     "label": "SOLD"
+    }
+   ],
+   "focus": {
+    "on": "pk",
+    "to": 1.4,
+    "cue": {
+     "word": "தெரியாது."
+    }
+   },
+   "slam_text": "NOBODY KNOWS",
+   "slam_cue": {
+    "word": "தெரியாது."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "தெரியாது."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "டிவியில ஒரு ஸ்டார் சிரிச்சு விக்கிறாரு. உள்ள என்ன இருக்குன்னு, யாருக்கும் தெரியாது.",
+   "voice_tg": "TV-la oru star sirichu vikkiraaru. Ulla enna irukkunnu, yaarukkum theriyaadhu.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "rank_list",
+   "in": "zoom",
+   "heading": "WHAT YOU CHECK FIRST",
+   "items": [
+    {
+     "label": "THE AD",
+     "cue": {
+      "word": "விளம்பரம்,"
+     }
+    },
+    {
+     "label": "THE STAR'S FACE",
+     "cue": {
+      "word": "ஸ்டார்,"
+     }
+    },
+    {
+     "label": "THE OFFER",
+     "cue": {
+      "word": "ஆஃபர்."
+     }
+    },
+    {
+     "label": "THE LABEL, LAST",
+     "cue": {
+      "word": "லேபிள்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "கடைசியா."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "நீங்க ஒரு பாக்கெட் வாங்கும்போது எதை பாக்கறீங்க? விளம்பரம், ஸ்டார், ஆஃபர். லேபிள் கடைசியா.",
+   "voice_tg": "Neenga oru packet vaangumbodhu edha paakkareenga? Vilambaram, star, offer. Label kadaisiyaa.",
+   "src": "analysis",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "dialogue",
+   "in": "push",
+   "heading": "HIS WORDS, DEC 2017",
+   "lines": [
+    {
+     "who": "SIVAKARTHIKEYAN",
+     "text": "I've endorsed before",
+     "cue": {
+      "word": "முன்னாடி"
+     }
+    },
+    {
+     "who": "SIVAKARTHIKEYAN",
+     "text": "But not anymore!",
+     "cue": {
+      "word": "இனிமே"
+     }
+    },
+    {
+     "who": "SIVAKARTHIKEYAN",
+     "text": "Children take it seriously",
+     "cue": {
+      "word": "குழந்தைங்க"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "நம்புறாங்க."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "அதான் அவர் சொன்னது: முன்னாடி விளம்பரம் பண்ணேன். இனிமே இல்ல. குழந்தைங்க கூட, ஸ்டார் சொல்றத நம்புறாங்க.",
+   "voice_tg": "Adhaan avar sonnadhu: munnaadi vilambaram pannen. Inime illa. Kuzhandhainga kooda, star solradha namburaanga.",
+   "src": [
+    1,
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "v3",
+   "voice": "விளம்பரத்த பாத்து இல்ல, லேபிள படிச்சு வாங்குங்க.",
+   "voice_tg": "Vilambaratha paathu illa, label-a padichu vaangunga.",
+   "echo": "VELAIKKARAN · THE ADS HE GAVE UP",
+   "question": [
+    {
+     "text": "DON'T BUY THE AD",
+     "size": 120
+    },
+    {
+     "text": "READ THE LABEL",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE BOOK IN KABALI'S HAND · 12:30",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    1
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_grand_pulse",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_grand_pulse",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_grand_pulse",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Velaikkaran's subject, food adulteration, made Sivakarthikeyan say he would stop endorsing products, because children trust what stars sell.",
+  "stop": "A star giving up ads because of his own film.",
+  "why_now": "Evergreen; late morning, near the day's shopping and lunch.",
+  "send_to": "The friend who buys whatever their favourite star is selling.",
+  "best_angle": "Yes: the film everyone saw, a promise few remember, and a habit everyone has at the shop."
+ },
+ "package": {
+  "caption": [
+   "Velaikkaran (2017) is Mohan Raja's film about the food adulteration business, with Sivakarthikeyan, Nayanthara and Fahadh Faasil in his first Tamil film.",
+   "At its audio launch in December 2017, Sivakarthikeyan said he would no longer endorse products: \"I've endorsed products in the past. But not anymore!\"",
+   "His reason: people, children most of all, take a star's word seriously, and he wanted to follow what he says on screen.",
+   "Don't buy the ad. Read the label.",
+   "What is the last thing you bought because of an ad?",
+   "Sources: The News Minute, Deccan Chronicle."
+  ],
+  "hashtags": [
+   "#Velaikkaran",
+   "#Sivakarthikeyan",
+   "#MohanRaja",
+   "#FahadhFaasil",
+   "#TamilCinema"
+  ],
+  "cover": "VELAIKKARAN: THE ADS HE GAVE UP",
+  "slot": "11:00",
+  "first_comment": "Velaikkaran was Fahadh Faasil's first Tamil film, and he dubbed his own voice."
+ },
+ "slot_reason": "11:00: late morning, close to the day's shopping; a loved Sivakarthikeyan film with a promise few remember.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A smiling star on a TV sells a packet, and the heart inside the packet flips into a skull when the voice asks what is inside.",
+  "question": {
+   "screen": 1,
+   "text": "Why did Sivakarthikeyan give up ads after Velaikkaran?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 3.0
+  },
+  "next": "THE BOOK IN KABALI'S HAND · 12:30",
+  "comment_q": "What is the last thing you bought because of an ad?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "ad_packet_flip"
+  },
+  "value": {
+   "context": "A star finishes a film about adulterated food and decides he will not sell products any more.",
+   "connect": "At the shop we pick the packet with the ad, the star's face and the offer; the label we read last.",
+   "proof": "Sivakarthikeyan, at the audio launch (Dec 2017): 'I've endorsed products in the past. But not anymore!', because children take stars' word seriously.",
+   "lesson": "Don't buy because of the ad; read the label."
+  }
+ },
+ "value": {
+  "context": "a star who gave up ads after his film",
+  "proof": "his words at the audio launch, Dec 2017",
+  "lesson": "Don't buy because of the ad; read the label.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the promise, why (the film's subject), the ad scene, the viewer's own shopping, his words, one lesson; about 33-38 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 8,
+  "total_100": 70
+ }
+}

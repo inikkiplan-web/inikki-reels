@@ -1,0 +1,570 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-15-breakdown-theeran-one-fingerprint",
+ "design": "forest",
+ "finish": "line",
+ "lead": {
+  "topic": "Theeran Adhigaaram Ondru (2017): the real Operation Bawaria and the one fingerprint",
+  "angle": "real_story",
+  "point": "Theeran Adhigaaram Ondru is based on Operation Bawaria: a gang behind 24 Tamil Nadu raids, untraced for years, until one fingerprint led police to them.",
+  "insight": "The film draws on Operation Bawaria, the Tamil Nadu police hunt for the Bawaria gang, launched in earnest in 2005 after AIADMK MLA K. Sudarsanam was shot near Gummidipoondi (9 Jan 2005). Then IG S. R. Jangid formed a special team of four young DSPs who searched across North India (Punjab, Haryana, Delhi); Jangid says the gang did 24 such raids in Tamil Nadu and about 100 across India. The cases had stayed without a clue for years; a fingerprint was the crucial evidence, in the film as in life.",
+  "why_now": "Evergreen: a loved Karthi film; the afternoon slot.",
+  "sources": [
+   "https://www.moviecrow.com/News/18614/theeran-adhigaaram-ondru-the-lesser-known-reel-real-depictions--facts (led by IG S. R. Jangid; the government backed the case fully in 2005 after MLA Sudarsanam's murder; 'a crucial evidence in the form of a fingerprint'; cases 'remained clueless for over 11 years'; Jangid later DGP)",
+   "https://m.behindwoods.com/tamil-movies-cinema-news-16/karthis-theeran-adhigaram-ondru-based-on-operation-bawaria.html (the film is based on Operation Bawaria, launched in 2005 after the murder of Gummidipoondi MLA Sudarsanam; the Bawaria gang)",
+   "https://www.dtnext.in/amp/story/news/tamilnadu/jangid-recalls-vijayakumars-role-in-nabbing-bawaria-gang-722917 (MLA Sudarsanam shot on 9 Jan 2005; a special team of four young DSPs searched North India; Punjab, Haryana and Delhi; 24 incidents in Tamil Nadu, about 100 across India)",
+   "https://www.youtube.com/watch?v=uLuGOOFORAs (official trailer; teasers t3a4gmUfi1c and JY3z7xKORiU)"
+  ],
+  "inspired_by": "own idea (facts from Moviecrow, Behindwoods, DT Next)"
+ },
+ "originality": {
+  "story": "known"
+ },
+ "gold": {
+  "film": "Theeran Adhigaaram Ondru",
+  "film_ta": "தீரன் அதிகாரம் ஒன்று",
+  "known": true,
+  "tell": "Theeran's real gang did 24 raids in Tamil Nadu; years without a clue, then one fingerprint broke it."
+ },
+ "assets": {
+  "th1": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/uLuGOOFORAs_maxres1.jpg",
+   "fetch": {
+    "youtube": "uLuGOOFORAs",
+    "frame": "maxres1"
+   },
+   "shows": "a wide moment of police on a dusty highway or in a village from the trailer (expected; frame not looked at)",
+   "for": "nija case"
+  },
+  "th2": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/t3a4gmUfi1c_maxres2.jpg",
+   "fetch": {
+    "youtube": "t3a4gmUfi1c",
+    "frame": "maxres2"
+   },
+   "shows": "a wide night road or village moment from the teaser (expected; frame not looked at)",
+   "for": "Operation Bawaria"
+  },
+  "th6": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/JY3z7xKORiU_maxres1.jpg",
+   "fetch": {
+    "youtube": "JY3z7xKORiU",
+    "frame": "maxres1"
+   },
+   "shows": "a tense wide moment of police in the dark, early in the second teaser (expected; frame not looked at)",
+   "for": "oru thadayamum illa"
+  },
+  "th3": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/JY3z7xKORiU_maxres2.jpg",
+   "fetch": {
+    "youtube": "JY3z7xKORiU",
+    "frame": "maxres2"
+   },
+   "shows": "police at work in an office or a lab, from the second teaser (expected; frame not looked at)",
+   "for": "ore oru kairegai"
+  },
+  "th4": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/uLuGOOFORAs_maxres3.jpg",
+   "fetch": {
+    "youtube": "uLuGOOFORAs",
+    "frame": "maxres3"
+   },
+   "shows": "a police team on the road in North India, late in the trailer (expected; frame not looked at)",
+   "for": "Vaarakkanakkaa odaadha velai"
+  },
+  "th5": {
+   "src": "engine/.cache/stills/theeran-adhigaaram-ondru/t3a4gmUfi1c_maxres3.jpg",
+   "fetch": {
+    "youtube": "t3a4gmUfi1c",
+    "frame": "maxres3"
+   },
+   "shows": "a wide desert or highway moment from the teaser (expected; frame not looked at)",
+   "for": "oru chinna thappula"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "th1",
+   "film": "THEERAN ADHIGAARAM ONDRU",
+   "type": "ONE FINGERPRINT",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "தீரன் அதிகாரம் ஒன்று, நிஜ கேஸ். ஒரு கைரேகையில உடைஞ்சுது.",
+   "voice_tg": "Theeran Adhigaaram Ondru, nija case. Oru kairegaiyila udainjudhu.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "heading": "OPERATION BAWARIA",
+   "ground": "road",
+   "backdrop": "th2",
+   "props": [
+    {
+     "id": "m",
+     "icon": "mask",
+     "x": 0.2,
+     "y": 0.45,
+     "size": 0.9,
+     "color": "red",
+     "label": "THE GANG",
+     "label_at": "below",
+     "cue": {
+      "word": "கும்பல்,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "கொள்ளை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "h",
+     "icon": "house",
+     "x": 0.62,
+     "y": 0.68,
+     "size": 0.45,
+     "count": 6,
+     "gap": 0.07,
+     "color": "second",
+     "label": "TAMIL NADU HOMES",
+     "label_at": "below",
+     "cue": {
+      "word": "தமிழ்நாட்டுல"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "p",
+     "icon": "pin",
+     "x": 0.62,
+     "y": 0.3,
+     "size": 0.5,
+     "color": "accent",
+     "cue": {
+      "word": "மட்டும்"
+     },
+     "enter": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 24,
+    "unit": "RAIDS",
+    "cue": {
+     "word": "இருபத்தி"
+    },
+    "d": 1.2,
+    "x": 0.5,
+    "y": 0.12
+   },
+   "slam_text": "24 RAIDS",
+   "slam_cue": {
+    "word": "கொள்ளை."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கொள்ளை."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "படம், ஆபரேஷன் பவாரியா. அந்த கும்பல், தமிழ்நாட்டுல மட்டும் இருபத்தி நாலு கொள்ளை.",
+   "voice_tg": "Padam, Operation Bawaria. Andha kumbal, Tamilnaattula mattum irubathi naalu kollai.",
+   "src": [
+    1,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "standoff",
+   "in": "zoom",
+   "image": "th6",
+   "fy": 0.45,
+   "fx": 0.5,
+   "slam_text": "AN MLA SHOT",
+   "q_cue": {
+    "word": "தடயமும்"
+   },
+   "slam_cue": {
+    "word": "சுட்டாங்க."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "தடயமும்"
+     },
+     "type": "riser"
+    },
+    {
+     "at": {
+      "word": "சுட்டாங்க.",
+      "off": 0.35
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "வருஷக்கணக்கா ஒரு தடயமும் இல்ல. அப்புறம் ஒரு எம்எல்ஏவையே சுட்டாங்க.",
+   "voice_tg": "Varushakkanakkaa oru thadayamum illa. Appuram oru MLA-vaiye suttaanga.",
+   "src": [
+    0,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "map_route",
+   "in": "push",
+   "heading": "FOUR DSPS, NORTH INDIA",
+   "stops": [
+    {
+     "label": "Tamil Nadu",
+     "x": 0.6,
+     "y": 0.85,
+     "cue": {
+      "word": "டிஎஸ்பிங்க,"
+     }
+    },
+    {
+     "label": "Punjab",
+     "x": 0.3,
+     "y": 0.12,
+     "cue": {
+      "word": "பஞ்சாப்,"
+     }
+    },
+    {
+     "label": "Haryana",
+     "x": 0.4,
+     "y": 0.24,
+     "cue": {
+      "word": "ஹரியானா,"
+     }
+    },
+    {
+     "label": "Delhi",
+     "x": 0.52,
+     "y": 0.33,
+     "cue": {
+      "word": "டெல்லி."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "தேடினாங்க."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "நாலு இளம் டிஎஸ்பிங்க, வட இந்தியா முழுக்க தேடினாங்க. பஞ்சாப், ஹரியானா, டெல்லி.",
+   "voice_tg": "Naalu ilam DSP-nga, vada India muzhukka thedinaanga. Punjab, Haryana, Delhi.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "heading": "WHAT CRACKED IT",
+   "ground": "grid",
+   "backdrop": "th3",
+   "props": [
+    {
+     "id": "lk",
+     "icon": "lock",
+     "x": 0.25,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "second",
+     "label": "YEARS, NO CLUE",
+     "label_at": "below",
+     "cue": {
+      "word": "கடைசியா"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "key",
+       "cue": {
+        "word": "கைரேகை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "tg",
+     "icon": "target",
+     "x": 0.68,
+     "y": 0.45,
+     "size": 1.0,
+     "color": "accent",
+     "label": "ONE FINGERPRINT",
+     "label_at": "below",
+     "cue": {
+      "word": "ஒரே"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "கைரேகை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ey",
+     "icon": "eye",
+     "x": 0.68,
+     "y": 0.15,
+     "size": 0.45,
+     "color": "white",
+     "cue": {
+      "word": "உடைச்சது,"
+     },
+     "enter": "fade"
+    }
+   ],
+   "links": [
+    {
+     "from": "tg",
+     "to": "lk",
+     "cue": {
+      "word": "கைரேகை."
+     },
+     "style": "beam"
+    }
+   ],
+   "focus": {
+    "on": "tg",
+    "to": 1.5,
+    "cue": {
+     "word": "கைரேகை."
+    }
+   },
+   "slam_text": "ONE PRINT",
+   "slam_cue": {
+    "word": "கைரேகை."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கைரேகை."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "கடைசியா உடைச்சது, ஒரே ஒரு கைரேகை. படத்துலயும், நிஜத்துலயும்.",
+   "voice_tg": "Kadaisiyaa udaichadhu, ore oru kairegai. Padathulayum, nijathulayum.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "then_now",
+   "in": "push",
+   "heading": "YOUR STUCK WORK",
+   "left": {
+    "year": "WEEKS",
+    "label": "STUCK",
+    "image": "th4"
+   },
+   "right": {
+    "year": "THEN",
+    "label": "ONE SMALL FIX",
+    "image": "th5"
+   },
+   "gap_label": "LOOK SMALLER",
+   "cue": {
+    "word": "வாரக்கணக்கா"
+   },
+   "now_cue": {
+    "word": "சின்ன"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "மாட்டோம்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "நாமளும் அப்படிதான். வாரக்கணக்கா ஓடாத வேலை, ஒரு சின்ன தப்புல நின்னிருக்கும். அத தான் பாக்க மாட்டோம்.",
+   "voice_tg": "Naamalum appadithaan. Vaarakkanakkaa odaadha velai, oru chinna thappula ninnirukkum. Adha dhaan paakka maattom.",
+   "src": "analysis",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "th2",
+   "voice": "பெரிய சிக்கல, ஒரு சின்ன தடயம் தான் உடைக்கும்.",
+   "voice_tg": "Periya sikkala, oru chinna thadayam dhaan udaikkum.",
+   "echo": "THEERAN ADHIGAARAM ONDRU · ONE FINGERPRINT",
+   "question": [
+    {
+     "text": "BIG KNOTS",
+     "size": 130
+    },
+    {
+     "text": "BREAK ON SMALL CLUES",
+     "size": 120,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE FRIEND WHO WON AN AWARD · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_folk_gang",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_folk_gang",
+    "from": 34,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 6,
+    "track": "own_folk_gang",
+    "from": 65,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Theeran is the real Operation Bawaria: 24 raids in Tamil Nadu, years without a clue, cracked by one fingerprint.",
+  "stop": "A real case, broken by one fingerprint.",
+  "why_now": "Evergreen; the afternoon slot, when work is stuck for many.",
+  "send_to": "The friend who has been stuck on one problem all week.",
+  "best_angle": "Yes: the film is loved; the numbers and the fingerprint make the real case clear, and the lesson fits anyone's workday."
+ },
+ "package": {
+  "caption": [
+   "Theeran Adhigaaram Ondru is based on Operation Bawaria, the Tamil Nadu police hunt for a gang behind 24 raids in the state and about 100 across India.",
+   "The cases stayed without a clue for years. After MLA K. Sudarsanam was shot in January 2005, a team of four young DSPs under IG S. R. Jangid searched Punjab, Haryana and Delhi.",
+   "What cracked it, in the film and in real life: one fingerprint.",
+   "Big knots break on small clues.",
+   "What small thing finally fixed a problem you had been stuck on for weeks?",
+   "Sources: Moviecrow, Behindwoods, DT Next."
+  ],
+  "hashtags": [
+   "#TheeranAdhigaaramOndru",
+   "#Karthi",
+   "#HVinoth",
+   "#OperationBawaria",
+   "#TamilCinema"
+  ],
+  "cover": "THEERAN: ONE FINGERPRINT",
+  "slot": "15:30",
+  "first_comment": "IG S. R. Jangid, who led the real operation, later became a Director General of Police."
+ },
+ "slot_reason": "15:30: mid-afternoon, when work is stuck; a loved Karthi film with a real case behind it.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A lock that held for years swaps to a key the moment one fingerprint target lights up.",
+  "question": {
+   "screen": 1,
+   "text": "Years without a clue: what finally broke the real Theeran case?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 2.0
+  },
+  "next": "THE FRIEND WHO WON AN AWARD · 6 PM",
+  "comment_q": "What small thing finally fixed a problem you had been stuck on for weeks?",
+  "loop": true,
+  "test": "real-case story told for a workday lesson (topic type real story has scored low; this tests the value layer on it)",
+  "labels": {
+   "topic_type": "real story",
+   "hook_style": "real_person",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "lock_to_key_fingerprint"
+  },
+  "value": {
+   "context": "A gang stays untraced for years until one fingerprint gives it away.",
+   "connect": "Work that has been stuck for weeks is often held up by one small mistake we keep missing.",
+   "proof": "24 raids in Tamil Nadu, years without a clue; a fingerprint was the crucial evidence (Moviecrow; Jangid in DT Next).",
+   "lesson": "A big knot is broken by one small clue."
+  }
+ },
+ "value": {
+  "context": "a real case cracked by one fingerprint",
+  "proof": "24 raids, years without a clue, one print",
+  "lesson": "A big knot is broken by one small clue.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the real case, the raids, the turn in 2005, the chase, the fingerprint, the viewer's stuck work, one lesson; about 42 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 7,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 6,
+  "total_100": 67
+ }
+}

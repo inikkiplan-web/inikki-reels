@@ -94,3 +94,4 @@
 - 14 Dec 17:00 IST · Analyst: Thagappan is rising, 1,292 views, green on watch (36%). Arikomban's watch is red (21.9%). The 11:00 Koondukkili post failed (Instagram's unknown error); Navoria and Bharathi had under 10 views two hours in. No shares on any reel yesterday.
 - 14 Dec 17:00 IST · Lead for tomorrow: Kadhalukku Mariyadhai turns 29 on 19 Dec (loved, Vijay); Fazil wanted a new heroine but Shalini insisted on playing Mini again, and Abbas was first asked for the hero. Only Wikipedia says this so far: find a second source.
 - 14 Dec 17:00 IST · Covers: two added to hear, found by web search only (views and no singing not checked, YouTube out of reach).
+- 15 Dec 05:40 IST · Today's five breakdown plans were made in a one-off run on Claude Duet. Its computer could not open YouTube, so the trailer pictures were picked without being looked at. Please check each reel's pictures in the preview.

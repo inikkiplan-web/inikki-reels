@@ -1,0 +1,4 @@
+# Ideas · 2026-12-15 (Plan run; AGENT.md 5.18: 3 new ideas a day)
+1. **Year-end · "2026 in Tamil cinema, in five films"** · format year_in_review · led by: the last two weeks of the year (calendar). Angle: one line each on why the film will last; the payoff is the one people will still quote next December.
+2. **Velaikkaran (1987) and Velaikkaran (2017) · "one title, two stars"** · format what_the_title_means · led by: today's Velaikkaran reel. Angle: what "velaikkaran" meant for Rajinikanth's worker and for Sivakarthikeyan's salesman; check both plots in 2 sources first.
+3. **Theeran Adhigaaram Ondru · "real against reel"** · format real_vs_reel · led by: today's Theeran reel (Moviecrow lists what the film changed). Angle: the love story belonged to a DSP on the team, and the real officer rose to DGP, while the film's Theeran ends alone; plan only after a second source confirms both.

@@ -1,0 +1,565 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-15-breakdown-vip-twenty-fifth-film",
+ "design": "blueprint",
+ "finish": "print",
+ "lead": {
+  "topic": "Velaiilla Pattadhari (VIP): Dhanush's 25th film is about a graduate with no job",
+  "angle": "takeaway",
+  "point": "Dhanush's 25th film, which he also produced, is about a graduate four years without a job, and it ends with jobless graduates lifting him.",
+  "insight": "Velaiilla Pattadhari (2014) is Dhanush's 25th film; he also produced it, and it was the directing debut of Velraj, the cinematographer of his earlier hits, with music by Anirudh. Raghuvaran, a civil engineering graduate, is four years out of college, turns down other work, and his father's opening line to him is 'Urupada maata da nee'. His mother dies before the interval. At the end, many unemployed graduates volunteer to help him.",
+  "why_now": "Evergreen: a loved film; the morning slot, when people head to work or to job hunt.",
+  "sources": [
+   "https://www.khaleejtimes.com/entertainment/dhanush-marks-his-25th-film-velaiyilla-pattathari (Dhanush's 25th film; he also produced it; Velraj's directing debut, his cinematographer; Anirudh; Raghuvaran taunted by his father for not finding a job)",
+   "https://www.filmcompanion.in/features/five-years-of-velaiilla-pattadhari-the-underdog-story-of-the-superhero-that-was-one-of-us (four years since graduation; turns down other work; father's line 'Urupada maata da nee'; envious of his younger brother; mother dies before the interval; at the end many unemployed graduates volunteer to help him)",
+   "https://www.youtube.com/watch?v=fZOwwAzI9jM (official trailer; teasers w6gEGXNZUjs and J80TeHEHuks)"
+  ],
+  "inspired_by": "own idea (facts from Khaleej Times, Film Companion)"
+ },
+ "originality": {
+  "story": "known"
+ },
+ "gold": {
+  "film": "Velaiilla Pattadhari",
+  "film_ta": "வேலையில்லா பட்டதாரி",
+  "known": true,
+  "tell": "Dhanush's 25th film, VIP, is about a graduate with no job for 4 years."
+ },
+ "assets": {
+  "t1": {
+   "src": "engine/.cache/stills/velaiilla-pattadhari/fZOwwAzI9jM_maxres1.jpg",
+   "fetch": {
+    "youtube": "fZOwwAzI9jM",
+    "frame": "maxres1"
+   },
+   "shows": "Raghuvaran with friends in a wide street moment from the trailer (expected; frame not looked at)",
+   "for": "velaiye illa"
+  },
+  "t2": {
+   "src": "engine/.cache/stills/velaiilla-pattadhari/w6gEGXNZUjs_maxres2.jpg",
+   "fetch": {
+    "youtube": "w6gEGXNZUjs",
+    "frame": "maxres2"
+   },
+   "shows": "Raghuvaran in a medium shot at home or in his street (expected; frame not looked at)",
+   "for": "Raghuvaran, civil engineering padichavan"
+  },
+  "t3": {
+   "src": "engine/.cache/stills/velaiilla-pattadhari/J80TeHEHuks_maxres3.jpg",
+   "fetch": {
+    "youtube": "J80TeHEHuks",
+    "frame": "maxres3"
+   },
+   "shows": "Raghuvaran and his father at home (two-shot) (expected; frame not looked at)",
+   "for": "appaavoda vari"
+  },
+  "t4": {
+   "src": "engine/.cache/stills/velaiilla-pattadhari/fZOwwAzI9jM_maxres3.jpg",
+   "fetch": {
+    "youtube": "fZOwwAzI9jM",
+    "frame": "maxres3"
+   },
+   "shows": "a group of young men standing with Raghuvaran, late in the trailer (expected; frame not looked at)",
+   "for": "velai illaadha pattadhaaringa"
+  },
+  "t5": {
+   "src": "engine/.cache/stills/velaiilla-pattadhari/w6gEGXNZUjs_maxres1.jpg",
+   "fetch": {
+    "youtube": "w6gEGXNZUjs",
+    "frame": "maxres1"
+   },
+   "shows": "a wide street or building-site moment from the teaser (expected; frame not looked at)",
+   "for": "velai illaadha naal"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "t1",
+   "film": "VIP",
+   "type": "4 YEARS, NO JOB",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "voice": "வேலையில்லா பட்டதாரி ஹீரோவுக்கு, நாலு வருஷமா வேலையே இல்ல.",
+   "voice_tg": "Velaiilla Pattadhari hero-vukku, naalu varushamaa velaiye illa.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "heading": "FOUR YEARS, NO JOB",
+   "ground": "road",
+   "backdrop": "t2",
+   "props": [
+    {
+     "id": "r",
+     "icon": "runner",
+     "x": 0.2,
+     "y": 0.62,
+     "size": 0.85,
+     "color": "accent",
+     "label": "RAGHUVARAN",
+     "label_at": "below",
+     "cue": {
+      "word": "ரகுவரன்,"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "d",
+     "icon": "letter",
+     "x": 0.45,
+     "y": 0.35,
+     "size": 0.7,
+     "color": "white",
+     "label": "CIVIL DEGREE",
+     "label_at": "above",
+     "cue": {
+      "word": "இன்ஜினியரிங்"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "படிச்சவன்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "icon": "clock",
+     "x": 0.75,
+     "y": 0.55,
+     "size": 0.8,
+     "color": "second",
+     "label": "4 YEARS",
+     "label_at": "below",
+     "cue": {
+      "word": "வேணாம்."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "வேலைக்காக"
+       }
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.75,
+     "y": 0.22,
+     "size": 0.5,
+     "color": "red",
+     "label": "WHEN?",
+     "label_at": "above",
+     "cue": {
+      "word": "காத்திருக்கான்."
+     },
+     "enter": "pop"
+    }
+   ],
+   "links": [
+    {
+     "from": "r",
+     "to": "k",
+     "cue": {
+      "word": "வேலைக்காக"
+     },
+     "style": "arrow"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 4,
+    "unit": "YEARS",
+    "cue": {
+     "word": "வேற"
+    },
+    "d": 1.0,
+    "x": 0.5,
+    "y": 0.12
+   },
+   "slam_text": "STILL WAITING",
+   "slam_cue": {
+    "word": "காத்திருக்கான்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "இன்ஜினியரிங்"
+     },
+     "type": "whoosh"
+    },
+    {
+     "at": {
+      "word": "வேணாம்."
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "ரகுவரன், சிவில் இன்ஜினியரிங் படிச்சவன். வேற வேலை வேணாம். படிச்ச வேலைக்காக மட்டும் காத்திருக்கான்.",
+   "voice_tg": "Raghuvaran, civil engineering padichavan. Vera velai venaam. Padicha velaikkaaga mattum kaathirukkaan.",
+   "src": [
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spotlight_reveal",
+   "in": "zoom",
+   "image": "t3",
+   "spot": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "label": "URUPADA MAATTA?",
+   "kicker": "his father's line",
+   "cue": {
+    "word": "உருப்பட"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "நீ."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "வீட்டுல அப்பாவோட வரி ஒண்ணுதான்: உருப்பட மாட்டடா நீ.",
+   "voice_tg": "Veettula appaavoda vari onnudhaan: urupada maatta-da nee.",
+   "src": [
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "checklist",
+   "in": "push",
+   "heading": "THE QUESTIONS AT HOME",
+   "items": [
+    {
+     "label": "WHAT JOB NOW?",
+     "cue": {
+      "word": "வேலை?"
+     }
+    },
+    {
+     "label": "HOW MUCH PAY?",
+     "cue": {
+      "word": "சம்பளம்?"
+     }
+    },
+    {
+     "label": "LOOK AT YOUR BROTHER",
+     "cue": {
+      "word": "தம்பிய"
+     }
+    },
+    {
+     "label": "HOW MANY MORE DAYS?",
+     "cue": {
+      "word": "நாள்?"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "நாள்?"
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "உங்களுக்கும் கேட்டிருப்பாங்க. என்ன வேலை? எவ்வளவு சம்பளம்? தம்பிய பாரு. இன்னும் எத்தனை நாள்?",
+   "voice_tg": "Ungalukkum kettiruppaanga. Enna velai? Evvalavu sambalam? Thambiya paaru. Innum ethanai naal?",
+   "src": [
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "heading": "OFF SCREEN, A LIFT TOO",
+   "steps": [
+    {
+     "label": "DHANUSH PRODUCED",
+     "cue": {
+      "word": "தயாரிச்சாரு."
+     }
+    },
+    {
+     "label": "HIS CAMERAMAN VELRAJ",
+     "cue": {
+      "word": "கேமராமேன்"
+     }
+    },
+    {
+     "label": "NOW DIRECTOR",
+     "cue": {
+      "word": "டைரக்‌ஷன்."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "டைரக்‌ஷன்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "இந்த படத்தயே தனுஷ் தான் தயாரிச்சாரு. தன்னோட கேமராமேன் வேல்ராஜுக்கு, இது முதல் டைரக்‌ஷன்.",
+   "voice_tg": "Indha padathaye Dhanush dhaan thayaarichaaru. Thannoda cameraman Velraj-ukku, idhu mudhal direction.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "heading": "WHO LIFTED HIM",
+   "ground": "floor",
+   "backdrop": "t4",
+   "props": [
+    {
+     "id": "r",
+     "icon": "person",
+     "x": 0.5,
+     "y": 0.45,
+     "size": 0.9,
+     "color": "accent",
+     "label": "RAGHUVARAN",
+     "label_at": "above",
+     "cue": {
+      "word": "யாரு?"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "பட்டதாரிங்க."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "icon": "person",
+     "x": 0.5,
+     "y": 0.78,
+     "size": 0.5,
+     "count": 7,
+     "gap": 0.11,
+     "color": "second",
+     "label": "JOBLESS GRADUATES",
+     "label_at": "below",
+     "cue": {
+      "word": "மாதிரியே"
+     },
+     "enter": "rise"
+    }
+   ],
+   "links": [
+    {
+     "from": "c",
+     "to": "r",
+     "cue": {
+      "word": "பட்டதாரிங்க."
+     },
+     "style": "beam"
+    }
+   ],
+   "focus": {
+    "on": "r",
+    "to": 1.3,
+    "cue": {
+     "word": "பட்டதாரிங்க."
+    }
+   },
+   "slam_text": "PEOPLE LIKE HIM",
+   "slam_cue": {
+    "word": "பட்டதாரிங்க."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "பட்டதாரிங்க."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "கடைசியில அவன தூக்கிவிட்டது யாரு? அவன மாதிரியே வேலை இல்லாத பட்டதாரிங்க.",
+   "voice_tg": "Kadaisiyila avana thookkivittadhu yaaru? Avana maadhiriye velai illaadha pattadhaaringa.",
+   "src": [
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "t5",
+   "voice": "வேலை இல்லாத நாள், உங்கள முடிவு பண்ணாது.",
+   "voice_tg": "Velai illaadha naal, ungala mudivu pannaadhu.",
+   "echo": "VIP · DHANUSH'S 25TH: NO JOB",
+   "question": [
+    {
+     "text": "A JOBLESS DAY",
+     "size": 120
+    },
+    {
+     "text": "DOESN'T DEFINE YOU",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: SIVAKARTHIKEYAN'S PROMISE · 11 AM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    1
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_short",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_short",
+    "from": 14,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 6,
+    "track": "own_epic_short",
+    "from": 26,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Dhanush's 25th film is about a graduate four years without a job, and the people who lift him are jobless graduates like him.",
+  "stop": "The hero of Velaiilla Pattadhari has had no job for four years.",
+  "why_now": "Evergreen; a weekday morning, when the job question is on many minds.",
+  "send_to": "The friend who is still waiting for the job they studied for.",
+  "best_angle": "Yes: everyone saw VIP; the 25th-film contrast and the ending's crowd of graduates make it about the viewer."
+ },
+ "package": {
+  "caption": [
+   "Velaiilla Pattadhari was Dhanush's 25th film. He produced it himself, and it was the first film his cinematographer Velraj directed.",
+   "Raghuvaran is a civil engineering graduate, four years out of college, still waiting for the job he studied for. At home, his father's line is 'Urupada maata da nee'.",
+   "At the end, the people who lift him are graduates without jobs, just like him.",
+   "A jobless day doesn't decide who you are.",
+   "What did you do in the months you were waiting for your first job?",
+   "Sources: Khaleej Times, Film Companion."
+  ],
+  "hashtags": [
+   "#VelaiillaPattadhari",
+   "#VIP",
+   "#Dhanush",
+   "#Anirudh",
+   "#TamilCinema"
+  ],
+  "cover": "VIP: 4 YEARS, NO JOB",
+  "slot": "08:30",
+  "first_comment": "VIP's music was by Anirudh, reuniting with Dhanush."
+ },
+ "slot_reason": "08:30: a weekday morning, when the job question is on people's minds; a loved Dhanush film.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A four-year counter ticks over a jobless hero, and at the payoff a row of graduates lifts him on a beam of light.",
+  "question": {
+   "screen": 1,
+   "text": "Four years without a job: who lifts Raghuvaran in the end?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 2.5
+  },
+  "next": "SIVAKARTHIKEYAN'S PROMISE · 11 AM",
+  "comment_q": "What did you do in the months you were waiting for your first job?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "jobless_counter_lift"
+  },
+  "value": {
+   "context": "A graduate waits four years for the job he studied for, while his father says he will never amount to anything.",
+   "connect": "At every family function someone asks: what job, how much pay, look at your brother.",
+   "proof": "Dhanush's 25th film, produced by him, gave his own cameraman Velraj his first film as director.",
+   "lesson": "A jobless day does not decide who you are."
+  }
+ },
+ "value": {
+  "context": "a graduate four years without a job",
+  "proof": "the jobless graduates lift him; Dhanush made his cameraman a director",
+  "lesson": "A jobless day does not decide who you are.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the contrast, the wait, the father's line, the viewer's own questions, the payoff and one lesson; about 35-40 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 6,
+  "total_100": 66
+ }
+}
