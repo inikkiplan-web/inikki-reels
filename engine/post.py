@@ -372,7 +372,7 @@ def publish(drive, day, r, ctl, dry=False, forced=False):
     if logo is True:
         if not dry:
             day.upsert(r["reel_id"], state="held", reason=LOGO_HELD)
-        status.alert(drive, "A reel with a logo on its cover was not posted", f"{r['reel_id']}: {LOGO_HELD}",
+        status.alert(drive, "A reel showing a logo was not posted", f"{r['reel_id']}: {LOGO_HELD}",
                      "It was held; the next slot carries on.", "Nothing.", level="warn")
         return False
     try:                                      # Boss, 15 Dec: no card or empty frame in a reel made before Make fixed it
@@ -636,7 +636,7 @@ CLOSEUP_HELD = ("Its cover is one film star's face filling the picture, the kind
 
 EMPTY_HELD = ("One of its pictures is a studio, music or title card or an empty frame, not the film (made before Make swapped "
               "these out). Held at posting time by the empty-frame guard; a stand-in takes the slot.")
-LOGO_HELD = ("Its cover picture carries a channel or studio logo (a watermark), which marks the frame as someone else's. "
+LOGO_HELD = ("A picture it shows carries a channel or studio logo (a watermark), which marks the frame as someone else's. "
              "Held at posting time by the watermark guard; a stand-in takes the slot.")
 
 

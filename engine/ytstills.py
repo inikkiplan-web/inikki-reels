@@ -18,6 +18,7 @@ import sys
 
 from .settings import ENGINE, OUT, niche_dir
 from . import status
+from . import logocheck
 
 CFG = {"queries": ["{film} {year} official trailer", "{film} teaser", "{film} video song", "{film} sneak peek", "{film} promo"],
        "per_query": 8, "keep_per_query": 99, "max_videos": 10, "frames": ["maxres1", "maxres2", "maxres3"], **(ENGINE.get("yt_stills") or {})}
@@ -59,6 +60,8 @@ def find(film, year=""):
             if not vid or vid in seen or f not in t or any(b in t for b in bad) or kept >= int(CFG["keep_per_query"]):
                 continue
             if off and not any(o in ch or o.replace(" ", "") in ch.replace(" ", "") for o in off):
+                continue
+            if logocheck.stamped_name(ch):   # its mark moves or is faint: the guard could not trim it (Boss, 16 Dec)
                 continue
             seen.add(vid)
             kept += 1
