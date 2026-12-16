@@ -1,0 +1,503 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-17-breakdown-kadhalukku-mariyadhai-mini-twice",
+ "design": "spotlight",
+ "finish": "print",
+ "lead": {
+  "topic": "Kadhalukku Mariyadhai (19 Dec 1997, 29 years on 19 Dec): Fazil made the same story in Malayalam nine months earlier, and Shalini played Mini both times",
+  "film": "Kadhalukku Mariyadhai",
+  "angle": "remake",
+  "point": "Kadhalukku Mariyadhai was Fazil's own Malayalam film Aniyathipraavu, made again the same year; Shalini played Mini in both, and Vijay won his first State award.",
+  "insight": "Fazil wrote and directed Aniyathipraavu (March 1997), with Shalini as Mini and debutant Kunchacko Boban as the hero. He remade it in Tamil as Kadhalukku Mariyadhai, released 19 December 1997, with Vijay as the hero and Shalini again as Mini; it was her first Tamil film as a heroine after acting as a child. The film was a blockbuster and won Vijay his first Tamil Nadu State Film Award for Best Actor (shared with Parthiban).",
+  "analysis": "Our angle: the same girl played the same love story twice in one year, in two languages, and it worked both times; a good love story does not need a new language, only the same heart.",
+  "why_now": "Kadhalukku Mariyadhai turns 29 on 19 Dec (released 19 Dec 1997); Vijay is a loved star.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadhalukku_Mariyadhai (remake of Fazil's Malayalam film Aniyathipraavu; Shalini reprises her role, her Tamil debut as a lead; released 19 December 1997; Vijay won the Tamil Nadu State Film Award for Best Actor, shared with Parthiban; music Ilaiyaraaja)",
+   "https://en.wikipedia.org/wiki/Aniyathipraavu (1997 Malayalam film written and directed by Fazil; Shalini as Mini, debutant Kunchacko Boban as Sudhi; remade in Tamil as Kadhalukku Mariyadhai)",
+   "https://www.onmanorama.com/entertainment/entertainment-news/2026/03/26/aniyathipravu-movie-anniversary-kunchacko-boban-fazil.html (29 years of Aniyathipravu in March 2026: Kunchacko Boban on his debut with Fazil)",
+   "https://www.hollywoodreporterindia.com/features/insight/vijay-before-jana-nayagan-5-milestone-films-that-shaped-thalapathys-journey-from-star-to-tamil-nadu-cm (Kadhalukku Mariyadhai won Vijay his first Tamil Nadu State Film Award for Best Actor)",
+   "https://www.youtube.com/watch?v=sYsaQPnZ0bY (official video songs jukebox, Pyramid Music, the film's music label)"
+  ],
+  "inspired_by": "own idea (Wikipedia, Onmanorama, Hollywood Reporter India); the 15 Dec lead"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Kaadhalukku Mariyadhai",
+  "film_ta": "காதலுக்கு மரியாதை",
+  "known": true,
+  "tell": "Kadhalukku Mariyadhai was first made in Malayalam the same year, and Shalini played Mini both times."
+ },
+ "assets": {
+  "k1": {
+   "src": "engine/.cache/stills/kadhalukku-mariyadhai/26pndMwUiDE_maxres2.jpg",
+   "fetch": {
+    "youtube": "26pndMwUiDE",
+    "frame": "maxres2"
+   },
+   "shows": "Shalini as Mini reading a letter outdoors, a close shot (label logo cropped out)",
+   "for": "Mini, Shalini",
+   "crop": [
+    0.2,
+    0.18,
+    0.5,
+    0.7
+   ]
+  },
+  "k2": {
+   "src": "engine/.cache/stills/kadhalukku-mariyadhai/sYsaQPnZ0bY_maxres3.jpg",
+   "fetch": {
+    "youtube": "sYsaQPnZ0bY",
+    "frame": "maxres3"
+   },
+   "shows": "Vijay as Jeeva smiling, hand at his face, green hills behind, a close shot (label logo cropped out)",
+   "for": "Vijay-kku mudhal",
+   "crop": [
+    0.36,
+    0.1,
+    0.46,
+    0.78
+   ]
+  },
+  "k3": {
+   "src": "engine/.cache/stills/kadhalukku-mariyadhai/ErTaBT1fbdE_maxres2.jpg",
+   "fetch": {
+    "youtube": "ErTaBT1fbdE",
+    "frame": "maxres2"
+   },
+   "shows": "Shalini as Mini in a yellow scarf, hands joined, praying at home, a medium shot (label logo cropped out)",
+   "for": "Andha Malayaala padam",
+   "crop": [
+    0.08,
+    0.22,
+    0.42,
+    0.68
+   ]
+  },
+  "k4": {
+   "src": "engine/.cache/stills/kadhalukku-mariyadhai/ErTaBT1fbdE_maxres1.jpg",
+   "fetch": {
+    "youtube": "ErTaBT1fbdE",
+    "frame": "maxres1"
+   },
+   "shows": "Shalini as Mini smiling with her young brothers at home (label logo cropped out)",
+   "for": "nalla kaadhal kadhai",
+   "crop": [
+    0.25,
+    0.09,
+    0.55,
+    0.82
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "k1",
+   "film": "KADHALUKKU MARIYADHAI",
+   "type": "MINI, THE SECOND TIME",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "காதலுக்கு மரியாதை மினி, ஷாலினிக்கு இது ரெண்டாவது தடவை.",
+   "voice_tg": "Kaadhalukku Mariyadhai Mini, Shalini-kku idhu rendaavadhu thadavai.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "src": [
+    1,
+    0
+   ],
+   "heading": "ONE STORY, TWICE",
+   "ground": "none",
+   "props": [
+    {
+     "id": "f",
+     "icon": "person",
+     "x": 0.2,
+     "y": 0.55,
+     "size": 1.0,
+     "color": "white",
+     "label": "FAZIL",
+     "label_at": "below",
+     "cue": {
+      "word": "ஃபாசில்,"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "b",
+     "icon": "clapper",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "accent",
+     "label": "ONE STORY",
+     "label_at": "below",
+     "cue": {
+      "word": "கதைய"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "கதைய"
+       }
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "icon": "screen",
+     "x": 0.8,
+     "y": 0.3,
+     "size": 0.75,
+     "color": "second",
+     "label": "MALAYALAM",
+     "label_at": "below",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "t",
+     "icon": "screen",
+     "x": 0.8,
+     "y": 0.72,
+     "size": 0.75,
+     "color": "accent",
+     "label": "TAMIL",
+     "label_at": "below",
+     "cue": {
+      "word": "மொழியில"
+     },
+     "enter": "slide"
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "m",
+     "cue": {
+      "word": "ரெண்டு"
+     },
+     "style": "arrow"
+    },
+    {
+     "from": "b",
+     "to": "t",
+     "cue": {
+      "word": "மொழியில"
+     },
+     "style": "arrow"
+    }
+   ],
+   "slam_text": "SAME STORY, TWO FILMS",
+   "slam_cue": {
+    "word": "எடுத்தாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "எடுத்தாரு."
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "டைரக்டர் ஃபாசில், ஒரே கதைய ரெண்டு மொழியில எடுத்தாரு.",
+   "voice_tg": "Director Fazil, ore kadhaiya rendu mozhiyila eduthaaru.",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spec_compare",
+   "in": "push",
+   "src": [
+    1,
+    0
+   ],
+   "heading": "SAME MINI, NEW HERO",
+   "left": "MALAYALAM",
+   "right": "TAMIL",
+   "rows": [
+    {
+     "label": "OUT IN",
+     "left": "MARCH 1997",
+     "right": "DEC 1997",
+     "cue": {
+      "word": "மார்ச்ல"
+     }
+    },
+    {
+     "label": "HERO",
+     "left": "KUNCHACKO BOBAN",
+     "right": "VIJAY",
+     "cue": {
+      "word": "விஜய்."
+     }
+    },
+    {
+     "label": "MINI",
+     "left": "SHALINI",
+     "right": "SHALINI",
+     "cue": {
+      "word": "ஷாலினி."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "ஷாலினி."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "முதல்ல மார்ச்ல மலையாளத்துல வந்துச்சு. தமிழ்ல ஹீரோ விஜய். ரெண்டுலயும் மினி, ஷாலினி.",
+   "voice_tg": "Mudhalla March-la Malayaalathula vandhuchu. Tamil-la hero Vijay. Rendulayum Mini, Shalini.",
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "image": "k2",
+   "heading": "VIJAY'S FIRST",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.2,
+   "label": "BEST ACTOR AWARD",
+   "cue": {
+    "word": "விஜய்க்கு"
+   },
+   "label_cue": {
+    "word": "விருது."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "விருது."
+     },
+     "type": "pop"
+    }
+   ],
+   "voice": "தமிழ் படம் ஹிட். விஜய்க்கு முதல் மாநில சிறந்த நடிகர் விருது.",
+   "voice_tg": "Tamil padam hit. Vijay-kku mudhal maanila sirandha nadigar virudhu.",
+   "src": [
+    3,
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "pins",
+   "in": "push",
+   "image": "k3",
+   "pins": [
+    {
+     "x": 0.45,
+     "y": 0.3,
+     "lx": 140,
+     "ly": 300,
+     "text": "MINI, 1ST TIME",
+     "cue": {
+      "word": "மலையாள"
+     }
+    }
+   ],
+   "slam": {
+    "cue": {
+     "word": "அனியத்திப்ராவு."
+    },
+    "lines": [
+     {
+      "text": "ANIYATHIPRAAVU",
+      "size": 120,
+      "color": "#ffffff"
+     },
+     {
+      "text": "MARCH 1997",
+      "size": 110,
+      "color": "#F8C868"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அனியத்திப்ராவு."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "அந்த மலையாள படம், அனியத்திப்ராவு.",
+   "voice_tg": "Andha Malayaala padam, Aniyathipraavu.",
+   "src": [
+    1,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "k4",
+   "voice": "நம்ம ரசிச்ச நல்ல கதை, எந்த மொழியிலும் ஜெயிக்கும்.",
+   "voice_tg": "Namma rasicha nalla kadhai, endha mozhiyilum jeyikkum.",
+   "echo": "KADHALUKKU MARIYADHAI · MINI, THE SECOND TIME",
+   "question": [
+    {
+     "text": "ONE GOOD STORY",
+     "size": 120
+    },
+    {
+     "text": "ANY LANGUAGE",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: ANOTHER DETAIL YOU MISSED · TOMORROW 08:30",
+   "tail": 0.15,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "inikki_rise",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "inikki_rise",
+    "from": 18,
+    "mood": "the payoff: the Malayalam film's name"
+   },
+   {
+    "screen": 5,
+    "track": "inikki_rise",
+    "from": 21,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); a bold, warm build for a loved hit."
+ },
+ "worth_it": {
+  "learn": "Kadhalukku Mariyadhai was Fazil's Malayalam film Aniyathipraavu made again the same year, with Shalini as Mini both times.",
+  "stop": "Vijay's loved love story, and the heroine playing it a second time.",
+  "why_now": "29 years of Kadhalukku Mariyadhai on 19 Dec.",
+  "send_to": "The friend who still hums 'Ennai Thalatta Varuvala'.",
+  "best_angle": "Yes: a loved Vijay film, one plain surprise (same Mini, twice in one year), the two-column table is worth keeping."
+ },
+ "package": {
+  "caption": [
+   "Kadhalukku Mariyadhai (19 Dec 1997) turns 29 this week.",
+   "Fazil first made the same story in Malayalam that March: Aniyathipraavu, with Kunchacko Boban. Shalini played Mini in both.",
+   "The Tamil film won Vijay his first Tamil Nadu State award for Best Actor.",
+   "Figures: Wikipedia, Onmanorama, Hollywood Reporter India.",
+   "One good love story, any language."
+  ],
+  "hashtags": [
+   "#KadhalukkuMariyadhai",
+   "#Vijay",
+   "#Shalini",
+   "#Fazil",
+   "#TamilCinema"
+  ],
+  "cover": "KADHALUKKU MARIYADHAI: MINI, THE SECOND TIME",
+  "slot": "any",
+  "first_comment": "It was Shalini's first Tamil film as a heroine; before that, Tamil audiences knew her as the child star Baby Shalini."
+ },
+ "slot_reason": "Bank reel: a loved Vijay film; best on 19 Dec (its 29th anniversary), else the next open evening slot.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "One book beside Fazil splits into two screens, MALAYALAM and TAMIL, with the same Mini in both.",
+  "question": {
+   "screen": 1,
+   "text": "Where did Shalini play Mini the first time?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 0.8
+  },
+  "answer": "Aniyathipraavu",
+  "next": "ANOTHER DETAIL YOU MISSED · TOMORROW 08:30",
+  "comment_q": "Which Vijay love story do you still watch?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "one_story_two_screens"
+  },
+  "value": {
+   "context": "A loved Tamil love story was first a Malayalam film, made by the same director the same year.",
+   "connect": "The film we call our own was a story told twice; a good story travels.",
+   "proof": "Remake of Fazil's Aniyathipraavu, Shalini as Mini in both (Wikipedia, Onmanorama); Vijay's first State award (Hollywood Reporter India).",
+   "lesson": "A good love story wins in any language."
+  }
+ },
+ "value": {
+  "context": "Kadhalukku Mariyadhai at 29, told twice in one year",
+  "lesson": "A good love story wins in any language.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, one story twice, the two-film table, Vijay's award, the payoff (the Malayalam name), one lesson; about 30 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 7,
+  "original": 7,
+  "total_100": 71
+ }
+}

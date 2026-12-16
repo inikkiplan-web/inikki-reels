@@ -215,3 +215,30 @@ covers:
     status: to_hear
     added: "2026-12-14"
     note: Walk band (brass) cover of Hiphop Tamizha's villain theme, found by web search; views not checked (YouTube out of reach this run). Rivalry has the fewest covers.
+  - key: cover_ennai_thalatta_flute
+    song: Ennai Thalatta Varuvala
+    film: Kadhalukku Mariyadhai
+    star: Vijay
+    moods: [nostalgia, romance, soft]
+    link: "https://www.youtube.com/watch?v=McUTIpcXqrA"
+    status: to_hear
+    added: "2026-12-16"
+    note: Flute cover by Flute Siva (6.2M views); no singing in the title, not listened to. Fits the Kadhalukku Mariyadhai bank breakdown (29 years on 19 Dec) when covers come back.
+  - key: cover_rowdy_baby_violin
+    song: Rowdy Baby
+    film: Maari 2
+    star: Dhanush
+    moods: [dance, fun, celebration]
+    link: "https://www.youtube.com/watch?v=Shj4SjQFbm4"
+    status: to_hear
+    added: "2026-12-16"
+    note: Violin cover by Binesh Babu (91k views); no singing in the title, not listened to.
+  - key: cover_pachai_nirame_violin
+    song: Pachai Nirame
+    film: Alaipayuthey
+    star: Madhavan
+    moods: [romance, feel_good, soft]
+    link: "https://www.youtube.com/watch?v=9_k4UcqksjU"
+    status: to_hear
+    added: "2026-12-16"
+    note: Violin cover by Manoj Kumar (504k views); no singing in the title, not listened to.
