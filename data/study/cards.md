@@ -2,6 +2,14 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Napoleon on Ponnar Shankar Memories🎬🔥 | #napoleon #shorts
+- Channel: World Filmology · views 1,586,869 · 52 s · 1.7 words a second
+- Link: https://www.youtube.com/shorts/TssMBtocVBY
+- Creator's description: Actor Napoleon recalls his experience working in Ponnar Shankar, penned by former Tamil Nadu Chief Minister M. Karunanidhi. At the time, Napoleon was serving as an MP and obtained permission from Prime Minister Manmohan
+- Hook: பொன்னிஞற alongside நடிக்கின்றது போது நாமத்திய அமெஞசராுகம்gen
+- Beats: 0s பொன்னிஞற alongside நடிக்கின்றது போது நாமத்திய அமெஞசராுகம்gen… | 5s ஆனால் 2009 குpunk்கு முன்னாடியே தலைவருந்த கதையை… | 8s தலைவருக் கானilst அம்மேச்சறாலின்குப் பண்ணும் பா… | 10s ஆனால் நான் தேர்ந்து நின்று ஜெயிச்சியதுக்குப் பிறகு… | 17s யோ நான் முதல அமிச்சராய்ட்டால் நான் எழுதில்லையா… | 20s நீங்கள் எழுதலாம் பா… | 26s நீ முன் நடிக்கதைதான் நிச்சயமாக ஒருபர செய்து… | 30s இந்த முறை果ள் பொறுத்தியால் வெளிக்கையிட்டாய்…
+- Studied: 2026-12-16 (full text: Drive study/world-filmology/TssMBtocVBY.txt)
+
 ## Napoleon on Panju Mittai Dance😂🔥 | They Forced me to Do | #napoleon #shorts
 - Channel: World Filmology · views 1,894,148 · 40 s · 0.8 words a second
 - Link: https://www.youtube.com/shorts/1UJNYvK96Vo
