@@ -1,0 +1,597 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-16-breakdown-thiruvilaiyadal-every-frame",
+ "design": "royal",
+ "finish": "glass",
+ "lead": {
+  "topic": "Thiruvilaiyadal (1965): Sivaji Ganesan asked that not one frame of Nagesh's Dharumi scenes be cut",
+  "angle": "behind_the_scenes",
+  "point": "Thiruvilaiyadal's Dharumi scenes were improvised by Nagesh and Sivaji, and after watching them Sivaji asked that every frame of Nagesh stay.",
+  "insight": "Sivaji Ganesan's make-up was late, so A. P. Nagarajan first shot Dharumi's solo scene in the Meenakshi temple. The Shiva-Dharumi conversations were improvised by Ganesan and Nagesh, not scripted. After watching the Dharumi scenes twice, Ganesan asked Nagarajan to keep every part of Nagesh's footage, believing they would be highlights of the film; he also said only M. R. Radha and Nagesh could steal a scene from him.",
+  "why_now": "Evergreen: a classic every family has watched; the 12:30 lunch slot.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiruvilaiyadal (Ganesan's make-up was late, so Dharumi's solo temple scene was shot first; the Shiva-Dharumi talk was improvised by Ganesan and Nagesh; after watching, Ganesan asked Nagarajan to keep every part of Nagesh's footage)",
+   "https://en.wikipedia.org/wiki/Influence_of_Thiruvilaiyadal (the Dharumi scenes as a milestone of Nagesh's career and their place in Tamil popular culture)",
+   "https://www.thenewsminute.com/article/revisiting-ap-nagarajan-man-who-gave-us-immortal-films-thiruvilayadal-and-saraswathi (A. P. Nagarajan's Thiruvilaiyadal and its performances by Sivaji, Savithri, T. S. Balaiah and Nagesh)",
+   "https://www.youtube.com/watch?v=4-1Z1XHm8Lo (official APN Films clip of the Nagesh and Sivaji Ganesan scenes)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia production section, The News Minute)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Thiruvilaiyadal",
+  "film_ta": "திருவிளையாடல்",
+  "known": true,
+  "tell": "After watching Thiruvilaiyadal's Dharumi scenes, Sivaji asked the director not to cut a single frame of Nagesh."
+ },
+ "assets": {
+  "v1": {
+   "src": "engine/.cache/stills/thiruvilaiyadal/4-1Z1XHm8Lo_maxres3.jpg",
+   "fetch": {
+    "youtube": "4-1Z1XHm8Lo",
+    "frame": "maxres3"
+   },
+   "shows": "Nagesh as Dharumi and Sivaji Ganesan as Shiva standing side by side in the temple, full figures (the pair, not one face)",
+   "for": "Thiruvilaiyadal-la Sivaji",
+   "crop": [
+    0.34,
+    0.0,
+    0.32,
+    1.0
+   ]
+  },
+  "v2": {
+   "src": "engine/.cache/stills/thiruvilaiyadal/4-1Z1XHm8Lo_maxres1.jpg",
+   "fetch": {
+    "youtube": "4-1Z1XHm8Lo",
+    "frame": "maxres1"
+   },
+   "shows": "Nagesh as Dharumi standing alone in the temple corridor",
+   "for": "ezhai pulavanoda thani scene",
+   "crop": [
+    0.34,
+    0.0,
+    0.32,
+    1.0
+   ]
+  },
+  "v3": {
+   "src": "engine/.cache/stills/thiruvilaiyadal/4-1Z1XHm8Lo_maxres2.jpg",
+   "fetch": {
+    "youtube": "4-1Z1XHm8Lo",
+    "frame": "maxres2"
+   },
+   "shows": "Nagesh as Dharumi and Sivaji Ganesan as Shiva walking together through the temple",
+   "for": "rendu perum pesinadhu",
+   "crop": [
+    0.34,
+    0.0,
+    0.32,
+    1.0
+   ]
+  },
+  "v4": {
+   "src": "engine/.cache/stills/thiruvilaiyadal/fJAibKA-VaE_maxres3.jpg",
+   "fetch": {
+    "youtube": "fJAibKA-VaE",
+    "frame": "maxres3"
+   },
+   "shows": "Sivaji Ganesan as Shiva standing on the temple steps, hands on hips, a wide shot",
+   "for": "padam paatha Sivaji sonnaaru",
+   "crop": [
+    0.0,
+    0.1,
+    0.9,
+    0.9
+   ]
+  },
+  "v5": {
+   "src": "engine/.cache/stills/thiruvilaiyadal/gj6EDdB2_dA_maxres2.jpg",
+   "fetch": {
+    "youtube": "gj6EDdB2_dA",
+    "frame": "maxres2"
+   },
+   "shows": "Nagesh as Dharumi grinning in the temple, a medium shot",
+   "for": "Dharumi-yaa nadicha Nagesh",
+   "crop": [
+    0.0,
+    0.1,
+    0.88,
+    0.9
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "v1",
+   "film": "THIRUVILAIYADAL",
+   "type": "THE SCENE SIVAJI PROTECTED",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "திருவிளையாடல்ல சிவாஜி, ஒரு நடிகரோட சீன வெட்டவே கூடாதுன்னாரு.",
+   "voice_tg": "Thiruvilaiyadal-la Sivaji, oru nadigaroda scene-a vettave koodaadhunnaaru.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "heading": "THE STAR WAS LATE",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "mk",
+     "icon": "mask",
+     "x": 0.28,
+     "y": 0.42,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "மேக்கப்"
+     },
+     "enter": "pop",
+     "label": "MAKE-UP",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "முடியல."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ck",
+     "icon": "clock",
+     "x": 0.72,
+     "y": 0.42,
+     "size": 0.9,
+     "color": "red",
+     "cue": {
+      "word": "லேட்"
+     },
+     "enter": "drop",
+     "label": "RUNNING LATE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "ஆச்சு."
+       }
+      }
+     ]
+    },
+    {
+     "id": "cl",
+     "icon": "clapper",
+     "x": 0.5,
+     "y": 0.75,
+     "size": 0.6,
+     "color": "white",
+     "cue": {
+      "word": "ஷூட்டிங்"
+     },
+     "enter": "rise",
+     "label": "WAITING",
+     "label_at": "below"
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "லேட்"
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "அன்னிக்கு சிவாஜிக்கு மேக்கப் முடியல. ஷூட்டிங் லேட் ஆச்சு.",
+   "voice_tg": "Annikku Sivaji-kku make-up mudiyala. Shooting late aachu.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "image": "v2",
+   "heading": "SHOT FIRST",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.3,
+   "label": "THE POOR POET",
+   "cue": {
+    "word": "ஏழை"
+   },
+   "label_cue": {
+    "word": "புலவனோட"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "எடுத்தாங்க."
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "அதனால, ஒரு ஏழை புலவனோட தனி சீன, முதல்ல எடுத்தாங்க.",
+   "voice_tg": "Adhanaala, oru ezhai pulavanoda thani scene, mudhalla eduthaanga.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "board",
+   "in": "zoom",
+   "heading": "NOT IN THE SCRIPT",
+   "center": {
+    "label": "THE FAMOUS TALK",
+    "sub": "Shiva and Dharumi",
+    "image": "v3"
+   },
+   "clues": [
+    {
+     "label": "TWO ACTORS",
+     "sub": "face to face",
+     "cue": {
+      "word": "ரெண்டு"
+     }
+    },
+    {
+     "label": "NO SCRIPT",
+     "sub": "not written down",
+     "cue": {
+      "word": "ஸ்கிரிப்ட்ல"
+     }
+    },
+    {
+     "label": "ON THE SPOT",
+     "sub": "made up live",
+     "cue": {
+      "word": "அங்கயே"
+     }
+    },
+    {
+     "label": "ONE TAKE",
+     "sub": "said live",
+     "cue": {
+      "word": "பேசினது."
+     }
+    }
+   ],
+   "slam_text": "IMPROVISED",
+   "slam_cue": {
+    "word": "அங்கயே"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அங்கயே"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "அப்புறம் ரெண்டு பேரும் பேசினது, ஸ்கிரிப்ட்ல இல்ல. அங்கயே பேசினது.",
+   "voice_tg": "Appuram rendu perum pesinadhu, script-la illa. Angaye pesinadhu.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "NOT ONE FRAME",
+   "ground": "rail",
+   "backdrop": "v4",
+   "props": [
+    {
+     "id": "fm",
+     "icon": "film",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 1.2,
+     "color": "white",
+     "cue": {
+      "word": "ஃப்ரேம்"
+     },
+     "enter": "slide",
+     "label": "HIS SCENES",
+     "label_at": "below"
+    },
+    {
+     "id": "kn",
+     "icon": "knife",
+     "x": 0.2,
+     "y": 0.25,
+     "size": 0.6,
+     "color": "red",
+     "cue": {
+      "word": "படம்"
+     },
+     "enter": "drop",
+     "label": "THE CUT",
+     "label_at": "above",
+     "acts": [
+      {
+       "do": "fall",
+       "cue": {
+        "word": "வெட்டாதீங்க."
+       }
+      }
+     ]
+    },
+    {
+     "id": "cr",
+     "icon": "crown",
+     "x": 0.8,
+     "y": 0.25,
+     "size": 0.6,
+     "color": "accent",
+     "cue": {
+      "word": "சிவாஜி"
+     },
+     "enter": "pop",
+     "label": "SIVAJI",
+     "label_at": "above",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வெட்டாதீங்க."
+       }
+      }
+     ]
+    }
+   ],
+   "focus": {
+    "on": "fm",
+    "to": 1.3,
+    "cue": {
+     "word": "வெட்டாதீங்க."
+    }
+   },
+   "slam_text": "KEEP EVERY FRAME",
+   "slam_cue": {
+    "word": "வெட்டாதீங்க."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "வெட்டாதீங்க."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "படம் பாத்த சிவாஜி சொன்னாரு: அவரோட ஒரு ஃப்ரேம் கூட வெட்டாதீங்க.",
+   "voice_tg": "Padam paatha Sivaji sonnaaru: avaroda oru frame kooda vettaadheenga.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "pins",
+   "in": "push",
+   "image": "v5",
+   "pins": [
+    {
+     "x": 0.45,
+     "y": 0.35,
+     "lx": 140,
+     "ly": 300,
+     "text": "DHARUMI",
+     "cue": {
+      "word": "தருமியா"
+     }
+    },
+    {
+     "x": 0.6,
+     "y": 0.6,
+     "lx": 520,
+     "ly": 560,
+     "text": "EVERY FRAME KEPT",
+     "cue": {
+      "word": "ஜொலிச்சா,"
+     }
+    }
+   ],
+   "slam": {
+    "cue": {
+     "word": "நாகேஷ்."
+    },
+    "lines": [
+     {
+      "text": "NAGESH",
+      "size": 150,
+      "color": "#ffffff"
+     },
+     {
+      "text": "KEPT IN FULL",
+      "size": 110,
+      "color": "#F8C868"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "நாகேஷ்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "அந்த நடிகர், தருமியா நடிச்ச நாகேஷ். கூட இருக்கறவங்க ஜொலிச்சா, நம்ம சீனும் பெருசாகும்.",
+   "voice_tg": "Andha nadigar, Dharumi-yaa nadicha Nagesh. Kooda irukkuravanga jolichaa, namma scene-um perusaagum.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "v1",
+   "voice": "உங்க பக்கத்துல இருக்கறவங்கள ஜொலிக்க விடுங்க.",
+   "voice_tg": "Unga pakkathula irukkuravangala jolikka vidunga.",
+   "echo": "THIRUVILAIYADAL · THE SCENE SIVAJI PROTECTED",
+   "question": [
+    {
+     "text": "LET THEM SHINE",
+     "size": 120
+    },
+    {
+     "text": "IT LIFTS YOU TOO",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: AAYIRATHIL ORUVAN'S BIG NUMBER · 15:30",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_grand_short",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 5,
+    "track": "own_grand_short",
+    "from": 14,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 6,
+    "track": "own_grand_short",
+    "from": 26,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Thiruvilaiyadal's Dharumi scenes were improvised, and Sivaji asked that not one frame of Nagesh be cut.",
+  "stop": "Sivaji protecting another actor's scene.",
+  "why_now": "Evergreen; lunch hour with family.",
+  "send_to": "The colleague who always gives others credit.",
+  "best_angle": "Yes: a scene every Tamil family knows, a story behind it few know, and a choice everyone makes at work."
+ },
+ "package": {
+  "caption": [
+   "Thiruvilaiyadal (1965): Sivaji Ganesan as Shiva, Nagesh as the poor poet Dharumi.",
+   "Sivaji's make-up ran late, so Dharumi's solo temple scene was shot first, and their famous talk was improvised by the two of them, not written in the script.",
+   "After watching it, Sivaji asked director A. P. Nagarajan to keep every frame of Nagesh's scenes.",
+   "Let the person beside you shine. It lifts you too.",
+   "Which Nagesh scene do you still quote at home?",
+   "Sources: Wikipedia (production), The News Minute."
+  ],
+  "hashtags": [
+   "#Thiruvilaiyadal",
+   "#SivajiGanesan",
+   "#Nagesh",
+   "#Dharumi",
+   "#TamilCinema"
+  ],
+  "cover": "THIRUVILAIYADAL: THE SCENE SIVAJI PROTECTED",
+  "slot": "12:30",
+  "first_comment": "Sivaji said only two actors could steal a scene from under his feet: M. R. Radha and Nagesh."
+ },
+ "slot_reason": "12:30: lunch, a classic the whole family has watched; a star's generosity few know about.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A film strip in the middle, a knife hanging over it; on 'vettaadheenga' the knife falls away and Sivaji's crown lights up: the star guards another actor's frames.",
+  "question": {
+   "screen": 1,
+   "text": "Whose scenes did Sivaji refuse to let anyone cut?"
+  },
+  "payoff": {
+   "screen": 6,
+   "at": 1.8
+  },
+  "answer": "Nagesh",
+  "next": "AAYIRATHIL ORUVAN'S BIG NUMBER · 15:30",
+  "comment_q": "Which Nagesh scene do you still quote at home?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "real_person",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "knife_falls_from_film"
+  },
+  "value": {
+   "context": "The biggest star in the room makes sure a smaller actor's best work stays in the film.",
+   "connect": "At work, at home, among friends: when someone beside us does better, we either cut them down or let them shine.",
+   "proof": "After watching the Dharumi scenes, Sivaji asked Nagarajan to keep every part of Nagesh's footage (Wikipedia, production).",
+   "lesson": "Let the person beside you shine; it lifts you too."
+  }
+ },
+ "value": {
+  "context": "The biggest star in the room makes sure a smaller actor's best work stays in the film.",
+  "proof": "After watching the Dharumi scenes, Sivaji asked Nagarajan to keep every part of Nagesh's footage (Wikipedia, production).",
+  "lesson": "Let the person beside you shine; it lifts you too.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, the late make-up, the solo scene, the improvised talk, Sivaji's ask, the payoff, one lesson; about 33-38 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 8,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 4,
+  "original": 8,
+  "total_100": 70
+ }
+}
