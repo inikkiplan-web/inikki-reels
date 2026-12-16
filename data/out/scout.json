@@ -1,66 +1,52 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "topics": [
   {
-   "type": "round_year",
-   "topic": "Mouna Ragam",
-   "film": "Mouna Ragam",
-   "why": "40 years old this year (1986); a loved film",
-   "rank": 95
-  },
-  {
    "type": "loved_pick",
-   "topic": "Ponniyin Selvan I",
-   "film": "Ponniyin Selvan I",
+   "topic": "Minsara Kanavu",
+   "film": "Minsara Kanavu",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Aayirathil Oruvan",
-   "film": "Aayirathil Oruvan",
+   "topic": "Kaththi",
+   "film": "Kaththi",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Kushi",
-   "film": "Kushi",
+   "topic": "Vishwaroopam",
+   "film": "Vishwaroopam",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Thiruvilaiyadal",
-   "film": "Thiruvilaiyadal",
+   "topic": "Mayakkam Enna",
+   "film": "Mayakkam Enna",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Maari",
-   "film": "Maari",
+   "topic": "Kaadhal Kondein",
+   "film": "Kaadhal Kondein",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Sardar",
-   "film": "Sardar",
+   "topic": "Aayutha Ezhuthu",
+   "film": "Aayutha Ezhuthu",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Vettaiyaadu Vilaiyaadu",
-   "film": "Vettaiyaadu Vilaiyaadu",
-   "why": "a loved film with no breakdown yet",
-   "rank": 85
-  },
-  {
-   "type": "loved_pick",
-   "topic": "Punnagai Mannan",
-   "film": "Punnagai Mannan",
+   "topic": "Dhool",
+   "film": "Dhool",
    "why": "a loved film with no breakdown yet",
    "rank": 85
   },
@@ -69,20 +55,28 @@
    "topic": "Arivu",
    "film": "Arivu",
    "on": "2026-12-11",
-   "why": "in theatres 4 days ago; a newer film: name it in the hook with one plain surprise (Train padathula, oru nija train-e illa); set gold.now to its date; made only at Gold 90",
+   "why": "in theatres 5 days ago; a newer film: name it in the hook with one plain surprise (Train padathula, oru nija train-e illa); set gold.now to its date; made only at Gold 90",
    "confirmed": true,
-   "in_days": -4,
+   "in_days": -5,
    "current": true,
    "rank": 80
+  },
+  {
+   "type": "loved_pick",
+   "topic": "Mersal",
+   "film": "Mersal",
+   "why": "a loved film with no breakdown yet; flag risk 30: rare frames only, never the star's iconic moment",
+   "risk": 30,
+   "rank": 70
   },
   {
    "type": "new_release",
    "topic": "O.M: Operation Mole",
    "film": "O.M: Operation Mole",
    "on": "2026-11-20",
-   "why": "in theatres 25 days ago; less-known, connects through Dhanush: open the hook on Dhanush",
+   "why": "in theatres 26 days ago; less-known, connects through Dhanush: open the hook on Dhanush",
    "confirmed": true,
-   "in_days": -25,
+   "in_days": -26,
    "less_known": true,
    "rank": 70
   },
@@ -91,9 +85,9 @@
    "topic": "Appa Kutty",
    "film": "Appa Kutty",
    "on": "2026-11-20",
-   "why": "in theatres 25 days ago; less-known, connects through Vijay: open the hook on Vijay",
+   "why": "in theatres 26 days ago; less-known, connects through Vijay: open the hook on Vijay",
    "confirmed": true,
-   "in_days": -25,
+   "in_days": -26,
    "less_known": true,
    "rank": 70
   }
@@ -181,15 +175,15 @@
  "skipped_risk": [],
  "left_out": [
   "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+  "606",
   "Vettri Payanam",
   "Rakkayie",
-  "606",
-  "Gurukulam",
   "Deluxe",
+  "Gurukulam",
+  "Kannamoochi",
   "Vadamanjuviratu",
   "Superhero",
   "Nova",
-  "Kannamoochi",
   "Golmaal",
   "Hide And Silk",
   "Makkal Kaavalan",
@@ -273,5 +267,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-15 23:42"
+ "made": "2026-12-16 23:42"
 }
