@@ -219,6 +219,34 @@ def test_a_newer_film_counts_as_known_at_great_quality():
     assert len(kept) <= scout.CURRENT_MAX and all(t["rank"] < loved_top for t in kept), kept
 
 
+def test_a_hit_needs_a_plain_claim_a_stake_and_a_fresh_reader():
+    """Boss, 17 Dec (Vishwaroopam: "definitely not a 90 above reel"): from 18 Dec line 1 opens on a plain claim, says what
+    fans love that the surprise flips (gold.stake), and a fresh reader's viewer_test calls it a hit."""
+    p = json.loads((ROOT / "plans/2026-12-17/2026-12-17-breakdown-vishwaroopam-first-plan.json").read_text(encoding="utf-8"))
+    assert gold.musts(p) == [] or not any("viewer test" in e for e in gold.musts(p))     # 17 Dec: not asked yet
+    p["id"] = "2026-12-18" + p["id"][10:]
+    E = gold.musts(p)
+    assert any("opens on a question" in e for e in E) and any("gold.stake" in e for e in E), E
+    assert any("Run the viewer test" in e for e in E), E
+    first = next(s for s in p["screens"] if s.get("voice"))
+    first["voice_tg"] = "Kamal, Vishwaroopam-a theatre-ukku munnaadiye veettu TV-la release panna paathaaru."
+    first["voice"] = "கமல், விஸ்வரூபத்த தியேட்டருக்கு முன்னாடியே வீட்டு டிவில ரிலீஸ் பண்ண பாத்தாரு."
+    p["gold"]["stake"] = {"kind": "star", "name": "Kamal Haasan"}
+    p["viewer_test"] = {"by": "fresh reader", "about": "Kamal's home TV release plan", "fans_know": True,
+                        "changes": "nothing", "group": "150", "verdict": "miss", "fix": "a fact fans feel"}
+    E = gold.hit(p, [(1, first)])
+    assert len(E) == 1 and "not a hit" in E[0] and "fans may already know" in E[0], E
+    p["viewer_test"].update(fans_know=False, changes="Kamal tried OTT ten years early", group="1000", verdict="hit")
+    assert gold.hit(p, [(1, first)]) == []
+    p["gold"]["stake"] = {"kind": "star", "name": "Rajinikanth"}            # a stake line 1 never says
+    assert any("never says the stake" in e for e in gold.hit(p, [(1, first)]))
+    p["gold"]["stake"] = {"kind": "deal", "name": "DTH"}                    # a business deal is no stake
+    assert any("gold.stake" in e for e in gold.hit(p, [(1, first)]))
+    prompt = gold.viewer_prompt(p)
+    assert "people:" in prompt and first["voice_tg"] in prompt and '"verdict"' in prompt
+    assert "2026-12-17-breakdown-vishwaroopam" not in prompt
+
+
 def test_talks_to_viewer():
     assert gold.talks_to_viewer({"voice_tg": "Nammaala ivvalavu kaathirukka mudiyumaa?"})
     assert gold.talks_to_viewer({"voice": "நீங்க பார்த்திருப்பீங்க."})

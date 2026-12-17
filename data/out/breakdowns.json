@@ -1,5 +1,5 @@
 {
- "made": "2026-12-16 18:11",
+ "made": "2026-12-17 05:15",
  "weights": {
   "hook": 35,
   "retention": 40,
@@ -1643,14 +1643,14 @@
    },
    {
     "value": "screenplay",
-    "n": 15,
-    "share": 0.179,
-    "skip": 0.643,
-    "shares_k": 3.933,
-    "saves_k": 6.553,
-    "follows_k": 42.714,
-    "views": 805.667,
-    "score": 26.533,
+    "n": 13,
+    "share": 0.177,
+    "skip": 0.645,
+    "shares_k": 4.054,
+    "saves_k": 6.777,
+    "follows_k": 49.833,
+    "views": 807.692,
+    "score": 27.462,
     "reels": [
      "2026-12-02-breakdown-asuran-novel-first",
      "2026-12-01-breakdown-super-deluxe-four-writers",
@@ -2427,14 +2427,14 @@
    },
    {
     "value": "mid",
-    "n": 23,
-    "share": 0.28,
-    "skip": 0.538,
-    "shares_k": 3.5,
-    "saves_k": 2.73,
-    "follows_k": 7.943,
-    "views": 604.174,
-    "score": 34.652,
+    "n": 22,
+    "share": 0.285,
+    "skip": 0.532,
+    "shares_k": 3.659,
+    "saves_k": 2.855,
+    "follows_k": 8.305,
+    "views": 625.773,
+    "score": 35.5,
     "reels": [
      "2026-12-16-breakdown-thiruvilaiyadal-every-frame",
      "2026-12-16-breakdown-love-today-before-the-film",
@@ -2445,14 +2445,14 @@
    },
    {
     "value": "long",
-    "n": 28,
-    "share": 0.19,
-    "skip": 0.608,
-    "shares_k": 6.1,
-    "saves_k": 9.421,
-    "follows_k": 542.322,
-    "views": 680.929,
-    "score": 33.5,
+    "n": 27,
+    "share": 0.189,
+    "skip": 0.609,
+    "shares_k": 6.093,
+    "saves_k": 9.393,
+    "follows_k": 566.973,
+    "views": 652.222,
+    "score": 33.815,
     "reels": [
      "2026-12-02-breakdown-nayakan-real-don",
      "2026-12-02-breakdown-sarpatta-real-clans",
@@ -2707,6 +2707,24 @@
     ]
    },
    {
+    "value": "blueprint",
+    "n": 9,
+    "share": 0.292,
+    "skip": 0.527,
+    "shares_k": 1.311,
+    "saves_k": 1.711,
+    "follows_k": 18.112,
+    "views": 609.889,
+    "score": 36.778,
+    "reels": [
+     "2026-12-15-breakdown-vip-twenty-fifth-film",
+     "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
+     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
+     "2026-12-10-breakdown-scene-three-debuts",
+     "2026-12-02-breakdown-nayakan-real-don"
+    ]
+   },
+   {
     "value": "neon",
     "n": 10,
     "share": 0.252,
@@ -2725,33 +2743,15 @@
     ]
    },
    {
-    "value": "blueprint",
-    "n": 10,
-    "share": 0.284,
-    "skip": 0.532,
-    "shares_k": 1.81,
-    "saves_k": 2.56,
-    "follows_k": 16.1,
-    "views": 694.5,
-    "score": 35.6,
-    "reels": [
-     "2026-12-15-breakdown-vip-twenty-fifth-film",
-     "2026-12-13-breakdown-soorarai-pottru-one-rupee-ticket",
-     "2026-12-11-breakdown-mr-bhaarath-rajini-title",
-     "2026-12-10-breakdown-scene-three-debuts",
-     "2026-12-02-breakdown-nayakan-real-don"
-    ]
-   },
-   {
     "value": "paper",
-    "n": 11,
-    "share": 0.231,
-    "skip": 0.579,
-    "shares_k": 1.455,
-    "saves_k": 6.382,
-    "follows_k": 196.18,
-    "views": 621.273,
-    "score": 31.818,
+    "n": 10,
+    "share": 0.236,
+    "skip": 0.569,
+    "shares_k": 1.6,
+    "saves_k": 7.02,
+    "follows_k": 217.978,
+    "views": 670.5,
+    "score": 33.4,
     "reels": [
      "2026-12-15-breakdown-kabali-the-book-in-his-hand",
      "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
@@ -2762,8 +2762,8 @@
    }
   ]
  },
- "forecast_error": 0.068,
- "forecast_n": 73,
+ "forecast_error": 0.069,
+ "forecast_n": 71,
  "where_people_leave": [],
  "working": [
   "hook style 'number': score 55 against 38 on average, 42% watched, 3 reels (e.g. 2026-12-14-breakdown-mannan-one-story-six-languages, 2026-12-11-breakdown-dhruva-natchathiram-since-2017)",
@@ -2773,11 +2773,11 @@
   "music family 'mass fusion': score 49 against 38 on average, 41% watched, 5 reels (e.g. 2026-12-14-breakdown-mannan-one-story-six-languages, 2026-12-13-breakdown-raawadi-engineer-to-hero)"
  ],
  "not_working": [
-  "topic type 'screenplay': score 27 against 38 on average, 18% watched, 15 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
+  "topic type 'screenplay': score 27 against 38 on average, 18% watched, 13 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
   "topic type 'real story': score 28 against 38 on average, 22% watched, 4 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-05-breakdown-visaranai-the-lockup-was-real)",
   "music family 'folk noir': score 30 against 38 on average, 25% watched, 5 reels (e.g. 2026-12-16-breakdown-love-today-before-the-film, 2026-12-15-breakdown-theeran-one-fingerprint)",
   "slot '20:00': score 31 against 38 on average, 20% watched, 20 reels (e.g. 2026-12-09-breakdown-thalapathi-rajini-was-karna, 2026-12-08-breakdown-nkpk-it-really-happened)",
-  "design 'paper': score 32 against 38 on average, 23% watched, 11 reels (e.g. 2026-12-15-breakdown-kabali-the-book-in-his-hand, 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards)"
+  "design 'paper': score 33 against 38 on average, 24% watched, 10 reels (e.g. 2026-12-15-breakdown-kabali-the-book-in-his-hand, 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards)"
  ],
  "try_next": [
   "Untried hook style: 'known bridge' on 1 reel in 5 (v3.test).",

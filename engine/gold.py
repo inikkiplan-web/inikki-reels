@@ -359,6 +359,8 @@ def musts(plan, C=None):
         if eng:
             E.append(f"Screen {i}: '{' '.join(eng[:4])}' is in English letters, and our voice skips English letters. "
                      "Write every spoken word in Tamil letters (flop -> ஃப்ளாப், NPC -> என்பிசி).")
+    if _rid(plan)[:10] >= str(M.get("hit_since", "9999")):
+        E += hit(plan, voiced, M)
     if _rid(plan)[:10] >= str(M.get("story_since", "9999")):
         E += story(plan, voiced, M)
     elif (plan.get("v3") or {}).get("value") and not any(talks_to_viewer(s) for _, s in voiced[1:-1]):
@@ -371,6 +373,110 @@ def musts(plan, C=None):
         E.append(f"The last line is the takeaway for the viewer's own life: one plain, full sentence of {lo} to {hi} words "
                  "that follows from the story (not a slogan).")
     return E
+
+
+def _first_sentence(text):
+    m = re.match(r"\s*([^.?!]*[.?!]?)", str(text or ""))
+    return m.group(1).strip() if m else ""
+
+
+def hit(plan, voiced, M=None):
+    """Boss, 17 Dec (the Vishwaroopam reel, "definitely not a 90 above reel"; "we are trying to achieve viral reels for
+    every single reel"). The Gold score checks that a plan is complete; on our 40 measured breakdowns it no longer ranks
+    them (back-test r 0.02 on 17 Dec), and every plan now scores 90-94. What it never asked: does line 1 make sense in one
+    hearing, is the surprise news to a fan, and does it touch something fans love? Three musts from 18 Dec:
+    1. line 1 opens on a plain claim, never a bare question (all 17 reels that reached about 1,000 people did; three
+       17 Dec reels opened on a riddle like "Vishwaroopam, theatre-ukku oru naal munnaadi enga vara irundhuchu?");
+    2. gold.stake: what fans already hold dear that the surprise flips (a star, a character, a scene, a song, a line, or a
+       film everyone is talking about this week), said in line 1 (hits: Dhanush was Rajan, Velu Naicker was real, the
+       Raghavan that was not written for Kamal; misses: a book in a hand, an award count, a release-day dispute);
+    3. viewer_test: a fresh reader who sees only line 1, the cover and gold.tell, beside our real hooks and how many people
+       each reached, says it is clear, news to fans, changes how they see what they love, and sits with the hits."""
+    M = M or {}
+    E, g = [], plan.get("gold") or {}
+    if not voiced:
+        return E
+    first = voiced[0][1]
+    one = _first_sentence(first.get("voice_tg") or first.get("voice"))
+    if one.endswith("?"):
+        E.append(f"Line 1 opens on a question ('{one}'): a scroller hears a riddle and leaves. Open on the surprise as a "
+                 "plain claim about a name they love, then hold back only the name or the reason (hooks.md, 17 Dec): "
+                 "'Kamal, Vishwaroopam-a theatre-ukku munnaadiye veettu TV-la release panna paathaaru.'")
+    st = g.get("stake") if isinstance(g.get("stake"), dict) else {}
+    kinds = M.get("stake_kinds") or ["star", "character", "scene", "song", "line", "buzz"]
+    if st.get("kind") not in kinds or not str(st.get("name") or "").strip():
+        E.append("Name gold.stake: what fans already love that this surprise flips, {\"kind\": " + "|".join(kinds)
+                 + ", \"name\": \"Raghavan\"}. A business deal, an award count, a budget or a small prop is no stake: "
+                 "find another surprise in this film, or take the next film.")
+    else:
+        said = f"{_key(first.get('voice_tg'))} {first.get('voice') or ''}".lower()
+        name = str(st["name"]).lower()
+        ta = str(st.get("name_ta") or "")
+        parts = [w for w in re.findall(r"[a-z]{3,}", name)]
+        if not ((parts and any(w[:5] in said for w in parts)) or (ta and ta in said)):
+            E.append(f"Line 1 never says the stake ({st['name']}): the thing fans love must be heard in the first "
+                     "second, then the surprise about it.")
+    vt = plan.get("viewer_test") if isinstance(plan.get("viewer_test"), dict) else {}
+    bad = []
+    if str(vt.get("verdict")).lower() != "hit":
+        bad.append("its verdict is not hit")
+    if str(vt.get("group")) != "1000":
+        bad.append("it sits with the reels that reached about 150 people")
+    if vt.get("fans_know") is not False:
+        bad.append("fans may already know it")
+    if not str(vt.get("about") or "").strip() or "unclear" in str(vt.get("about")).lower():
+        bad.append("the reader could not say what it is about")
+    if not str(vt.get("changes") or "").strip() or str(vt.get("changes")).strip().lower() in ("nothing", "none", "-"):
+        bad.append("it changes nothing fans see")
+    if not vt:
+        E.append("Run the viewer test before writing the script: `python -m engine.gold --viewer-test <plan>` prints the "
+                 "prompt; give it to a fresh reader (the Agent tool) and paste its answer as viewer_test (runs/plan.md).")
+    elif bad:
+        E.append("The viewer test says this is not a hit (" + "; ".join(bad) + (f"; its fix: {vt['fix']}" if vt.get("fix") else "")
+                 + "). Rewrite line 1 once and test again; a second miss means the next topic.")
+    return E
+
+
+def viewer_prompt(plan, n=6):
+    """The fresh reader's prompt: line 1, the cover and the tell beside our real hooks with how many people each reached
+    (data/out/breakdowns.json, the best and the worst by reach). It sees nothing else, like a scroller."""
+    from . import retention
+    try:
+        res = json.loads((ROOT / "data" / "out" / "breakdowns.json").read_text(encoding="utf-8")).get("reels") or []
+    except (OSError, ValueError):
+        res = []
+    P, rows = retention.plan_paths(), []
+    for r in res:
+        if r.get("reel_id") == _rid(plan):
+            continue
+        try:
+            q = json.loads(Path(P[r["reel_id"]]).read_text(encoding="utf-8"))
+        except (KeyError, OSError, ValueError, TypeError):
+            continue
+        v = next((x for x in q.get("screens") or [] if isinstance(x, dict) and (x.get("voice_tg") or x.get("voice"))), {})
+        if v:
+            rows.append((int(r.get("reach") or 0), v.get("voice_tg") or v.get("voice")))
+    rows.sort(key=lambda x: -x[0])
+    pick = rows[:n] + rows[-n:] if len(rows) > 2 * n else rows
+    first = next((x for x in plan.get("screens") or [] if isinstance(x, dict) and (x.get("voice_tg") or x.get("voice"))), {})
+    g = plan.get("gold") or {}
+    L = ["You are a Tamil cinema fan scrolling Instagram reels. You hear the first line of a reel once. You know nothing",
+         "else about it. Judge it the way you would decide to keep watching or swipe. Be strict: most reels get swiped.",
+         "", "Real first lines from this page, and how many people each reel reached:"]
+    L += [f"- {reach} people: {line}" for reach, line in pick]
+    L += ["", "The new reel:",
+          f"- First line (spoken in Tamil): {first.get('voice') or ''}",
+          f"- Same line in Tanglish: {first.get('voice_tg') or ''}",
+          f"- Cover title: {(plan.get('package') or {}).get('cover') or (first.get('film') or '')} {first.get('type') or ''}".rstrip(),
+          f"- What the reel reveals by the end: {g.get('tell') or (plan.get('lead') or {}).get('point') or ''}", "",
+          "Answer with only this JSON, no other text:",
+          '{"about": "what this reel is about, in 5 words, from the first line alone, or unclear",',
+          ' "fans_know": true or false (would most Tamil fans of this film already know what it reveals?),',
+          ' "changes": "what a fan now sees differently about a star, character, scene, song or line they love, or nothing",',
+          ' "group": "1000" or "150" (which group of real first lines above it belongs with),',
+          ' "verdict": "hit" only if about is clear, fans_know is false, changes is something and group is 1000, else "miss",',
+          ' "fix": "if miss, the one change that would make it a hit, else empty"}']
+    return "\n".join(L)
 
 
 def _stems(text, drop=()):
@@ -488,6 +594,17 @@ def backtest():
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "--viewer-test":                # all of today's hooks in one prompt: one fresh reader, one call
+        files = argv[1:]
+        if len(files) > 1:
+            print(f"Below are {len(files)} separate reels. Judge each one on its own, as if it were the only one, and answer "
+                  "with one line per reel: its id, then its JSON. Nothing else.\n")
+        for f in files:
+            plan = json.loads(Path(f).read_text(encoding="utf-8"))
+            if len(files) > 1:
+                print(f"=== {_rid(plan)}")
+            print(viewer_prompt(plan) + "\n")
+        return 0
     if argv and argv[0] == "--backtest":
         b = backtest()
         print(f"Gold score back-test on {b['n']} measured breakdowns: ranks them r {b['r_gold']} "

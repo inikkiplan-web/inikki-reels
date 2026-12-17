@@ -35,6 +35,7 @@ You are the Brain of iNiKKi Reels for this one run. Rules: CLAUDE.md and AGENT.m
 - Gold score (AGENT.md 5.18): run `python -m engine.gold --backtest` and put its line in the report. In
   `niches/tamil-cinema/evergreen.yaml`, keep each new format that scored 80+ and did well, drop one that did not, and
   clear `ideas` already used.
+- Viewer test (AGENT.md 5.18, 17 Dec): for each breakdown measured this week with a `viewer_test`, its `group` (1000 or 150) against the people it reached. One line in the report: how often the reader was right.
 - Advisor (skill `advisor-voice`): the weekly report (AGENT.md 16.5, one screen) to `data/out/weekly_report.md`.
 
 ## Always

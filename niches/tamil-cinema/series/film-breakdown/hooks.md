@@ -61,6 +61,35 @@ or said what every fan already knows, and the story stopped for lines to the vie
 | Thiruchitrambalam Shobana-vukku dhesiya virudhu. Periya drama-ve illa. | an award fans heard of 2 years ago | Thiruchitrambalam-la Shobana, oru periya scene kooda illaama virudhu vaanginaanga. |
 | Kabali mudhal scene-la, hero kaiyila oru puthagam. | the one open question of the day | keep the shape; put the answer last |
 
+## 17 Dec: a plain claim about something fans love, judged by a fresh reader
+Boss on the Vishwaroopam reel: "Vishwaroopam Padam ... enga irundhuchu. What does that mean?" and "such an old, useless
+topic. It gave people no insight". Three of the day's hooks were bare questions, a habit the 15 Dec rule pushed us into
+by hiding the answer. Every one of our 17 reels that reached about 1,000 people opened on a plain claim about something
+fans love. From 18 Dec the plan check refuses a hook that opens on a question, a plan with no `gold.stake` said in line 1,
+and a plan whose fresh-reader `viewer_test` is not a hit (runs/plan.md).
+- **Say the surprise.** "Vettaiyaadu Vilaiyaadu Raghavan, mudhalla Kamal-ukku ezhudhala." states the flip and holds back
+  only the name (Mohanlal). `v3.answer` is that held-back name or reason, never the surprise itself.
+- **A stake fans feel.** The surprise must change how they see a star, a character, a scene, a song or a famous line:
+  who almost played it, who it was based on, where it really came from. Not a stake: a release or distribution dispute,
+  an award count, a budget, a small prop or make-up detail, a side actor's career, a story every fan has heard (Love
+  Today's short film, Rajini turning down Mudhalvan).
+- **The insight is the payoff.** The last screens tell what a fan will now see when they rewatch the scene, not a proverb.
+
+**The test, before any script (runs/plan.md).** For every slot save only the topic, `gold.stake`
+(`{"kind": "star|character|scene|song|line|buzz", "name": "Raghavan"}`), `gold.tell`, the cover and line 1. Then
+`python -m engine.gold --viewer-test plans/$TODAY/*.json > /tmp/vt.txt`, hand /tmp/vt.txt to the Agent tool (a
+general-purpose agent told to answer only as the file asks: one call for all slots) and paste each answer into its plan as
+`viewer_test` with `"by": "fresh reader"`, exactly as it came back; never edit or soften one. A miss: rewrite line 1 from
+its `fix`, and test all the rewrites together in one more call. A second miss, or `"fans_know": true`, means the next
+topic. Write the full script only for a hit. No Agent tool: one line in `data/out/alerts.md`; a bank reel fills the slot.
+
+| Went out (17 Dec) | What went wrong | Now |
+| --- | --- | --- |
+| Vishwaroopam, theatre-ukku oru naal munnaadi enga vara irundhuchu? | a riddle; a 2013 business fight fans have no feeling for | take another Vishwaroopam surprise about Kamal or Wisam, or the next film |
+| Indian thaatha mugatha, unmaiyila yaaru senjaanga? | a bare question | Indian thaatha mugatha senjadhu, Oscar vaangina oru Hollywood kalaignar. |
+| Dhool-oda Singam Pola paati, mudhal padam nadikkumbodhu vayasu evlo? | a bare question | Dhool Singam Pola paati, mudhal padam nadikkumbodhu vayasu arubathaaru. |
+| Mudhalvan-ukku mudhalla ketta hero, Arjun illa. Yaaru? | fans already know it was Rajini | the next topic |
+
 ## Never in line 1
 - A riddle about a name, code, letter or number the viewer has not heard of ("moonu ezhuthu", "yaaru?").
 - A date first ("December 11 ..."): a date is a reason we picked it, not a reason they stay. Only a film out today may open on "today".
