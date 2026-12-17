@@ -170,8 +170,10 @@ try:
     FC.plan_of = lambda rid: copy.deepcopy(dict(plan, id=rid))
     t("an older reel showing a stamped picture anywhere is not posted (Vettaiyaadu Vilaiyaadu, 16 Dec)",
       LC.cover_logo({"reel_id": "2026-12-16" + plan["id"][10:]}, "2026-12-17") is True)
-    t("a reel made from the rule's first day had it swapped at Make: posts",
-      LC.cover_logo({"reel_id": "2026-12-17" + plan["id"][10:]}, "2026-12-17") is False)
+    t("a reel made after the rule went live had it swapped at Make: posts",
+      LC.cover_logo({"reel_id": "2026-12-17" + plan["id"][10:], "made_at": "2026-12-17T09:10:00+05:30"}, "2026-12-17") is False)
+    t("a reel for that day made before the rule went live is judged as drawn: not posted (17 Dec, made 06:24)",
+      LC.cover_logo({"reel_id": "2026-12-17" + plan["id"][10:], "made_at": "2026-12-17T06:24:11+05:30"}, "2026-12-17") is True)
     LC.channel = lambda yid: ""
     t("a channel that cannot be told is judged by its pixels", LC.cover_logo({"reel_id": "2026-12-16" + plan["id"][10:]},
                                                                            "2026-12-17") is False)
