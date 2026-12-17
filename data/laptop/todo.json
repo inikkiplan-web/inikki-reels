@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-16 23:46 IST",
+ "updated": "2026-12-18 05:12 IST",
  "drop_folder": "from-laptop",
  "trailers": [],
  "topup": [],
- "study": [],
+ "study": [
+  "https://www.youtube.com/shorts/_qxHOMXSXqQ"
+ ],
  "songs": [],
  "note": "Read by tools/clip_helper.py on Harish's laptop (AGENT.md 16.6). Film names, public links and song names only."
 }
