@@ -1,5 +1,15 @@
 # Build log (plain words, newest first)
 
+## 16 Dec — No channel marks the watermark guard cannot see
+Boss: the 08:30 Vettaiyaadu Vilaiyaadu breakdown posted with a watermark. The guard ran and trimmed all three
+pictures, but the cover was an Ayngaran Music upload whose "AYNGARAN" name moves between frames (bottom right on the
+cover), and the detail frame carried Eros's faint "EROS" and "erosnow" marks; three frames only show a mark that stays
+put and stands out. A look at 48 recent uploads found faint or moving marks on Ayngaran, Eros, Sun Music and AP
+International videos. Now: the finder compares the direction of outlines across the three frames at full size (a faint
+mark lines up, the film does not), so faint fixed marks are trimmed; pictures from those four channels are not
+fetched, are swapped out at Make from the 17 Dec plans (else the reel is held), and Post judges every picture a reel
+shows, older bank reels included. No false marks on the 48 videos. Tests in `tests/test_logocheck.py`.
+
 ## 16 Dec — Once in a while, a newer film, only at great quality
 Boss: "it's really about making hit reels", so loved films can fill whole days, but "once in a while" newer and
 trending films ("up to 3 to 6 months") come in "to stay relevant", "provided that they are also of great quality".

@@ -15,22 +15,29 @@ each other: an outline present in all three at the same pixels is printed on top
     (3) hold: when there is none, the reel is held, never posted with the logo.
     Blurring is not used: a blurred patch looks cheap on the page and leaves the rest of someone else's frame as it was.
 
-At Make (engine/render.py, before drawing) the plan is fixed in place. At post time (engine/post.py) the cover of every
-reel about to post, bank reels made before this guard included, is judged once more (cover_logo). Fail soft (rule 4):
+A few channels (config `stamped_channels`: Ayngaran, Sun Music, AP International, Eros) print a mark that moves about
+the frame or is too faint for three frames to show; a picture of theirs is treated as marked all over, so it is swapped
+or the reel held (Boss, 16 Dec: the Vettaiyaadu Vilaiyaadu cover carried Ayngaran's moving name). The channel comes
+from YouTube's oEmbed; when it cannot be told, the pixels decide.
+
+At Make (engine/render.py, before drawing) the plan is fixed in place. At post time (engine/post.py) every picture of
+every reel about to post, bank reels made before this guard included, is judged once more (cover_logo). Fail soft (rule 4):
 a picture that cannot be judged (frames missing, the three frames nearly the same) is used as planned and logged."""
 import io
+import json
 import pathlib
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 from .settings import ENGINE, ROOT
 from . import framecheck as FC
 
 CACHE = pathlib.Path(ROOT) / "engine" / ".cache" / "logos"
-W, H, CELL = 640, 360, 20                 # frames are compared at this size, in 20 px cells (32 x 18)
-EDGE = 32                                 # brightness step that counts as an outline (0-255)
-CELL_SHARE = 0.12                         # a cell is printed on when this part of its pixels is an outline in every frame
+W, H, CELL = 1280, 720, 20                # frames are compared at full size, in 20 px cells (64 x 36)
+EDGE = 6                                  # an outline at least this strong, the same way round, in every frame (0-255 a pixel)
+CELL_SHARE = 0.08                         # a cell is printed on when this part of its pixels is such an outline
 MOVE = 10                                 # the frames must differ by this much on average, or nothing can be told apart
 STATIC_MAX = 0.25                         # more of the frame than this standing still: a still camera, not a logo
 YT = re.compile(r"(?:^|/)([A-Za-z0-9_-]{11})_(maxresdefault|maxres[123]|sddefault|sd[123]|hqdefault|hq[123])\.jpg$")
@@ -65,17 +72,27 @@ def _frame(yid, name):
 
 def find(frames):
     """Logo boxes [x, y, w, h] (0..1) printed on every frame (PIL images of one video), [] for none, None when the frames
-    cannot tell (fewer than three, or nearly the same picture)."""
+    cannot tell (fewer than three, or nearly the same picture). An outline counts when it runs the same way in all three
+    frames: a see-through mark ("SUN MUSIC", "EROS") is faint but never moves, while the film under it does (Boss, 16 Dec)."""
     import numpy as np
     if len(frames) < 3:
         return None
-    g = [np.asarray(f.convert("L").resize((W, H)), dtype=np.int16) for f in frames]
+    g = [np.asarray(f.convert("L").resize((W, H)), dtype=np.float32) for f in frames]
     if min(np.abs(a - b).mean() for i, a in enumerate(g) for b in g[i + 1:]) < MOVE:
         return None
-    on = np.ones((H - 1, W - 1), bool)
-    for a in g:
-        on &= (np.abs(np.diff(a, axis=1))[:-1, :] + np.abs(np.diff(a, axis=0))[:, :-1]) > EDGE
-    on = np.pad(on, ((0, 1), (0, 1)))
+    d = [(np.gradient(a, axis=1), np.gradient(a, axis=0)) for a in g]
+    mx, my = sum(x for x, _ in d) / 3, sum(y for _, y in d) / 3
+    mag = np.hypot(mx, my) + 1e-6
+    on = (np.min([(x * mx + y * my) / mag for x, y in d], axis=0) > EDGE) & \
+         (np.max([np.hypot(x - mx, y - my) for x, y in d], axis=0) < mag / 2)
+    for ax in (1, 0):                          # the edge of a black bar stays put too: it is the film's frame, not a logo
+        bar = np.all([(a.mean(axis=ax) < 45) & (a.std(axis=ax) < 12) for a in g], axis=0)
+        for e in np.nonzero(bar[1:] != bar[:-1])[0]:
+            near = slice(max(e - 5, 0), e + 6)
+            if ax:
+                on[near, :] = False
+            else:
+                on[:, near] = False
     cells = on.reshape(H // CELL, CELL, W // CELL, CELL).mean(axis=(1, 3)) >= CELL_SHARE
     if cells.mean() > STATIC_MAX:
         return None
@@ -90,16 +107,51 @@ def find(frames):
                     todo.discard(n)
                     edge.append(n)
         rs, cs = [x[0] for x in group], [x[1] for x in group]
-        r0, r1, c0, c1 = max(min(rs) - 1, 0), min(max(rs) + 2, H // CELL), max(min(cs) - 1, 0), min(max(cs) + 2, W // CELL)
+        r0, r1, c0, c1 = max(min(rs) - 2, 0), min(max(rs) + 3, H // CELL), max(min(cs) - 2, 0), min(max(cs) + 3, W // CELL)
         boxes.append([round(float(v), 4) for v in (c0 * CELL / W, r0 * CELL / H, (c1 - c0) * CELL / W, (r1 - r0) * CELL / H)])
     return sorted(boxes)
 
 
+def stamped_name(channel):
+    """True for a channel whose uploads carry a mark three frames cannot show: one that moves about the frame (Ayngaran's
+    name, on the 16 Dec Vettaiyaadu Vilaiyaadu cover) or one too faint to see on a bright film (config `stamped_channels`)."""
+    ch = re.sub(r"[^a-z0-9]+", " ", str(channel or "").lower())
+    return any(re.search(r"(?:^| )" + re.escape(str(n).lower()), ch) for n in cfg().get("stamped_channels") or [])
+
+
+_channels, _unknown = {}, set()
+_stamp_off = False   # set while Post replays the guard of a reel made before `stamp_since`
+
+
+def channel(yid):
+    """The channel that uploaded a video (YouTube's oEmbed, no key), kept on disk; '' when it cannot be told."""
+    p = CACHE / "channels.json"
+    if not _channels and p.is_file():
+        _channels.update(json.loads(p.read_text(encoding="utf-8")))
+    if yid in _unknown:
+        return ""
+    if yid not in _channels:
+        try:
+            u = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(f"https://www.youtube.com/watch?v={yid}")
+            req = urllib.request.Request(u, headers={"User-Agent": "iNiKKi-reels"})
+            _channels[yid] = str(json.loads(urllib.request.urlopen(req, timeout=20).read()).get("author_name") or "")
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(json.dumps(_channels), encoding="utf-8")
+        except Exception as e:
+            print(f"watermark guard: {yid}: channel not known: {str(e)[:100]}", file=sys.stderr)
+            _unknown.add(yid)
+            return ""
+    return _channels[yid]
+
+
 def logos(a):
-    """Logo boxes on an asset's video, [] for none, None when not judged. Same video, same answer (rule 2)."""
+    """Logo boxes on an asset's video, [] for none, None when not judged. Same video, same answer (rule 2). A video from
+    a stamped channel is marked all over: no trim can leave its mark out, so another picture takes its place, else hold."""
     yid, frame = video_of(a)
     if not yid:
         return None
+    if not _stamp_off and stamped_name(channel(yid)):
+        return [[0.0, 0.0, 1.0, 1.0]]
     fam = re.match(r"maxres|sd|hq", frame).group(0)       # the thumbnail (…default) is judged by its video's frames
     if (yid, fam) not in _seen:
         try:
@@ -298,17 +350,23 @@ def empty_held(rec, date):
 
 
 def cover_logo(rec, date):
-    """The last look before a reel posts. True: its cover picture shows a logo, so it must not post. False: clean, not a
-    series this covers, or no plan file. None: not judged. A reel made before `logo_since` is judged as it was drawn;
-    one made after it, as the guard fixed it at Make (same frames, same fix)."""
+    """The last look before a reel posts. True: a picture it shows carries a logo, so it must not post. False: clean, not
+    a series this covers, or no plan file. None: not judged. A reel made from `logo_since` is first fixed as the guard
+    fixed it at Make, by the rules of its day; then every picture it shows is judged, stamped channels included (Boss,
+    16 Dec: the Vettaiyaadu Vilaiyaadu cover carried a moving mark the guard of the day could not see)."""
+    global _stamp_off
     rid = str(rec.get("reel_id") or "")
     plan = FC.plan_of(rid)
     if plan is None or str(date) < str(cfg().get("logo_since", "9999")) or not FC.applies(plan, str(date) + rid[10:]):
         return False
     plan = FC.as_made(plan, rec.get("fixed"))
-    if rid[:10] >= str(cfg().get("logo_since", "9999")):
+    _stamp_off = rid[:10] < str(cfg().get("stamp_since", "9999"))
+    try:
         guard(plan)
-    t = FC._title(plan)
-    a = (plan.get("assets") or {}).get(((plan.get("screens") or [{}])[t or 0] or {}).get("image")) or {}
-    found = logos(a)
-    return None if found is None else bool(hits(a.get("crop"), found))
+    finally:
+        _stamp_off = False
+    assets = plan.get("assets") or {}
+    seen = [(a, logos(a)) for a in (assets.get(k) or {} for k in dict.fromkeys(k for *_, k in FC.uses(plan)))]
+    if any(found and hits(a.get("crop"), found) for a, found in seen):
+        return True
+    return None if any(found is None for _, found in seen) else False

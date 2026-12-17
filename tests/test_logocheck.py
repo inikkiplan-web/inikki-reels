@@ -149,5 +149,36 @@ try:
 finally:
     LC.faced, LC.card, LC.closeup, FC.plan_of = real
 
+# --- stamped channels (Boss, 16 Dec): Ayngaran's name moves about the frame and Eros's is faint, so three frames
+# cannot show them; no picture of theirs is used from `stamp_since`, and Post judges every picture an older reel shows
+t("a stamped channel is known by its name", LC.stamped_name("Ayngaran Music") and LC.stamped_name("Eros Universe Tamil")
+  and LC.stamped_name("SUN MUSIC") and not LC.stamped_name("Sun TV") and not LC.stamped_name("Superheroes Tamil"))
+real = LC.channel, LC._faces, dict(LC._seen), FC.plan_of
+try:
+    LC._faces = lambda a: None
+    LC._seen.update({(y, "maxres"): [] for y in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")})   # nothing shows in the pixels
+    chans = {"AvM8PZUgxRI": "Ayngaran Music"}                                                    # j2 and j5
+    LC.channel = lambda yid: chans.get(yid, "Think Music India")
+    p = copy.deepcopy(plan)
+    p["id"] = "2026-12-17" + p["id"][10:]
+    notes, held = LC.guard(p)
+    used = [k for *_, k in FC.uses(p)]
+    t("a picture from a stamped channel gives way to a clean one", "j2" not in used and "j5" not in used and not held)
+    chans = {y: "Ayngaran Music" for y in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
+    t("no clean picture left: the reel is held", LC.guard(copy.deepcopy(p))[1] != [])
+    chans = {"AvM8PZUgxRI": "Ayngaran Music"}
+    FC.plan_of = lambda rid: copy.deepcopy(dict(plan, id=rid))
+    t("an older reel showing a stamped picture anywhere is not posted (Vettaiyaadu Vilaiyaadu, 16 Dec)",
+      LC.cover_logo({"reel_id": "2026-12-16" + plan["id"][10:]}, "2026-12-17") is True)
+    t("a reel made from the rule's first day had it swapped at Make: posts",
+      LC.cover_logo({"reel_id": "2026-12-17" + plan["id"][10:]}, "2026-12-17") is False)
+    LC.channel = lambda yid: ""
+    t("a channel that cannot be told is judged by its pixels", LC.cover_logo({"reel_id": "2026-12-16" + plan["id"][10:]},
+                                                                           "2026-12-17") is False)
+finally:
+    LC.channel, LC._faces, FC.plan_of = real[0], real[1], real[3]
+    LC._seen.clear()
+    LC._seen.update(real[2])
+
 if not ok:
     raise SystemExit(1)
