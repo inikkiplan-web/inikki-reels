@@ -1,6 +1,6 @@
-**Wed 16 Dec** · 3 breakdowns posted, 2 held at inspection
-**Best:** Velaikkaran breakdown yesterday: 1,250 views, 31% watched, green
-**Weak:** Theeran breakdown: 68% skipped early, red, weakest yesterday
-**Tomorrow:** Kadhalukku Mariyadhai breakdown banked for its 29th birthday, 19 Dec
-**Changed:** nothing from you today; 3 instrumental covers added to hear
-**Needs you:** 2 trailers to get: Drive requests/trailers_to_get.md; 1 short to study
+**Thu 17 Dec** · 1 breakdown posted, 3 held at inspection, 6 PM ready
+**Best:** Vettaiyaadu breakdown yesterday: 1,346 views, 41% watched, green
+**Weak:** Love Today breakdown: 65% skipped early, red, weakest yesterday
+**Tomorrow:** bank full, 4 breakdowns ready for the morning plan
+**Changed:** nothing from you today, 3 instrumental covers added to hear
+**Needs you:** all 41 of our own scores played this week, add more

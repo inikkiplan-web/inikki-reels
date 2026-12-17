@@ -242,3 +242,30 @@ covers:
     status: to_hear
     added: "2026-12-16"
     note: Violin cover by Manoj Kumar (504k views); no singing in the title, not listened to.
+  - key: cover_vennilave_flute
+    song: Vennilave Vennilave
+    film: Minsara Kanavu
+    star: Prabhu Deva
+    moods: [romance, soft, night]
+    link: "https://www.youtube.com/watch?v=KLclN5f1ENk"
+    status: to_hear
+    added: "2026-12-17"
+    note: Flute version by Flute Siva, found by web search; no singing in the title, not listened to, views not checked.
+  - key: cover_kurukku_siruthavale_violin
+    song: Kurukku Siruthavale
+    film: Mudhalvan
+    star: Arjun
+    moods: [romance, nostalgia, soft]
+    link: "https://www.youtube.com/watch?v=PqYCc5zyKbk"
+    status: to_hear
+    added: "2026-12-17"
+    note: Violin cover by Ganga Sasidharan, found by web search; no singing in the title, not listened to, views not checked.
+  - key: cover_kanave_kanave_piano
+    song: Kanave Kanave
+    film: David
+    star: Vikram
+    moods: [sad, soft, longing]
+    link: "https://www.youtube.com/watch?v=S3oajKZ37gs"
+    status: to_hear
+    added: "2026-12-17"
+    note: Soulful piano cover by Anson Keys, found by web search; no singing in the title, not listened to, views not checked. Sad mood has few covers.
