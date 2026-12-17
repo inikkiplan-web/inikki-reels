@@ -695,6 +695,17 @@ one that did not.
 At post time a breakdown under 70 never goes out, bank and reserve reels included (`engine/post.py` below_floor): an
 empty slot is better than a weak reel. In the value-layer test (5.17) an evergreen reel still carries the value form.
 
+**17 Dec: a complete plan is not a hit (Boss on the Vishwaroopam reel: "definitely not a 90 above reel ... We are trying
+to achieve viral reels for every single reel").** Every plan now scores 90-94, and on 40 measured breakdowns the score no
+longer ranks them (back-test r 0.02; the 0.40 above was on the 13 Dec data). The planner learned to fill every part, and
+nothing asked whether line 1 makes sense, whether the surprise is news to fans or whether they care. From 18 Dec three
+musts (`gold.hit`, config `musts.hit_since`): line 1 opens on a plain claim, never a bare question; `gold.stake`, what fans
+love that the surprise flips, is said in line 1; and `viewer_test`, a fresh reader who sees only line 1, the cover and
+`gold.tell` beside our real hooks and their reach (`python -m engine.gold --viewer-test`), calls it a hit. One call tests
+all the day's hooks before any script is written; a miss gets one rewrite, then the next topic (runs/plan.md, hooks.md).
+On 16-17 Dec plans the reader passed only Vettaiyaadu Vilaiyaadu, one of the two Boss liked; it also failed
+Thiruvilaiyadal (1,272 people). The Weekly run compares its groups with what the reels reached.
+
 **The musts (Boss, 14 Dec, after five reels at 70-73 with hooks he could not follow; from 15 Dec).** The 14 Dec reels
 scored 94-100 by code while the Control Room showed the planner's 73 (it gives almost every line 7 or 8 out of 10, so 73
 is its default), because the checklist trusted the plan's own `gold.known` and trailer views, and the scout ranked any

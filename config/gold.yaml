@@ -57,6 +57,12 @@ musts:
   # From this day the hook asks and only the payoff answers (v3.answer kept out of the hook and the cover), the payoff comes
   # last before the end card, and a line to the viewer is only in the hook, the payoff or the end card.
   story_since: "2026-12-16"
+  # Boss, 17 Dec (Vishwaroopam, "definitely not a 90 above reel"; "viral reels for every single reel"): line 1 opens on a
+  # plain claim, never a bare question; gold.stake (what fans love that the surprise flips) is said in line 1; and a fresh
+  # reader's viewer_test calls it a hit beside our real hooks (engine/gold.py hit). The score checks a plan is complete;
+  # these check it can be a hit.
+  hit_since: "2026-12-18"
+  stake_kinds: [star, character, scene, song, line, buzz]
   after_payoff: 1            # screens allowed between the payoff and the end card (good reels before 15 Dec: 0 or 1)
   lesson_words: [5, 12]      # the last spoken line: the takeaway for the viewer's life, one full plain sentence
   # also: a loved film (loved.yaml), gold.film_ta said in the hook, and every spoken word in Tamil letters (engine/gold.py musts)

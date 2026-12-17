@@ -101,7 +101,9 @@ def loved_picks(day, block, n=LOVED_PICKS):
             seen.add(k)
             names.append(name)
     rng = random.Random(day.toordinal())
-    return [{"type": "loved_pick", "topic": f, "film": f, "why": "a loved film with no breakdown yet"}
+    return [{"type": "loved_pick", "topic": f, "film": f, "why": "a loved film with no breakdown yet; the film is not the "
+             "topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: "
+             "gold.stake), or take the next film"}
             for f in rng.sample(names, min(n, len(names)))]
 
 
@@ -276,6 +278,10 @@ def scout(date=None, offline=False, fetch=_fetch, save=True):
             t = {**t, "risk": risk, "why": t["why"] + f"; flag risk {risk}: rare frames only, never the star's iconic moment"}
             rank -= risk // 2
         out.append({**t, "rank": rank})
+    best = max([t["rank"] for t in out if t["type"] == "loved_pick"] or [0])
+    for t in out:                              # Boss, 16 Dec: a newer film comes in under the loved picks, never above
+        if t.get("current") and best and t["rank"] >= best:
+            t["rank"] = best - 1
     out.sort(key=lambda t: -t["rank"])
     res = {"date": day.isoformat(), "topics": out[:12], "trailers_seen": sorted(set(prev.get("trailers_seen") or []) | set(films_now)),
            "skipped_risk": skipped, "left_out": left, "wiki_titles": titles, "made": dt.datetime.now().strftime("%Y-%m-%d %H:%M")}
