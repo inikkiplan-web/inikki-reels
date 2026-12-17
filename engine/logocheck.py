@@ -120,7 +120,7 @@ def stamped_name(channel):
 
 
 _channels, _unknown = {}, set()
-_stamp_off = False   # set while Post replays the guard of a reel made before `stamp_since`
+_stamp_off = False   # set while Post replays the guard of a reel made (made_at) before `stamp_since`
 
 
 def channel(yid):
@@ -352,7 +352,7 @@ def empty_held(rec, date):
 def cover_logo(rec, date):
     """The last look before a reel posts. True: a picture it shows carries a logo, so it must not post. False: clean, not
     a series this covers, or no plan file. None: not judged. A reel made from `logo_since` is first fixed as the guard
-    fixed it at Make, by the rules of its day; then every picture it shows is judged, stamped channels included (Boss,
+    fixed it at Make, by the rules of the time it was made (`made_at`); then every picture it shows is judged, stamped channels included (Boss,
     16 Dec: the Vettaiyaadu Vilaiyaadu cover carried a moving mark the guard of the day could not see)."""
     global _stamp_off
     rid = str(rec.get("reel_id") or "")
@@ -360,7 +360,7 @@ def cover_logo(rec, date):
     if plan is None or str(date) < str(cfg().get("logo_since", "9999")) or not FC.applies(plan, str(date) + rid[10:]):
         return False
     plan = FC.as_made(plan, rec.get("fixed"))
-    _stamp_off = rid[:10] < str(cfg().get("stamp_since", "9999"))
+    _stamp_off = str(rec.get("made_at") or rid[:10])[:16] < str(cfg().get("stamp_since", "9999"))   # made before the rule
     try:
         guard(plan)
     finally:

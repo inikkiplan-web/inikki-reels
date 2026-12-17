@@ -508,7 +508,8 @@ picture_originality:            # Boss, 11 Dec: Pudhupettai (and Padayappa on 10
                                 # without looking that has no face (engine/logocheck.py empties); Post holds older reels showing a card
   stamped_channels: [ayngaran, sun music, ap international, eros]   # Boss, 16 Dec (Vettaiyaadu Vilaiyaadu): their uploads carry a mark
                                 # that moves about the frame or is too faint for three frames to show; no picture of theirs is used
-  stamp_since: "2026-12-17"     # Make swaps or holds those pictures for this day on; Post judges every picture of an older reel
+  stamp_since: "2026-12-17T08:45"   # live from this time (IST, merged 17 Dec 08:41): Make swaps or holds those pictures; a reel
+                                # made earlier (its made_at) is judged at Post as it was drawn, every picture
   match_since: "2026-12-15"     # Boss, 14 Dec ("pictures were side characters and random moments"): every film frame on a breakdown
                                 # names the words of its line it shows ("for"), is never a side character, and shows the person
                                 # its line names, else the screen is drawn (engine/framecheck.py line_match, run by the plan check)
