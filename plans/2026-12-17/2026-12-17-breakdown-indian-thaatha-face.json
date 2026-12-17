@@ -1,0 +1,489 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-17-breakdown-indian-thaatha-face",
+ "design": "noir",
+ "finish": "print",
+ "lead": {
+  "topic": "Indian (1996): Senapathy's old face was designed by Hollywood make-up artists Michael Westmore and Michael Jones",
+  "angle": "behind_the_scenes",
+  "point": "Indian thaatha's old face was designed by Oscar-winning Hollywood make-up artist Michael Westmore; Kamal sat about five hours in make-up every shoot.",
+  "insight": "For the senior Kamal Haasan's look (Senapathy) and Sukanya's, the producers engaged Hollywood make-up artists Michael Westmore and Michael Jones. Shankar sent sketches and a plaster of Paris mould of Kamal's face to the US; Westmore then sent an assistant to Madras. Kamal reportedly spent nearly five hours in front of the mirror for every shoot. Westmore, known for the Star Trek series, won the Academy Award for make-up for Mask (1985), and later worked with Kamal on Avvai Shanmughi and Dasavathaaram.",
+  "why_now": "Evergreen: a loved Kamal Haasan and Shankar film; 15:30, the afternoon slump of a working day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hindustani_(film) (Indian, 1996: the producers engaged Michael Westmore and Michael Jones for the senior Kamal Haasan's and Sukanya's look; sketches and a plaster of Paris mould of his face sent to the US; an assistant sent to Madras; nearly five hours of make-up every shoot)",
+   "https://www.outlookindia.com/art-entertainment/an-indian-story-news-201687 (Outlook, 1996: Hollywood make-up for the old man's look; sketches and a face mould sent to the US)",
+   "https://www.bollywoodhungama.com/news/south-cinema/kamal-haasan-pens-heartfelt-note-meeting-oscar-winning-makeup-artist-mike-westmore (Kamal meets Oscar-winning make-up artist Mike Westmore, his colleague from Indian, Avvai Shanmughi and Dasavathaaram)",
+   "https://www.youtube.com/watch?v=tBPUWvdwQUw (Prime Video India: Father vs Son, an official clip from Indian)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Outlook, Bollywood Hungama)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Indian",
+  "film_ta": "இந்தியன்",
+  "known": true,
+  "tell": "Indian thaatha's face was made by Michael Westmore, an Oscar-winning Hollywood make-up artist; Kamal sat five hours a day."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/indian/tBPUWvdwQUw_maxres2.jpg",
+   "fetch": {
+    "youtube": "tBPUWvdwQUw",
+    "frame": "maxres2"
+   },
+   "views": 1226827,
+   "shows": "the old freedom fighter Senapathy in a checked scarf in a government office, windows behind (medium-wide shot)",
+   "for": "Indian thaatha mugatha",
+   "crop": [
+    0.0,
+    0.12,
+    0.85,
+    0.63
+   ]
+  },
+  "i2": {
+   "src": "engine/.cache/stills/indian/tBPUWvdwQUw_maxres3.jpg",
+   "fetch": {
+    "youtube": "tBPUWvdwQUw",
+    "frame": "maxres3"
+   },
+   "views": 1226827,
+   "shows": "Kamal Haasan in the old Senapathy make-up, white hair and lined face (the one close-up, on a later screen)",
+   "for": "Kamal anju mani neram makeup",
+   "crop": [
+    0.33,
+    0.14,
+    0.52,
+    0.72
+   ]
+  },
+  "i3": {
+   "src": "engine/.cache/stills/indian/xuMHUpX_9KU_maxres1.jpg",
+   "fetch": {
+    "youtube": "xuMHUpX_9KU",
+    "frame": "maxres1"
+   },
+   "views": 541672,
+   "shows": "armed police firing inside a hospital office (group shot, the climax)",
+   "for": "oru udhaviyaalar"
+  },
+  "i4": {
+   "src": "engine/.cache/stills/indian/xuMHUpX_9KU_maxres2.jpg",
+   "fetch": {
+    "youtube": "xuMHUpX_9KU",
+    "frame": "maxres2"
+   },
+   "views": 541672,
+   "shows": "a young woman talking to a man on a city street (two-shot)",
+   "for": "the end card background"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "INDIAN",
+   "type": "THAATHA'S FACE",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "இந்தியன் தாத்தா முகத்த, உண்மையில யாரு செஞ்சாங்க?",
+   "voice_tg": "Indian thaatha mugatha, unmaiyila yaaru senjaanga?",
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "image": "i2",
+   "heading": "EVERY SHOOT DAY",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.2,
+   "label": "5 HOURS",
+   "cue": {
+    "word": "ஒவ்வொரு"
+   },
+   "label_cue": {
+    "word": "அஞ்சு"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அஞ்சு"
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "ஒவ்வொரு ஷூட்டுக்கும், கமல் அஞ்சு மணி நேரம் மேக்கப் போட்டாரு.",
+   "voice_tg": "Ovvoru shoot-ukkum, Kamal anju mani neram makeup pottaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "heading": "HOW THE FACE TRAVELLED",
+   "steps": [
+    {
+     "label": "SHANKAR'S SKETCHES",
+     "cue": {
+      "word": "ஸ்கெட்ச்சும்"
+     }
+    },
+    {
+     "label": "A FACE MOULD",
+     "cue": {
+      "word": "அச்சும்,"
+     }
+    },
+    {
+     "label": "TO THE US",
+     "cue": {
+      "word": "அமெரிக்காவுக்கு"
+     }
+    },
+    {
+     "label": "THE OLD MAN",
+     "cue": {
+      "word": "அனுப்பினாரு."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "அமெரிக்காவுக்கு"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ஷங்கர், ஸ்கெட்ச்சும் கமல் முகத்தோட அச்சும், அமெரிக்காவுக்கு அனுப்பினாரு.",
+   "voice_tg": "Shankar, sketch-um Kamal mugathoda achum, America-vukku anuppinaaru.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "A FLIGHT TO MADRAS",
+   "ground": "sky",
+   "backdrop": "i3",
+   "props": [
+    {
+     "id": "pl",
+     "icon": "plane",
+     "x": 0.15,
+     "y": 0.35,
+     "size": 0.8,
+     "color": "white",
+     "cue": {
+      "word": "அங்க"
+     },
+     "enter": "slide",
+     "path": [
+      [
+       0.15,
+       0.35
+      ],
+      [
+       0.5,
+       0.25
+      ],
+      [
+       0.82,
+       0.45
+      ]
+     ],
+     "move": 1.6,
+     "move_cue": {
+      "word": "உதவியாளர்,"
+     },
+     "face": true
+    },
+    {
+     "id": "pn",
+     "icon": "pin",
+     "x": 0.82,
+     "y": 0.6,
+     "size": 0.55,
+     "color": "red",
+     "cue": {
+      "word": "சென்னைக்கே"
+     },
+     "enter": "drop",
+     "label": "MADRAS",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "வந்தாரு."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mk",
+     "icon": "mask",
+     "x": 0.5,
+     "y": 0.62,
+     "size": 0.6,
+     "color": "accent",
+     "cue": {
+      "word": "வந்தாரு."
+     },
+     "enter": "pop",
+     "label": "THE OLD FACE",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வந்தாரு."
+       }
+      }
+     ]
+    }
+   ],
+   "focus": {
+    "on": "mk",
+    "to": 1.3,
+    "cue": {
+     "word": "வந்தாரு."
+    }
+   },
+   "slam_text": "FLOWN IN",
+   "slam_cue": {
+    "word": "வந்தாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சென்னைக்கே"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "அங்க இருந்து ஒரு உதவியாளர், சென்னைக்கே பறந்து வந்தாரு.",
+   "voice_tg": "Anga irundhu oru udhaviyaalar, Chennai-kke parandhu vandhaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "character_card",
+   "in": "zoom",
+   "heading": "THE FACE WAS MADE BY",
+   "name": "MICHAEL WESTMORE",
+   "role": "HOLLYWOOD MAKE-UP ARTIST",
+   "traits": [
+    {
+     "label": "STAR TREK",
+     "value": 100,
+     "cue": {
+      "word": "ட்ரெக்"
+     }
+    },
+    {
+     "label": "OSCAR WINNER",
+     "value": 100,
+     "cue": {
+      "word": "ஆஸ்கர்"
+     }
+    },
+    {
+     "label": "WORLD'S BEST",
+     "value": 100,
+     "cue": {
+      "word": "சிறந்தவர"
+     }
+    }
+   ],
+   "cue": {
+    "word": "வெஸ்ட்மோர்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "வெஸ்ட்மோர்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "செஞ்சது மைக்கேல் வெஸ்ட்மோர். ஸ்டார் ட்ரெக் மேக்கப் கலைஞர், ஆஸ்கர் வாங்கினவர். நாமளா இருந்தா, பக்கத்துல இருக்கிறவர கூப்பிட்டிருப்போம். அவங்க உலகத்துலயே சிறந்தவர தேடினாங்க.",
+   "voice_tg": "Senjadhu Michael Westmore. Star Trek makeup kalaignar, Oscar vaanginavar. Naamalaa irundhaa, pakkathula irukkiravara koopittiruppom. Avanga ulagathulaye sirandhavara thedinaanga.",
+   "src": [
+    0,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "i4",
+   "voice": "சரியா வரணும்னா, சிறந்தவங்க கிட்ட கேக்க தயங்காதீங்க.",
+   "voice_tg": "Sariyaa varanum-naa, sirandhavanga kitta kekka thayangaadheenga.",
+   "echo": "INDIAN · THAATHA'S FACE",
+   "question": [
+    {
+     "text": "WANT IT RIGHT?",
+     "size": 110
+    },
+    {
+     "text": "ASK THE BEST",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: THE MUDHALVAN ROLE · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_king",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_epic_king",
+    "from": 34,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_king",
+    "from": 65,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Senapathy's old face was designed by Oscar-winning Hollywood make-up artist Michael Westmore; Kamal sat about five hours a day in it.",
+  "stop": "Everyone knows Indian thaatha; few know whose hands made his face.",
+  "why_now": "Evergreen; the afternoon of a working day, when 'good enough' is tempting.",
+  "send_to": "The friend who always settles for whoever is nearest.",
+  "best_angle": "Yes: a loved Kamal and Shankar film, a face every Tamil viewer knows, and a maker from Star Trek."
+ },
+ "package": {
+  "caption": [
+   "Indian (1996) is Shankar's film with Kamal Haasan as Senapathy, the old freedom fighter.",
+   "For that old face, the producers went to Hollywood: make-up artists Michael Westmore and Michael Jones. Shankar sent sketches and a plaster mould of Kamal's face to the US, and an assistant flew to Madras.",
+   "Kamal sat nearly five hours in make-up for every shoot. Westmore, known for Star Trek, had won the Oscar for make-up for Mask, and later worked with Kamal again on Avvai Shanmughi and Dasavathaaram.",
+   "Want it right? Ask the best.",
+   "Which Kamal make-up look still surprises you?",
+   "Sources: Wikipedia, Outlook, Bollywood Hungama."
+  ],
+  "hashtags": [
+   "#Indian",
+   "#KamalHaasan",
+   "#Shankar",
+   "#MichaelWestmore",
+   "#TamilCinema"
+  ],
+  "cover": "INDIAN: THAATHA'S FACE",
+  "slot": "15:30",
+  "first_comment": "Westmore and Michael Jones also designed Sukanya's older look in the film."
+ },
+ "slot_reason": "15:30: the afternoon slump, when 'good enough' is most tempting at work.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A face mould travels: sketches and a mould fly to the US, a plane flies back to Madras with a mask, and a name card answers who made it.",
+  "question": {
+   "screen": 1,
+   "text": "Who really made Indian thaatha's face?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 1.4
+  },
+  "answer": "Michael Westmore (Hollywood)",
+  "next": "THE MUDHALVAN ROLE · 6 PM",
+  "comment_q": "Which Kamal make-up look still surprises you?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "hidden_detail",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "face_mould_flight"
+  },
+  "value": {
+   "context": "To make one old man's face believable, the team went to the best make-up artist in the world, and the star sat five hours a day.",
+   "connect": "For a wedding, a house or a project we call whoever is nearest instead of asking the best.",
+   "proof": "Westmore, an Oscar winner, designed the look from Shankar's sketches and a mould of Kamal's face (Wikipedia, Outlook).",
+   "lesson": "If you want it right, ask the best without hesitating."
+  },
+  "test": "hook asks who made a thing every fan has seen (a maker question), answered by a name card"
+ },
+ "value": {
+  "context": "To make one old face believable, the team went to the best in the world.",
+  "proof": "Oscar winner Westmore designed it from sketches and a face mould (Wikipedia, Outlook).",
+  "lesson": "If you want it right, ask the best without hesitating.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, five hours a day, the mould flown out, the assistant flown in, the name and the viewer's choice, one lesson; about 35 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 6,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 4,
+  "original": 8,
+  "total_100": 65
+ }
+}

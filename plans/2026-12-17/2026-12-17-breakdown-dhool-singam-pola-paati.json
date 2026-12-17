@@ -1,0 +1,604 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-17-breakdown-dhool-singam-pola-paati",
+ "design": "forest",
+ "finish": "line",
+ "lead": {
+  "topic": "Dhool (2003): the Singam Pola grandmother, folk singer Paravai Muniyamma, made her film debut at 66",
+  "angle": "real_person",
+  "point": "Dhool's Singam Pola grandmother, folk singer Paravai Muniyamma, got her first film at 66 and went on to act in over 50.",
+  "insight": "Paravai Muniyamma, a folk singer from Paravai near Madurai (born 1937), was approached by music director Vidyasagar for a folk song in Dhool (2003). She sang Singam Pola Nadanthu Varaan, which plays over a fight sequence and was well received, and she was also cast in a supporting role: her acting debut at about 66. She went on to appear in over 50 films, usually as a grandmother, and died in Madurai on 29 March 2020.",
+  "why_now": "Evergreen: a loved Vikram film; 12:30, the lunch break of a working week.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paravai_Muniyamma (born 1937; approached by Vidyasagar for a folk song in Dhool; cast in a supporting role, her acting debut at 66; Singam Pola Nadanthu Varaan, shot during a fight sequence, well acclaimed; over 50 films, mostly grandmother roles)",
+   "https://www.thenewsminute.com/tamil-nadu/dhool-paati-paravai-muniyamma-dies-83-121364 ('Dhool' paati Paravai Muniyamma: folk singer and actor, known for Dhool; died in Madurai, March 2020)",
+   "https://www.business-standard.com/article/pti-stories/paravai-muniyamma-passes-away-120032901261_1.html (PTI: folk singer and actor Paravai Muniyamma passes away, 29 March 2020)",
+   "https://www.youtube.com/watch?v=ri4xIEXxh7M (Ayngaran: Singam Pola, official 4K video song, Dhool)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, The News Minute, PTI)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Dhool",
+  "film_ta": "தூள்",
+  "known": true,
+  "tell": "Dhool's Singam Pola paati, Paravai Muniyamma, got her first film at 66, then did over 50."
+ },
+ "assets": {
+  "d1": {
+   "src": "engine/.cache/stills/dhool/ri4xIEXxh7M_maxres2.jpg",
+   "fetch": {
+    "youtube": "ri4xIEXxh7M",
+    "frame": "maxres2"
+   },
+   "views": 122903,
+   "shows": "Paravai Muniyamma singing Singam Pola in a street by a pile of lorry tyres, a man ducking beside her (wide shot, the fight song)",
+   "for": "Singam Pola paati"
+  },
+  "d2": {
+   "src": "engine/.cache/stills/dhool/ri4xIEXxh7M_maxres1.jpg",
+   "fetch": {
+    "youtube": "ri4xIEXxh7M",
+    "frame": "maxres1"
+   },
+   "views": 122903,
+   "shows": "Paravai Muniyamma seated by a fence, laughing as she sings (medium shot)",
+   "for": "Paravai Muniyamma"
+  },
+  "d3": {
+   "src": "engine/.cache/stills/dhool/mLbdwRh7Woo_maxres2.jpg",
+   "fetch": {
+    "youtube": "mLbdwRh7Woo",
+    "frame": "maxres2"
+   },
+   "views": 623356,
+   "shows": "a street crowd dancing at a temple festival in Dhool (group shot, Inthadi Kappakizhange song)",
+   "for": "oru naattupura paattukkaaga"
+  },
+  "d4": {
+   "src": "engine/.cache/stills/dhool/ri4xIEXxh7M_maxres3.jpg",
+   "fetch": {
+    "youtube": "ri4xIEXxh7M",
+    "frame": "maxres3"
+   },
+   "views": 122903,
+   "shows": "Paravai Muniyamma singing hard, a close-up (the one close-up, on a later screen)",
+   "for": "sandai naduvula"
+  },
+  "d5": {
+   "src": "engine/.cache/stills/dhool/7tjXPrKhNGE_maxres3.jpg",
+   "fetch": {
+    "youtube": "7tjXPrKhNGE",
+    "frame": "maxres3"
+   },
+   "views": 7605502,
+   "shows": "a hillside lawn with trees, a man with arms spread wide and a woman behind him (wide shot, Aasai Aasai song)",
+   "for": "the end card background"
+  },
+  "d6": {
+   "src": "engine/.cache/stills/dhool/mLbdwRh7Woo_maxres3.jpg",
+   "fetch": {
+    "youtube": "mLbdwRh7Woo",
+    "frame": "maxres3"
+   },
+   "views": 623356,
+   "shows": "a crowd dancing in a festival street in Dhool (group shot, Inthadi Kappakizhange song)",
+   "for": "arubathaaru vayasula"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "d1",
+   "film": "DHOOL",
+   "type": "THE SINGAM POLA PAATI",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "தூளோட சிங்கம் போல பாட்டி, முதல் படம் நடிக்கும்போது வயசு எவ்ளோ?",
+   "voice_tg": "Dhool-oda Singam Pola paati, mudhal padam nadikkumbodhu vayasu evlo?",
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "character_card",
+   "in": "whip",
+   "image": "d2",
+   "heading": "WHO SHE WAS",
+   "name": "PARAVAI MUNIYAMMA",
+   "role": "FOLK SINGER, NEAR MADURAI",
+   "traits": [
+    {
+     "label": "FOLK SONGS",
+     "value": 95,
+     "cue": {
+      "word": "மதுரை"
+     }
+    },
+    {
+     "label": "FILM ROLES",
+     "value": 5,
+     "cue": {
+      "word": "பாடகி."
+     }
+    }
+   ],
+   "cue": {
+    "word": "பேரு"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "முனியம்மா."
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "அவங்க பேரு பரவை முனியம்மா. மதுரை பக்கம், ஒரு நாட்டுப்புற பாடகி.",
+   "voice_tg": "Avanga peru Paravai Muniyamma. Madurai pakkam, oru naattupura paadagi.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "ONE CALL, ONE SONG",
+   "ground": "floor",
+   "backdrop": "d3",
+   "props": [
+    {
+     "id": "ph",
+     "icon": "phone",
+     "x": 0.22,
+     "y": 0.42,
+     "size": 0.7,
+     "color": "accent",
+     "cue": {
+      "word": "வித்யாசாகர்,"
+     },
+     "enter": "pop",
+     "label": "VIDYASAGAR",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "கூப்பிட்டாரு."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mc",
+     "icon": "mic",
+     "x": 0.72,
+     "y": 0.42,
+     "size": 0.85,
+     "color": "white",
+     "cue": {
+      "word": "பாட்டுக்காக"
+     },
+     "enter": "rise",
+     "label": "ONE FOLK SONG",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "அவங்கள"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nt",
+     "icon": "note",
+     "x": 0.72,
+     "y": 0.16,
+     "size": 0.45,
+     "color": "second",
+     "cue": {
+      "word": "நாட்டுப்புற"
+     },
+     "enter": "drop"
+    }
+   ],
+   "links": [
+    {
+     "from": "ph",
+     "to": "mc",
+     "cue": {
+      "word": "அவங்கள"
+     },
+     "style": "arrow"
+    }
+   ],
+   "focus": {
+    "on": "mc",
+    "to": 1.3,
+    "cue": {
+     "word": "கூப்பிட்டாரு."
+    }
+   },
+   "slam_text": "THE CALL",
+   "slam_cue": {
+    "word": "கூப்பிட்டாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கூப்பிட்டாரு."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "இசையமைப்பாளர் வித்யாசாகர், ஒரு நாட்டுப்புற பாட்டுக்காக அவங்கள கூப்பிட்டாரு.",
+   "voice_tg": "Isaiyamaippaalar Vidyasagar, oru naattupura paattukkaaga avangala koopittaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "whip",
+   "image": "d4",
+   "heading": "THE FIGHT SONG",
+   "spot": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "zoom": 1.25,
+   "label": "MID-FIGHT",
+   "cue": {
+    "word": "பாட்டு,"
+   },
+   "label_cue": {
+    "word": "சண்டை"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கொண்டாடினாங்க."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "அந்த பாட்டு, ஒரு சண்டை நடுவுல வந்துச்சு. மக்கள் கொண்டாடினாங்க.",
+   "voice_tg": "Andha paattu, oru sandai naduvula vandhuchu. Makkal kondaadinaanga.",
+   "src": [
+    0,
+    3
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "heading": "WHAT ONE SONG STARTED",
+   "steps": [
+    {
+     "label": "ONE SONG",
+     "cue": {
+      "word": "பாட்டு,"
+     }
+    },
+    {
+     "label": "A ROLE TOO",
+     "cue": {
+      "word": "ரோல்,"
+     }
+    },
+    {
+     "label": "50+ FILMS",
+     "cue": {
+      "word": "ஐம்பது"
+     }
+    },
+    {
+     "label": "ALWAYS PAATI",
+     "cue": {
+      "word": "பாட்டி."
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "ஐம்பது"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ஒரு பாட்டு, அப்புறம் ஒரு ரோல், அப்புறம் ஐம்பது படத்துக்கு மேல. எல்லாத்துலயும் பாட்டி.",
+   "voice_tg": "Oru paattu, appuram oru role, appuram aimbadhu padathukku mela. Ellaathulayum paati.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "heading": "HER FIRST FILM AT",
+   "ground": "floor",
+   "backdrop": "d6",
+   "props": [
+    {
+     "id": "pt",
+     "icon": "person",
+     "x": 0.3,
+     "y": 0.5,
+     "size": 1.1,
+     "color": "white",
+     "cue": {
+      "word": "இதெல்லாம்"
+     },
+     "enter": "rise",
+     "label": "THE PAATI",
+     "label_at": "below"
+    },
+    {
+     "id": "hg",
+     "icon": "hourglass",
+     "x": 0.72,
+     "y": 0.3,
+     "size": 0.6,
+     "color": "accent",
+     "cue": {
+      "word": "ஆரம்பிச்சது,"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "அறுபத்தாறு"
+       }
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "icon": "star",
+     "x": 0.3,
+     "y": 0.2,
+     "size": 0.45,
+     "color": "second",
+     "cue": {
+      "word": "அறுபத்தாறு"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வயசுல."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ck",
+     "icon": "clock",
+     "x": 0.72,
+     "y": 0.66,
+     "size": 0.55,
+     "color": "red",
+     "cue": {
+      "word": "லேட்டுன்னு"
+     },
+     "enter": "pop",
+     "label": "TOO LATE?",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "swap",
+       "cue": {
+        "word": "அது."
+       },
+       "icon": "cross"
+      }
+     ]
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 66,
+    "unit": "YEARS",
+    "cue": {
+     "word": "அறுபத்தாறு"
+    },
+    "d": 1.0,
+    "x": 0.5,
+    "y": 0.86
+   },
+   "focus": {
+    "on": "st",
+    "to": 1.3,
+    "cue": {
+     "word": "வயசுல."
+    }
+   },
+   "slam_text": "AGE 66",
+   "slam_cue": {
+    "word": "வயசுல."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அறுபத்தாறு"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "இதெல்லாம் ஆரம்பிச்சது, அறுபத்தாறு வயசுல. நீங்க லேட்டுன்னு நினைக்கிற வயசு அது.",
+   "voice_tg": "Idhellaam aarambichadhu, arubathaaru vayasula. Neenga late-nu ninaikkira vayasu adhu.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "bg": "d5",
+   "voice": "நீங்க இன்னும் லேட் இல்ல, ஆரம்பிங்க.",
+   "voice_tg": "Neenga innum late illa, aarambinga.",
+   "echo": "DHOOL · THE SINGAM POLA PAATI",
+   "question": [
+    {
+     "text": "SHE STARTED AT 66",
+     "size": 110
+    },
+    {
+     "text": "YOU ARE NOT LATE",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: INDIAN THAATHA'S FACE · 3:30 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_folk_village",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 5,
+    "track": "own_folk_village",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 6,
+    "track": "own_folk_village",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Dhool's Singam Pola grandmother was a village folk singer whose first film came at 66; she then did over 50.",
+  "stop": "Everyone knows the paati; nobody knows her age.",
+  "why_now": "Evergreen; a lunch-break story for anyone who thinks it is too late to start.",
+  "send_to": "The friend who keeps saying 'I'm too old for this now'.",
+  "best_angle": "Yes: a loved Vikram film, a face every Tamil home knows, one number that changes how you see her."
+ },
+ "package": {
+  "caption": [
+   "Dhool (2003) is Dharani's mass entertainer with Vikram, Jyothika and Reema Sen.",
+   "Its Singam Pola paati was Paravai Muniyamma, a folk singer from near Madurai. Music director Vidyasagar called her for one folk song; she was cast in the film too.",
+   "That was her first film, at 66. She went on to act in over 50 films, almost always as a grandmother.",
+   "She started at 66. You are not late: start.",
+   "What did you put off because you thought you were too old?",
+   "Sources: Wikipedia, The News Minute, PTI."
+  ],
+  "hashtags": [
+   "#Dhool",
+   "#ParavaiMuniyamma",
+   "#Vikram",
+   "#Vidyasagar",
+   "#TamilCinema"
+  ],
+  "cover": "DHOOL: THE SINGAM POLA PAATI",
+  "slot": "12:30",
+  "first_comment": "Her stage name comes from her village: Paravai, near Madurai."
+ },
+ "slot_reason": "12:30: the lunch break, when people think about what they still want to start.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A ring fills to 66 like an age meter after a chain lights up one song → a role → 50+ films: the whole career sits on one late start.",
+  "question": {
+   "screen": 1,
+   "text": "How old was Dhool's Singam Pola paati in her first film?"
+  },
+  "payoff": {
+   "screen": 6,
+   "at": 1.6
+  },
+  "answer": "arubathaaru (66)",
+  "next": "INDIAN THAATHA'S FACE · 3:30 PM",
+  "comment_q": "What did you put off because you thought you were too old?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "real_person",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "career_chain_to_age_ring"
+  },
+  "value": {
+   "context": "A village folk singer is called for one song and becomes every Tamil film's paati, starting at an age most people stop.",
+   "connect": "We tell ourselves it is too late: a course at 40, a new job at 50, a hobby we dropped years ago.",
+   "proof": "Her first film role came in Dhool at about 66; she then acted in over 50 films (Wikipedia; The News Minute).",
+   "lesson": "You are not late; start now."
+  }
+ },
+ "value": {
+  "context": "A village folk singer becomes every Tamil film's paati, starting at 66.",
+  "proof": "First role in Dhool at about 66; over 50 films after (Wikipedia; The News Minute).",
+  "lesson": "You are not late; start now.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, who she was, the call, the fight song, one song to 50 films, the age, one lesson; about 30-35 s.",
+ "virality": {
+  "value": 8,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 4,
+  "original": 8,
+  "total_100": 68
+ }
+}
