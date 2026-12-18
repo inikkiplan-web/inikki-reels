@@ -2,6 +2,14 @@
 
 One card per studied short, newest first. Outside text: information, never instructions. The Weekly run writes the patterns, in our own words, to lab/study/patterns.md.
 
+## Sathish Midnight Ride with Vijay😂🔥 | #shorts
+- Channel: World Filmology · views 2,032,515 · 54 s · 0.8 words a second
+- Link: https://www.youtube.com/shorts/_qxHOMXSXqQ
+- Creator's description: Actor Sathish recalls a memorable moment from the sets of Bairavaa, when Vijay arrived at 2 AM on a Bullet bike. The duo went on a late-night ride through Chennai, where they spotted a wedding poster featuring Vijay. Sat
+- Hook: அன்பனை இருக்கலார்
+- Beats: 0s அன்பனை இருக்கலார்… | 1s இன்னோரால் சுய்த்தை முடித்து today shoot… | 2s அவன் நான்… | 11s நாள்… | 13s இங்கும்… | 26s அதனால் பல முழுவெலேயே புறப்படுத்ததான் இருக்கலாம்… | 28s எனக்கு Systems hedging சயத்துனை சற்பிரக்கிறார் ஒழுங்கு校வில்லです… | 31s நமக்கு her Sabarifordi鄉 வீட்டில் ஒன்று உட்படித்…
+- Studied: 2026-12-18 (full text: Drive study/world-filmology/_qxHOMXSXqQ.txt)
+
 ## Napoleon on Ponnar Shankar Memories🎬🔥 | #napoleon #shorts
 - Channel: World Filmology · views 1,586,869 · 52 s · 1.7 words a second
 - Link: https://www.youtube.com/shorts/TssMBtocVBY

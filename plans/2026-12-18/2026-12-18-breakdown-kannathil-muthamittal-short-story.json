@@ -78,35 +78,35 @@
    ]
   },
   "i3": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/xBo5eercXpw_maxres1.jpg",
+   "src": "engine/.cache/stills/kannathil-muthamittal/zo01nfmTqmk_maxres2.jpg",
    "fetch": {
-    "youtube": "xBo5eercXpw",
-    "frame": "maxres1"
+    "youtube": "zo01nfmTqmk",
+    "frame": "maxres2"
    },
-   "views": 31951,
-   "shows": "Thiruchelvan, Amudha's father, in glasses, smiling as she kisses his cheek (medium)",
+   "views": 283570,
+   "shows": "Thiruchelvan, Amudha's father, in glasses, smiling, chin on his hand (close)",
    "for": "Thiruchelvan oru ezhuthaalar",
    "crop": [
-    0.0,
-    0.12,
-    0.9,
-    0.72
+    0.04,
+    0.07,
+    0.84,
+    0.8
    ]
   },
   "i4": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/kIrlFg_1LSs_maxres3.jpg",
+   "src": "engine/.cache/stills/kannathil-muthamittal/zo01nfmTqmk_maxres1.jpg",
    "fetch": {
-    "youtube": "kIrlFg_1LSs",
-    "frame": "maxres3"
+    "youtube": "zo01nfmTqmk",
+    "frame": "maxres1"
    },
-   "views": 182625,
-   "shows": "Amudha with white flowers, looking up (close, a dark backdrop)",
+   "views": 283570,
+   "shows": "Amudha kissing her father Thiruchelvan on the cheek, the moment the title names (medium)",
    "for": "Andha kadhaiyoda peru",
    "crop": [
-    0.06,
-    0.06,
-    0.8,
-    0.86
+    0.0,
+    0.07,
+    0.88,
+    0.8
    ]
   }
  },
