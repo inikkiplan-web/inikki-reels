@@ -1496,6 +1496,14 @@ def check_look(plan, series):
     # every picture shows what its line says (Boss, 14 Dec: side characters and random moments; engine/framecheck.py)
     from . import framecheck
     E += framecheck.line_match(plan, rid)
+    if not AT_MAKE:                                    # Boss, 18 Dec: Make's watermark guard, asked while frames can change
+        try:
+            from . import logocheck
+            le, ln = logocheck.at_plan(plan)
+            E += le
+            W += ln
+        except Exception as e:   # noqa: BLE001
+            W.append(f"The picture logo check was skipped: {str(e)[:80]}")
 
     # the breakdown graphics added on 19 Nov (AGENT.md 5.8) and the film-week badge (5.7)
     E += check_new_graphics(plan, screens)

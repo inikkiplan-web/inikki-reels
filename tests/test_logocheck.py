@@ -182,5 +182,29 @@ finally:
     LC._seen.clear()
     LC._seen.update(real[2])
 
+# --- at plan time (Boss, 18 Dec: four reels held at Make for AP International and Ayngaran pictures, slots left empty)
+real = LC.channel, LC._faces, dict(LC._seen)
+try:
+    LC._faces = lambda a: None
+    p = copy.deepcopy(plan)
+    p["id"] = "2026-12-18" + p["id"][10:]
+    ids = {LC.video_of(a)[0] for a in p["assets"].values()} - {None}
+    LC._seen.update({(y, "maxres"): [] for y in ids})
+    LC.channel = lambda yid: "Think Music India"
+    t("clean pictures pass the plan check", LC.at_plan(p) == ([], []))
+    LC.channel = lambda yid: "AP International"
+    E, _ = LC.at_plan(p)
+    t("a stamped channel's picture is refused while the planner can still pick another", E and "AP International" in E[0])
+    LC.channel = lambda yid: ""
+    LC._seen.update({(y, "maxres"): [[0.9, 0.02, 0.08, 0.1]] for y in ids})
+    t("a logo a trim leaves out is fine", LC.at_plan(p)[0] == [])
+    LC._seen.update({(y, "maxres"): None for y in ids})
+    E, W = LC.at_plan(p)
+    t("pictures that cannot be judged here are noted, not refused (Make judges them)", not E and W)
+finally:
+    LC.channel, LC._faces = real[0], real[1]
+    LC._seen.clear()
+    LC._seen.update(real[2])
+
 if not ok:
     raise SystemExit(1)

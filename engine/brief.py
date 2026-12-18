@@ -492,13 +492,13 @@ def build(drive, run, date):
                         "today (since the morning run): new films, new numbers, new announcements, checked in 2 sources, variety rule. "
                         "Keep a morning plan only if it is still the day's strongest story. Same file name per slot, so Make renders the new one.")
         try:                                  # Harish, 3 Dec: a bank reel made before the stay-green rules never posts
-            from .post import stale_bank
-            ok_bank = [x for x in bank.reels("ready") if not stale_bank(x, date)]
+            from .post import below_floor, stale_bank   # Boss, 18 Dec: nor one under today's Gold rules (5 counted, none could fill)
+            ok_bank = [x for x in bank.reels("ready") if not stale_bank(x, date) and not below_floor(x, date)]
         except Exception:
             ok_bank = bank.reels("ready")
-        need = max(0, bank_target - len(ok_bank))
-        todo.append(f"Breakdown bank: {len(ok_bank)} of {bank_target} ready that pass the stay-green rules (AGENT.md 5.10 #13)."
-                    + (" Add 1 breakdown plan to plans/bank/ (frames from inside the video, never maxresdefault; no asks)." if need else " Full."))
+        need = min(2, max(0, bank_target - len(ok_bank)))
+        todo.append(f"Breakdown bank: {len(ok_bank)} of {bank_target} ready that pass the stay-green and Gold rules (AGENT.md 5.10 #13, 5.18)."
+                    + (f" Add {need} breakdown plan(s) to plans/bank/ (frames from inside the video, never maxresdefault; no asks)." if need else " Full."))
         todo.append(f"Feedback: {len(feedback)} new item(s) in data/control/feedback.jsonl." if feedback else "Feedback: nothing new.")
         todo.append("Write the daily digest (6 lines, each one fact in 12 words at most, AGENT.md 16.4) to data/out/digest.md.")
     elif run == "breaking":
