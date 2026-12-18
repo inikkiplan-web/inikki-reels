@@ -1,0 +1,44 @@
+== first 2026-12-18-breakdown-alaipayuthey-first-pair.json rc=1
+  fix: Picture 'i1' (zjBfaBhiU_Q, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i2' (SIpMvGKC6rc, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (cWeKD0RCYok, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i4' (SIpMvGKC6rc, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== first 2026-12-18-breakdown-arunachalam-hundred-year-story.json rc=1
+  fix: Picture 'i2' (51Z1cofDDCY, Ayngaran) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (xWoypyrjk6c, Ayngaran) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== first 2026-12-18-breakdown-gentleman-arjun-said-no.json rc=1
+  fix: Picture 'i1' (6sPt3vD8j9Q, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i2' (v48sVe2Yt7Y, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== first 2026-12-18-breakdown-iruvar-tamizhselvan-no.json rc=1
+  fix: Picture 'i1' (bPgF0mZVVF4, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (bPgF0mZVVF4, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== first 2026-12-18-breakdown-kannathil-muthamittal-short-story.json rc=1
+  fix: Picture 'i1' (KNKXX8muI4o, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i2' (ZZG6zUoOe-k, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (KNKXX8muI4o, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i4' (duTYL9BZRrk, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== now 2026-12-18-breakdown-alaipayuthey-first-pair.json rc=1
+  fix: Picture 'i1' (zjBfaBhiU_Q, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i2' (SIpMvGKC6rc, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (cWeKD0RCYok, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i4' (SIpMvGKC6rc, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== now 2026-12-18-breakdown-arunachalam-hundred-year-story.json rc=1
+  fix: Picture 'i2' (51Z1cofDDCY, Ayngaran) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (xWoypyrjk6c, Ayngaran) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== now 2026-12-18-breakdown-gentleman-arjun-said-no.json rc=1
+  fix: Picture 'i1' (6sPt3vD8j9Q, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i2' (v48sVe2Yt7Y, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== now 2026-12-18-breakdown-iruvar-tamizhselvan-no.json rc=1
+  fix: Picture 'i1' (bPgF0mZVVF4, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+  fix: Picture 'i3' (bPgF0mZVVF4, AP International) carries a channel or studio logo no trim can leave out: pick a frame from another official upload (never Ayngaran, Sun Music, AP International or Eros), else take the next topic
+
+== now 2026-12-18-breakdown-kannathil-muthamittal-short-story.json rc=0
+plans/2026-12-18/2026-12-18-breakdown-kannathil-muthamittal-short-story.json: OK (5 notes)
