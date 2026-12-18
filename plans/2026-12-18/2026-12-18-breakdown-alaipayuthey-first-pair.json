@@ -1,0 +1,487 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-18-breakdown-alaipayuthey-first-pair",
+ "design": "paper",
+ "finish": "glass",
+ "lead": {
+  "topic": "Alaipayuthey (2000): Mani Ratnam first planned it with Shah Rukh Khan and Kajol, but could not find its ending until he made Dil Se",
+  "film": "Alaipayuthey",
+  "angle": "behind_the_scenes",
+  "point": "Mani Ratnam first told Alaipayuthey to Shah Rukh Khan for him and Kajol; its ending came only while making Dil Se.",
+  "insight": "Mani Ratnam said in January 2025 that he had planned Alaipayuthey with Shah Rukh Khan and Kajol: he told Khan the story and Khan agreed, but he had not cracked the last part of the story. He found the ending while making Dil Se (1998). He then made Alaipayuthey (2000) in Tamil with relative newcomers, R. Madhavan in his first Tamil lead and Shalini.",
+  "why_now": "Evergreen: a loved Mani Ratnam love story; 15:30 on a Friday, when unfinished work sits on the desk before the weekend.",
+  "sources": [
+   "https://www.dtnext.in/entertainment/cinema/mani-ratnam-says-he-wanted-to-make-alai-payuthey-with-srk-and-kajol-820623 (ANI, Jan 2025: Mani Ratnam wanted to make Alai Payuthey with Shah Rukh Khan and Kajol; Khan agreed; he had not cracked the last element; cracked it while making Dil Se)",
+   "https://theprint.in/feature/mani-ratnam-says-he-wanted-to-make-alai-payuthey-with-srk-and-kajol/2463434/ (ThePrint: the same account in Mani Ratnam's words)",
+   "https://en.wikipedia.org/wiki/Alai_Payuthey (after Dil Se, a romantic film with relative newcomers; R. Madhavan's Tamil debut as lead; Shalini)",
+   "https://www.youtube.com/watch?v=zjBfaBhiU_Q (AP International: Alaipayuthey scenes, official)"
+  ],
+  "inspired_by": "own idea (facts from ANI via DT Next, ThePrint, Wikipedia)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Alaipayuthey",
+  "film_ta": "அலைபாயுதே",
+  "known": true,
+  "stake": {
+   "kind": "character",
+   "name": "Karthik and Shakthi",
+   "name_ta": "கார்த்திக் சக்தி"
+  },
+  "tell": "Mani Ratnam first wrote Alaipayuthey for Shah Rukh Khan and Kajol; he found its ending while making Dil Se."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/alaipayuthey/zjBfaBhiU_Q_maxres2.jpg",
+   "fetch": {
+    "youtube": "zjBfaBhiU_Q",
+    "frame": "maxres2"
+   },
+   "views": 1151419,
+   "shows": "Karthik in a train window looks out at Shakthi and her friend on the platform (medium-wide)",
+   "for": "Alaipayuthey Karthik Shakthi"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/alaipayuthey/SIpMvGKC6rc_maxres2.jpg",
+   "fetch": {
+    "youtube": "SIpMvGKC6rc",
+    "frame": "maxres2"
+   },
+   "views": 1248049,
+   "shows": "Karthik smiling beside Shakthi, jasmine in her hair (medium two-shot)",
+   "for": "indha jodiya"
+  },
+  "i3": {
+   "src": "engine/.cache/stills/alaipayuthey/cWeKD0RCYok_maxres1.jpg",
+   "fetch": {
+    "youtube": "cWeKD0RCYok",
+    "frame": "maxres1"
+   },
+   "views": 5302905,
+   "shows": "Madhavan as Karthik, smiling (medium)",
+   "for": "Madhavan"
+  },
+  "i4": {
+   "src": "engine/.cache/stills/alaipayuthey/SIpMvGKC6rc_maxres1.jpg",
+   "fetch": {
+    "youtube": "SIpMvGKC6rc",
+    "frame": "maxres1"
+   },
+   "views": 1248049,
+   "shows": "Shalini as Shakthi smiling through a green fence (medium)",
+   "for": "Andha jodi"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "ALAIPAYUTHEY",
+   "type": "THE FIRST PAIR",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "அலைபாயுதே கார்த்திக் சக்தி, முதல்ல ஒரு பாலிவுட் ஜோடிக்கு எழுதினது.",
+   "voice_tg": "Alaipayuthey Karthik Shakthi, mudhalla oru Bollywood jodikku ezhudhinadhu.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "THE PAIR WE LOVE",
+   "ground": "rail",
+   "scroll": 120,
+   "backdrop": "i2",
+   "props": [
+    {
+     "id": "tr",
+     "icon": "train",
+     "x": 0.3,
+     "y": 0.7,
+     "size": 0.9,
+     "color": "white",
+     "cue": {
+      "word": "ட்ரெயின்ல"
+     },
+     "enter": "slide",
+     "path": [
+      [
+       0.1,
+       0.7
+      ],
+      [
+       0.55,
+       0.7
+      ]
+     ],
+     "move": 1.4,
+     "move_cue": {
+      "word": "ட்ரெயின்ல"
+     }
+    },
+    {
+     "id": "ey",
+     "icon": "eye",
+     "x": 0.7,
+     "y": 0.35,
+     "size": 0.5,
+     "color": "accent",
+     "cue": {
+      "word": "பார்வை,"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "kn",
+     "icon": "key",
+     "x": 0.82,
+     "y": 0.6,
+     "size": 0.5,
+     "color": "red",
+     "cue": {
+      "word": "ரகசிய"
+     },
+     "enter": "drop",
+     "label": "SECRET",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "கல்யாணம்."
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "SECRET WEDDING",
+   "slam_cue": {
+    "word": "கல்யாணம்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ரகசிய"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "ட்ரெயின்ல பார்வை, ரகசிய கல்யாணம். இந்த ஜோடிய, எல்லாருக்கும் பிடிக்கும்.",
+   "voice_tg": "Train-la paarvai, ragasiya kalyaanam. Indha jodiya, ellaarukkum pidikkum.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "layers",
+   "in": "whip",
+   "heading": "THE FIRST PLAN",
+   "layers": [
+    {
+     "label": "A LOVE STORY",
+     "sub": "Mani Ratnam",
+     "cue": {
+      "word": "கதைய,"
+     }
+    },
+    {
+     "label": "A BOLLYWOOD STAR",
+     "sub": "heard it first",
+     "cue": {
+      "word": "ஸ்டார்"
+     }
+    },
+    {
+     "label": "HE SAID YES",
+     "sub": "the pair was set",
+     "cue": {
+      "word": "சரின்னு"
+     }
+    }
+   ],
+   "split_cue": {
+    "word": "சரின்னு"
+   },
+   "slam_text": "STAR SAID YES",
+   "slam_cue": {
+    "word": "சொன்னாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சரின்னு"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "மணி ரத்னம் இந்த கதைய, முதல்ல ஒரு பாலிவுட் ஸ்டார் கிட்ட சொன்னாரு. அவரு சரின்னு சொன்னாரு.",
+   "voice_tg": "Mani Ratnam indha kadhaiya, mudhalla oru Bollywood star kitta sonnaaru. Avaru sari-nu sonnaaru.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "timeline",
+   "in": "push",
+   "heading": "THE MISSING ENDING",
+   "events": [
+    {
+     "label": "THE STORY",
+     "sub": "NO ENDING",
+     "cue": {
+      "word": "பகுதி"
+     }
+    },
+    {
+     "label": "1998",
+     "sub": "DIL SE",
+     "cue": {
+      "word": "தில்"
+     }
+    },
+    {
+     "label": "2000",
+     "sub": "ALAIPAYUTHEY",
+     "cue": {
+      "word": "தான்."
+     }
+    }
+   ],
+   "links": [
+    [
+     0,
+     2
+    ]
+   ],
+   "footer": "ENDING FOUND",
+   "footer_cue": {
+    "word": "கிடைச்சது,"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கிடைச்சது,"
+     },
+     "type": "riser"
+    }
+   ],
+   "voice": "ஆனா கடைசி பகுதி வரல. அந்த முடிவு கிடைச்சது, தில் சே எடுக்கும்போது தான்.",
+   "voice_tg": "Aanaa kadaisi pagudhi varala. Andha mudivu kidaichadhu, Dil Se edukkumbodhu dhaan.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "cast_lineup",
+   "in": "zoom",
+   "heading": "TWO PAIRS, ONE STORY",
+   "people": [
+    {
+     "name": "SHAH RUKH KHAN",
+     "role": "THE FIRST KARTHIK",
+     "cue": {
+      "word": "கானும்"
+     }
+    },
+    {
+     "name": "KAJOL",
+     "role": "THE FIRST SHAKTHI",
+     "cue": {
+      "word": "கஜோலும்."
+     }
+    },
+    {
+     "name": "MADHAVAN",
+     "role": "A NEW FACE",
+     "image": "i3",
+     "cue": {
+      "word": "மாதவன்."
+     }
+    },
+    {
+     "name": "SHALINI",
+     "role": "SHAKTHI",
+     "image": "i4",
+     "cue": {
+      "word": "முகம்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "கானும்"
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "அந்த ஜோடி, ஷா ருக் கானும் கஜோலும். கடைசியா வந்தது, புது முகம் மாதவன்.",
+   "voice_tg": "Andha jodi, Shah Rukh Khan-um Kajol-um. Kadaisiyaa vandhadhu, pudhu mugam Madhavan.",
+   "src": [
+    0,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "உங்க கதைக்கு முடிவு தெரியலன்னா, கொஞ்சம் காத்திருங்க.",
+   "voice_tg": "Unga kadhaikku mudivu theriyala-nnaa, konjam kaathirunga.",
+   "echo": "ALAIPAYUTHEY · THE FIRST PAIR",
+   "question": [
+    {
+     "text": "NO ENDING YET?",
+     "size": 110
+    },
+    {
+     "text": "WAIT FOR IT",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: IRUVAR · 6 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "lib_inikki_original_rise",
+    "from": 61.0,
+    "mood": "hook, through the story to the loop"
+   }
+  ],
+  "note": "Breakdowns v3: our own free score only (AGENT.md 5.4), from its hook."
+ },
+ "worth_it": {
+  "learn": "Alaipayuthey was first planned with Shah Rukh Khan and Kajol; Mani Ratnam found its ending only while making Dil Se.",
+  "stop": "Karthik and Shakthi are Tamil cinema's favourite couple; few know who they were written for.",
+  "why_now": "Evergreen; Friday afternoon, with unfinished work on the desk before the weekend.",
+  "send_to": "The friend sitting on a half-finished idea.",
+  "best_angle": "Yes: a loved love story, a couple fans adore, and a turn about waiting for an ending."
+ },
+ "package": {
+  "caption": [
+   "Alaipayuthey (2000): Karthik and Shakthi, the train, the secret wedding.",
+   "Mani Ratnam first told the story to Shah Rukh Khan, for him and Kajol, and Khan agreed. But Mani Ratnam had not cracked the last part of the story.",
+   "He found the ending while making Dil Se (1998), then made Alaipayuthey in Tamil with Madhavan and Shalini.",
+   "No ending yet? Wait for it.",
+   "Which Mani Ratnam couple is your favourite?",
+   "Sources: ANI via DT Next, ThePrint, Wikipedia."
+  ],
+  "hashtags": [
+   "#Alaipayuthey",
+   "#ManiRatnam",
+   "#Madhavan",
+   "#Shalini",
+   "#TamilCinema"
+  ],
+  "cover": "ALAIPAYUTHEY: THE FIRST PAIR",
+  "slot": "15:30",
+  "first_comment": "Alaipayuthey was later remade in Hindi as Saathiya, with Vivek Oberoi and Rani Mukerji."
+ },
+ "slot_reason": "15:30: Friday afternoon, half-done work before the weekend.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A train slides in on a rail, the plan stacks up in layers, a timeline waits years for its ending, and two pairs stand side by side.",
+  "question": {
+   "screen": 1,
+   "text": "Which Bollywood pair was Alaipayuthey first written for?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 4.5
+  },
+  "answer": "Shah Rukh, Kajol",
+  "next": "IRUVAR · 6 PM",
+  "comment_q": "Which Mani Ratnam couple is your favourite?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "two_pairs_one_story"
+  },
+  "value": {
+   "context": "A director had a love story and a star who said yes, but no ending, so he waited years for it.",
+   "connect": "We all have a half-done plan, a project or a letter, that we push to finish before it is ready.",
+   "proof": "Mani Ratnam found Alaipayuthey's ending only while making Dil Se (ANI, ThePrint).",
+   "lesson": "If your story has no ending yet, wait a little."
+  }
+ },
+ "value": {
+  "context": "A love story that waited years for its ending.",
+  "proof": "The ending came while making Dil Se (ANI).",
+  "lesson": "If your story has no ending yet, wait a little.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, the couple fans love, the first plan, the missing ending, the two pairs, one lesson; about 36 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 4,
+  "original": 7,
+  "total_100": 65
+ },
+ "viewer_test": {
+  "about": "Alaipayuthey couple first written elsewhere",
+  "fans_know": false,
+  "changes": "Karthik and Shakthi were first imagined as a Bollywood pair (Shah Rukh and Kajol), and Dil Se gave the film its ending",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}

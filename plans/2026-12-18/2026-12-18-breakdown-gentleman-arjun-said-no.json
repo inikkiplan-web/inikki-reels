@@ -1,0 +1,488 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-18-breakdown-gentleman-arjun-said-no",
+ "design": "noir",
+ "finish": "line",
+ "lead": {
+  "topic": "Gentleman (1993): Arjun turned down Shankar's debut several times, at first without even hearing the story; Kamal Haasan and Sarathkumar were asked before him",
+  "film": "Gentleman",
+  "angle": "casting",
+  "point": "Arjun said no to Shankar's Gentleman several times without hearing the story; once he heard it, the role won him the State award.",
+  "insight": "For his first film, Shankar first went to Kamal Haasan, who asked him to wait about ten months, and Sarathkumar was busy, producer K. T. Kunjumon recalls. Arjun then turned the film down, by his own account not once but several times, at first without listening to the narration. Shankar kept coming back. Gentleman (1993) became a blockbuster, and Arjun won the Tamil Nadu State Film Award for Best Actor. The film returned to theatres in 4K on 11 December 2026.",
+  "why_now": "Gentleman is back in theatres (4K re-release, 11 Dec 2026); 11:00 on a Friday, when people decide what to watch tonight.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gentleman_(1993_film) (Shankar's debut, produced by K. T. Kunjumon; Kamal Haasan asked to postpone; Arjun cast; State award for Best Actor)",
+   "https://en.wikipedia.org/wiki/Arjun_Sarja (Arjun initially rejected Gentleman without listening to Shankar's narration; Tamil Nadu State Film Award for Best Actor)",
+   "https://www.moviecrow.com/News/36651/arjun-reveals-he-rejected-shankars-gentleman-multiple-times-before-saying-yes (Arjun: he rejected Gentleman not once but several times; Shankar's persistence changed his mind)",
+   "https://www.onmanorama.com/entertainment/entertainment-news/2026/12/10/how-kt-kunjumon-shaped-a-cinematic-masterpiece-ilaiyaraja-kamal-haasan.html (K. T. Kunjumon on the 11 Dec 2026 re-release; Sarathkumar was busy, so Arjun was finalised)",
+   "https://www.youtube.com/watch?v=6sPt3vD8j9Q (AP International: Gentleman re-release trailer, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Moviecrow, Onmanorama)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Gentleman",
+  "film_ta": "ஜென்டில்மேன்",
+  "known": true,
+  "now": {
+   "type": "re_release",
+   "on": "2026-12-11"
+  },
+  "stake": {
+   "kind": "star",
+   "name": "Arjun",
+   "name_ta": "அர்ஜுன்"
+  },
+  "tell": "Arjun said no to Gentleman several times without hearing the story; it won him the State award for Best Actor."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/gentleman/6sPt3vD8j9Q_maxres1.jpg",
+   "fetch": {
+    "youtube": "6sPt3vD8j9Q",
+    "frame": "maxres1"
+   },
+   "views": 1927636,
+   "shows": "Kicha in a festival crowd with his friends, coloured paper in the air (group shot)",
+   "for": "Gentleman padatha, Arjun"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/gentleman/v48sVe2Yt7Y_maxres2.jpg",
+   "fetch": {
+    "youtube": "v48sVe2Yt7Y",
+    "frame": "maxres2"
+   },
+   "views": 1484399,
+   "shows": "Arjun pulls open an iron gate in a desert fort, dancers behind (wide song frame)",
+   "for": "Arjun kitta ponaanga"
+  },
+  "i3": {
+   "src": "engine/.cache/stills/gentleman/p4TGVIntrKc_maxres3.jpg",
+   "fetch": {
+    "youtube": "p4TGVIntrKc",
+    "frame": "maxres3"
+   },
+   "views": 1391661,
+   "shows": "Arjun in a cream shirt by a brick wall, looking aside (medium)",
+   "for": "Avaru kadhaiyaiye kekkala"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "GENTLEMAN",
+   "type": "ARJUN SAID NO",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "ஜென்டில்மேன் படத்த, அர்ஜுன் பல தடவை வேணாம்னு சொன்னாரு.",
+   "voice_tg": "Gentleman padatha, Arjun pala thadavai venaam-nu sonnaaru.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "zoom",
+   "heading": "SHANKAR'S FIRST FILM",
+   "center": {
+    "label": "GENTLEMAN",
+    "sub": "Shankar, 1993"
+   },
+   "clues": [
+    {
+     "label": "KAMAL HAASAN",
+     "sub": "wait ten months",
+     "cue": {
+      "word": "கமல்"
+     }
+    },
+    {
+     "label": "10 MONTHS",
+     "sub": "too long to wait",
+     "cue": {
+      "word": "பத்து"
+     }
+    },
+    {
+     "label": "SARATHKUMAR",
+     "sub": "no dates free",
+     "cue": {
+      "word": "சரத்குமாருக்கு"
+     }
+    },
+    {
+     "label": "NEXT: ARJUN",
+     "sub": "the third ask",
+     "cue": {
+      "word": "இல்ல."
+     }
+    }
+   ],
+   "slam_text": "NOBODY FREE",
+   "slam_cue": {
+    "word": "இல்ல."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சரத்குமாருக்கு"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "ஷங்கரோட முதல் படம். கமல் பத்து மாசம் காத்திருக்க சொன்னாரு. சரத்குமாருக்கு நேரம் இல்ல.",
+   "voice_tg": "Shankar-oda mudhal padam. Kamal pathu maasam kaathirukka sonnaaru. Sarathkumar-ukku neram illa.",
+   "src": [
+    0,
+    3
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "THE DOOR STAYS SHUT",
+   "ground": "city",
+   "backdrop": "i2",
+   "props": [
+    {
+     "id": "dr",
+     "icon": "door",
+     "x": 0.72,
+     "y": 0.55,
+     "size": 1.0,
+     "color": "white",
+     "cue": {
+      "word": "அர்ஜுன்"
+     },
+     "enter": "rise",
+     "label": "ARJUN",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "வேணாம்னு"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh",
+     "icon": "person",
+     "x": 0.25,
+     "y": 0.6,
+     "size": 0.8,
+     "color": "accent",
+     "cue": {
+      "word": "போனாங்க."
+     },
+     "enter": "slide",
+     "label": "THE DIRECTOR",
+     "label_at": "below",
+     "path": [
+      [
+       0.12,
+       0.6
+      ],
+      [
+       0.42,
+       0.6
+      ]
+     ],
+     "move": 1.0,
+     "move_cue": {
+      "word": "போனாங்க."
+     }
+    },
+    {
+     "id": "x1",
+     "icon": "cross",
+     "x": 0.72,
+     "y": 0.25,
+     "size": 0.45,
+     "color": "red",
+     "cue": {
+      "word": "வேணாம்னு"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "தடவை."
+       }
+      }
+     ]
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 4,
+    "unit": "NOs",
+    "cue": {
+     "word": "பல"
+    },
+    "d": 1.0,
+    "x": 0.5,
+    "y": 0.2
+   },
+   "slam_text": "NO. AGAIN NO.",
+   "slam_cue": {
+    "word": "தடவை."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "வேணாம்னு"
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "அர்ஜுன் கிட்ட போனாங்க. அவரு வேணாம்னு சொன்னாரு. ஒரு தடவை இல்ல, பல தடவை.",
+   "voice_tg": "Arjun kitta ponaanga. Avaru venaam-nu sonnaaru. Oru thadavai illa, pala thadavai.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "dialogue",
+   "in": "whip",
+   "heading": "SHANKAR KEPT COMING",
+   "lines": [
+    {
+     "who": "SHANKAR",
+     "text": "One more time?",
+     "cue": {
+      "word": "திரும்ப"
+     }
+    },
+    {
+     "who": "ARJUN",
+     "text": "No.",
+     "cue": {
+      "word": "வந்தாரு."
+     }
+    },
+    {
+     "who": "SHANKAR",
+     "text": "Just hear it once.",
+     "cue": {
+      "word": "கடைசியா"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "கடைசியா"
+     },
+     "type": "pop"
+    }
+   ],
+   "voice": "ஷங்கர் விடல. திரும்ப திரும்ப வந்தாரு. கடைசியா அர்ஜுன் ஒத்துக்கிட்டாரு.",
+   "voice_tg": "Shankar vidala. Thirumba thirumba vandhaaru. Kadaisiyaa Arjun othukkittaaru.",
+   "src": [
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "spotlight_reveal",
+   "in": "zoom",
+   "image": "i3",
+   "kicker": "WHY HE SAID NO",
+   "label": "NEVER HEARD IT",
+   "spot": {
+    "x": 0.7,
+    "y": 0.4
+   },
+   "cue": {
+    "word": "கேக்கல."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கேக்கல."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "அவரு கதையையே கேக்கல. கேட்டப்புறம், மாநில விருது வாங்கினாரு. நாமளும் கேக்காமலே வேணாம்னு சொல்லுவோம்.",
+   "voice_tg": "Avaru kadhaiyaiye kekkala. Kettappuram, maanila virudhu vaanginaaru. Naamalum kekkaamale venaam-nu solluvom.",
+   "src": [
+    1,
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "முதல்ல கதைய கேளுங்க, அப்புறம் வேணாம்னு சொல்லுங்க.",
+   "voice_tg": "Mudhalla kadhaiya kelunga, apparam venaam-nu sollunga.",
+   "echo": "GENTLEMAN · ARJUN SAID NO",
+   "question": [
+    {
+     "text": "ABOUT TO SAY NO?",
+     "size": 110
+    },
+    {
+     "text": "HEAR IT FIRST",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: KANNATHIL MUTHAMITTAL · 12:30 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    1
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_noir_hidden",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_noir_hidden",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_noir_hidden",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Arjun refused Gentleman several times without hearing the story; the role he refused won him the State award.",
+  "stop": "Gentleman is Arjun's defining role, and it is back in theatres this week.",
+  "why_now": "The 4K re-release (11 Dec 2026); a Friday, when people pick what to watch tonight.",
+  "send_to": "The friend who says no before you finish the sentence.",
+  "best_angle": "Yes: a loved Shankar film in theatres again, a star fans love, and a habit everyone has."
+ },
+ "package": {
+  "caption": [
+   "Gentleman (1993), Shankar's first film, is back in theatres in 4K.",
+   "Kamal Haasan asked Shankar to wait ten months, and Sarathkumar had no dates. Then Arjun said no, by his own account several times, at first without even hearing the story.",
+   "Shankar kept coming back. Arjun finally listened, said yes, and won the Tamil Nadu State award for Best Actor.",
+   "Hear the story first. Then decide.",
+   "Which film did you almost skip and then loved?",
+   "Sources: Wikipedia, Moviecrow, Onmanorama."
+  ],
+  "hashtags": [
+   "#Gentleman",
+   "#Arjun",
+   "#Shankar",
+   "#ARRahman",
+   "#TamilCinema"
+  ],
+  "cover": "GENTLEMAN: ARJUN SAID NO",
+  "slot": "11:00",
+  "first_comment": "Gentleman was produced by K. T. Kunjumon, and A. R. Rahman composed its songs."
+ },
+ "slot_reason": "11:00: Friday, the re-release week; people plan the evening's film.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A door that keeps shaking shut on Shankar, a counter of NOs, and a spotlight that finds the reason: he never heard the story.",
+  "question": {
+   "screen": 1,
+   "text": "Why did Arjun keep saying no to Gentleman?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 4.5
+  },
+  "answer": "never heard the story",
+  "next": "KANNATHIL MUTHAMITTAL · 12:30 PM",
+  "comment_q": "Which film did you almost skip and then loved?",
+  "loop": true,
+  "labels": {
+   "topic_type": "trending_again",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "door_of_nos"
+  },
+  "value": {
+   "context": "A man keeps refusing the chance of his life without once hearing what it is.",
+   "connect": "At work or at home we say no to an idea before the other person finishes telling it.",
+   "proof": "Arjun refused without hearing the narration; once he heard it, the role won him the State award (Wikipedia, Moviecrow).",
+   "lesson": "Hear the story first, then say no."
+  }
+ },
+ "value": {
+  "context": "Refusing a chance without hearing it.",
+  "proof": "The refused role won Arjun the State award (Wikipedia).",
+  "lesson": "Hear the story first, then say no.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, who was asked first, the refusals, Shankar's persistence, the reason and the award, one lesson; about 35 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 7,
+  "original": 7,
+  "total_100": 68
+ },
+ "viewer_test": {
+  "about": "Arjun refused Gentleman many times",
+  "fans_know": false,
+  "changes": "Arjun's defining Gentleman role, the one that won him the State Best Actor award, almost never happened",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}

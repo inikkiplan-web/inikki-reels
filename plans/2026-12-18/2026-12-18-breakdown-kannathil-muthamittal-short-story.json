@@ -1,0 +1,463 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-18-breakdown-kannathil-muthamittal-short-story",
+ "design": "forest",
+ "finish": "bold",
+ "lead": {
+  "topic": "Kannathil Muthamittal (2002): Amudha's story grew from Amuthavum Avanum, a short story by the writer Sujatha; in the film her father is a writer too",
+  "film": "Kannathil Muthamittal",
+  "angle": "hidden_details",
+  "point": "Kannathil Muthamittal, Amudha's search for her mother, grew from Amuthavum Avanum, a short story by the writer Sujatha.",
+  "insight": "Mani Ratnam's Kannathil Muthamittal (2002) follows Amudha, a girl adopted as a baby, who goes to Sri Lanka to find her birth mother. The film is credited as based on Sujatha's short story Amuthavum Avanum. Inside the film, her father Thiruchelvan is a writer too. The short story became a film that won National Awards, among them Best Tamil Film, A. R. Rahman's music and Vairamuthu's lyrics.",
+  "why_now": "Evergreen: a loved Mani Ratnam film; 12:30 on a Friday, the lunch hour, when people scroll for something that moves them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kannathil_Muthamittal (based on Sujatha's short story Amuthavum Avanum; Amudha, adopted, seeks her birth mother in Sri Lanka; Thiruchelvan a writer; National Film Awards)",
+   "https://en.wikipedia.org/wiki/Sujatha_(writer) (Sujatha Rangarajan, Tamil writer; his stories and screenplays for Mani Ratnam and Shankar)",
+   "https://archive.pib.gov.in/archive2/photoright.aspx?phid=224 (Press Information Bureau: A. R. Rahman receives the National Award for Kannathil Muthamittal's music, 50th National Film Awards)",
+   "https://www.youtube.com/watch?v=KNKXX8muI4o (AP International: Kannathil Muthamittal scenes, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia and the Press Information Bureau)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Kannathil Muthamittal",
+  "film_ta": "கன்னத்தில் முத்தமிட்டால்",
+  "known": true,
+  "stake": {
+   "kind": "character",
+   "name": "Amudha",
+   "name_ta": "அமுதா"
+  },
+  "tell": "Kannathil Muthamittal grew from Amuthavum Avanum, a short story by the writer Sujatha."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/KNKXX8muI4o_maxres1.jpg",
+   "fetch": {
+    "youtube": "KNKXX8muI4o",
+    "frame": "maxres1"
+   },
+   "views": 1503416,
+   "shows": "Amudha in a school uniform smiling by a temple tower, her mother walking behind (wide)",
+   "for": "Kannathil Muthamittal Amudha"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/ZZG6zUoOe-k_maxres1.jpg",
+   "fetch": {
+    "youtube": "ZZG6zUoOe-k",
+    "frame": "maxres1"
+   },
+   "views": 700026,
+   "shows": "Amudha talking, her adoptive mother Indira beside her (medium two-shot)",
+   "for": "Amudha, thathu edutha ponnu"
+  },
+  "i3": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/KNKXX8muI4o_maxres3.jpg",
+   "fetch": {
+    "youtube": "KNKXX8muI4o",
+    "frame": "maxres3"
+   },
+   "views": 1503416,
+   "shows": "Thiruchelvan, Amudha's father, in glasses at his desk, smiling (medium)",
+   "for": "Thiruchelvan oru ezhuthaalar"
+  },
+  "i4": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/duTYL9BZRrk_maxres1.jpg",
+   "fetch": {
+    "youtube": "duTYL9BZRrk",
+    "frame": "maxres1"
+   },
+   "views": 4029945,
+   "shows": "Amudha held close by her mother on a windy beach (medium-wide song frame)",
+   "for": "Andha kadhaiyoda peru"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "KANNATHIL MUTHAMITTAL",
+   "type": "A SHORT STORY",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "கன்னத்தில் முத்தமிட்டால் அமுதா, சுஜாதா எழுதின ஒரு சின்ன கதை.",
+   "voice_tg": "Kannathil Muthamittal Amudha, Sujatha ezhudhina oru chinna kadhai.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "image": "i2",
+   "heading": "THE GIRL WHO ASKED",
+   "spot": {
+    "x": 0.3,
+    "y": 0.4
+   },
+   "zoom": 1.25,
+   "label": "ADOPTED",
+   "cue": {
+    "word": "அமுதா,"
+   },
+   "label_cue": {
+    "word": "தத்து"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "இலங்கைக்கு"
+     },
+     "type": "whoosh"
+    }
+   ],
+   "voice": "அமுதா, தத்து எடுத்த பொண்ணு. தன்னோட நிஜ அம்மாவ தேடி, இலங்கைக்கு போறா.",
+   "voice_tg": "Amudha, thathu edutha ponnu. Thannoda nija ammaava thedi, Ilangaikku poraa.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "character_card",
+   "in": "zoom",
+   "image": "i3",
+   "heading": "HER FATHER",
+   "name": "THIRUCHELVAN",
+   "role": "A WRITER IN THE FILM",
+   "traits": [
+    {
+     "label": "WRITES STORIES",
+     "value": 100,
+     "cue": {
+      "word": "எழுத்தாளர்."
+     }
+    },
+    {
+     "label": "RAISES AMUDHA",
+     "value": 100,
+     "cue": {
+      "word": "வளர்க்கிறாரு."
+     }
+    }
+   ],
+   "cue": {
+    "word": "திருச்செல்வன்"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "எழுத்தாளர்."
+     },
+     "type": "tick"
+    }
+   ],
+   "voice": "படத்துல, அவங்க அப்பா திருச்செல்வன் ஒரு எழுத்தாளர். அமுதாவ தன் பொண்ணா வளர்க்கிறாரு.",
+   "voice_tg": "Padathula, avanga appaa Thiruchelvan oru ezhuthaalar. Amudhaava than ponnaa valarkkiraaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "chain",
+   "in": "push",
+   "heading": "HOW IT GREW",
+   "steps": [
+    {
+     "label": "A SHORT STORY",
+     "cue": {
+      "word": "கதை,"
+     }
+    },
+    {
+     "label": "A SCREENPLAY",
+     "cue": {
+      "word": "கையில"
+     }
+    },
+    {
+     "label": "THE FILM, 2002",
+     "cue": {
+      "word": "படமாகி,"
+     }
+    },
+    {
+     "label": "NATIONAL AWARDS",
+     "cue": {
+      "word": "விருதுகள்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "விருதுகள்"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "நிஜத்துலயும் ஒரு எழுத்தாளரோட சின்ன கதை, மணி ரத்னம் கையில படமாகி, தேசிய விருதுகள் வாங்கிச்சு.",
+   "voice_tg": "Nijathulayum oru ezhuthaalaroda chinna kadhai, Mani Ratnam kaiyila padamaagi, dhesiya virudhugal vaangichu.",
+   "src": [
+    0,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "heading": "THE STORY'S NAME",
+   "ground": "none",
+   "backdrop": "i4",
+   "props": [
+    {
+     "id": "bk",
+     "icon": "book",
+     "x": 0.28,
+     "y": 0.5,
+     "size": 0.9,
+     "color": "accent",
+     "cue": {
+      "word": "கதையோட"
+     },
+     "enter": "rise",
+     "label": "SUJATHA",
+     "label_at": "below",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "அவனும்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "hr",
+     "icon": "heart",
+     "x": 0.72,
+     "y": 0.45,
+     "size": 0.6,
+     "color": "red",
+     "cue": {
+      "word": "அமுதாவும்"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "மனசுலயும்"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pn",
+     "icon": "letter",
+     "x": 0.5,
+     "y": 0.68,
+     "size": 0.5,
+     "color": "white",
+     "cue": {
+      "word": "உங்க"
+     },
+     "enter": "drop",
+     "label": "YOURS?",
+     "label_at": "below"
+    }
+   ],
+   "links": [
+    {
+     "from": "bk",
+     "to": "hr",
+     "cue": {
+      "word": "அவனும்."
+     },
+     "style": "beam"
+    }
+   ],
+   "focus": {
+    "on": "bk",
+    "to": 1.3,
+    "cue": {
+     "word": "அவனும்."
+    }
+   },
+   "slam_text": "AMUTHAVUM AVANUM",
+   "slam_cue": {
+    "word": "அவனும்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அவனும்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "அந்த கதையோட பேரு, அமுதாவும் அவனும். உங்க மனசுலயும் இப்படி ஒரு கதை இருக்கலாம்.",
+   "voice_tg": "Andha kadhaiyoda peru, Amudhaavum Avanum. Unga manasulayum ippadi oru kadhai irukkalaam.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "உங்க மனசுல இருக்கிற சின்ன கதைய, எழுதி வைங்க.",
+   "voice_tg": "Unga manasula irukkira chinna kadhaiya, ezhudhi vainga.",
+   "echo": "KANNATHIL MUTHAMITTAL · A SHORT STORY",
+   "question": [
+    {
+     "text": "A STORY IN YOU?",
+     "size": 110
+    },
+    {
+     "text": "WRITE IT DOWN",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: ALAIPAYUTHEY · 3:30 PM",
+   "tail": 0.25,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "lib_inikki_original_night_pulse",
+    "from": 54.8,
+    "mood": "hook, through the story to the loop"
+   }
+  ],
+  "note": "Breakdowns v3: our own free score only (AGENT.md 5.4), from its hook."
+ },
+ "worth_it": {
+  "learn": "Kannathil Muthamittal grew from Sujatha's short story Amuthavum Avanum; in the film Amudha's father is a writer too.",
+  "stop": "Amudha's search for her mother made a whole state cry; few know it began as a few pages.",
+  "why_now": "Evergreen; the Friday lunch hour, when a moving story finds people.",
+  "send_to": "The friend who keeps saying they will write one day.",
+  "best_angle": "Yes: a loved Mani Ratnam film, a character fans love, and a nudge to write down our own story."
+ },
+ "package": {
+  "caption": [
+   "Kannathil Muthamittal (2002): Amudha, adopted as a baby, goes to Sri Lanka to find her birth mother.",
+   "The film is based on Amuthavum Avanum, a short story by the writer Sujatha. Inside the film, her father Thiruchelvan is a writer too.",
+   "A few pages became Mani Ratnam's film and won National Awards, among them A. R. Rahman's music and Vairamuthu's lyrics.",
+   "The small story in you: write it down.",
+   "Which Sujatha story would you film next?",
+   "Sources: Wikipedia, Press Information Bureau."
+  ],
+  "hashtags": [
+   "#KannathilMuthamittal",
+   "#ManiRatnam",
+   "#Sujatha",
+   "#ARRahman",
+   "#TamilCinema"
+  ],
+  "cover": "KANNATHIL MUTHAMITTAL: A SHORT STORY",
+  "slot": "12:30",
+  "first_comment": "Sujatha also wrote dialogue for Mani Ratnam's Roja, Thiruda Thiruda and Alaipayuthey."
+ },
+ "slot_reason": "12:30: the Friday lunch hour.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A writer inside the film and a writer behind it: a portrait card of Thiruchelvan, a chain from a short story to the awards, and a book that lights up with the story's name.",
+  "question": {
+   "screen": 1,
+   "text": "Which short story did Amudha come from?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 4.5
+  },
+  "answer": "Amuthavum Avanum",
+  "next": "ALAIPAYUTHEY · 3:30 PM",
+  "comment_q": "Which Sujatha story would you film next?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "myth_bust",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "story_inside_story"
+  },
+  "value": {
+   "context": "A girl's search for her mother, the story a whole state cried over, began as a few pages a writer put down.",
+   "connect": "Most of us carry a small story, of a grandmother or a childhood street, that we never write down.",
+   "proof": "The film is credited to Sujatha's short story Amuthavum Avanum and won National Awards (Wikipedia, PIB).",
+   "lesson": "Write down the small story in your mind."
+  }
+ },
+ "value": {
+  "context": "A few pages became a film a state cried over.",
+  "proof": "Based on Sujatha's Amuthavum Avanum (Wikipedia).",
+  "lesson": "Write down the small story in your mind.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, Amudha's search, the writer in the film, how the story grew, its name, one lesson; about 36 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 6,
+  "pacing": 7,
+  "loop": 6,
+  "timely": 4,
+  "original": 7,
+  "total_100": 66
+ },
+ "viewer_test": {
+  "about": "Kannathil Muthamittal came from Sujatha story",
+  "fans_know": false,
+  "changes": "Amudha and her search for her mother started as a Sujatha short story before Mani Ratnam's film",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}
