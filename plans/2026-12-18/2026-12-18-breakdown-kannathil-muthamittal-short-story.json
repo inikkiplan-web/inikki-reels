@@ -46,44 +46,68 @@
  },
  "assets": {
   "i1": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/KNKXX8muI4o_maxres1.jpg",
+   "src": "engine/.cache/stills/kannathil-muthamittal/xBo5eercXpw_maxres2.jpg",
    "fetch": {
-    "youtube": "KNKXX8muI4o",
-    "frame": "maxres1"
+    "youtube": "xBo5eercXpw",
+    "frame": "maxres2"
    },
-   "views": 1503416,
-   "shows": "Amudha in a school uniform smiling by a temple tower, her mother walking behind (wide)",
-   "for": "Kannathil Muthamittal Amudha"
+   "views": 31951,
+   "shows": "Amudha smiling beside her adoptive mother Indira (medium two-shot)",
+   "for": "Kannathil Muthamittal Amudha",
+   "crop": [
+    0.0,
+    0.09,
+    0.9,
+    0.77
+   ]
   },
   "i2": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/ZZG6zUoOe-k_maxres1.jpg",
+   "src": "engine/.cache/stills/kannathil-muthamittal/zo01nfmTqmk_maxres3.jpg",
    "fetch": {
-    "youtube": "ZZG6zUoOe-k",
-    "frame": "maxres1"
-   },
-   "views": 700026,
-   "shows": "Amudha talking, her adoptive mother Indira beside her (medium two-shot)",
-   "for": "Amudha, thathu edutha ponnu"
-  },
-  "i3": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/KNKXX8muI4o_maxres3.jpg",
-   "fetch": {
-    "youtube": "KNKXX8muI4o",
+    "youtube": "zo01nfmTqmk",
     "frame": "maxres3"
    },
-   "views": 1503416,
-   "shows": "Thiruchelvan, Amudha's father, in glasses at his desk, smiling (medium)",
-   "for": "Thiruchelvan oru ezhuthaalar"
+   "views": 283570,
+   "shows": "Amudha laughing as her father Thiruchelvan holds her close (medium)",
+   "for": "Amudha, thathu edutha ponnu",
+   "crop": [
+    0.45,
+    0.09,
+    0.44,
+    0.77
+   ]
   },
-  "i4": {
-   "src": "engine/.cache/stills/kannathil-muthamittal/duTYL9BZRrk_maxres1.jpg",
+  "i3": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/xBo5eercXpw_maxres1.jpg",
    "fetch": {
-    "youtube": "duTYL9BZRrk",
+    "youtube": "xBo5eercXpw",
     "frame": "maxres1"
    },
-   "views": 4029945,
-   "shows": "Amudha held close by her mother on a windy beach (medium-wide song frame)",
-   "for": "Andha kadhaiyoda peru"
+   "views": 31951,
+   "shows": "Thiruchelvan, Amudha's father, in glasses, smiling as she kisses his cheek (medium)",
+   "for": "Thiruchelvan oru ezhuthaalar",
+   "crop": [
+    0.0,
+    0.12,
+    0.9,
+    0.72
+   ]
+  },
+  "i4": {
+   "src": "engine/.cache/stills/kannathil-muthamittal/kIrlFg_1LSs_maxres3.jpg",
+   "fetch": {
+    "youtube": "kIrlFg_1LSs",
+    "frame": "maxres3"
+   },
+   "views": 182625,
+   "shows": "Amudha with white flowers, looking up (close, a dark backdrop)",
+   "for": "Andha kadhaiyoda peru",
+   "crop": [
+    0.06,
+    0.06,
+    0.8,
+    0.86
+   ]
   }
  },
  "screens": [
@@ -104,7 +128,8 @@
    "voice_tg": "Kannathil Muthamittal Amudha, Sujatha ezhudhina oru chinna kadhai.",
    "src": [
     0
-   ]
+   ],
+   "fx": 0.5
   },
   {
    "kind": "detail",
@@ -112,8 +137,8 @@
    "image": "i2",
    "heading": "THE GIRL WHO ASKED",
    "spot": {
-    "x": 0.3,
-    "y": 0.4
+    "x": 0.86,
+    "y": 0.43
    },
    "zoom": 1.25,
    "label": "ADOPTED",
