@@ -236,8 +236,9 @@ def guard(plan):
 
 def at_plan(plan):
     """Boss, 18 Dec: four of five reels were held at Make (every picture from AP International or Ayngaran, or a logo no
-    trim leaves out) and their slots stayed empty. The plan check asks Make's question while the planner can still pick
-    other frames: a picture Make would have to swap or hold is refused now. Returns (problems, notes)."""
+    trim leaves out) and their slots stayed empty. The plan check asks Make's picture questions (logo, card or blind lens
+    frame, close-up cover) while the planner can still pick other frames: a picture Make would swap or hold is refused
+    now. Returns (problems, notes)."""
     if not _on(plan):
         return [], []
     bad, unjudged = [], []
@@ -250,6 +251,10 @@ def at_plan(plan):
             bad.append(f"'{k}' ({yid}{', ' + channel(yid) if channel(yid) else ''})")
     E = [f"Picture {b} carries a channel or studio logo no trim can leave out: pick a frame from another official upload "
          "(never Ayngaran, Sun Music, AP International or Eros), else take the next topic" for b in bad]
+    swaps, held = empties(json.loads(json.dumps(plan)))   # Boss, 18 Dec (11:24 PM): nothing found only after the reel is made
+    E += [f"{x.split(';')[0].replace(' (empty-frame guard)', '')}: pick a frame that shows a face" for x in swaps] + held
+    if FC.judge_title(plan) is True:
+        E.append("The title picture, the cover, is one face filling the frame: open on a wide or group frame (5.10 #21)")
     return E, ([f"Pictures {', '.join(unjudged)} could not be judged for logos here: Make judges them"] if unjudged else [])
 
 

@@ -183,9 +183,9 @@ finally:
     LC._seen.update(real[2])
 
 # --- at plan time (Boss, 18 Dec: four reels held at Make for AP International and Ayngaran pictures, slots left empty)
-real = LC.channel, LC._faces, dict(LC._seen)
+real, real_fc, jt = (LC.channel, LC._faces, dict(LC._seen)), (LC.faced, LC.card, LC.closeup), FC.judge_title
 try:
-    LC._faces = lambda a: None
+    LC._faces, LC.faced, FC.judge_title = (lambda a: None), (lambda a: None), (lambda plan, rid=None: False)   # no network
     p = copy.deepcopy(plan)
     p["id"] = "2026-12-18" + p["id"][10:]
     ids = {LC.video_of(a)[0] for a in p["assets"].values()} - {None}
@@ -201,8 +201,16 @@ try:
     LC._seen.update({(y, "maxres"): None for y in ids})
     E, W = LC.at_plan(p)
     t("pictures that cannot be judged here are noted, not refused (Make judges them)", not E and W)
+    LC._seen.update({(y, "maxres"): [] for y in ids})
+    first = next(iter(p["assets"]))
+    LC.faced, LC.card, LC.closeup = (lambda a: a != p["assets"][first]), (lambda a: True), (lambda a: False)
+    t("a card or empty frame Make would swap is refused at planning", any("card" in e for e in LC.at_plan(p)[0]))
+    LC.faced, FC.judge_title = (lambda a: None), (lambda plan, rid=None: True)
+    t("a close-up cover is refused at planning", any("cover" in e for e in LC.at_plan(p)[0]))
 finally:
+    FC.judge_title = jt
     LC.channel, LC._faces = real[0], real[1]
+    LC.faced, LC.card, LC.closeup = real_fc
     LC._seen.clear()
     LC._seen.update(real[2])
 

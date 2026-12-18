@@ -437,6 +437,16 @@ def study_lines(drive, run):
     return L
 
 
+def postable(bank, date):
+    """Bank reels that could fill a slot today (Harish, 3 Dec: stay-green rules; Boss, 18 Dec: today's Gold rules too,
+    when 5 were counted ready and none could post)."""
+    try:
+        from .post import below_floor, stale_bank
+        return [x for x in bank.reels("ready") if not stale_bank(x, date) and not below_floor(x, date)]
+    except Exception:
+        return bank.reels("ready")
+
+
 def build(drive, run, date):
     ctl = Control(drive)
     got = mirror_control(drive)
@@ -481,6 +491,8 @@ def build(drive, run, date):
             want = dayplan.reserves(ctl.settings)
             extra = (f", plus {max(0, want - reserves)} reserve(s) (\"reserve\": true)" if want
                      else ", and NO reserves (Harish turned reserves off in the Control Room)")
+            if not want and not postable(bank, date):    # Boss, 18 Dec: a held reel must leave no slot empty
+                extra += "; no bank reel can post today, so also save 1 breakdown plan to plans/bank/ as the stand-in"
             todo.append(f"Plan {base - len(main_plans)} reel(s) for {date} at the slots below{extra}. "
                         f"Save each to plans/{date}/<reel_id>.json and check it with: python -m engine.plancheck <file>.")
     elif run == "refresh":
@@ -491,11 +503,7 @@ def build(drive, run, date):
             todo.append(f"Fresh evening updates (Harish, 19 Nov): rewrite the movie-updates plans for {', '.join(ev)} in plans/{date}/ with news from "
                         "today (since the morning run): new films, new numbers, new announcements, checked in 2 sources, variety rule. "
                         "Keep a morning plan only if it is still the day's strongest story. Same file name per slot, so Make renders the new one.")
-        try:                                  # Harish, 3 Dec: a bank reel made before the stay-green rules never posts
-            from .post import below_floor, stale_bank   # Boss, 18 Dec: nor one under today's Gold rules (5 counted, none could fill)
-            ok_bank = [x for x in bank.reels("ready") if not stale_bank(x, date) and not below_floor(x, date)]
-        except Exception:
-            ok_bank = bank.reels("ready")
+        ok_bank = postable(bank, date)
         need = min(2, max(0, bank_target - len(ok_bank)))
         todo.append(f"Breakdown bank: {len(ok_bank)} of {bank_target} ready that pass the stay-green and Gold rules (AGENT.md 5.10 #13, 5.18)."
                     + (f" Add {need} breakdown plan(s) to plans/bank/ (frames from inside the video, never maxresdefault; no asks)." if need else " Full."))
