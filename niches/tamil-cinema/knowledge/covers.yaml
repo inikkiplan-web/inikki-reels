@@ -269,3 +269,30 @@ covers:
     status: to_hear
     added: "2026-12-17"
     note: Soulful piano cover by Anson Keys, found by web search; no singing in the title, not listened to, views not checked. Sad mood has few covers.
+  - key: cover_kanne_kalaimane_violin
+    song: Kanne Kalaimane
+    film: Moondram Pirai
+    star: Kamal Haasan
+    moods: [emotional, soft, nostalgia]
+    link: "https://www.youtube.com/watch?v=F8Rq_m28Wjo"
+    status: to_hear
+    added: "2026-12-18"
+    note: Violin version by Jobi Vempala, found by web search; no singing in the title, not listened to, views not checked.
+  - key: cover_vaseegara_flute
+    song: Vaseegara
+    film: Minnale
+    star: Madhavan
+    moods: [romance, soft, feel_good]
+    link: "https://www.youtube.com/watch?v=ODimwN7-EeM"
+    status: to_hear
+    added: "2026-12-18"
+    note: Flute cover by Rajesh Cherthala (keys by Anantharaman), found by web search; no singing in the title, not listened to, views not checked.
+  - key: cover_sundari_kannal_violin
+    song: Sundari Kannal Oru Sethi
+    film: Thalapathi
+    star: Rajinikanth
+    moods: [romance, nostalgia, emotional]
+    link: "https://www.youtube.com/watch?v=f1pMFs9FnRo"
+    status: to_hear
+    added: "2026-12-18"
+    note: Violin cover by Binu V Devan ft. Blesson (Season of Strings), found by web search; no singing in the title, not listened to, views not checked.
