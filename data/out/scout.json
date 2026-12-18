@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "topics": [
   {
    "type": "round_year",
@@ -10,66 +10,68 @@
   },
   {
    "type": "loved_pick",
-   "topic": "Velaiilla Pattadhari",
-   "film": "Velaiilla Pattadhari",
+   "topic": "Kaththi",
+   "film": "Kaththi",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Arunachalam",
-   "film": "Arunachalam",
+   "topic": "Good Bad Ugly",
+   "film": "Good Bad Ugly",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Poove Unakkaga",
-   "film": "Poove Unakkaga",
+   "topic": "Dasavathaaram",
+   "film": "Dasavathaaram",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Bombay",
-   "film": "Bombay",
+   "topic": "Angadi Theru",
+   "film": "Angadi Theru",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Enga Veettu Pillai",
-   "film": "Enga Veettu Pillai",
+   "topic": "Agni Natchathiram",
+   "film": "Agni Natchathiram",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
    "type": "loved_pick",
-   "topic": "Theri",
-   "film": "Theri",
+   "topic": "Siva Manasula Sakthi",
+   "film": "Siva Manasula Sakthi",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
    "rank": 85
   },
   {
-   "type": "new_trailer",
-   "topic": "WISH",
-   "film": "WISH",
-   "why": "trailer downloaded since the last scout; a newer film: name it in the hook with one plain surprise (Train padathula, oru nija train-e illa); set gold.now to its date; made only at Gold 90",
+   "type": "loved_pick",
+   "topic": "Vazhakku Enn 18/9",
+   "film": "Vazhakku Enn 18/9",
+   "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film",
+   "rank": 85
+  },
+  {
+   "type": "new_release",
+   "topic": "Arivu",
+   "film": "Arivu",
+   "on": "2026-12-11",
+   "why": "in theatres 7 days ago; a newer film: name it in the hook with one plain surprise (Train padathula, oru nija train-e illa); set gold.now to its date; made only at Gold 90",
+   "confirmed": true,
+   "in_days": -7,
    "current": true,
-   "rank": 84
+   "rank": 80
   },
   {
    "type": "loved_pick",
-   "topic": "Padayappa",
-   "film": "Padayappa",
-   "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film; flag risk 30: rare frames only, never the star's iconic moment",
-   "risk": 30,
-   "rank": 70
-  },
-  {
-   "type": "loved_pick",
-   "topic": "Vettaiyan",
-   "film": "Vettaiyan",
+   "topic": "Mankatha",
+   "film": "Mankatha",
    "why": "a loved film with no breakdown yet; the film is not the topic: find a surprise that flips what fans hold dear in it (its star, character, scene, song or line: gold.stake), or take the next film; flag risk 30: rare frames only, never the star's iconic moment",
    "risk": 30,
    "rank": 70
@@ -79,9 +81,9 @@
    "topic": "O.M: Operation Mole",
    "film": "O.M: Operation Mole",
    "on": "2026-11-20",
-   "why": "in theatres 27 days ago; less-known, connects through Dhanush: open the hook on Dhanush",
+   "why": "in theatres 28 days ago; less-known, connects through Dhanush: open the hook on Dhanush",
    "confirmed": true,
-   "in_days": -27,
+   "in_days": -28,
    "less_known": true,
    "rank": 70
   },
@@ -90,9 +92,9 @@
    "topic": "Appa Kutty",
    "film": "Appa Kutty",
    "on": "2026-11-20",
-   "why": "in theatres 27 days ago; less-known, connects through Vijay: open the hook on Vijay",
+   "why": "in theatres 28 days ago; less-known, connects through Vijay: open the hook on Vijay",
    "confirmed": true,
-   "in_days": -27,
+   "in_days": -28,
    "less_known": true,
    "rank": 70
   }
@@ -182,20 +184,18 @@
  ],
  "skipped_risk": [],
  "left_out": [
-  "Happy Birthday",
-  "Asareeri",
   "606",
   "Deluxe",
   "Dhruva Natchathiram: Chapter One - Yuddha Kaandam",
+  "Kannamoochi",
   "Vettri Payanam",
   "Rakkayie",
-  "Kannamoochi",
   "Gurukulam",
-  "Arivu",
+  "Coimbatore Mappillaii",
   "Vadamanjuviratu",
   "Superhero",
   "Nova",
-  "Coimbatore Mappillaii",
+  "Avira",
   "Golmaal",
   "Hide And Silk",
   "Makkal Kaavalan",
@@ -279,5 +279,5 @@
   "The Matrix": "",
   "Mission: Impossible – Fallout": ""
  },
- "made": "2026-12-17 23:42"
+ "made": "2026-12-18 23:42"
 }
