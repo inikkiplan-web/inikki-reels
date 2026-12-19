@@ -268,10 +268,53 @@ def _swap_logos(plan, assets, bad, notes):
             for ax in (("fx", "fy") if f == "image" else (f + "_fx", f + "_fy")):
                 h.pop(ax, None)
             notes.append(f"screen {i + 1}: '{k}' carries a logo that cannot be trimmed off; '{h[f]}' took its place (watermark guard)")
-        else:
-            problems.append(f"screen {i + 1} shows '{k}', a picture with a channel or studio logo that cannot be trimmed off, "
-                            "and no clean picture can take its place")
+        else:                                 # 19 Dec: leave the picture out; the reel is never held for it
+            notes.append(no_picture(plan, i, h, f, k, "carries a logo that cannot be trimmed off"))
     return notes, problems
+
+
+# NO PICTURE RATHER THAN A HELD REEL (Boss, 19 Dec: "it should not be produced in the first place ... not use images in
+# the first place so that it doesn't get flagged or held in the end"). On 18 Dec four of five reels were drawn in full and
+# then held for one stamped picture each. Now a picture that cannot be trimmed clean and has no clean picture to take
+# its place is simply left out before anything is drawn: an optional picture (a backdrop, a node's or a card's still,
+# the title's framed still, a quote's portrait) is dropped and the screen keeps its words; a screen built on its picture
+# (a lens on a detail, pins on a still) becomes a `keyword` screen with the same line, cue and voice. Same plan, same
+# reel (rule 2): the choice depends only on the plan.
+KEEP = ("in", "cue", "voice", "voice_tg", "src", "sfx", "dur", "lead", "tail", "finish")
+OPTIONAL = ("title", "quote", "board", "web", "cards", "versus")
+
+
+def _word(s):
+    """The one big word a keyword screen shows (2-12 letters): the screen's label, else its heading's strongest word."""
+    for t in (s.get("label"), s.get("slam_text"), s.get("heading"), s.get("name"), s.get("type")):
+        t = str(t or "").strip()
+        if 2 <= len(t) <= 12:
+            return t
+        words = sorted((w for w in re.split(r"[\s·:,!?]+", t) if 2 <= len(w) <= 12), key=len, reverse=True)
+        if words:
+            return words[0]
+    return "WATCH"
+
+
+def no_picture(plan, i, h, f, k, why):
+    """Leave picture `k` out of screen i (in place); returns the note."""
+    sc = plan["screens"]
+    s = sc[i]
+    if h is not s or f != "image" or s.get("kind") in OPTIONAL:
+        h.pop(f, None)
+        for ax in (("fx", "fy", "zoom") if f == "image" else (f + "_fx", f + "_fy")):
+            h.pop(ax, None)
+        s["no_picture"] = True                # the frame checks count it as planned with a frame (engine/retention.py)
+        return f"screen {i + 1}: '{k}' {why}; the screen goes on without it (no-picture rule)"
+    head = str(s.get("heading") or "").strip()
+    new = {"kind": "keyword", "word": _word(s).upper(), "no_picture": True}
+    if head and head.upper() != new["word"]:
+        new["kicker"] = head[:38]
+    new.update({x: s[x] for x in KEEP if x in s})
+    if not isinstance(new.get("cue"), dict) and isinstance(s.get("label_cue"), dict):
+        new["cue"] = s["label_cue"]
+    sc[i] = new
+    return f"screen {i + 1}: '{k}' {why}; the screen became a word screen ('{new['word']}') with no picture (no-picture rule)"
 
 
 # Empty-frame guard (Boss, 15 Dec: "the Thiran Adhikaram then now frame had a music logo on it which felt random"; "the
@@ -356,8 +399,8 @@ def empties(plan, skip=(), test=False):
         pool = sorted((c for c in ok if c not in here and (face[c] or not (lens or title)) and not (title and closeup(assets[c]))),
                       key=lambda c: (not face[c], used.get(c, 0)))
         what = "a card or an empty frame" if k in cards else "a frame with no face for the lens, picked without looking"
-        if not pool:
-            problems.append(f"screen {i + 1} shows '{k}', {what}, and no other picture can take its place")
+        if not pool:                          # 19 Dec: leave it out rather than hold the reel
+            notes.append(no_picture(plan, i, h, f, k, "is " + what))
             continue
         h[f], used[pool[0]] = pool[0], used.get(pool[0], 0) + 1
         for ax in (("fx", "fy") if f == "image" else (f + "_fx", f + "_fy")):

@@ -123,11 +123,13 @@ def fix(plan, faces_by):
     others = [k for k in dict.fromkeys(used + list(assets)) if k not in near and str((assets[k] or {}).get("src") or "").lower().endswith(PICS)
               and not re.search(r"poster|first.?look|title.?card", k + str((assets[k] or {}).get("src") or ""), re.I)]
     others.sort(key=lambda k: (k not in faces_by, (assets[k] or {}).get("shows") != "scene"))   # faces known and a scene first
-    if not others:
-        return []
     title, extra = _broken(plan, near)
     notes, n = [], 0
-    for i, h, f, k in title + [x for x in extra if not ("spot" in x[1] or "label" in x[1])]:
+    from .logocheck import no_picture         # 19 Dec: what cannot be swapped is left out, never a held reel
+    for i, h, f, k in title + extra:
+        if not others or "spot" in h or "label" in h:
+            notes.append(no_picture(plan, i, h, f, k, "is a film close-up with no other picture to take its place"))
+            continue
         new = others[n % len(others)]
         n += 1
         h[f] = new

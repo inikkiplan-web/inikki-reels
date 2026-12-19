@@ -453,7 +453,7 @@ def visuals(plan):
     body = [(i, s) for i, s in enumerate(plan.get("screens") or [], 1) if isinstance(s, dict) and s.get("kind") != "end"]
     with_frame = 0
     for i, s in body:
-        if frames_in(s, assets):
+        if frames_in(s, assets) or s.get("no_picture"):   # no_picture: planned with a frame, left out by the Engine (19 Dec)
             with_frame += 1
         elif drawn(s) < int(L.get("min_drawn", 3)):
             E.append(f"Screen {i} ({s.get('kind')}) is thin: no film frame and only {drawn(s)} drawn things. Give it a real frame "

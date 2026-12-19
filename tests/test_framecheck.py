@@ -51,8 +51,8 @@ t("the extra plain use gives way", p3["screens"][5]["backdrop"] == "gang")
 t("the labelled detail keeps its picture", p3["screens"][1]["image"] == "key")
 
 p4 = copy.deepcopy(plan)
-t("no other picture: nothing to swap, the reel is held", FC.fix(p4, {"key": CLOSE, "gang": CLOSE}) == []
-  and FC.problems(p4, {"key": CLOSE, "gang": CLOSE}))
+t("no other picture: the close-up is left out, the reel is not held (19 Dec)", FC.fix(p4, {"key": CLOSE, "gang": CLOSE}) != []
+  and not FC.problems(p4, {"key": CLOSE, "gang": CLOSE}))
 t("a blurred end background does not count", not any("screen 5" in p for p in FC.problems(p2, faces_by)))
 
 old = copy.deepcopy(base)

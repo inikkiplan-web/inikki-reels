@@ -79,8 +79,18 @@ try:
     marks = {k: [MID] for k in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
     p = copy.deepcopy(plan)
     notes, held = LC.guard(p)
-    t("no clean picture left: the reel is held, in plain words", held and "logo" in held[0])
-    t("a labelled detail keeps its picture and holds instead", p["screens"][2]["image"] == "j3" or not marks)
+    # 19 Dec (Boss: "it should not be produced in the first place"): nothing clean left is never a held reel; the
+    # marked pictures are left out before anything is drawn
+    t("no clean picture left: the reel is not held", not held)
+    shown = {k for *_, k in LC.FC.uses(p)}
+    t("...and no marked picture is shown anywhere", not shown & {"j1", "j2", "j3", "j4"} - {k for k in shown if LC.video_of(p["assets"][k])[0] not in marks})
+    t("a labelled detail becomes a word screen with its line and voice", p["screens"][2]["kind"] == "keyword"
+      and p["screens"][2]["word"] and p["screens"][2].get("voice") == plan["screens"][2].get("voice"))
+    t("the title keeps its words, without the picture", p["screens"][0]["kind"] == "title" and "image" not in p["screens"][0])
+    t("the notes say so in plain words", any("no-picture rule" in n for n in notes))
+    q = copy.deepcopy(plan)
+    LC.guard(q)
+    t("same plan, same reel", q == p)
 
     p = copy.deepcopy(plan)
     p["id"] = "2026-12-13" + p["id"][10:]
@@ -165,7 +175,9 @@ try:
     used = [k for *_, k in FC.uses(p)]
     t("a picture from a stamped channel gives way to a clean one", "j2" not in used and "j5" not in used and not held)
     chans = {y: "Ayngaran Music" for y in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
-    t("no clean picture left: the reel is held", LC.guard(copy.deepcopy(p))[1] != [])
+    q = copy.deepcopy(p)
+    t("no clean picture left: not held, every stamped picture is left out (19 Dec)", LC.guard(q)[1] == []
+      and not [k for *_, k in FC.uses(q)])
     chans = {"AvM8PZUgxRI": "Ayngaran Music"}
     FC.plan_of = lambda rid: copy.deepcopy(dict(plan, id=rid))
     t("an older reel showing a stamped picture anywhere is not posted (Vettaiyaadu Vilaiyaadu, 16 Dec)",
