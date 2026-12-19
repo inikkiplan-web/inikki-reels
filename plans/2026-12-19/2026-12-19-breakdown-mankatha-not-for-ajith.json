@@ -1,0 +1,484 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-19-breakdown-mankatha-not-for-ajith",
+ "design": "noir",
+ "finish": "bold",
+ "lead": {
+  "topic": "Mankatha (2011): Venkat Prabhu wrote the lead with his usual gang in mind and first considered Vivek Oberoi and Sathyaraj; Ajith took it because he had asked Prabhu for a role like Heath Ledger's Joker",
+  "film": "Mankatha",
+  "angle": "screenplay",
+  "point": "Mankatha's Vinayak was not written for Ajith; Ajith got it because he had asked for a role like the Joker.",
+  "insight": "Venkat Prabhu wrote Mankatha's first draft with his usual gang of boys in mind; Ajith was never considered then, and Vivek Oberoi and Sathyaraj were thought of first for the lead (Prabhu told Deccan Herald he planned to sign Vivek Oberoi). Ajith had called Prabhu saying he wanted to play a role like Heath Ledger's Joker in The Dark Knight; Mankatha's grey lead was such a character, so Ajith took it and the script was changed for him.",
+  "why_now": "Saturday 6 PM, the start of a weekend night; Mankatha is the film Ajith fans put on with friends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mankatha (first draft written with Prabhu's usual gang in mind; Vivek Oberoi and Sathyaraj considered first; Ajith wanted a role like Heath Ledger's Joker; script altered for Ajith)",
+   "https://www.deccanherald.com/features/ultimate-star-2447111 (Venkat Prabhu: he first planned to make the film with his usual team and sign Vivek Oberoi for the lead)",
+   "https://www.filmcompanion.in/features/indepth-stories/can-ajith-pull-off-a-mankatha-with-thunivu (Ajith had called Prabhu saying he wanted a role like Heath Ledger's Joker in The Dark Knight)",
+   "https://www.youtube.com/watch?v=VjMkfZBNXP0 (Sony Music South: Nanbane 8K video song, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia, Deccan Herald and Film Companion)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Mankatha",
+  "film_ta": "மங்காத்தா",
+  "known": true,
+  "stake": {
+   "kind": "character",
+   "name": "Vinayak",
+   "name_ta": "விநாயக்"
+  },
+  "tell": "Vinayak was written for Venkat Prabhu's usual gang, not Ajith; Ajith got it by asking for a Joker role."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/mankatha/VjMkfZBNXP0_maxres3.jpg",
+   "fetch": {
+    "youtube": "VjMkfZBNXP0",
+    "frame": "maxres3"
+   },
+   "views": 161950,
+   "shows": "Ajith as Vinayak laughs in a striped shirt by a white building (medium)",
+   "for": "Mankatha Vinayak, Ajith-ukku"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/mankatha/SMw2vxvd6DM_maxres1.jpg",
+   "fetch": {
+    "youtube": "SMw2vxvd6DM",
+    "frame": "maxres1"
+   },
+   "views": 671737,
+   "shows": "One of Vinayak's gang at home: his mother blesses him, his bride beside him (wide, group)",
+   "for": "thannoda vazhakkamaana gang-ukku"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "MANKATHA",
+   "type": "NOT FOR AJITH",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "மங்காத்தா விநாயக், அஜித்துக்கு எழுதின ரோல் இல்ல.",
+   "voice_tg": "Mankatha Vinayak, Ajith-ukku ezhudhina role illa.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "DRAFT ONE",
+   "ground": "floor",
+   "backdrop": "i2",
+   "props": [
+    {
+     "id": "bk",
+     "icon": "book",
+     "x": 0.2,
+     "y": 0.5,
+     "size": 0.65,
+     "color": "white",
+     "label": "DRAFT 1",
+     "label_at": "below",
+     "cue": {
+      "word": "எழுதினது,"
+     },
+     "enter": "drop"
+    },
+    {
+     "id": "cw",
+     "icon": "crowd",
+     "x": 0.55,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "accent",
+     "label": "THE USUAL GANG",
+     "label_at": "below",
+     "cue": {
+      "word": "கேங்குக்கு."
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "q",
+     "icon": "question",
+     "x": 0.82,
+     "y": 0.3,
+     "size": 0.55,
+     "color": "red",
+     "label": "THE LEAD?",
+     "label_at": "above",
+     "cue": {
+      "word": "வழக்கமான"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "கேங்குக்கு."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "bk",
+     "to": "cw",
+     "cue": {
+      "word": "கேங்குக்கு."
+     },
+     "style": "line"
+    }
+   ],
+   "slam_text": "NO STAR YET",
+   "slam_cue": {
+    "word": "கேங்குக்கு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "கேங்குக்கு."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "வெங்கட் பிரபு முதல்ல எழுதினது, தன்னோட வழக்கமான கேங்குக்கு.",
+   "voice_tg": "Venkat Prabhu mudhalla ezhudhinadhu, thannoda vazhakkamaana gang-ukku.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "cast_lineup",
+   "in": "whip",
+   "heading": "WHO CAME FIRST",
+   "people": [
+    {
+     "name": "VIVEK OBEROI",
+     "role": "the first plan",
+     "cue": {
+      "word": "விவேக்"
+     }
+    },
+    {
+     "name": "SATHYARAJ",
+     "role": "also considered",
+     "cue": {
+      "word": "சத்யராஜ்."
+     }
+    },
+    {
+     "name": "AJITH",
+     "role": "then he called",
+     "cue": {
+      "word": "போன்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "விவேக்"
+     },
+     "type": "stamp"
+    },
+    {
+     "at": {
+      "word": "போன்"
+     },
+     "type": "riser"
+    }
+   ],
+   "voice": "ஹீரோவா முதல்ல யோசிச்சது, விவேக் ஓபராய், சத்யராஜ். அப்போ அஜித் போன் பண்ணாரு.",
+   "voice_tg": "Hero-vaa mudhalla yosichadhu, Vivek Oberoi, Sathyaraj. Appo Ajith phone pannaaru.",
+   "src": [
+    0,
+    1,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "zoom",
+   "heading": "WHAT HE ASKED FOR",
+   "ground": "none",
+   "props": [
+    {
+     "id": "ph",
+     "icon": "phone",
+     "x": 0.2,
+     "y": 0.5,
+     "size": 0.7,
+     "color": "white",
+     "label": "THE CALL",
+     "label_at": "below",
+     "cue": {
+      "word": "கேட்டது,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "கேட்டது,"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mk",
+     "icon": "mask",
+     "x": 0.52,
+     "y": 0.45,
+     "size": 0.9,
+     "color": "accent",
+     "label": "A JOKER",
+     "label_at": "below",
+     "cue": {
+      "word": "ஜோக்கர்"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "ரோல்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "cr",
+     "icon": "crown",
+     "x": 0.82,
+     "y": 0.4,
+     "size": 0.6,
+     "color": "second",
+     "label": "VINAYAK",
+     "label_at": "below",
+     "cue": {
+      "word": "ரோல்."
+     },
+     "enter": "rise",
+     "acts": [
+      {
+       "do": "grow",
+       "to": 1.3,
+       "cue": {
+        "word": "காத்திருக்கோம்."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "ph",
+     "to": "mk",
+     "cue": {
+      "word": "ஜோக்கர்"
+     },
+     "style": "arrow"
+    },
+    {
+     "from": "mk",
+     "to": "cr",
+     "cue": {
+      "word": "ரோல்."
+     },
+     "style": "beam"
+    }
+   ],
+   "slam_text": "HE ASKED",
+   "slam_cue": {
+    "word": "காத்திருக்கோம்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஜோக்கர்"
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "அவரு கேட்டது, டார்க் நைட் ஜோக்கர் மாதிரி ஒரு ரோல். நாம தான், கேக்காமே காத்திருக்கோம்.",
+   "voice_tg": "Avaru kettadhu, Dark Knight Joker maadhiri oru role. Naama dhaan, kekkaame kaathirukkom.",
+   "src": [
+    0,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "உங்களுக்கு என்ன வேணும்னு, வாய் விட்டு கேளுங்க.",
+   "voice_tg": "Ungalukku enna venum-nu, vaai vittu kelunga.",
+   "echo": "MANKATHA · NOT FOR AJITH",
+   "question": [
+    {
+     "text": "WANT THE ROLE?",
+     "size": 120
+    },
+    {
+     "text": "ASK FOR IT",
+     "size": 140,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: A NEW FILM · TOMORROW 8:30 AM",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_mass_boxoffice",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 3,
+    "track": "own_mass_boxoffice",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 4,
+    "track": "own_mass_boxoffice",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Vinayak was not written for Ajith; Vivek Oberoi was the first plan, and Ajith got the role because he had asked for a Joker-like part.",
+  "stop": "Vinayak is the role Ajith fans celebrate most, and it was not written for him.",
+  "why_now": "A Saturday night film with friends.",
+  "send_to": "The friend who waits for a chance instead of asking for it.",
+  "best_angle": "Yes: a loved star, his most celebrated role, and a habit everyone has: waiting instead of asking."
+ },
+ "package": {
+  "caption": [
+   "Mankatha's Vinayak was not written for Ajith.",
+   "Venkat Prabhu wrote the first draft with his usual gang in mind, and thought of Vivek Oberoi and Sathyaraj for the lead.",
+   "Then Ajith called him. He wanted to play a role like Heath Ledger's Joker in The Dark Knight. Vinayak was that role.",
+   "If you want something, ask for it out loud.",
+   "Which Ajith role would you watch again tonight?",
+   "Sources: Wikipedia, Deccan Herald, Film Companion."
+  ],
+  "hashtags": [
+   "#Mankatha",
+   "#Ajith",
+   "#VenkatPrabhu",
+   "#Trisha",
+   "#TamilCinema"
+  ],
+  "cover": "MANKATHA: NOT WRITTEN FOR AJITH",
+  "slot": "18:00",
+  "first_comment": "Yuvan Shankar Raja composed Mankatha's music, including Vilayadu Mankatha."
+ },
+ "slot_reason": "18:00: Saturday evening, the start of a night in with friends.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A first draft drawn for a gang with an empty question mark where the lead should be, a lineup of who was asked first, and a phone call that turns into a Joker's mask and Vinayak's crown.",
+  "question": {
+   "screen": 1,
+   "text": "How did Ajith get a role not written for him?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 5.0
+  },
+  "answer": "a Joker",
+  "next": "A NEW FILM · TOMORROW 8:30 AM",
+  "comment_q": "Which Ajith role would you watch again tonight?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "empty_lead"
+  },
+  "value": {
+   "context": "A star gets the role of his life because he said out loud what he wanted.",
+   "connect": "At work we wait to be noticed instead of telling our boss the job we want.",
+   "proof": "Ajith had called Venkat Prabhu asking for a role like the Joker, and Mankatha's lead was such a role (Wikipedia, Film Companion).",
+   "lesson": "Ask out loud for what you want."
+  }
+ },
+ "value": {
+  "context": "Waiting instead of asking.",
+  "proof": "Ajith asked for a Joker-like role and got Vinayak (Wikipedia, Film Companion).",
+  "lesson": "Ask out loud for what you want.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, the first draft, who was asked first and the call, the answer and the lesson; about 29 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 8,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 6,
+  "original": 7,
+  "total_100": 69
+ },
+ "viewer_test": {
+  "about": "Mankatha Vinayak not Ajith's role",
+  "fans_know": false,
+  "changes": "Ajith's iconic Vinayak was meant for someone else; Ajith chose it to play a Joker-like villain",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-19-breakdown-kaala-the-story-rajini-refused",
+ "design": "neon",
+ "finish": "line",
+ "lead": {
+  "topic": "Kaala (2018): before Kaala, Dhanush brought Rajinikanth a Vetrimaaran script; Rajini called it brilliant but said no because it was a fully political story, then made Kaala with Pa. Ranjith, and announced his own entry into politics before Kaala released",
+  "film": "Kaala",
+  "angle": "behind_the_scenes",
+  "point": "Rajini refused a Vetrimaaran script for being too political; before Kaala released, he had announced his own entry into politics.",
+  "insight": "After Kabali, Dhanush's Wunderbar Films signed Rajinikanth. Vetrimaaran narrated a script to Dhanush, who set up a meeting with Rajini; Rajini liked it but turned it down as too political. At the Kaala audio launch he called it brilliant, a complete political story, and said that back then he had no thoughts of entering politics. He then asked Pa. Ranjith for a script, which became Kaala, a Dharavi don's fight over land. On 31 December 2017, months before Kaala released in June 2018, Rajini announced he would enter politics. Kaala's song Thanga Sela is trending again this week.",
+  "why_now": "Kaala's Thanga Sela video is trending this week (4.5x heat in the brief); 11:00 on a Saturday.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaala_(2018_film) (Vetrimaaran narrated a script; Rajinikanth liked it but turned it down as too political; then Pa. Ranjith; Dharavi, land)",
+   "https://www.thenewsminute.com/amp/story/tamil-nadu/kaala-not-political-film-film-has-politics-it-rajinikanth-audio-launch-81085 (Rajinikanth at the Kaala audio launch: Vetrimaaran's script was brilliant but a complete political story; he had no thoughts of politics then)",
+   "https://en.wikipedia.org/wiki/Rajinikanth (31 December 2017: announced his entry into politics)",
+   "https://www.youtube.com/watch?v=jqFjqawzqQU (Wunderbar Films: Nikkal Nikkal 8K video song, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia and The News Minute)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Kaala",
+  "film_ta": "காலா",
+  "known": true,
+  "now": {
+   "type": "trending_again",
+   "on": "2026-12-18"
+  },
+  "stake": {
+   "kind": "star",
+   "name": "Rajini",
+   "name_ta": "ரஜினி"
+  },
+  "tell": "Rajini refused Vetrimaaran's script as too political, then announced his own politics before Kaala released."
+ },
+ "assets": {
+  "i4": {
+   "src": "engine/.cache/stills/kaala/tN30cezTM5Q_maxres2.jpg",
+   "fetch": {
+    "youtube": "tN30cezTM5Q",
+    "frame": "maxres2"
+   },
+   "views": 93514,
+   "shows": "Rajini (Kaala) in a red crowd where people wear his face as masks (medium, crowd)",
+   "for": "Rajini-ye arasiyalukku varren-naaru"
+  },
+  "i1": {
+   "src": "engine/.cache/stills/kaala/jqFjqawzqQU_maxres1.jpg",
+   "fetch": {
+    "youtube": "jqFjqawzqQU",
+    "frame": "maxres1"
+   },
+   "views": 20576,
+   "shows": "Kaala (Rajini) in black walks through a Dharavi street, people all around (wide, group)",
+   "for": "Kaala-vukku munnaadi, Rajini"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/kaala/tN30cezTM5Q_maxres1.jpg",
+   "fetch": {
+    "youtube": "tN30cezTM5Q",
+    "frame": "maxres1"
+   },
+   "views": 93514,
+   "shows": "Kaala (Rajini) in dark glasses dances with Dharavi women and men in black (medium, group)",
+   "for": "Kadhai pramaadham-nu avare sonnaaru"
+  },
+  "i3": {
+   "src": "engine/.cache/stills/kaala/jqFjqawzqQU_maxres3.jpg",
+   "fetch": {
+    "youtube": "jqFjqawzqQU",
+    "frame": "maxres3"
+   },
+   "views": 20576,
+   "shows": "Dharavi from above: thousands of tin roofs and one open ground (aerial, wide)",
+   "for": "Dharavi nilathukkaana sandai"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "KAALA",
+   "type": "THE STORY HE REFUSED",
+   "fy": 0.42,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "காலாவுக்கு முன்னாடி, ரஜினி ஒரு வெற்றிமாறன் கதைய வேணாம்னு சொன்னாரு.",
+   "voice_tg": "Kaala-vukku munnaadi, Rajini oru Vetrimaaran kadhaiya venaam-nu sonnaaru.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "board",
+   "in": "zoom",
+   "heading": "RAJINI'S NEXT FILM",
+   "center": {
+    "label": "RAJINI",
+    "sub": "after Kabali, 2016"
+   },
+   "clues": [
+    {
+     "label": "KABALI",
+     "sub": "just released",
+     "cue": {
+      "word": "கபாலிக்கு"
+     }
+    },
+    {
+     "label": "DHANUSH",
+     "sub": "the producer",
+     "cue": {
+      "word": "தனுஷ்"
+     }
+    },
+    {
+     "label": "VETRIMAARAN",
+     "sub": "the script",
+     "cue": {
+      "word": "வெற்றிமாறன்"
+     }
+    },
+    {
+     "label": "THE MEETING",
+     "sub": "Dhanush set it up",
+     "cue": {
+      "word": "போனாரு."
+     }
+    }
+   ],
+   "slam_text": "ONE SCRIPT",
+   "slam_cue": {
+    "word": "போனாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "வெற்றிமாறன்"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "கபாலிக்கு அப்புறம், தனுஷ் தயாரிப்பு. வெற்றிமாறன் கதைய, தனுஷ் ரஜினிகிட்ட கொண்டு போனாரு.",
+   "voice_tg": "Kabali-kku appuram, Dhanush thayaarippu. Vetrimaaran kadhaiya, Dhanush Rajini-kitta kondu ponaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "image": "i2",
+   "heading": "HE LOVED IT",
+   "spot": {
+    "x": 0.55,
+    "y": 0.35
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "பிரமாதம்னு"
+   },
+   "label": "BRILLIANT",
+   "label_cue": {
+    "word": "பிரமாதம்னு"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஏன்"
+     },
+     "type": "riser"
+    }
+   ],
+   "voice": "கதை பிரமாதம்னு அவரே சொன்னாரு. ஆனாலும், ஏன் வேணாம்?",
+   "voice_tg": "Kadhai pramaadham-nu avare sonnaaru. Aanaalum, yen venaam?",
+   "src": [
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "THE FILM HE MADE",
+   "ground": "city",
+   "backdrop": "i3",
+   "props": [
+    {
+     "id": "hs",
+     "icon": "house",
+     "x": 0.2,
+     "y": 0.66,
+     "size": 0.55,
+     "count": 4,
+     "gap": 0.14,
+     "color": "white",
+     "label": "DHARAVI",
+     "label_at": "below",
+     "cue": {
+      "word": "தாராவி"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "bd",
+     "icon": "building",
+     "x": 0.82,
+     "y": 0.5,
+     "size": 1.0,
+     "color": "red",
+     "label": "THE LAND GRAB",
+     "label_at": "above",
+     "cue": {
+      "word": "நிலத்துக்கான"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "சண்டை."
+       }
+      }
+     ]
+    },
+    {
+     "id": "fl",
+     "icon": "flag",
+     "x": 0.45,
+     "y": 0.42,
+     "size": 0.6,
+     "color": "accent",
+     "label": "KAALA",
+     "label_at": "above",
+     "cue": {
+      "word": "காலா,"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "சண்டை."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "fl",
+     "to": "bd",
+     "cue": {
+      "word": "சண்டை."
+     },
+     "style": "arrow",
+     "label": "FIGHT"
+    }
+   ],
+   "slam_text": "LAND IS POWER",
+   "slam_cue": {
+    "word": "சண்டை."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சண்டை."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "அப்புறம் பா. ரஞ்சித் கிட்ட கதை கேட்டாரு. அது தான் காலா, தாராவி நிலத்துக்கான சண்டை.",
+   "voice_tg": "Appuram Pa. Ranjith kitta kadhai kettaaru. Adhu dhaan Kaala, Dharavi nilathukkaana sandai.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "heading": "WHY HE SAID NO",
+   "ground": "city",
+   "backdrop": "i4",
+   "props": [
+    {
+     "id": "sc",
+     "icon": "letter",
+     "x": 0.22,
+     "y": 0.55,
+     "size": 0.7,
+     "color": "white",
+     "label": "THE SCRIPT",
+     "label_at": "below",
+     "cue": {
+      "word": "காரணம்,"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "swap",
+       "icon": "cross",
+       "cue": {
+        "word": "அரசியல்"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rj",
+     "icon": "person",
+     "x": 0.5,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "accent",
+     "label": "RAJINI",
+     "label_at": "below",
+     "cue": {
+      "word": "காலா"
+     },
+     "enter": "rise",
+     "path": [
+      [
+       0.4,
+       0.62
+      ],
+      [
+       0.7,
+       0.62
+      ]
+     ],
+     "move": 1.0,
+     "move_cue": {
+      "word": "அரசியலுக்கு"
+     }
+    },
+    {
+     "id": "mc",
+     "icon": "mic",
+     "x": 0.8,
+     "y": 0.45,
+     "size": 0.7,
+     "color": "red",
+     "label": "POLITICS",
+     "label_at": "above",
+     "cue": {
+      "word": "அரசியலுக்கு"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வர்றேன்னாரு."
+       }
+      }
+     ]
+    }
+   ],
+   "slam_text": "TOO POLITICAL",
+   "slam_cue": {
+    "word": "அரசியல்"
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "அரசியல்"
+     },
+     "type": "stamp"
+    },
+    {
+     "at": {
+      "word": "வர்றேன்னாரு."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "காரணம், அது முழுக்க அரசியல் கதை. ஆனா காலா வர்றதுக்குள்ள, ரஜினியே அரசியலுக்கு வர்றேன்னாரு. நாமளும் இப்படி தான்.",
+   "voice_tg": "Kaaranam, adhu muzhukka arasiyal kadhai. Aanaa Kaala varradhukkulla, Rajini-ye arasiyalukku varren-naaru. Naamalum ippadi dhaan.",
+   "src": [
+    1,
+    2
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "இன்னைக்கு வேணாம்னது, நாளைக்கு நம்ம வழி ஆகலாம்.",
+   "voice_tg": "Innaikku venaam-nadhu, naalaikku namma vazhi aagalaam.",
+   "echo": "KAALA · THE STORY HE REFUSED",
+   "question": [
+    {
+     "text": "TODAY'S NO",
+     "size": 120
+    },
+    {
+     "text": "TOMORROW'S ROAD",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: SUBRAMANIAPURAM · 12:30 PM",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    1
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_epic_war",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_epic_war",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_epic_war",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Rajini said no to a Vetrimaaran script because it was too political; before Kaala came out, he had announced his own entry into politics.",
+  "stop": "Rajini, Vetrimaaran and Dhanush in one story fans never got to see, told through a film trending again this week.",
+  "why_now": "Thanga Sela from Kaala is trending again this week.",
+  "send_to": "The friend who says 'that's not for me' and then does exactly that.",
+  "best_angle": "Yes: the biggest star, a loved director's lost film, and a turn everyone has lived."
+ },
+ "package": {
+  "caption": [
+   "Before Kaala, Rajini said no to a Vetrimaaran script.",
+   "Dhanush, who produced Kaala, had taken Vetrimaaran to Rajini. Rajini later called the script brilliant, but a fully political story, and said that then he had no thoughts of politics.",
+   "He made Kaala with Pa. Ranjith instead. And on 31 December 2017, months before Kaala released, he announced his entry into politics.",
+   "What you say no to today can be your road tomorrow.",
+   "Which Vetrimaaran film would you want to see with Rajini?",
+   "Sources: Wikipedia, The News Minute."
+  ],
+  "hashtags": [
+   "#Kaala",
+   "#Rajinikanth",
+   "#Vetrimaaran",
+   "#PaRanjith",
+   "#TamilCinema"
+  ],
+  "cover": "KAALA: THE STORY RAJINI REFUSED",
+  "slot": "11:00",
+  "first_comment": "Kaala was produced by Dhanush's Wunderbar Films, and Santhosh Narayanan composed Thanga Sela."
+ },
+ "slot_reason": "11:00: Saturday late morning; Kaala's Thanga Sela is trending this week.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "An evidence board of who brought the script, then Dharavi's roofs with a flag against a tower, and the script crossed out as Rajini walks toward a microphone in a crowd wearing his face.",
+  "question": {
+   "screen": 1,
+   "text": "Why did Rajini refuse the Vetrimaaran script?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 6.0
+  },
+  "answer": "too political",
+  "next": "SUBRAMANIAPURAM · 12:30 PM",
+  "comment_q": "Which Vetrimaaran film would you want to see with Rajini?",
+  "loop": true,
+  "labels": {
+   "topic_type": "trending_again",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "refused_script_board"
+  },
+  "value": {
+   "context": "A man refuses a story because it is too political, then walks into politics himself.",
+   "connect": "We say 'that is not for me' to a job, a course or a city, and a year later we are doing it.",
+   "proof": "Rajini called the script a complete political story and refused it; on 31 December 2017 he announced his entry into politics (The News Minute, Wikipedia).",
+   "lesson": "What you refuse today may be your road tomorrow."
+  }
+ },
+ "value": {
+  "context": "Refusing what later becomes your path.",
+  "proof": "He refused a political script, then announced his own politics (TNM, Wikipedia).",
+  "lesson": "What you refuse today may be your road tomorrow.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, who brought the script, the open question, the film he made, the reason and the turn, one lesson; about 34 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 8,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 8,
+  "original": 7,
+  "total_100": 71
+ },
+ "viewer_test": {
+  "about": "Rajini refused Vetrimaaran story",
+  "fans_know": false,
+  "changes": "Kaala exists only because Rajini turned down a Vetrimaaran film",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}

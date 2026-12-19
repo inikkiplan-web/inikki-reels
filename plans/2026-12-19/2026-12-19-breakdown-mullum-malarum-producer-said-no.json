@@ -1,0 +1,506 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-19-breakdown-mullum-malarum-producer-said-no",
+ "design": "spotlight",
+ "finish": "print",
+ "lead": {
+  "topic": "Mullum Malarum (1978): producer Venu Chettiar did not want Rajinikanth as Kali, then typecast as a villain; debut director Mahendran said he could not direct the film without him",
+  "film": "Mullum Malarum",
+  "angle": "hidden_details",
+  "point": "Mullum Malarum's producer did not want Rajini, then a screen villain, as Kali; Mahendran refused to direct without him.",
+  "insight": "For his first film as director, Mahendran wanted Rajinikanth, who had played the antagonist in Aadu Puli Attam, as Kali, the proud winch operator. Producer Venu Chettiar objected to his dark skin and his villain roles, and gave in only when Mahendran said he could not possibly direct the film without him. Mahendran fought the producers to cast Rajinikanth (The News Minute).",
+  "why_now": "A Saturday afternoon, when families rewatch old favourites; Kali is one of Rajini's most loved roles.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mullum_Malarum (Mahendran wanted Rajinikanth, the antagonist of Aadu Puli Attam; Chettiar objected to his dark skin and villain typecasting; capitulated when Mahendran said he could not direct without him)",
+   "https://www.thenewsminute.com/amp/story/flix/j-mahendran-reluctant-filmmaker-what-man-who-gave-us-rajinikanth-was-99339 (Mahendran fought with producers, even as a debut director, to have Rajinikanth cast in Mullum Malarum)",
+   "https://www.youtube.com/watch?v=GCGbU1H27Lk (Saregama Tamil: Mullum Malarum, Raman Aandalum song, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia and The News Minute)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Mullum Malarum",
+  "film_ta": "முள்ளும் மலரும்",
+  "known": true,
+  "stake": {
+   "kind": "star",
+   "name": "Rajini",
+   "name_ta": "ரஜினி"
+  },
+  "tell": "The producer did not want Rajini as Kali; debut director Mahendran refused to make the film without him."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/mullum-malarum/GCGbU1H27Lk_maxres1.jpg",
+   "fetch": {
+    "youtube": "GCGbU1H27Lk",
+    "frame": "maxres1"
+   },
+   "views": 334634,
+   "shows": "Kali (Rajini) dances with the village women in the Raman Aandalum song, arms in the air (wide, group)",
+   "for": "Mullum Malarum Kali-yaa Rajini",
+   "crop": [
+    0.34,
+    0.18,
+    0.54,
+    0.42
+   ]
+  },
+  "i2": {
+   "src": "engine/.cache/stills/mullum-malarum/uiwTRLwVAa4_maxres1.jpg",
+   "fetch": {
+    "youtube": "uiwTRLwVAa4",
+    "frame": "maxres1"
+   },
+   "views": 23815,
+   "shows": "Kali (Rajini) sits as Manga leans on his shoulder at home (medium, two-shot)",
+   "for": "Kali-yaa, Rajini dhaan venum-nu",
+   "crop": [
+    0.645,
+    0.2,
+    0.355,
+    0.8
+   ]
+  },
+  "i3": {
+   "src": "engine/.cache/stills/mullum-malarum/Xjs3zQ_diBE_maxres1.jpg",
+   "fetch": {
+    "youtube": "Xjs3zQ_diBE",
+    "frame": "maxres1"
+   },
+   "views": 75792,
+   "shows": "Kumaran the engineer drives the jeep as Valli rides behind him (medium)",
+   "for": "thayaarippaalar",
+   "crop": [
+    0.47,
+    0.18,
+    0.53,
+    0.53
+   ]
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "MULLUM MALARUM",
+   "type": "NOT RAJINI",
+   "fy": 0.4,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "முள்ளும் மலரும் காளியா ரஜினி வேணாம்னு, தயாரிப்பாளர் சொன்னாரு.",
+   "voice_tg": "Mullum Malarum Kali-yaa Rajini venaam-nu, thayaarippaalar sonnaaru.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "A DIRECTOR'S FIRST FILM",
+   "ground": "floor",
+   "backdrop": "i2",
+   "props": [
+    {
+     "id": "md",
+     "icon": "clapper",
+     "x": 0.2,
+     "y": 0.55,
+     "size": 0.7,
+     "color": "white",
+     "label": "MAHENDRAN",
+     "label_at": "below",
+     "cue": {
+      "word": "மகேந்திரனோட"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "படம்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "icon": "book",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 0.55,
+     "color": "second",
+     "label": "KALI",
+     "label_at": "above",
+     "cue": {
+      "word": "காளியா,"
+     },
+     "enter": "pop"
+    },
+    {
+     "id": "rj",
+     "icon": "star",
+     "x": 0.78,
+     "y": 0.55,
+     "size": 0.75,
+     "color": "accent",
+     "label": "RAJINI",
+     "label_at": "below",
+     "cue": {
+      "word": "ரஜினி"
+     },
+     "enter": "rise",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வேணும்னு"
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "bk",
+     "to": "rj",
+     "cue": {
+      "word": "வேணும்னு"
+     },
+     "style": "arrow"
+    }
+   ],
+   "slam_text": "ONLY RAJINI",
+   "slam_cue": {
+    "word": "நினைச்சாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ரஜினி"
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "இயக்குநர் மகேந்திரனோட முதல் படம். காளியா, ரஜினி தான் வேணும்னு நினைச்சாரு.",
+   "voice_tg": "Iyakkunar Mahendran-oda mudhal padam. Kali-yaa, Rajini dhaan venum-nu ninaichaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "THE VILLAIN'S IMAGE",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "rj",
+     "icon": "person",
+     "x": 0.3,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "white",
+     "label": "RAJINI, 1977",
+     "label_at": "below",
+     "cue": {
+      "word": "ரஜினி"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "mk",
+     "icon": "mask",
+     "x": 0.3,
+     "y": 0.28,
+     "size": 0.6,
+     "color": "red",
+     "label": "VILLAIN",
+     "label_at": "above",
+     "cue": {
+      "word": "வில்லன்."
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "shake",
+       "cue": {
+        "word": "கூட"
+       }
+      }
+     ]
+    },
+    {
+     "id": "fm",
+     "icon": "film",
+     "x": 0.72,
+     "y": 0.45,
+     "size": 0.7,
+     "color": "second",
+     "label": "AADU PULI ATTAM",
+     "label_at": "below",
+     "cue": {
+      "word": "ஆட்டத்துல"
+     },
+     "enter": "slide"
+    },
+    {
+     "id": "x1",
+     "icon": "cross",
+     "x": 0.72,
+     "y": 0.2,
+     "size": 0.45,
+     "color": "red",
+     "cue": {
+      "word": "தான்."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "தான்."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "fm",
+     "to": "mk",
+     "cue": {
+      "word": "வில்லன்"
+     },
+     "style": "string"
+    }
+   ],
+   "slam_text": "TYPECAST",
+   "slam_cue": {
+    "word": "தான்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "வில்லன்."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "ஆனா ரஜினி அப்போ வில்லன். ஆடு புலி ஆட்டத்துல கூட வில்லன் தான்.",
+   "voice_tg": "Aanaa Rajini appo villain. Aadu Puli Attam-la kooda villain dhaan.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "dialogue",
+   "in": "whip",
+   "heading": "THE DIRECTOR'S LINE",
+   "lines": [
+    {
+     "who": "PRODUCER",
+     "text": "Not Rajini.",
+     "cue": {
+      "word": "சொன்னாரு:"
+     }
+    },
+    {
+     "who": "MAHENDRAN",
+     "text": "Then I won't direct it.",
+     "cue": {
+      "word": "இயக்கமாட்டேன்."
+     }
+    },
+    {
+     "who": "PRODUCER",
+     "text": "...Fine. Rajini.",
+     "cue": {
+      "word": "நம்மையும்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "இயக்கமாட்டேன்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "மகேந்திரன் சொன்னாரு: ரஜினி இல்லன்னா, நான் இந்த படத்த இயக்கமாட்டேன். நம்மையும் யாராவது இப்படி நம்பணும்.",
+   "voice_tg": "Mahendran sonnaaru: Rajini illa-nnaa, naan indha padatha iyakkamaatten. Nammaiyum yaaraavadhu ippadi nambanum.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "உங்க இமேஜ தாண்டி பாக்குற, ஒருத்தர் போதும்.",
+   "voice_tg": "Unga image-a thaandi paakkura, oruthar podhum.",
+   "echo": "MULLUM MALARUM · NOT RAJINI",
+   "question": [
+    {
+     "text": "ONE PERSON",
+     "size": 120
+    },
+    {
+     "text": "WHO SEES PAST IT",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: MANKATHA · 6:00 PM",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_mass_entry",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 3,
+    "track": "own_mass_entry",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 4,
+    "track": "own_mass_entry",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "The producer did not want Rajini, then a screen villain, as Kali; debut director Mahendran said he would not direct without him.",
+  "stop": "Kali is one of Rajini's most loved roles, and he almost lost it to his villain image.",
+  "why_now": "A Saturday afternoon for an old favourite.",
+  "send_to": "The person who once stood up for you when nobody else would.",
+  "best_angle": "Yes: the biggest star, his most loved early role, and a feeling everyone knows: being judged by an image."
+ },
+ "package": {
+  "caption": [
+   "Mullum Malarum's producer did not want Rajini as Kali.",
+   "Rajini was then known for villain roles, as in Aadu Puli Attam, and producer Venu Chettiar objected.",
+   "Director Mahendran, making his first film, said he could not direct it without Rajini. The producer gave in.",
+   "One person who sees past your image is enough.",
+   "Which Rajini role do you think shows him best as an actor?",
+   "Sources: Wikipedia, The News Minute."
+  ],
+  "hashtags": [
+   "#MullumMalarum",
+   "#Rajinikanth",
+   "#Mahendran",
+   "#Ilaiyaraaja",
+   "#TamilCinema"
+  ],
+  "cover": "MULLUM MALARUM: NOT RAJINI",
+  "slot": "15:30",
+  "first_comment": "Mullum Malarum is based on Uma Chandran's novel of the same name, serialised in Kalki."
+ },
+ "slot_reason": "15:30: Saturday afternoon, families rewatch an old favourite.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A villain's mask hung on Rajini from his last film, then a three-line exchange where the debut director puts his own film on the line.",
+  "question": {
+   "screen": 1,
+   "text": "How did Rajini get Kali when the producer said no?"
+  },
+  "payoff": {
+   "screen": 4,
+   "at": 6.0
+  },
+  "answer": "Mahendran's ultimatum",
+  "next": "MANKATHA · 6:00 PM",
+  "comment_q": "Which Rajini role do you think shows him best as an actor?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "villain_mask"
+  },
+  "value": {
+   "context": "A man is judged by the roles he has played, and one person refuses to see him that way.",
+   "connect": "At work or at home we get judged by what we did before, and one person who backs us changes it.",
+   "proof": "Chettiar objected to Rajini's villain image; Mahendran said he could not direct without him (Wikipedia, The News Minute).",
+   "lesson": "One person who sees past your image is enough."
+  }
+ },
+ "value": {
+  "context": "Being judged by an image.",
+  "proof": "Mahendran would not direct without Rajini (Wikipedia, TNM).",
+  "lesson": "One person who sees past your image is enough.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, the director's choice, the villain image, the ultimatum and the lesson; about 30 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 7,
+  "total_100": 67
+ },
+ "viewer_test": {
+  "about": "Producer rejected Rajini as Kali",
+  "fans_know": false,
+  "changes": "Fans see Kali as a role Rajini nearly lost for being typecast as a villain, and that Mahendran refused to make the film without him",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}

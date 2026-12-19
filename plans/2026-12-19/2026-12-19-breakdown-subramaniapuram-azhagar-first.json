@@ -1,0 +1,552 @@
+{
+ "series": "film-breakdown",
+ "template": "stage",
+ "fps": 30,
+ "length_s": [
+  25,
+  45
+ ],
+ "voice": {
+  "on": true
+ },
+ "subtitles": true,
+ "captions": "tamil_tanglish_subtitles",
+ "drive_folder": "finished",
+ "id": "2026-12-19-breakdown-subramaniapuram-azhagar-first",
+ "design": "blueprint",
+ "finish": "glass",
+ "lead": {
+  "topic": "Subramaniapuram (2008): Azhagar was first offered to Shanthanu, who was busy with Sakkarakatti; Sasikumar had loans to repay and could not wait, so he cast Jai, whom he saw at music director Deva's home and who said yes without hearing the script",
+  "film": "Subramaniapuram",
+  "angle": "performance",
+  "point": "Subramaniapuram's Azhagar was first offered to Shanthanu; he was busy, Sasikumar could not wait, and Jai said yes unheard.",
+  "insight": "For his debut, Sasikumar first approached Shanthanu Bhagyaraj, who was committed to Sakkarakatti (2008). With loans to pay, Sasikumar could not wait and moved on. He saw Jai at music director Deva's home; Jai signed without hearing the script, because Ameer was to produce it. Years later Sasikumar promised Shanthanu a film of their own (IndiaGlitz).",
+  "why_now": "A Saturday lunch hour, when people pick a cult film to watch again; Subramaniapuram is one of the most rewatched Tamil films of its time.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramaniapuram (Shanthanu first approached, committed to Sakkarakatti; Sasikumar had loans and could not wait; Jai seen at Deva's residence; Jai signed without hearing the script, as Ameer was to produce)",
+   "https://www.indiaglitz.com/sasikumar-promise-to-shantanu-bhagyaraj-for-next-new-movie-news-261461 (Shanthanu was to play the lead in Subramaniapuram; Sasikumar's promise to him years later)",
+   "https://www.youtube.com/watch?v=D5r5Q3buNGQ (Sony Music South: Subramaniapuram Theme video, official)"
+  ],
+  "inspired_by": "own idea (facts from Wikipedia and IndiaGlitz)"
+ },
+ "originality": {
+  "story": "rare"
+ },
+ "gold": {
+  "film": "Subramaniapuram",
+  "film_ta": "சுப்ரமணியபுரம்",
+  "known": true,
+  "stake": {
+   "kind": "character",
+   "name": "Azhagar",
+   "name_ta": "அழகர்"
+  },
+  "tell": "Azhagar was first offered to Shanthanu; he was busy, and Jai said yes without hearing the story."
+ },
+ "assets": {
+  "i1": {
+   "src": "engine/.cache/stills/subramaniapuram/D5r5Q3buNGQ_maxres3.jpg",
+   "fetch": {
+    "youtube": "D5r5Q3buNGQ",
+    "frame": "maxres3"
+   },
+   "views": 4240502,
+   "shows": "Azhagar (Jai) laughs with his friends outside a street shop, 1980 Madurai (wide, group)",
+   "for": "Subramaniapuram Azhagar-aa, mudhalla Jai illa"
+  },
+  "i2": {
+   "src": "engine/.cache/stills/subramaniapuram/1rz9iGKfNsM_maxres3.jpg",
+   "fetch": {
+    "youtube": "1rz9iGKfNsM",
+    "frame": "maxres3"
+   },
+   "views": 8937288,
+   "shows": "Azhagar (Jai) in a printed shirt looks ahead (close)",
+   "for": "Avan dhaan Jai"
+  },
+  "i3": {
+   "src": "engine/.cache/stills/subramaniapuram/1rz9iGKfNsM_maxres2.jpg",
+   "fetch": {
+    "youtube": "1rz9iGKfNsM",
+    "frame": "maxres2"
+   },
+   "views": 8937288,
+   "shows": "Azhagar (Jai) stands by a stone wall as Thulasi turns to him (wide)",
+   "for": "Jai kadhaiye kekkala"
+  }
+ },
+ "screens": [
+  {
+   "kind": "title",
+   "image": "i1",
+   "film": "SUBRAMANIAPURAM",
+   "type": "NOT JAI FIRST",
+   "fy": 0.42,
+   "slam_at": 0.1,
+   "sfx": [
+    {
+     "at": 0.1,
+     "type": "impact"
+    }
+   ],
+   "voice": "சுப்ரமணியபுரம் அழகரா, முதல்ல ஜெய் இல்ல.",
+   "voice_tg": "Subramaniapuram Azhagar-aa, mudhalla Jai illa.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "heartbeat",
+   "in": "whip",
+   "heading": "A FIRST FILM ON LOANS",
+   "label": "SASIKUMAR, 2007",
+   "peaks": [
+    {
+     "label": "FIRST FILM",
+     "cue": {
+      "word": "படம்."
+     }
+    },
+    {
+     "label": "LOANS",
+     "cue": {
+      "word": "கடன்,"
+     }
+    },
+    {
+     "label": "NO TIME",
+     "cue": {
+      "word": "நேரம்"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": {
+      "word": "கடன்,"
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "சசிகுமாரோட முதல் படம். கையில கடன், காத்திருக்க நேரம் இல்ல.",
+   "voice_tg": "Sasikumar-oda mudhal padam. Kaiyila kadan, kaathirukka neram illa.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "detail",
+   "in": "push",
+   "image": "i2",
+   "heading": "FOUND AT A FRIEND'S HOUSE",
+   "spot": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "zoom": 1.4,
+   "cue": {
+    "word": "பையன"
+   },
+   "label": "JAI",
+   "label_cue": {
+    "word": "ஜெய்."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "ஜெய்."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "இசையமைப்பாளர் தேவா வீட்டுல, ஒரு பையன பாத்தாரு. அவன் தான் ஜெய்.",
+   "voice_tg": "Isaiyamaippaalar Deva veettula, oru paiyana paathaaru. Avan dhaan Jai.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "push",
+   "heading": "A YES WITHOUT A STORY",
+   "ground": "road",
+   "backdrop": "i3",
+   "props": [
+    {
+     "id": "bk",
+     "icon": "book",
+     "x": 0.22,
+     "y": 0.5,
+     "size": 0.7,
+     "color": "white",
+     "label": "THE SCRIPT",
+     "label_at": "below",
+     "cue": {
+      "word": "கதையே"
+     },
+     "enter": "drop",
+     "acts": [
+      {
+       "do": "fade",
+       "cue": {
+        "word": "கேக்கல."
+       }
+      }
+     ]
+    },
+    {
+     "id": "jy",
+     "icon": "person",
+     "x": 0.55,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "accent",
+     "label": "JAI",
+     "label_at": "below",
+     "cue": {
+      "word": "ஜெய்"
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "am",
+     "icon": "star",
+     "x": 0.82,
+     "y": 0.32,
+     "size": 0.6,
+     "color": "second",
+     "label": "AMEER",
+     "label_at": "above",
+     "cue": {
+      "word": "அமீர்"
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "அமீர்"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ok",
+     "icon": "check",
+     "x": 0.55,
+     "y": 0.28,
+     "size": 0.55,
+     "color": "accent",
+     "cue": {
+      "word": "சரின்னாரு."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "pulse",
+       "cue": {
+        "word": "சரின்னாரு."
+       }
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "am",
+     "to": "jy",
+     "cue": {
+      "word": "தயாரிப்புன்னதும்,"
+     },
+     "style": "beam"
+    }
+   ],
+   "slam_text": "YES, UNHEARD",
+   "slam_cue": {
+    "word": "சரின்னாரு."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சரின்னாரு."
+     },
+     "type": "impact"
+    }
+   ],
+   "voice": "ஜெய் கதையே கேக்கல. பருத்திவீரன் அமீர் தயாரிப்புன்னதும், சரின்னாரு.",
+   "voice_tg": "Jai kadhaiye kekkala. Paruthiveeran Ameer thayaarippu-nnadhum, sari-nnaaru.",
+   "src": [
+    0
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "scene",
+   "in": "whip",
+   "heading": "THE FIRST ASK",
+   "ground": "floor",
+   "props": [
+    {
+     "id": "sh",
+     "icon": "person",
+     "x": 0.22,
+     "y": 0.62,
+     "size": 0.85,
+     "color": "white",
+     "label": "SHANTHANU",
+     "label_at": "below",
+     "cue": {
+      "word": "சாந்தனுவ."
+     },
+     "enter": "rise"
+    },
+    {
+     "id": "fm",
+     "icon": "film",
+     "x": 0.22,
+     "y": 0.28,
+     "size": 0.55,
+     "color": "second",
+     "label": "SAKKARAKATTI",
+     "label_at": "above",
+     "cue": {
+      "word": "சக்கரகட்டியில"
+     },
+     "enter": "drop"
+    },
+    {
+     "id": "ck",
+     "icon": "clock",
+     "x": 0.42,
+     "y": 0.4,
+     "size": 0.45,
+     "color": "red",
+     "cue": {
+      "word": "பிஸி."
+     },
+     "enter": "pop",
+     "acts": [
+      {
+       "do": "spin",
+       "cue": {
+        "word": "பிஸி."
+       }
+      }
+     ]
+    },
+    {
+     "id": "jy",
+     "icon": "person",
+     "x": 0.75,
+     "y": 0.62,
+     "size": 0.9,
+     "color": "accent",
+     "label": "JAI",
+     "label_at": "below",
+     "cue": {
+      "word": "வாய்ப்பும்,"
+     },
+     "enter": "slide",
+     "acts": [
+      {
+       "do": "light",
+       "cue": {
+        "word": "வரலாம்."
+       }
+      }
+     ]
+    },
+    {
+     "id": "cr",
+     "icon": "crown",
+     "x": 0.75,
+     "y": 0.32,
+     "size": 0.5,
+     "color": "accent",
+     "cue": {
+      "word": "வரலாம்."
+     },
+     "enter": "drop"
+    }
+   ],
+   "links": [
+    {
+     "from": "sh",
+     "to": "jy",
+     "cue": {
+      "word": "நம்ம"
+     },
+     "style": "arrow",
+     "label": "THE ROLE MOVES"
+    }
+   ],
+   "slam_text": "BUSY ELSEWHERE",
+   "slam_cue": {
+    "word": "பிஸி."
+   },
+   "sfx": [
+    {
+     "at": {
+      "word": "சாந்தனுவ."
+     },
+     "type": "stamp"
+    }
+   ],
+   "voice": "முதல்ல கேட்டது, பாக்யராஜ் பையன் சாந்தனுவ. அவரு சக்கரகட்டியில பிஸி. நம்ம வாய்ப்பும், அப்படி ஒரு நாள்ல வரலாம்.",
+   "voice_tg": "Mudhalla kettadhu, Bhagyaraj paiyan Shanthanu-va. Avaru Sakkarakatti-yila busy. Namma vaaippum, appadi oru naalla varalaam.",
+   "src": [
+    0,
+    1
+   ],
+   "tail": 0.12,
+   "lead": 0.05
+  },
+  {
+   "kind": "end",
+   "in": "zoom",
+   "voice": "ஒருத்தர் பிஸின்னா, இன்னொருத்தருக்கு அது தான் வாய்ப்பு.",
+   "voice_tg": "Oruthar busy-nnaa, innoruthar-ukku adhu dhaan vaaippu.",
+   "echo": "SUBRAMANIAPURAM · NOT JAI FIRST",
+   "question": [
+    {
+     "text": "SOMEONE IS BUSY?",
+     "size": 110
+    },
+    {
+     "text": "THAT'S YOUR CHANCE",
+     "size": 130,
+     "color": "#F8C868"
+    }
+   ],
+   "sub": "THE DETAIL YOU MISSED · EVERY TAMIL FILM",
+   "note": "NEXT: MULLUM MALARUM · 3:30 PM",
+   "tail": 0.2,
+   "lead": 0.05,
+   "sfx": [
+    {
+     "at": 0.6,
+     "type": "pop"
+    }
+   ],
+   "src": [
+    0
+   ]
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "screen": 0,
+    "track": "own_noir_heist",
+    "from": 0,
+    "mood": "hook"
+   },
+   {
+    "screen": 4,
+    "track": "own_noir_heist",
+    "from": 28,
+    "mood": "the turn under the payoff"
+   },
+   {
+    "screen": 5,
+    "track": "own_noir_heist",
+    "from": 63,
+    "mood": "the loop under the end card"
+   }
+  ],
+  "note": "Breakdowns v3: our own score only (AGENT.md 5.4); hook on frame 1, the turn under the payoff, the loop under the end card."
+ },
+ "worth_it": {
+  "learn": "Jai's Azhagar was first offered to Shanthanu; Sasikumar, with loans to pay, could not wait, and Jai said yes without hearing the script.",
+  "stop": "Azhagar is one of the most loved roles of its decade, and it was meant for another actor.",
+  "why_now": "A Saturday lunch hour for a cult rewatch.",
+  "send_to": "The friend who got their big break because someone else said 'not now'.",
+  "best_angle": "Yes: a cult film, its hero, and a turn every working person knows."
+ },
+ "package": {
+  "caption": [
+   "Subramaniapuram's Azhagar was not written for Jai.",
+   "Sasikumar, making his first film with loans to repay, first went to Shanthanu, who was busy with Sakkarakatti. He could not wait.",
+   "He saw Jai at music director Deva's home. Jai said yes without hearing the story, because Ameer was to produce it.",
+   "When someone is busy, that is someone else's chance.",
+   "Which role do you think was made for the actor who played it?",
+   "Sources: Wikipedia, IndiaGlitz."
+  ],
+  "hashtags": [
+   "#Subramaniapuram",
+   "#Jai",
+   "#Sasikumar",
+   "#Swathi",
+   "#TamilCinema"
+  ],
+  "cover": "SUBRAMANIAPURAM: NOT JAI FIRST",
+  "slot": "12:30",
+  "first_comment": "Subramaniapuram was Swathi's Tamil debut, and James Vasanthan composed Kangal Irandal."
+ },
+ "slot_reason": "12:30: Saturday lunch hour, a cult film people rewatch.",
+ "ig_audio": {
+  "none": "own"
+ },
+ "v3": {
+  "signature": "A heart monitor that spikes on loans and no time, a script that fades while a star lights Jai's yes, and a crown that moves from a busy actor to Jai.",
+  "question": {
+   "screen": 1,
+   "text": "Who was Azhagar meant for?"
+  },
+  "payoff": {
+   "screen": 5,
+   "at": 6.0
+  },
+  "answer": "Shanthanu",
+  "next": "MULLUM MALARUM · 3:30 PM",
+  "comment_q": "Which role do you think was made for the actor who played it?",
+  "loop": true,
+  "labels": {
+   "topic_type": "hidden_detail",
+   "hook_style": "contrast",
+   "story_shape": "value_layer",
+   "ending_type": "life_lesson",
+   "visual_idea": "role_moves_on"
+  },
+  "value": {
+   "context": "A first-time director with loans cannot wait for the actor he wanted, and the role goes to the one who is there.",
+   "connect": "At work a chance often comes the day someone else is busy or away.",
+   "proof": "Shanthanu was committed to Sakkarakatti, and Sasikumar, with loans to pay, moved on to Jai (Wikipedia, IndiaGlitz).",
+   "lesson": "When someone is busy, that is someone else's chance."
+  }
+ },
+ "value": {
+  "context": "A chance that comes because someone else is busy.",
+  "proof": "Shanthanu was busy; Jai got Azhagar (Wikipedia, IndiaGlitz).",
+  "lesson": "When someone is busy, that is someone else's chance.",
+  "lesson_in_payoff": true
+ },
+ "length_reason": "Value layer: the hook, a first film on loans, finding Jai, a yes without the story, the first ask and the lesson; about 35 s.",
+ "virality": {
+  "value": 7,
+  "hook": 8,
+  "send_trigger": 7,
+  "comment_trigger": 7,
+  "save_value": 5,
+  "pacing": 7,
+  "loop": 7,
+  "timely": 5,
+  "original": 8,
+  "total_100": 68
+ },
+ "viewer_test": {
+  "about": "Subramaniapuram Azhagar wasn't Jai first",
+  "fans_know": false,
+  "changes": "Fans now see Jai's Azhagar as Shanthanu's lost role, and Jai as the actor who said yes without hearing the script",
+  "group": "1000",
+  "verdict": "hit",
+  "fix": "",
+  "by": "fresh reader"
+ }
+}
