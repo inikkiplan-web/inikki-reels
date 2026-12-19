@@ -1,6 +1,6 @@
-**Fri 18 Dec** · 2 breakdowns posted, 3 held for a logo picture
-**Best:** Gentleman breakdown today: 567 views in two hours, 34% skipped
-**Weak:** Kannathil Muthamittal today: 64% skipped early, weakest so far
-**Tomorrow:** bank full, 4 breakdowns ready for the morning plan
-**Changed:** nothing from you today, 3 instrumental covers added to hear
-**Needs you:** 1 short to study on the laptop; 32 covers to hear
+**Sat 19 Dec** · 3 breakdowns posted, 15:30 rendering, 18:00 ready
+**Best:** Kaala breakdown today: 1,464 views in two hours
+**Weak:** Mouna Ragam today: only 181 views in two hours
+**Tomorrow:** 2 new bank breakdowns: Padayappa (Gold 97), Vaaranam Aayiram (Gold 91)
+**Changed:** nothing from you today; 3 instrumental covers added to hear
+**Needs you:** 35 covers to hear; music rule clash, see alerts

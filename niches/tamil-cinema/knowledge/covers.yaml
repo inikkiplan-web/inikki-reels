@@ -296,3 +296,30 @@ covers:
     status: to_hear
     added: "2026-12-18"
     note: Violin cover by Binu V Devan ft. Blesson (Season of Strings), found by web search; no singing in the title, not listened to, views not checked.
+  - key: cover_minsara_kanna_veena
+    song: Minsara Kanna
+    film: Padayappa
+    star: Rajinikanth
+    moods: [celebration, dance, nostalgia]
+    link: "https://www.youtube.com/watch?v=Kdawef6aT6I"
+    status: to_hear
+    added: "2026-12-19"
+    note: Veena cover by Manoj Ananthapuri (Kreative KKonnect, 110k views), found by YouTube search; no singing in the title, not listened to. Rajinikanth's birthday week.
+  - key: cover_ava_enna_violin
+    song: Ava Enna Enna
+    film: Vaaranam Aayiram
+    star: Suriya
+    moods: [emotional, romance, soft]
+    link: "https://www.youtube.com/watch?v=hGLQ2r1tABs"
+    status: to_hear
+    added: "2026-12-19"
+    note: Violin cover by Arun Francis (12k views), found by YouTube search; no singing in the title, not listened to.
+  - key: cover_shakalaka_baby_instrumental
+    song: Shakalaka Baby
+    film: Mudhalvan
+    star: Arjun
+    moods: [dance, fun, hype]
+    link: "https://www.youtube.com/watch?v=WuPiMB-UYhs"
+    status: to_hear
+    added: "2026-12-19"
+    note: Instrumental karaoke of the Bombay Dreams stage version (Musicals4U2singNew, 14k views); no singing in the title, not listened to, may carry backing vocals. The song's 8K upload trends today.
