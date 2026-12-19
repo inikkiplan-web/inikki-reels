@@ -201,10 +201,14 @@ def cut(crop, boxes, face=None, c=None):
     return [round(v, 4) for v in (x, y, w, h)]
 
 
+def _on(plan):
+    return FC.applies(plan) and str(plan.get("id") or plan.get("reel_id") or "")[:10] >= str(cfg().get("logo_since", "9999")) \
+        and cfg().get("watermark", "crop") != "off"
+
+
 def guard(plan):
     """Fix the plan in place. Returns (notes for the reel, problems that hold it)."""
-    if not FC.applies(plan) or str(plan.get("id") or plan.get("reel_id") or "")[:10] < str(cfg().get("logo_since", "9999")) \
-            or cfg().get("watermark", "crop") == "off":
+    if not _on(plan):
         return [], []
     assets = plan.get("assets") or {}
     notes, bad = [], []
@@ -228,6 +232,30 @@ def guard(plan):
         notes, problems = _swap_logos(plan, assets, bad, notes)
     more, held = empties(plan, bad)
     return notes + more, problems + held
+
+
+def at_plan(plan):
+    """Boss, 18 Dec: four of five reels were held at Make (every picture from AP International or Ayngaran, or a logo no
+    trim leaves out) and their slots stayed empty. The plan check asks Make's picture questions (logo, card or blind lens
+    frame, close-up cover) while the planner can still pick other frames: a picture Make would swap or hold is refused
+    now. Returns (problems, notes)."""
+    if not _on(plan):
+        return [], []
+    bad, unjudged = [], []
+    for k, a in (plan.get("assets") or {}).items():
+        yid = video_of(a)[0]
+        found = logos(a) if yid else []
+        if found is None:
+            unjudged.append(k)
+        elif found and cut(a.get("crop"), found, _faces(a)) is None:
+            bad.append(f"'{k}' ({yid}{', ' + channel(yid) if channel(yid) else ''})")
+    E = [f"Picture {b} carries a channel or studio logo no trim can leave out: pick a frame from another official upload "
+         "(never Ayngaran, Sun Music, AP International or Eros), else take the next topic" for b in bad]
+    swaps, held = empties(json.loads(json.dumps(plan)))   # Boss, 18 Dec (11:24 PM): nothing found only after the reel is made
+    E += [f"{x.split(';')[0].replace(' (empty-frame guard)', '')}: pick a frame that shows a face" for x in swaps] + held
+    if FC.judge_title(plan) is True:
+        E.append("The title picture, the cover, is one face filling the frame: open on a wide or group frame (5.10 #21)")
+    return E, ([f"Pictures {', '.join(unjudged)} could not be judged for logos here: Make judges them"] if unjudged else [])
 
 
 def _swap_logos(plan, assets, bad, notes):

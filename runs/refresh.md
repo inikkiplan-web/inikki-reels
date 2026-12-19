@@ -19,7 +19,7 @@ A light evening run while only breakdowns post: keep the bank full, read Harish'
 - Cover scout (Harish, 7 Dec: from 8 Dec only Tamil instrumental covers from YouTube, no Instagram songs): as the brief's
   Covers lines say, add up to 3 new covers to `niches/tamil-cinema/knowledge/covers.yaml` with status `to_hear` (a YouTube
   link of an instrumental cover with no singing; key, song, film, star, moods, added). Never mark one approved: only Harish does.
-- Script Writer: one breakdown plan for the bank (`plans/bank/`) if the brief says the bank is short. Skill `plan-reel`
+- Script Writer: the breakdown plans for the bank (`plans/bank/`) the brief asks for when the bank is short (at most 2). Skill `plan-reel`
   (the scene build), and it must pass `python -m engine.plancheck`.
 - Feedback: skill `apply-feedback` on "New feedback from Harish" in the brief (AGENT.md 8.3).
 - Advisor (skill `advisor-voice`): the daily digest (AGENT.md 16.4, 6 lines, each one fact in 12 words at most) to `data/out/digest.md`. When the brief lists trailers to
