@@ -305,7 +305,6 @@ def main():
         print(f"{len(jobs)} reel(s) to make, {waiting} test reel(s)")
         if not (ROOT / "plans" / str(date)).is_dir() and not only:   # 19 Dec: the day's plans never reached main
             try:
-                from . import status
                 status.alert(drive, "No plans for today yet", f"Make found no plans for {date}.",
                              "Bank reels fill the empty slots; the Brain-branch sweep takes any plans a failed Sync left behind "
                              "within 30 minutes and starts Make.", "Nothing, unless no reel posts by the next slot.", level="warn")
