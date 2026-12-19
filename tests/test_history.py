@@ -43,7 +43,8 @@ def main():
     check(H.posted_film_of_bank("bank-x") is not None, "a bank reel of a posted film is held back from the filler")
     H.breakdowns = real
     line = H.brief_line("2026-11-30")
-    check("Vikram Vedha" in line and len(line) < 1200, "the brief gets one short line with the done films")
+    n = len(H.done("2026-11-30"))      # the list grows a film a day: short means names only (it passed 1,200 on 18 Dec)
+    check("Vikram Vedha" in line and len(line) < 150 + 30 * n, "the brief gets one short line with the done films")
     print("\nALL PASSED" if not check.failed else "\nFAILED")
     sys.exit(1 if check.failed else 0)
 

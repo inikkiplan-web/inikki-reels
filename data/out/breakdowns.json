@@ -1,5 +1,5 @@
 {
- "made": "2026-12-18 18:12",
+ "made": "2026-12-19 03:42",
  "weights": {
   "hook": 35,
   "retention": 40,
@@ -1579,20 +1579,6 @@
     ]
    },
    {
-    "value": "cinematography and symbols",
-    "n": 1,
-    "share": 0.251,
-    "skip": 0.484,
-    "shares_k": 0.8,
-    "saves_k": 14.8,
-    "follows_k": 2.2,
-    "views": 1385,
-    "score": 35,
-    "reels": [
-     "2026-11-17-breakdown-karnan"
-    ]
-   },
-   {
     "value": "making",
     "n": 6,
     "share": 0.209,
@@ -1608,6 +1594,24 @@
      "2026-11-29-breakdown-taxi-driver-unwritten-line",
      "2026-11-28-breakdown-memento-road-trip",
      "2026-11-27-breakdown-parasite-house-set"
+    ]
+   },
+   {
+    "value": "screenplay",
+    "n": 11,
+    "share": 0.189,
+    "skip": 0.632,
+    "shares_k": 4.791,
+    "saves_k": 8.0,
+    "follows_k": 57.68,
+    "views": 922.182,
+    "score": 30.273,
+    "reels": [
+     "2026-12-02-breakdown-asuran-novel-first",
+     "2026-12-01-breakdown-super-deluxe-four-writers",
+     "2026-11-16-breakdown-jigarthanda",
+     "2026-11-15-breakdown-virumaandi",
+     "2026-11-21-breakdown-amaran-indhu-voice"
     ]
    },
    {
@@ -1639,24 +1643,6 @@
      "2026-12-05-breakdown-visaranai-the-lockup-was-real",
      "2026-12-04-breakdown-madras-the-wall",
      "2026-12-02-breakdown-sarpatta-real-clans"
-    ]
-   },
-   {
-    "value": "screenplay",
-    "n": 12,
-    "share": 0.178,
-    "skip": 0.65,
-    "shares_k": 4.392,
-    "saves_k": 7.333,
-    "follows_k": 52.636,
-    "views": 860.583,
-    "score": 28.25,
-    "reels": [
-     "2026-12-02-breakdown-asuran-novel-first",
-     "2026-12-01-breakdown-super-deluxe-four-writers",
-     "2026-11-16-breakdown-jigarthanda",
-     "2026-11-15-breakdown-virumaandi",
-     "2026-11-21-breakdown-amaran-indhu-voice"
     ]
    },
    {
@@ -2483,6 +2469,24 @@
     ]
    },
    {
+    "value": "long",
+    "n": 24,
+    "share": 0.193,
+    "skip": 0.605,
+    "shares_k": 6.821,
+    "saves_k": 9.942,
+    "follows_k": 655.242,
+    "views": 661.375,
+    "score": 35.5,
+    "reels": [
+     "2026-12-02-breakdown-nayakan-real-don",
+     "2026-12-02-breakdown-sarpatta-real-clans",
+     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
+     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
+     "2026-11-29-breakdown-taxi-driver-unwritten-line"
+    ]
+   },
+   {
     "value": "mid",
     "n": 22,
     "share": 0.285,
@@ -2498,24 +2502,6 @@
      "2026-12-15-breakdown-thiruchitrambalam-the-friend-won",
      "2026-12-15-breakdown-theeran-one-fingerprint",
      "2026-12-15-breakdown-kabali-the-book-in-his-hand"
-    ]
-   },
-   {
-    "value": "long",
-    "n": 26,
-    "share": 0.19,
-    "skip": 0.61,
-    "shares_k": 6.327,
-    "saves_k": 9.746,
-    "follows_k": 593.048,
-    "views": 670.808,
-    "score": 34.346,
-    "reels": [
-     "2026-12-02-breakdown-nayakan-real-don",
-     "2026-12-02-breakdown-sarpatta-real-clans",
-     "2026-11-30-breakdown-aaranya-kaandam-censor-to-award",
-     "2026-11-30-breakdown-pariyerum-perumal-real-karuppi",
-     "2026-11-29-breakdown-taxi-driver-unwritten-line"
     ]
    }
   ],
@@ -2747,14 +2733,14 @@
    },
    {
     "value": "neon",
-    "n": 11,
-    "share": 0.267,
-    "skip": 0.6,
-    "shares_k": 1.991,
-    "saves_k": 3.091,
-    "follows_k": 714.11,
-    "views": 419.091,
-    "score": 38.091,
+    "n": 10,
+    "share": 0.288,
+    "skip": 0.574,
+    "shares_k": 2.19,
+    "saves_k": 3.4,
+    "follows_k": 793.211,
+    "views": 442.7,
+    "score": 41.3,
     "reels": [
      "2026-12-17-breakdown-vishwaroopam-first-plan",
      "2026-12-16-breakdown-love-today-before-the-film",
@@ -2801,14 +2787,14 @@
    },
    {
     "value": "paper",
-    "n": 10,
-    "share": 0.236,
-    "skip": 0.569,
-    "shares_k": 1.6,
-    "saves_k": 7.01,
-    "follows_k": 217.967,
-    "views": 671.1,
-    "score": 33.3,
+    "n": 9,
+    "share": 0.234,
+    "skip": 0.579,
+    "shares_k": 1.689,
+    "saves_k": 6.144,
+    "follows_k": 244.938,
+    "views": 591.778,
+    "score": 33.111,
     "reels": [
      "2026-12-15-breakdown-kabali-the-book-in-his-hand",
      "2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards",
@@ -2820,7 +2806,7 @@
   ]
  },
  "forecast_error": 0.069,
- "forecast_n": 73,
+ "forecast_n": 71,
  "where_people_leave": [],
  "working": [
   "topic type 'trending again': score 58 against 38 on average, 44% watched, 3 reels (e.g. 2026-12-18-breakdown-gentleman-arjun-said-no, 2026-12-14-breakdown-mannan-one-story-six-languages)",
@@ -2831,10 +2817,10 @@
  ],
  "not_working": [
   "topic type 'real story': score 28 against 38 on average, 22% watched, 4 reels (e.g. 2026-12-07-breakdown-demonte-colony-the-street-is-real, 2026-12-05-breakdown-visaranai-the-lockup-was-real)",
-  "topic type 'screenplay': score 28 against 38 on average, 18% watched, 12 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
   "music family 'folk noir': score 30 against 38 on average, 25% watched, 5 reels (e.g. 2026-12-16-breakdown-love-today-before-the-film, 2026-12-15-breakdown-theeran-one-fingerprint)",
+  "topic type 'screenplay': score 30 against 38 on average, 19% watched, 11 reels (e.g. 2026-12-02-breakdown-asuran-novel-first, 2026-12-01-breakdown-super-deluxe-four-writers)",
   "slot '20:00': score 31 against 38 on average, 20% watched, 20 reels (e.g. 2026-12-09-breakdown-thalapathi-rajini-was-karna, 2026-12-08-breakdown-nkpk-it-really-happened)",
-  "design 'paper': score 33 against 38 on average, 24% watched, 10 reels (e.g. 2026-12-15-breakdown-kabali-the-book-in-his-hand, 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards)"
+  "design 'paper': score 33 against 38 on average, 23% watched, 9 reels (e.g. 2026-12-15-breakdown-kabali-the-book-in-his-hand, 2026-12-07-breakdown-kaaka-muttai-toronto-to-national-awards)"
  ],
  "try_next": [
   "Untried hook style: 'known bridge' on 1 reel in 5 (v3.test).",

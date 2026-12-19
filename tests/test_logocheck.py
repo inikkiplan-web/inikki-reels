@@ -79,8 +79,18 @@ try:
     marks = {k: [MID] for k in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
     p = copy.deepcopy(plan)
     notes, held = LC.guard(p)
-    t("no clean picture left: the reel is held, in plain words", held and "logo" in held[0])
-    t("a labelled detail keeps its picture and holds instead", p["screens"][2]["image"] == "j3" or not marks)
+    # 19 Dec (Boss: "it should not be produced in the first place"): nothing clean left is never a held reel; the
+    # marked pictures are left out before anything is drawn
+    t("no clean picture left: the reel is not held", not held)
+    shown = {k for *_, k in LC.FC.uses(p)}
+    t("...and no marked picture is shown anywhere", not shown & {"j1", "j2", "j3", "j4"} - {k for k in shown if LC.video_of(p["assets"][k])[0] not in marks})
+    t("a labelled detail becomes a word screen with its line and voice", p["screens"][2]["kind"] == "keyword"
+      and p["screens"][2]["word"] and p["screens"][2].get("voice") == plan["screens"][2].get("voice"))
+    t("the title keeps its words, without the picture", p["screens"][0]["kind"] == "title" and "image" not in p["screens"][0])
+    t("the notes say so in plain words", any("no-picture rule" in n for n in notes))
+    q = copy.deepcopy(plan)
+    LC.guard(q)
+    t("same plan, same reel", q == p)
 
     p = copy.deepcopy(plan)
     p["id"] = "2026-12-13" + p["id"][10:]
@@ -165,7 +175,9 @@ try:
     used = [k for *_, k in FC.uses(p)]
     t("a picture from a stamped channel gives way to a clean one", "j2" not in used and "j5" not in used and not held)
     chans = {y: "Ayngaran Music" for y in ("PiwwvwiPCBc", "AvM8PZUgxRI", "xRhHTW7ceSM")}
-    t("no clean picture left: the reel is held", LC.guard(copy.deepcopy(p))[1] != [])
+    q = copy.deepcopy(p)
+    t("no clean picture left: not held, every stamped picture is left out (19 Dec)", LC.guard(q)[1] == []
+      and not [k for *_, k in FC.uses(q)])
     chans = {"AvM8PZUgxRI": "Ayngaran Music"}
     FC.plan_of = lambda rid: copy.deepcopy(dict(plan, id=rid))
     t("an older reel showing a stamped picture anywhere is not posted (Vettaiyaadu Vilaiyaadu, 16 Dec)",
@@ -179,6 +191,38 @@ try:
                                                                            "2026-12-17") is False)
 finally:
     LC.channel, LC._faces, FC.plan_of = real[0], real[1], real[3]
+    LC._seen.clear()
+    LC._seen.update(real[2])
+
+# --- at plan time (Boss, 18 Dec: four reels held at Make for AP International and Ayngaran pictures, slots left empty)
+real, real_fc, jt = (LC.channel, LC._faces, dict(LC._seen)), (LC.faced, LC.card, LC.closeup), FC.judge_title
+try:
+    LC._faces, LC.faced, FC.judge_title = (lambda a: None), (lambda a: None), (lambda plan, rid=None: False)   # no network
+    p = copy.deepcopy(plan)
+    p["id"] = "2026-12-18" + p["id"][10:]
+    ids = {LC.video_of(a)[0] for a in p["assets"].values()} - {None}
+    LC._seen.update({(y, "maxres"): [] for y in ids})
+    LC.channel = lambda yid: "Think Music India"
+    t("clean pictures pass the plan check", LC.at_plan(p) == ([], []))
+    LC.channel = lambda yid: "AP International"
+    E, _ = LC.at_plan(p)
+    t("a stamped channel's picture is refused while the planner can still pick another", E and "AP International" in E[0])
+    LC.channel = lambda yid: ""
+    LC._seen.update({(y, "maxres"): [[0.9, 0.02, 0.08, 0.1]] for y in ids})
+    t("a logo a trim leaves out is fine", LC.at_plan(p)[0] == [])
+    LC._seen.update({(y, "maxres"): None for y in ids})
+    E, W = LC.at_plan(p)
+    t("pictures that cannot be judged here are noted, not refused (Make judges them)", not E and W)
+    LC._seen.update({(y, "maxres"): [] for y in ids})
+    first = next(iter(p["assets"]))
+    LC.faced, LC.card, LC.closeup = (lambda a: a != p["assets"][first]), (lambda a: True), (lambda a: False)
+    t("a card or empty frame Make would swap is refused at planning", any("card" in e for e in LC.at_plan(p)[0]))
+    LC.faced, FC.judge_title = (lambda a: None), (lambda plan, rid=None: True)
+    t("a close-up cover is refused at planning", any("cover" in e for e in LC.at_plan(p)[0]))
+finally:
+    FC.judge_title = jt
+    LC.channel, LC._faces = real[0], real[1]
+    LC.faced, LC.card, LC.closeup = real_fc
     LC._seen.clear()
     LC._seen.update(real[2])
 

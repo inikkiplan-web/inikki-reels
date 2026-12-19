@@ -145,7 +145,8 @@ const KINDS = {
       // the film's picture framed inside our design, never edge to edge (Harish, 3 Dec; Instagram's original-content rule):
       // a trailer frame, never the YouTube thumbnail or a poster, about a quarter of the screen
       const ent = ep(lt, 0, .6, E.outBack);
-      framed(ctx, img, CX, 650 + (1 - ent) * 120, 860, 520, { scale: .9 + .1 * ent, rot: -.02 + Math.sin(lt * .6) * .01, zoom: 1.1 - .05 * ep(lt, 0, 5, E.outQuad), fx: s.fx ?? .5, fy: s.fy ?? .45, edge: rgba(GOLD, .7), edgeW: 6 });
+      if (img) framed(ctx, img, CX, 650 + (1 - ent) * 120, 860, 520,   // no picture (19 Dec no-picture rule): the name alone
+        { scale: .9 + .1 * ent, rot: -.02 + Math.sin(lt * .6) * .01, zoom: 1.1 - .05 * ep(lt, 0, 5, E.outQuad), fx: s.fx ?? .5, fy: s.fy ?? .45, edge: rgba(GOLD, .7), edgeW: 6 });
       sweep(ctx, lt, .25, 1.3, { alpha: .16 });
       const size = fitSize(env, ctx, s.film, 'Anton', 400, MAXW, s.size || 180, 90, .01);
       slam(ctx, s.film, CX, 1140, lt - hit, { size, family: 'Anton', weight: 400, color: GOLD, glow: rgba(GOLD, .6), glowBlur: 55, ls: .01 });

@@ -303,6 +303,14 @@ def main():
             return still_waiting((bank if is_bank else day).get(rid), plan, is_bank, plan_hash(path), tight, cap_day, ctl)
         jobs = [j for j in jobs if not waits(*j)]
         print(f"{len(jobs)} reel(s) to make, {waiting} test reel(s)")
+        if not (ROOT / "plans" / str(date)).is_dir() and not only:   # 19 Dec: the day's plans never reached main
+            try:
+                from . import status
+                status.alert(drive, "No plans for today yet", f"Make found no plans for {date}.",
+                             "Bank reels fill the empty slots; the Brain-branch sweep takes any plans a failed Sync left behind "
+                             "within 30 minutes and starts Make.", "Nothing, unless no reel posts by the next slot.", level="warn")
+            except Exception as e:   # noqa: BLE001
+                print("alert skipped:", str(e)[:120])
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write(f"todo={'true' if (jobs or waiting) and ctl.mode != 'sleep' else 'false'}\n")

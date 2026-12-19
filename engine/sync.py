@@ -29,8 +29,19 @@ def new_notes(old, new):
     had = {ln.strip() for ln in (old or "").splitlines()}
     return [ln.strip() for ln in (new or "").splitlines() if ln.strip().startswith("- ") and ln.strip() not in had]
 
-def git(*args, check=True):
-    r = subprocess.run(["git", *args], capture_output=True, text=True)
+NET = ("fetch", "push", "pull", "ls-remote")   # git calls that go over the network (19 Dec: one timeout lost a whole day)
+
+
+def git(*args, check=True, tries=4):
+    """Run git. A network call is tried up to 4 times, 20 s, 60 s and 180 s apart: on 19 Dec one GitHub timeout at
+    Sync left the day's 5 plans on the Brain's branch and nothing was made or posted."""
+    import time
+    for n in range(tries if args and args[0] in NET else 1):
+        if n:
+            time.sleep(20 * 3 ** (n - 1))
+        r = subprocess.run(["git", *args], capture_output=True, text=True)
+        if r.returncode == 0:
+            break
     if check and r.returncode:
         raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()[:300]}")
     return r.stdout
