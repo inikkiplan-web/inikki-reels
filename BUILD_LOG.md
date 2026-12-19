@@ -1,5 +1,15 @@
 # Build log (plain words, newest first)
 
+## 19 Dec — No day lost to one failed step; no reel held for a picture
+Boss: no reels were made or posted today, and the watermark holds keep coming back. Cause today: the Plan run wrote
+5 plans at 06:04 IST, but Sync hit one GitHub timeout and never tried again, so Make at 07:25 found nothing. Cause of the
+holds (18 Dec: four of five): pictures were judged only at Make, after the plan was final, and a marked picture with
+no clean stand-in held the whole reel. Now: Sync retries every git network call 4 times and a sweep every 30 minutes
+takes any Brain branch left behind (`brain-sync.yml`); Make alerts when a day has no plans; the plan check asks Make's
+picture questions (PR 141); and at Make a picture that cannot be cleaned is left out before drawing (a word screen
+where the screen was built on it), so no reel is held for a picture. Tests in `tests/test_logocheck.py`,
+`tests/test_framecheck.py`.
+
 ## 16 Dec — No channel marks the watermark guard cannot see
 Boss: the 08:30 Vettaiyaadu Vilaiyaadu breakdown posted with a watermark. The guard ran and trimmed all three
 pictures, but the cover was an Ayngaran Music upload whose "AYNGARAN" name moves between frames (bottom right on the
